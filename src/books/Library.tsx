@@ -5,6 +5,7 @@ import Key from "../Key";
 import { bookOf, books, chapterAt, printed, unprinted, type Place } from "./books";
 import { code } from "../lang";
 import Paper from "./Paper";
+import { original } from "./parts";
 
 const plain = (s: string) => s.toLowerCase().replaceAll("ё", "е").replace(/['’ʼ]/g, "");
 
@@ -70,7 +71,7 @@ export default function Library({ place, onPlace, onClose }: Props) {
               ))}
             </select>
           </label>
-          <Key href={`${url}#page=${page}`} target="_blank" rel="noopener" aria-label="Открыть оригинал PDF">
+          <Key href={`${original(url)}#page=${page}`} target="_blank" rel="noopener" aria-label="Открыть оригинал PDF">
             <span>PDF</span>
             <Icon name="open" />
           </Key>

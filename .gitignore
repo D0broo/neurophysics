@@ -4,5 +4,3 @@ dist/
 .env
 .env.*
 .dev.vars
-# The textbooks stay on the computer until it is decided whether they may be published.
-public/sources/

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { getDocument, GlobalWorkerOptions, TextLayer, type PDFDocumentProxy, type RenderTask } from "pdfjs-dist";
 import worker from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { calm } from "../prefs";
+import { bookParts, partSize } from "./parts";
 
 GlobalWorkerOptions.workerSrc = worker;
 
@@ -29,7 +30,7 @@ export default function Paper({ url, page, zoom }: { url: string; page: number; 
   useEffect(() => {
     let live = true;
     // Only the parts of the file that a page needs are read, not the whole book.
-    const request = getDocument({ url, useSystemFonts: true, disableAutoFetch: true, disableStream: true });
+    const request = getDocument({ url, range: bookParts(url, () => live && setState("failed")), rangeChunkSize: partSize, useSystemFonts: true, disableAutoFetch: true, disableStream: true });
     request.promise.then(
       (pdf) => live && setDoc(pdf),
       () => live && setState("failed"),
