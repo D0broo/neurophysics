@@ -1,0 +1,459 @@
+Электроны летят сквозь решётку и натыкаются на дрожащие ионы. Горячая решётка дрожит сильнее, столкновений больше, и сопротивление растёт. Каждая вспышка – это удар, который отдал энергию металлу.
+Електрони летять крізь ґратку і натикаються на тремтливі йони. Гаряча ґратка тремтить сильніше, зіткнень більше, і опір зростає. Кожен спалах – це удар, який віддав енергію металу.
+Electrons fly through a lattice and run into trembling ions. A hot lattice trembles more, there are more collisions, and the resistance grows. Every flash is a blow that has given energy to the metal.
+Elektronen fliegen durch das Gitter und stoßen auf zitternde Ionen. Ein heißes Gitter zittert stärker, es gibt mehr Stöße, und der Widerstand wächst. Jeder Blitz ist ein Stoß, der dem Metall Energie gab.
+
+По сопротивлению платиновой проволоки измеряют температуру, а в холодном кабеле теряется меньше энергии.
+За опором платинового дроту вимірюють температуру, а в холодному кабелі втрачається менше енергії.
+The resistance of a platinum wire is used to measure temperature, and less energy is lost in a cold cable.
+Am Widerstand eines Platindrahts misst man die Temperatur, und in einem kalten Kabel geht weniger Energie verloren.
+
+Холодная медь
+Холодна мідь
+Cold copper
+Kaltes Kupfer
+
+Ионы почти стоят, и электроны проскакивают. Сопротивление почти в 4 раза меньше комнатного.
+Йони майже стоять, і електрони проскакують. Опір майже в 4 рази менший за кімнатний.
+The ions almost stand still, and electrons slip through. The resistance is almost 4 times smaller than at room temperature.
+Die Ionen stehen fast still, und Elektronen schlüpfen hindurch. Der Widerstand ist fast 4-mal kleiner als bei Zimmertemperatur.
+
+Раскалённая
+Розпечена
+Red-hot
+Glühend
+
+Ионы мечутся, электроны всё время сбиваются с пути. При том же напряжении ток упал в 4 раза.
+Йони метушаться, електрони весь час збиваються зі шляху. За тієї самої напруги струм упав у 4 рази.
+The ions rush about, electrons are knocked off their path all the time. At the same voltage the current fell 4 times.
+Die Ionen zappeln, Elektronen werden ständig vom Weg abgebracht. Bei derselben Spannung sank der Strom auf ein Viertel.
+
+Без напряжения
+Без напруги
+Without voltage
+Ohne Spannung
+
+Электроны носятся беспорядочно и быстро, но никуда не сдвигаются. Тока нет.
+Електрони носяться безладно і швидко, але нікуди не зсуваються. Струму немає.
+Electrons rush about randomly and fast but do not shift anywhere. There is no current.
+Elektronen rasen ungeordnet und schnell umher, kommen aber nirgendwohin. Es fließt kein Strom.
+
+Температура
+Температура
+Temperature
+Temperatur
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+В
+В
+V
+V
+
+{0} А
+{0} А
+{0} A
+{0} A
+
+R, Ом
+R, Ом
+R, Ω
+R, Ω
+
+Сопротивление
+Опір
+Resistance
+Widerstand
+
+Ом
+Ом
+Ω
+Ω
+
+Ток
+Струм
+Current
+Strom
+
+А
+А
+A
+A
+
+Удары чаще комнатных
+Удари частіші за кімнатні
+Blows more often than at room temperature
+Stöße öfter als bei Zimmertemperatur
+
+В растворе медного купороса плавают ионы. Медь с плюсом идёт к минусу, получает там два электрона и садится на пластину. Вторая пластина тем временем растворяется. Чем больше ток и время, тем толще слой.
+У розчині мідного купоросу плавають йони. Мідь із плюсом іде до мінуса, отримує там два електрони і сідає на пластину. Друга пластина тим часом розчиняється. Чим більший струм і час, тим товстіший шар.
+Ions float in a solution of copper sulfate. Copper with a plus goes to the minus, gets two electrons there and settles on the plate. Meanwhile the other plate dissolves. The greater the current and the time, the thicker the layer.
+In Kupfersulfatlösung schwimmen Ionen. Kupfer mit Plus wandert zum Minus, bekommt dort zwei Elektronen und setzt sich auf der Platte ab. Die andere Platte löst sich inzwischen auf. Je größer Strom und Zeit, desto dicker die Schicht.
+
+Так покрывают ключи никелем, украшения – золотом, а из руды получают чистую медь и алюминий.
+Так покривають ключі нікелем, прикраси – золотом, а з руди отримують чисту мідь і алюміній.
+This is how keys are coated with nickel and jewellery with gold, and pure copper and aluminium are got from ore.
+So überzieht man Schlüssel mit Nickel, Schmuck mit Gold und gewinnt aus Erz reines Kupfer und Aluminium.
+
+2 А на час
+2 А на годину
+2 A for an hour
+2 A eine Stunde lang
+
+На катоде осело 2,4 г меди. Второй электрод потерял ровно столько же.
+На катоді осіло 2,4 г міді. Другий електрод втратив рівно стільки ж.
+2.4 g of copper settled on the cathode. The other electrode lost exactly as much.
+An der Kathode setzten sich 2,4 g Kupfer ab. Die andere Elektrode verlor genau so viel.
+
+Больше ток
+Більший струм
+More current
+Mehr Strom
+
+Ток втрое больше: втрое больше ионов приходит каждую секунду.
+Струм утричі більший: утричі більше йонів приходить щосекунди.
+The current is three times greater: three times more ions come every second.
+Der Strom ist dreimal größer: Jede Sekunde kommen dreimal mehr Ionen an.
+
+Дольше
+Довше
+Longer
+Länger
+
+То же количество меди можно получить слабым током, просто надо ждать втрое дольше.
+Ту саму кількість міді можна отримати слабким струмом, просто треба чекати втричі довше.
+The same amount of copper can be got with a weak current, you just have to wait three times longer.
+Dieselbe Kupfermenge erhält man auch mit schwachem Strom, man muss nur dreimal länger warten.
+
+Время
+Час
+Time
+Zeit
+
+мин
+хв
+min
+min
+
+катод −
+катод −
+cathode −
+Kathode −
+
+анод +
+анод +
+anode +
+Anode +
+
+г
+г
+g
+g
+
+осело меди
+осіло міді
+copper settled
+abgesetztes Kupfer
+
+Масса меди
+Маса міді
+Mass of copper
+Kupfermasse
+
+Заряд
+Заряд
+Charge
+Ladung
+
+Кл
+Кл
+C
+C
+
+Осело атомов
+Осіло атомів
+Atoms settled
+Abgesetzte Atome
+
+E \lambda e \ge W_{ион}
+E \lambda e \ge W_{йон}
+E \lambda e \ge W_{ion}
+E \lambda e \ge W_{ion}
+
+Обычно газ не проводит ток. Но если поле успевает сильно разогнать электрон между столкновениями, он выбивает из атома ещё один. Два становятся четырьмя, четыре – восемью: рождается лавина, и газ вспыхивает.
+Зазвичай газ не проводить струму. Але якщо поле встигає сильно розігнати електрон між зіткненнями, він вибиває з атома ще один. Два стають чотирма, чотири – вісьмома: народжується лавина, і газ спалахує.
+Usually a gas does not conduct a current. But if the field has time to accelerate an electron strongly between collisions, it knocks one more out of an atom. Two become four, four become eight: an avalanche is born, and the gas flares up.
+Gewöhnlich leitet Gas keinen Strom. Beschleunigt das Feld ein Elektron zwischen zwei Stößen aber stark genug, schlägt es aus einem Atom ein weiteres heraus. Aus zwei werden vier, aus vier acht: Eine Lawine entsteht, und das Gas leuchtet auf.
+
+Это молния, искра, неоновая реклама и сварка. Цвет зависит от газа: неон красный, аргон сиреневый, ртуть голубая.
+Це блискавка, іскра, неонова реклама і зварювання. Колір залежить від газу: неон червоний, аргон бузковий, ртуть блакитна.
+This is lightning, a spark, a neon sign and welding. The colour depends on the gas: neon is red, argon lilac, mercury light blue.
+Das sind Blitz, Funke, Neonreklame und Schweißen. Die Farbe hängt vom Gas ab: Neon ist rot, Argon lila, Quecksilber hellblau.
+
+Слабое поле
+Слабке поле
+Weak field
+Schwaches Feld
+
+Случайные электроны просто долетают до плюса. Лавины нет, газ тёмный.
+Випадкові електрони просто долітають до плюса. Лавини немає, газ темний.
+Random electrons simply fly to the plus. There is no avalanche, the gas is dark.
+Zufällige Elektronen fliegen einfach zum Plus. Keine Lawine, das Gas ist dunkel.
+
+Пробой
+Пробій
+Breakdown
+Durchschlag
+
+Энергии хватает, чтобы ионизировать атомы: лавина идёт за лавиной, и трубка светится.
+Енергії вистачає, щоб йонізувати атоми: лавина йде за лавиною, і трубка світиться.
+There is enough energy to ionise atoms: avalanche follows avalanche, and the tube glows.
+Die Energie reicht, um Atome zu ionisieren: Lawine folgt auf Lawine, und die Röhre leuchtet.
+
+Аргон
+Аргон
+Argon
+Argon
+
+Другие атомы – другие уровни энергии, поэтому и цвет другой.
+Інші атоми – інші рівні енергії, тому і колір інший.
+Other atoms have other energy levels, so the colour is different too.
+Andere Atome haben andere Energieniveaus, daher ist auch die Farbe anders.
+
+Газ
+Газ
+Gas
+Gas
+
+Неон
+Неон
+Neon
+Neon
+
+Ртуть
+Ртуть
+Mercury
+Quecksilber
+
+U, В
+U, В
+U, V
+U, V
+
+пробой
+пробій
+breakdown
+Durchschlag
+
+Разряд
+Розряд
+Discharge
+Entladung
+
+горит сам
+горить сам
+burns by itself
+brennt von selbst
+
+только случайные электроны
+тільки випадкові електрони
+only random electrons
+nur zufällige Elektronen
+
+Электронов в трубке
+Електронів у трубці
+Electrons in the tube
+Elektronen in der Röhre
+
+Начинается с
+Починається з
+Begins at
+Beginnt bei
+
+В пустоте некому проводить ток. Но раскалённая нить испаряет электроны, и поле уносит их к плюсу. Поменяй знак напряжения, и электроны вернутся назад: лампа пропускает ток только в одну сторону.
+У порожнечі нікому проводити струм. Але розжарена нитка випаровує електрони, і поле відносить їх до плюса. Зміни знак напруги, і електрони повернуться назад: лампа пропускає струм тільки в один бік.
+In empty space there is nothing to carry a current. But a red-hot filament evaporates electrons, and the field takes them to the plus. Change the sign of the voltage, and the electrons go back: the tube lets a current through only one way.
+Im Vakuum kann nichts den Strom tragen. Ein glühender Faden verdampft aber Elektronen, und das Feld trägt sie zum Plus. Kehre die Spannung um, und die Elektronen gehen zurück: Die Röhre lässt Strom nur in eine Richtung durch.
+
+Так работали первые радиоприёмники и кинескопы. Рентгеновская трубка устроена так до сих пор.
+Так працювали перші радіоприймачі й кінескопи. Рентгенівська трубка працює так досі.
+The first radios and picture tubes worked like this. An X-ray tube still does.
+So arbeiteten die ersten Radios und Bildröhren. Die Röntgenröhre arbeitet bis heute so.
+
+Холодная нить
+Холодна нитка
+Cold filament
+Kalter Faden
+
+Нить не светится, электронам не хватает энергии вырваться. Тока нет.
+Нитка не світиться, електронам не вистачає енергії вирватися. Струму немає.
+The filament does not glow, electrons have not enough energy to break out. There is no current.
+Der Faden glüht nicht, den Elektronen fehlt die Energie zum Austritt. Es fließt kein Strom.
+
+Нагреть
+Нагріти
+Heat it
+Erhitzen
+
+Электроны вылетают облаком и летят к аноду со скоростью почти 6000 км/с.
+Електрони вилітають хмарою і летять до анода зі швидкістю майже 6000 км/с.
+Electrons fly out in a cloud and go to the anode at almost 6000 km/s.
+Elektronen treten als Wolke aus und fliegen mit fast 6000 km/s zur Anode.
+
+Сменить полюса
+Змінити полюси
+Swap the poles
+Pole vertauschen
+
+Анод стал отрицательным и отталкивает электроны. Ток не идёт.
+Анод став негативним і відштовхує електрони. Струм не йде.
+The anode became negative and repels electrons. No current flows.
+Die Anode wurde negativ und stößt Elektronen ab. Es fließt kein Strom.
+
+Температура нити
+Температура нитки
+Filament temperature
+Fadentemperatur
+
+К
+К
+K
+K
+
+анод −
+анод −
+anode −
+Anode −
+
+катод
+катод
+cathode
+Kathode
+
+{0} В
+{0} В
+{0} V
+{0} V
+
+{0} мА
+{0} мА
+{0} mA
+{0} mA
+
+I, мА
+I, мА
+I, mA
+I, mA
+
+мА
+мА
+mA
+mA
+
+Скорость у анода
+Швидкість біля анода
+Speed at the anode
+Geschwindigkeit an der Anode
+
+км/с
+км/с
+km/s
+km/s
+
+Энергия электрона
+Енергія електрона
+Energy of an electron
+Energie eines Elektrons
+
+эВ
+еВ
+eV
+eV
+
+Ток ограничен
+Струм обмежений
+The current is limited
+Den Strom begrenzt
+
+нагревом нити
+нагріванням нитки
+by the heating of the filament
+die Heizung des Fadens
+
+полем
+полем
+by the field
+das Feld
+
+Слева в кристалле есть «дырки», то есть места без электронов, справа лишние электроны. На границе они встретились и исчезли, осталась пустая полоса. Прямое напряжение сужает её, и ток идёт. Обратное расширяет, и диод заперт.
+Ліворуч у кристалі є «дірки», тобто місця без електронів, праворуч зайві електрони. На межі вони зустрілися і зникли, залишилася порожня смуга. Пряма напруга звужує її, і струм іде. Зворотна розширює, і діод замкнено.
+On the left the crystal has “holes”, places without electrons, on the right extra electrons. At the border they met and vanished, and an empty strip was left. Forward voltage makes it narrower, and a current flows. Reverse voltage makes it wider, and the diode is closed.
+Links im Kristall gibt es „Löcher“, also Stellen ohne Elektronen, rechts überzählige Elektronen. An der Grenze trafen sie sich und verschwanden, ein leerer Streifen blieb. Durchlassspannung macht ihn schmaler, und Strom fließt. Sperrspannung macht ihn breiter, und die Diode sperrt.
+
+Это диод. Из таких переходов собраны зарядки, светодиоды, солнечные батареи и миллиарды транзисторов в телефоне.
+Це діод. Із таких переходів зібрано зарядки, світлодіоди, сонячні батареї і мільярди транзисторів у телефоні.
+This is a diode. Chargers, LEDs, solar panels and the billions of transistors in a phone are made of such junctions.
+Das ist eine Diode. Aus solchen Übergängen bestehen Ladegeräte, Leuchtdioden, Solarzellen und Milliarden Transistoren im Handy.
+
+Прямое
+Пряма
+Forward
+Durchlass
+
+Поле толкает дырки и электроны навстречу. Они встречаются, исчезают и отдают свет: так светит светодиод.
+Поле штовхає дірки й електрони назустріч. Вони зустрічаються, зникають і віддають світло: так світить світлодіод.
+The field pushes holes and electrons towards each other. They meet, vanish and give off light: this is how an LED shines.
+Das Feld schiebt Löcher und Elektronen aufeinander zu. Sie treffen sich, verschwinden und geben Licht ab: So leuchtet eine Leuchtdiode.
+
+Обратное
+Зворотна
+Reverse
+Sperrung
+
+Заряды растащило к краям, посередине пусто. Току идти не на чем.
+Заряди розтягнуло до країв, посередині порожньо. Струму йти немає на чому.
+The charges were pulled to the edges, the middle is empty. There is nothing to carry a current.
+Die Ladungen sind an die Ränder gezogen, die Mitte ist leer. Nichts kann den Strom tragen.
+
+Порог
+Поріг
+Threshold
+Schwelle
+
+До 0,6 В диод почти закрыт, а дальше ток растёт лавинообразно.
+До 0,6 В діод майже закритий, а далі струм зростає лавиноподібно.
+Up to 0.6 V the diode is almost closed, and then the current grows like an avalanche.
+Bis 0,6 V sperrt die Diode fast, danach wächst der Strom wie eine Lawine.
+
+p: дырки
+p: дірки
+p: holes
+p: Löcher
+
+n: электроны
+n: електрони
+n: electrons
+n: Elektronen
+
+открыт
+відкритий
+open
+leitet
+
+закрыт
+закритий
+closed
+sperrt
+
+Ширина пустой полосы
+Ширина порожньої смуги
+Width of the empty strip
+Breite des leeren Streifens
+
+Диод
+Діод
+Diode
+Diode

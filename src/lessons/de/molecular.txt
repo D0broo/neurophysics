@@ -1,0 +1,1788 @@
+# matter/1 Moleküle und Atome
+< Alle Körper bestehen aus Stoff. Masse, Volumen und Dichte verbindet die Formel $\rho = \frac{m}{V}$: Die Dichte zeigt, welche Masse auf eine Volumeneinheit kommt.
+Stoffe bestehen aus kleinsten Teilchen, Atomen und Molekülen. Zwischen ihnen sind Lücken, die Teilchen bewegen sich ständig und wechselwirken: Sie ziehen sich an und stoßen sich ab.
+Ein Molekül ist das kleinste Teilchen eines Stoffs, das seine chemischen Eigenschaften behält. Es besteht aus Atomen: ein Wassermolekül aus zwei Wasserstoffatomen und einem Sauerstoffatom.
+$ d \approx 10^{-10}\ \text{m} | Größenordnung der Atomgröße
+Bei kleinen Abständen stoßen sich Teilchen ab, bei etwas größeren ziehen sie sich an, und im Abstand von einigen eigenen Größen spüren sie einander kaum.
+* Drei Aussagen der Theorie
+Die ganze Molekularphysik steht auf drei Tatsachen: Stoffe bestehen aus Teilchen mit Lücken, die Teilchen bewegen sich ständig und ungeordnet, die Teilchen wechselwirken.
+* Gas, Flüssigkeit, fester Körper
+Im Gas sind die Teilchen weit voneinander entfernt und fliegen frei, daher füllt ein Gas den ganzen Raum. In der Flüssigkeit sind sie nah, springen aber von Platz zu Platz: Das Volumen ist fest, die Form nicht. Im festen Körper schwingen sie nur um ihre Plätze.
+* Benetzung
+Ziehen sich die Moleküle einer Flüssigkeit stärker zum Glas hin als zueinander, breitet sich ein Tropfen aus: Die Flüssigkeit benetzt das Glas. Umgekehrt zieht sich der Tropfen zu einer Kugel zusammen wie Quecksilber.
+* Schätzung der Molekülgröße
+Stellen wir uns vor, die Moleküle liegen dicht wie Würfel. Dann ist das Volumen eines Würfels das Volumen eines Mols geteilt durch die Zahl der Moleküle darin.
+$ d \approx \sqrt[3]{\frac{M}{\rho N_A}} | Größe eines Moleküls; $M$ ist die molare Masse, $\rho$ die Dichte
+* Wie man das Atom sah
+Lange waren Atome nur eine Vermutung. In den 1980er-Jahren bauten Binnig und Rohrer das Rastertunnelmikroskop: Eine hauchdünne Nadel gleitet über die Oberfläche und spürt jedes Atom. Dafür bekamen sie den Nobelpreis.
+* Versuch mit Erbsen
+Mische einen Eimer Kartoffeln und einen Eimer Erbsen: Zwei volle Eimer werden es nicht, denn die Erbsen fallen in die Lücken. So verhalten sich auch Alkohol und Wasser. Ein Liter vom einen und ein Liter vom anderen ergeben weniger als zwei Liter Gemisch.
+* Warum Glasstücke nicht zusammenkleben
+Moleküle ziehen sich nur bei sehr kleinen Abständen an. Zwei Stücke Knete kleben zusammen, weil sie weich ist und die Flächen dicht aneinanderkommen. Glasscherben berühren sich nur in wenigen Punkten.
+Kleber und Lot lösen dieselbe Aufgabe: Eine Flüssigkeit füllt die Spalten, benetzt beide Flächen und wird fest. Beim Schweißen schmilzt man die Teile selbst.
+* Übergänge zwischen den Zuständen
+Ein fester Körper schmilzt zur Flüssigkeit, eine Flüssigkeit verdampft zum Gas. Es gibt auch den direkten Weg von fest zu gasförmig, die Sublimation: So trocknet Wäsche bei Frost. Der umgekehrte direkte Übergang ergibt Reif.
+Erhitzt man ein Gas auf Tausende Grad, lösen sich Elektronen von den Atomen, und es entsteht Plasma. Daraus bestehen Sterne und Blitze.
+! Beim Erwärmen wachsen nicht die Moleküle selbst, sondern die Lücken zwischen ihnen. Deshalb dehnen sich Körper aus.
+@ 7, 17, 28 | 16
+& Masse und Dichte
+| \rho = \frac{m}{V} | Dichte eines Stoffs
+| m_0 = \frac{m}{N} | Masse eines Moleküls
+| V_0 = \frac{M}{\rho N_A} | Volumen, das auf ein Molekül kommt
+& Größen
+| d \approx \sqrt[3]{V_0} | Größe eines Moleküls bei dichter Packung
+| 1\ \text{nm} = 10^{-9}\ \text{m} | in einen Nanometer passen einige Atome
+~ Wie groß ist ein Wassermolekül?
+: Ein Mol Wasser sind 0,018 kg, sein Volumen ist $\frac{0,018}{1000} = 1,8 \cdot 10^{-5}\ \text{m}^3$.
+: Wir teilen durch die Zahl der Moleküle: $V_0 = \frac{1,8 \cdot 10^{-5}}{6,02 \cdot 10^{23}} \approx 3 \cdot 10^{-29}\ \text{m}^3$.
+: Die Seite eines solchen Würfels ist etwa $3 \cdot 10^{-10}\ \text{m}$, also 0,3 nm.
+~ Warum lässt sich ein fester Körper schwer dehnen und schwer zusammendrücken?
+: Im Gleichgewicht sind Anziehung und Abstoßung zwischen den Teilchen gleich groß. Rückt man sie näher zusammen, überwiegt die Abstoßung, zieht man sie auseinander, die Anziehung.
+: Beide Kräfte bringen ein Teilchen an seinen Platz zurück. Über Milliarden Teilchen summiert ergibt das die elastische Kraft.
+? Ein Öltropfen von 0,003 mm³ breitete sich auf Wasser zu einem Fleck von 1500 mm² aus, der ein Molekül dick ist. Schätze die Größe eines Moleküls in Nanometern.
+= 2 nm
+> Dicke der Schicht: $d = \frac{V}{S} = \frac{0,003}{1500} = 2 \cdot 10^{-6}\ \text{mm}$.
+> Ein Millimeter sind $10^6$ nm, daher $d = 2 \cdot 10^{-6} \cdot 10^6 = 2\ \text{nm}$.
+? Wie viele Atome mit dem Durchmesser $2 \cdot 10^{-10}$ m passen in eine Reihe von 1 µm Länge?
+= 5000
+> $N = \frac{10^{-6}}{2 \cdot 10^{-10}} = 5000$
+? Man mischte 100 ml Wasser und 100 ml Alkohol. Warum ist das Volumen des Gemischs kleiner als 200 ml?
++ Die Moleküle nahmen die Lücken zwischeneinander ein
+- Ein Teil der Moleküle verschwand
+- Die Moleküle wurden zusammengedrückt
+> Zwischen Molekülen sind Lücken. Beim Mischen geraten Moleküle der einen Flüssigkeit teilweise in die Lücken der anderen.
+? Warum lässt sich ein fester Körper schwer zusammendrücken und schwer dehnen?
++ Moleküle stoßen sich ab und ziehen sich an
+- Moleküle ziehen sich nur an
+- Zwischen Molekülen gibt es keine Lücken
+> Beim Zusammendrücken überwiegt die Abstoßung, beim Dehnen die Anziehung.
+? Ein Wassermolekül ist etwa 0,3 nm groß. Wie viele solche Moleküle passen in eine Reihe quer über ein 0,06 mm dickes Haar? Gib die Antwort in Tausend an.
+= 200 Tsd.
+> $N = \frac{0,06 \cdot 10^{-3}}{0,3 \cdot 10^{-9}} = 200000$
+> In Tausend: $\frac{200000}{1000} = 200$.
+? Ein Quecksilbertropfen auf Glas zog sich zu einer Kugel zusammen. Was bedeutet das?
++ Quecksilbermoleküle ziehen einander stärker an als das Glas
+- Quecksilbermoleküle stoßen einander ab
+- Das Quecksilber wurde auf dem Glas fest
+> Das ist Nichtbenetzung: Die Flüssigkeit zieht sich zusammen, um das Glas weniger zu berühren.
+
+# matter/2 Stoffmenge
+In jedem Körper sind unvorstellbar viele Moleküle, deshalb zählt man sie in Portionen, in Mol. Ein Mol jedes Stoffs enthält gleich viele Teilchen.
+$ N_A = 6,02 \cdot 10^{23}\ \text{mol}^{-1} | Avogadro-Konstante
+Die molare Masse $M$ ist die Masse eines Mols. In Gramm pro Mol ist sie dem Zahlenwert nach gleich der relativen Molekülmasse aus dem Periodensystem.
+$ \nu = \frac{m}{M} = \frac{N}{N_A} | $\nu$ ist die Stoffmenge, mol; $m$ die Masse; $N$ die Teilchenzahl
+$ m_0 = \frac{M}{N_A} | Masse eines Moleküls
+* Atomare Masseneinheit
+Moleküle sind so leicht, dass man ihre Masse mit 1/12 der Masse eines Kohlenstoffatoms vergleicht. Das ist die atomare Masseneinheit. Die relative Molekülmasse zeigt, wievielmal schwerer das Molekül ist.
+$ 1\ \text{u} = 1,66 \cdot 10^{-27}\ \text{kg} | atomare Masseneinheit
+* Molare Masse einer Verbindung
+Man addiert die Massen aller Atome des Moleküls. Für Wasser: zwei Wasserstoffatome zu je 1 und Sauerstoff 16, zusammen 18 g/mol.
+* Zahl der Moleküle
+Zuerst findet man die Stoffmenge, dann multipliziert man sie mit der Avogadro-Konstante.
+$ N = \frac{m}{M} N_A | Zahl der Moleküle in einem Körper der Masse $m$
+* Versuch von Perrin
+Perrin zählte im Mikroskop Farbkügelchen im Wasser in verschiedenen Höhen. Ihre Zahl nahm mit der Höhe genauso ab wie die der Luftmoleküle in der Atmosphäre. Daraus fand er als Erster zuverlässig die Avogadro-Zahl.
+* Wozu man das Mol braucht
+Reis zählt man nicht in Körnern, sondern in Kilogramm. Mit Molekülen ist es genauso: Ein Tropfen Wasser enthält mehr davon, als ein Strand Sandkörner hat. Ein Mol ist einfach ein sehr großes „Dutzend“.
+Seit 2019 ist das Mol direkt durch eine Zahl festgelegt: genau $6,02214076 \cdot 10^{23}$ Teilchen. Früher war es an 12 Gramm Kohlenstoff gebunden.
+* Warum man Kohlenstoff wählte
+Zuerst verglich man die Massen mit Wasserstoff, dann mit Sauerstoff. Aber Kohlenstoff verbindet sich mit fast allen Elementen, und seine Masse lässt sich bequem mit anderen vergleichen. Deshalb nahm man 1/12 der Masse seines Atoms als Einheit.
+* Ein Molekül mit Kügelchen gewogen
+Perrin maß, wie die Zahl der Farbkügelchen mit der Höhe abnimmt. Die Luft in der Atmosphäre wird nach demselben Gesetz dünner. Aus dem Vergleich fand er die Masse eines Sauerstoffmoleküls: etwa $5 \cdot 10^{-26}\ \text{kg}$.
+! Die molare Masse von Sauerstoff ist 32 g/mol, nicht 16: Sein Molekül besteht aus zwei Atomen.
+@ 28 | 16
+& Wichtigstes
+| \nu = \frac{m}{M} | über die Masse
+| \nu = \frac{N}{N_A} | über die Teilchenzahl
+| N = \frac{m}{M} N_A | Teilchenzahl in einem Körper
+& Ein Molekül
+| m_0 = \frac{M}{N_A} | Masse eines Moleküls
+| M_r = \frac{12 m_0}{m_C} | relative Molekülmasse; $m_C$ ist die Masse eines Kohlenstoffatoms
+| M = M_r \cdot 10^{-3}\ \text{kg}/\text{mol} | molare Masse in SI-Einheiten
+& Teilchendichte
+| n = \frac{N}{V} | Zahl der Moleküle pro Volumeneinheit
+| n = \frac{\rho N_A}{M} | über die Dichte
+~ Wie viel wiegt ein Kohlendioxidmolekül?
+: Kohlenstoff 12, zwei Sauerstoffatome zu je 16, zusammen $M_r = 44$. Also $M = 0,044\ \text{kg}/\text{mol}$.
+: $m_0 = \frac{0,044}{6,02 \cdot 10^{23}} \approx 7,3 \cdot 10^{-26}\ \text{kg}$.
+~ Wie viele Moleküle sind in einem Glas Wasser?
+: In einem Glas sind 0,2 kg Wasser, das sind $\nu = \frac{0,2}{0,018} \approx 11\ \text{mol}$.
+: $N = 11 \cdot 6,02 \cdot 10^{23} \approx 6,6 \cdot 10^{24}$. Das sind mehr als Gläser Wasser in allen Ozeanen.
+? Wie viele Mol sind in einem Glas mit 180 g Wasser? Die molare Masse von Wasser ist 18 g/mol.
+= 10 mol
+> $\nu = \frac{m}{M} = \frac{180}{18} = 10\ \text{mol}$
+? Finde die Masse von 3 mol Kohlendioxid. Seine molare Masse ist 44 g/mol, gib die Antwort in Gramm an.
+= 132 g
+> $m = \nu M = 3 \cdot 44 = 132\ \text{g}$
+? Wie viele Mol sind $3,01 \cdot 10^{23}$ Moleküle?
+= 0,5 mol
+> $\nu = \frac{N}{N_A} = \frac{3,01 \cdot 10^{23}}{6,02 \cdot 10^{23}} = 0,5\ \text{mol}$
+? Wo sind mehr Moleküle: in 1 g Wasserstoff oder in 1 g Sauerstoff?
++ In Wasserstoff
+- In Sauerstoff
+- Gleich viele
+> Ein Wasserstoffmolekül ist leichter, daher sind es bei gleicher Masse mehr: 0,5 mol gegen etwa 0,03 mol.
+? Finde die molare Masse von Schwefelsäure $H_2SO_4$ in g/mol. Relative Massen: Wasserstoff 1, Schwefel 32, Sauerstoff 16.
+= 98 g/mol
+> $M = 2 \cdot 1 + 32 + 4 \cdot 16 = 98\ \text{g}/\text{mol}$
+? Wie viele Moleküle sind in 9 g Wasser? Die molare Masse ist 18 g/mol. Gib die Antwort in Einheiten von $10^{23}$ an, runde auf Hundertstel.
+= 3,01
+> $\nu = \frac{9}{18} = 0,5\ \text{mol}$
+> $N = 0,5 \cdot 6,02 = 3,01$ in Einheiten von $10^{23}$.
+
+# matter/3 Brownsche Bewegung
+Betrachtet man winzige Teilchen in einer Flüssigkeit im Mikroskop, sieht man, wie sie ständig und ungeordnet zittern und sich verschieben. Das ist die brownsche Bewegung, entdeckt vom Botaniker Robert Brown.
+Die Ursache sind Stöße der Moleküle. Sie stoßen das Teilchen von allen Seiten, aber in jedem Moment gibt es auf einer Seite etwas mehr Stöße, und das Teilchen verschiebt sich.
+Je höher die Temperatur, desto schneller bewegen sich die Moleküle und desto stärker zittert das Teilchen. Je größer es ist, desto besser heben sich die Stöße auf, daher zittern große Körper nicht.
+Die mittlere Verschiebung wächst langsam, wie die Wurzel aus der Zeit: In viermal so langer Zeit kommt das Teilchen im Mittel nur doppelt so weit.
+$ r \sim \sqrt{t} | $r$ ist die mittlere Entfernung vom Start; $t$ die Zeit
+* Was Brown sah
+Brown beobachtete im Wasser Körnchen aus Blütenpollen. Er hielt sie für lebendig, aber Gesteinsteilchen zitterten genauso. Die Ursache liegt also nicht im Leben, sondern im Wasser selbst.
+* Theorie und Prüfung
+Einstein berechnete, wie weit ein Teilchen im Mittel kommt, und Perrin prüfte das im Versuch. Danach zweifelte niemand mehr an der Existenz der Moleküle.
+* Zufallsweg
+Den Weg eines Teilchens kann man nicht vorhersagen, aber das Mittel über viele folgt einem genauen Gesetz. So ist die ganze Molekularphysik: Zufall bei jedem Molekül und Ordnung im Ganzen.
+* Kleine zittern stärker
+In einer Sekunde stoßen Milliarden Moleküle an ein Teilchen. Bei einem großen sind die Stöße von allen Seiten fast genau ausgeglichen. Bei einem kleinen gibt es öfter ein Übergewicht auf einer Seite, und es lässt sich leichter verschieben.
+* Was Perrin machte
+Perrin markierte alle halbe Minute den Ort eines Teilchens und verband die Punkte. Es entstand ein Zickzack ohne jede Ordnung. Aber die mittlere Verschiebung stimmte genau mit Einsteins Rechnung überein.
+* Wo das wichtig ist
+Farbe, Rauch und Nebel setzen sich nicht ab: Die Stöße der Moleküle halten die winzigen Teilchen. Deshalb hängt Rauch stundenlang in der Luft. Farben und Arzneien stellt man oft als solche Suspensionen her.
+Die Gleichungen der brownschen Bewegung beschreiben auch andere Zufallswege, zum Beispiel Kursschwankungen an der Börse.
+! Ein brownsches Teilchen ist kein Molekül. Es ist ein Körnchen aus Milliarden Molekülen, und die Moleküle selbst sieht man in einem solchen Mikroskop nicht.
+@ 7 | 16
+& Verschiebung
+| r^2 \sim t | das Quadrat der mittleren Entfernung wächst proportional zur Zeit
+| \frac{r_2}{r_1} = \sqrt{\frac{t_2}{t_1}} | Vergleich für verschiedene Zeiträume
+| r^2 \sim \frac{T}{\eta R} | $\eta$ ist die Zähigkeit der Flüssigkeit; $R$ der Radius des Teilchens
+& Energie des Teilchens
+| \overline{E} = \frac{3}{2}kT | dieselbe wie bei den Molekülen der Flüssigkeit
+| v = \sqrt{\frac{3kT}{m}} | $m$ ist die Masse des ganzen Teilchens, daher ist die Geschwindigkeit klein
+~ Warum wächst die Verschiebung wie die Wurzel aus der Zeit?
+: Jeder Schritt hat eine zufällige Richtung. Meist heben sich die Schritte teilweise auf, aber nicht ganz.
+: Bei der Addition zufälliger Vektoren addieren sich die Quadrate: Nach $N$ Schritten der Länge $a$ ist das Mittel $r^2 = N a^2$. Daraus folgt $r = a\sqrt{N}$, und die Zahl der Schritte ist proportional zur Zeit.
+~ Kann man damit ein Perpetuum mobile bauen?
+: Ein zitterndes Teilchen könnte scheinbar ein winziges Rad drehen. Aber das Rad zittert selbst durch die Stöße derselben Moleküle.
+: Hat das ganze Gerät dieselbe Temperatur, ist die nützliche Arbeit im Mittel null. Das folgt aus dem zweiten Hauptsatz der Thermodynamik.
+? In 1 Minute entfernt sich ein Teilchen im Mittel 6 µm vom Start. Wie weit entfernt es sich im Mittel in 9 Minuten?
+= 18 μm
+> Die Zeit wuchs auf das 9-Fache, die Entfernung auf das $\sqrt{9} = 3$-Fache.
+> $r = 6 \cdot 3 = 18\ \text{μm}$
+? Wievielmal mehr Zeit braucht ein Teilchen, um im Mittel 5-mal so weit zu kommen?
+= 25
+> Die Entfernung wächst wie die Wurzel aus der Zeit, daher wächst die Zeit wie das Quadrat: $5^2 = 25$.
+? Wie verstärkt man die brownsche Bewegung?
++ Die Flüssigkeit erwärmen
+- Größere Teilchen nehmen
+- Die Flüssigkeit abkühlen
+> In einer heißen Flüssigkeit bewegen sich die Moleküle schneller und stoßen stärker.
+? Was beweist die brownsche Bewegung?
++ Moleküle gibt es, und sie bewegen sich
+- Pollenteilchen leben
+- Die Flüssigkeit fließt ständig
+> Tote Mineralteilchen bewegen sich genauso. Unsichtbare Moleküle stoßen sie an.
+? In 4 s entfernt sich ein Teilchen im Mittel um 5 µm. Um wie viele Mikrometer entfernt es sich in 36 s?
+= 15 μm
+> Die Zeit wuchs auf das 9-Fache, der Abstand auf das $\sqrt{9} = 3$-Fache.
+> $r = 5 \cdot 3 = 15\ \text{μm}$
+? Warum zittert ein Fußball nicht durch die Stöße der Luftmoleküle?
++ Es sind so viele Stöße, dass sie sich ausgleichen
+- Moleküle können einen großen Ball nicht treffen
+- Die Luft um den Ball ruht
+> Je größer der Körper, desto kleiner der Unterschied der Stoßzahlen auf verschiedenen Seiten und desto schwerer lässt er sich verschieben.
+
+# matter/4 Diffusion
+Diffusion ist die selbstständige Vermischung von Stoffen durch die Bewegung der Moleküle. Deshalb verteilt sich Parfümduft im Zimmer, und Tee färbt Wasser.
+Am schnellsten verläuft Diffusion in Gasen, langsamer in Flüssigkeiten, ganz langsam in festen Körpern. Es kommt darauf an, wie dicht die Teilchen liegen.
+Erwärmen beschleunigt die Diffusion. Ein Stoff geht von dort, wo seine Konzentration größer ist, dorthin, wo sie kleiner ist, bis die Konzentrationen gleich sind.
+$ n = \frac{N}{V} | $n$ ist die Teilchendichte, m⁻³; $N$ die Zahl der Moleküle; $V$ das Volumen, m³
+* Warum sie von selbst abläuft
+Moleküle suchen nichts, sie bewegen sich zufällig. Aber wo viele sind, fliegen mehr hinaus als hinein. Deshalb gleichen sich die Konzentrationen aus.
+* Diffusion um uns herum
+Sauerstoff geht aus der Lunge ins Blut, Salz in Gurken, Dünger zu den Wurzeln. In der Technik reichert man die Stahloberfläche mit Kohlenstoff an, und sie wird härter.
+* Diffusion und Temperatur
+Je wärmer es ist, desto schneller bewegen sich die Moleküle und desto eher vermischt sich alles. Deshalb werden Gurken in heißer Lake schneller salzig.
+* Blei und Gold
+Glatte Platten aus Blei und Gold presste man zusammen und ließ sie fünf Jahre liegen. Die Metalle wuchsen zusammen und drangen etwa einen Millimeter ineinander ein. So sah man Diffusion in einem festen Körper.
+* Wovon die Geschwindigkeit abhängt
+Es wirken Temperatur, Zustand des Stoffs und Konzentrationsunterschied. Je steiler das Gefälle, desto schneller der Transport. Ist es verschwunden, bewegen sich die Moleküle weiter wie zuvor, aber die Ströme hin und zurück sind gleich.
+* Nutzen und Schaden
+Diffusion mischt die Gase der Atmosphäre: Sonst läge das schwere Kohlendioxid am Boden. Sie verteilt aber auch Schmutz aus Fabriken in Luft und Wasser.
+In Mikrochips bringt man die nötigen Fremdstoffe durch Diffusion in das Silizium, im Ofen bei tausend Grad.
+! Moleküle in der Luft fliegen Hunderte Meter pro Sekunde, ein Geruch breitet sich aber langsam aus: Die Moleküle stoßen ständig zusammen und ändern ihren Weg.
+@ 7 | 16
+& Teilchendichte
+| n = \frac{N}{V} | Teilchenzahl pro Volumeneinheit
+| n = \frac{n_1 V_1 + n_2 V_2}{V_1 + V_2} | nach dem Mischen zweier Volumen
+| n = \frac{p}{kT} | für ein Gas
+& Dauer der Diffusion
+| L \sim \sqrt{t} | der Abstand wächst langsamer als die Zeit
+| \frac{t_2}{t_1} = \frac{L_2^2}{L_1^2} | doppelt so weit heißt viermal so lange
+~ Warum braucht ein Geruch Minuten, wenn Moleküle so schnell wie ein Geschoss fliegen?
+: In der Luft fliegt ein Molekül zwischen zwei Stößen weniger als einen Mikrometer und stößt Milliarden Mal pro Sekunde zusammen. Sein Weg ist ein verworrener Zickzack.
+: Daher braucht es für einen Meter Stunden. Schnell bringt den Geruch nicht die Diffusion, sondern die Luftbewegung, also Zugluft und Konvektion.
+~ Woher kommt das Gesetz „doppelt so weit, viermal so lange“?
+: Diffusion besteht aus vielen Zufallswegen. Die mittlere Entfernung wächst wie die Wurzel aus der Zeit: $L \sim \sqrt{t}$.
+: Wir quadrieren: $t \sim L^2$. Deshalb sind die Zellen der Lebewesen klein: Über Mikrometer liefert die Diffusion Stoffe in Sekundenbruchteilen.
+? In einem Gefäß von 2 l waren $6 \cdot 10^{22}$ Moleküle. Man verband es mit einem leeren Raum von 4 l. Wievielmal kleiner wurde die Teilchendichte?
+= 3
+> Das Gesamtvolumen wurde $2 + 4 = 6\ \text{l}$.
+> Die Zahl der Moleküle blieb gleich, daher sank die Teilchendichte um den Faktor $\frac{6}{2} = 3$.
+? In 1 cm³ Luft sind etwa $2,7 \cdot 10^{19}$ Moleküle. Wie viele sind das in 1 mm³? Gib die Antwort in Einheiten von $10^{16}$ an.
+= 2,7
+> 1 cm³ enthält 1000 mm³: $N = \frac{2,7 \cdot 10^{19}}{1000} = 2,7 \cdot 10^{16}$.
+> In Einheiten von $10^{16}$ sind das 2,7.
+? In welchem Wasser löst sich Farbe ohne Rühren schneller?
++ In heißem
+- In kaltem
+- Gleich
+> Bei hoher Temperatur bewegen sich die Moleküle schneller, und die Diffusion läuft schneller ab.
+? Eine Bleiplatte und eine Goldplatte presste man zusammen und ließ sie einige Jahre liegen. Was findet man?
++ Eine dünne Schicht, in der sich die Metalle vermischt haben
+- Nichts ändert sich
+- Die Platten vermischen sich vollständig
+> Diffusion gibt es auch in festen Körpern, aber sehr langsam: in Jahren etwa einen Millimeter.
+? Ein Gefäß von 3 l mit Gas wurde mit einem leeren Gefäß verbunden. Die Teilchendichte sank auf ein Viertel. Finde das Volumen des zweiten Gefäßes in Litern.
+= 9 l
+> Das Gesamtvolumen wuchs auf das 4-Fache: $3 \cdot 4 = 12\ \text{l}$.
+> $V = 12 - 3 = 9\ \text{l}$
+? Warum läuft Diffusion in festen Körpern sehr langsam ab?
++ Die Teilchen schwingen um ihre Plätze und wechseln sie selten
+- Die Teilchen bewegen sich dort nicht
+- Zwischen den Teilchen gibt es keine Lücken
+> Die Teilchen eines festen Körpers werden von ihren Nachbarn gehalten. Nur selten sammelt eines genug Energie für den Wechsel.
+
+# matter/5 Temperatur
+Die Temperatur zeigt, wie schnell sich die Moleküle bewegen. Bringt man Körper in Kontakt, geht Wärme vom heißen zum kalten, bis die Temperaturen gleich sind. Das ist das thermische Gleichgewicht.
+$ \overline{E} = \frac{3}{2} k T | mittlere Bewegungsenergie eines Moleküls; $k = 1,38 \cdot 10^{-23}\ \text{J}/\text{K}$
+In der Physik benutzt man die Kelvinskala. Ihr Nullpunkt ist der absolute Nullpunkt, die tiefste mögliche Temperatur, bei der die Wärmebewegung fast aufhört.
+$ T = t + 273 | $T$ ist die Temperatur in Kelvin; $t$ die in Grad Celsius
+Ein Kelvin ist so groß wie ein Grad Celsius, daher ist eine Temperaturänderung auf beiden Skalen gleich.
+* Thermisches Gleichgewicht
+Ein Thermometer zeigt seine eigene Temperatur. Damit sie gleich der des Körpers wird, muss man warten, bis zwischen beiden keine Wärme mehr ausgetauscht wird.
+* Wie man eine Skala baut
+Celsius nahm zwei Punkte, das Schmelzen von Eis und das Sieden von Wasser, und teilte den Abstand in 100 Teile. Diese Skala ist praktisch, ihr Nullpunkt aber willkürlich gewählt.
+* Absoluter Nullpunkt
+Der Druck eines Gases im geschlossenen Gefäß sinkt beim Abkühlen entlang einer Geraden. Verlängert man sie, wird der Druck bei jedem Gas bei –273 °C null. Hier beginnt die Kelvinskala.
+* Bedeutung der Boltzmann-Konstante
+Die Zahl $k$ rechnet Kelvin in Joule um: Sie zeigt, wie viel Bewegungsenergie ein Molekül beim Erwärmen erhält.
+$ k = \frac{R}{N_A} | Zusammenhang mit der universellen Gaskonstante
+* Wärmestoff
+Früher hielt man Wärme für eine unsichtbare Flüssigkeit, die vom heißen zum kalten Körper fließt. Dieses Bild erklärte viele Versuche. Aber bei Reibung entsteht Wärme ohne Ende, und eine Flüssigkeit müsste einmal zu Ende sein.
+* Andere Skalen
+Réaumur teilte den Abstand zwischen Eis und kochendem Wasser in 80 Teile. Bei Fahrenheit schmilzt Eis bei 32 Grad, und Wasser siedet bei 212. Seine Skala benutzt man in den USA.
+$ t_F = \frac{9}{5} t_C + 32 | Umrechnung von Grad Celsius in Grad Fahrenheit
+* Versuch mit drei Gasen
+Gefäße mit verschiedenen Gasen tauchte man in Wasser gleicher Temperatur. Das Verhältnis von Druck zu Teilchendichte war bei allen gleich. Es hängt also nur von der Temperatur ab. Daraus entstand die Formel $p = nkT$.
+* Energie verteilt sich gleichmäßig
+Die Energie eines Moleküls verteilt sich gleichmäßig auf alle Bewegungsarten. Ein einatomiges Molekül fliegt in drei Richtungen, es hat drei Freiheitsgrade. Ein zweiatomiges dreht sich auch noch und hat fünf, kompliziertere haben sechs.
+$ \overline{E} = \frac{i}{2} kT | $i$ ist die Zahl der Freiheitsgrade
+! Setze in Gasformeln nur Kelvin ein. Der Satz „es wurde doppelt so warm“ hat nur auf dieser Skala Sinn.
+@ 56 | 16
+& Skalen
+| T = t + 273 | von Grad Celsius in Kelvin
+| \Delta T = \Delta t | Temperaturänderungen sind gleich
+| t_C = \frac{5}{9}(t_F - 32) | von Grad Fahrenheit
+& Energie der Moleküle
+| \overline{E}_{\text{trans}} = \frac{3}{2}kT | fortschreitende Bewegung, jedes Molekül
+| \overline{E} = \frac{5}{2}kT | zweiatomiges Molekül samt Drehung
+| \frac{\overline{E}_2}{\overline{E}_1} = \frac{T_2}{T_1} | nur in Kelvin
+& Druck
+| p = nkT | Zusammenhang von Druck und Temperatur
+~ Wie fand man den absoluten Nullpunkt, ohne ihn zu erreichen?
+: Der Druck von Helium im geschlossenen Gefäß ist bei 100 °C 1,3661-mal so groß wie bei 0 °C.
+: Ist $p \sim T$, so ist $\frac{T_0 + 100}{T_0} = 1,3661$, daraus $T_0 = \frac{100}{0,3661} \approx 273$.
+: Also schmilzt Eis bei 273 K, und der Nullpunkt der neuen Skala liegt bei –273 °C.
+~ Was bedeutet „die Temperatur eines Moleküls“?
+: Nichts. Temperatur ist ein Mittel über riesig viele Moleküle, ein einzelnes hat nur Energie.
+: In jedem Körper gibt es sehr langsame und sehr schnelle Moleküle. Beim Erwärmen wächst der Mittelwert.
+? Luft wurde von 27 °C auf 327 °C erwärmt. Auf das Wievielfache wuchs die mittlere Energie der Moleküle?
+= 2
+> $T_1 = 27 + 273 = 300\ \text{K}$, $T_2 = 327 + 273 = 600\ \text{K}$.
+> Die Energie ist proportional zur Temperatur: $\frac{600}{300} = 2$.
+? Rechne 20 °C in Kelvin um.
+= 293 K
+> $T = 20 + 273 = 293\ \text{K}$
+? Flüssiger Stickstoff siedet bei 77 K. Wie viel Grad Celsius sind das?
+= -196 °C
+> $t = 77 - 273 = -196$, also 196 Grad unter null.
+? Eisen und Holz liegen lange im selben Zimmer. Eisen fühlt sich kälter an. Wie ist es mit der Temperatur?
++ Sie ist gleich
+- Beim Eisen niedriger
+- Beim Holz niedriger
+> Die Körper sind im thermischen Gleichgewicht. Eisen wirkt kalt, weil es der Hand schneller Wärme entzieht.
+? Finde die mittlere Bewegungsenergie eines Moleküls bei 400 K in Einheiten von $10^{-21}$ J. Runde auf Hundertstel.
+= 8,28
+> $E = \frac{3}{2} \cdot 1,38 \cdot 10^{-23} \cdot 400 = 8,28 \cdot 10^{-21}$
+> $\frac{8,28 \cdot 10^{-21}}{10^{-21}} = 8,28$
+? Luft erwärmte sich um 15 °C. Um wie viele Kelvin stieg die Temperatur?
+= 15 K
+> Die Teilstriche der Skalen sind gleich groß, daher ist die Änderung auch 15 K: $(20 + 15) - 20 = 15\ \text{K}$.
+
+# matter/6 Wärmeausdehnung
+Fast alle Körper dehnen sich beim Erwärmen aus. Die Moleküle bewegen sich schneller, und ihre mittleren Abstände wachsen. Am stärksten dehnen sich Gase aus, schwächer Flüssigkeiten, ganz wenig feste Körper.
+$ l = l_0 (1 + \alpha \Delta t) | $l_0$ ist die Anfangslänge; $\alpha$ der Längenausdehnungskoeffizient, 1/°C
+* Längenausdehnung
+Die Verlängerung ist umso größer, je länger der Körper und je stärker die Erwärmung ist. Für Stahl ist $\alpha$ etwa $12 \cdot 10^{-6}$: Jeder Meter wird pro Grad um 12 Tausendstel Millimeter länger.
+$ \Delta l = \alpha l_0 \Delta t | Verlängerung, m
+* Volumenausdehnung
+Bei Flüssigkeiten zählt nur das Volumen. Bei festen Körpern ist der Volumenkoeffizient dreimal so groß wie der Längenkoeffizient, denn der Körper wächst in drei Richtungen zugleich.
+$ \Delta V = \beta V_0 \Delta t, \qquad \beta = 3 \alpha | die zweite Gleichung gilt für feste Körper
+* Besonderheit des Wassers
+Von 0 bis 4 °C dehnt sich Wasser beim Erwärmen nicht aus, sondern zieht sich zusammen. Am dichtesten ist es bei 4 °C, daher behält das Wasser am Grund eines tiefen Sees im Winter diese Temperatur, und die Fische erfrieren nicht. Eis ist leichter als Wasser und schwimmt.
+* Ausdehnung in der Technik
+Bei Brücken lässt man Fugen, Leitungen hängen im Sommer durch, Rohrleitungen baut man mit Bögen. Ein Streifen aus zwei Metallen biegt sich beim Erwärmen, so arbeitet der Temperaturregler eines Bügeleisens.
+* Versuch mit einem Zeiger
+Ein Metallrohr wird an einem Ende befestigt, das andere liegt auf einer Nadel mit Zeiger. Leitet man Dampf hindurch, wird das Rohr länger, die Nadel dreht sich, und der Zeiger zeigt Bruchteile eines Millimeters an.
+* Warum der Abstand wächst
+Die Teilchen schwingen nicht um die Mitte der Mulde: Starke Abstoßung hindert sie an der Annäherung, auseinander geht es leichter. Je größer der Ausschlag, desto weiter die mittlere Lage.
+* Riesige Kräfte
+Hindert man einen Körper am Ausdehnen, entstehen Kräfte, die Schienen verbiegen und Bolzen sprengen. Ein Glas springt durch kochendes Wasser, weil die innere Schicht sich schon ausgedehnt hat, die äußere noch nicht. Quarzglas dehnt sich kaum aus und hält das aus.
+* Eisen und Beton
+Stahl und Beton haben fast gleiche Ausdehnungskoeffizienten. Deshalb reißt Stahlbeton beim Wechsel von Winter und Sommer nicht.
+! Ein Loch in einer erwärmten Platte wird nicht enger, sondern weiter: Alle Maße wachsen um denselben Faktor.
+@ 69, 80 | 20
+& Größen
+| l = l_0(1 + \alpha \Delta t) | Länge
+| S = S_0(1 + 2\alpha \Delta t) | Fläche
+| V = V_0(1 + 3\alpha \Delta t) | Volumen eines festen Körpers
+| V = V_0(1 + \beta \Delta t) | Volumen einer Flüssigkeit
+& Koeffizienten
+| \alpha = \frac{\Delta l}{l_0 \Delta t} | relative Verlängerung pro Grad
+| \beta = 3\alpha | für feste Körper
+& Dichte
+| \rho = \frac{\rho_0}{1 + \beta \Delta t} | nimmt beim Erwärmen ab
+~ Warum ist der Volumenkoeffizient genau dreimal so groß?
+: Jede Kante eines Würfels wuchs auf das $1 + \alpha \Delta t$-Fache, das Volumen auf das $(1 + \alpha \Delta t)^3$-Fache.
+: Wir multiplizieren aus: $1 + 3\alpha \Delta t + 3(\alpha \Delta t)^2 + (\alpha \Delta t)^3$. Für Stahl und hundert Grad ist $\alpha \Delta t$ etwa 0,001 und sein Quadrat 0,000001.
+: Solche Glieder lässt man weg, und es bleibt $1 + 3\alpha \Delta t$.
+~ Um wie viel wird eine Schiene im Sommer länger?
+: Die Schiene ist 25 m lang, der Bereich reicht von –20 bis 40 °C, also 60 °C.
+: $\Delta l = 12 \cdot 10^{-6} \cdot 25 \cdot 60 = 0,018\ \text{m}$, fast 2 cm. Auf geschweißten Gleisen befestigt man die Schienen so fest, dass sie unter Spannung bleiben, sich aber nicht verbiegen.
+? Eine 200 m lange Stahlbrücke erwärmte sich im Sommer um 50 °C. Um wie viele Zentimeter wurde sie länger? Der Koeffizient ist $12 \cdot 10^{-6}$ 1/°C.
+= 12 cm
+> $\Delta l = 12 \cdot 10^{-6} \cdot 200 \cdot 50 = 0,12\ \text{m}$
+> In Zentimetern: $0,12 \cdot 100 = 12\ \text{cm}$.
+? Ein 50 m langer Aluminiumdraht kühlte sich um 40 °C ab. Um wie viele Zentimeter wurde er kürzer? Der Koeffizient ist $24 \cdot 10^{-6}$ 1/°C.
+= 4,8 cm
+> $\Delta l = 24 \cdot 10^{-6} \cdot 50 \cdot 40 = 0,048\ \text{m}$
+> $0,048 \cdot 100 = 4,8\ \text{cm}$
+? Ein 2 m langer Stab wurde bei Erwärmung um 100 °C um 3,4 mm länger. Finde den Ausdehnungskoeffizienten in Einheiten von $10^{-6}$ 1/°C.
+= 17
+> $\alpha = \frac{3,4 \cdot 10^{-3}}{2 \cdot 100} = 17 \cdot 10^{-6}$
+> $\frac{17 \cdot 10^{-6}}{10^{-6}} = 17$. Das ist Kupfer.
+? Ein Tank wurde mit 10000 l Benzin ganz gefüllt. Es erwärmte sich um 20 °C. Wie viele Liter laufen aus? Der Volumenausdehnungskoeffizient ist 0,001 1/°C, vernachlässige die Ausdehnung des Tanks.
+= 200 l
+> $\Delta V = 0,001 \cdot 10000 \cdot 20 = 200\ \text{l}$
+? Ein Stahlring passt ganz knapp nicht auf eine Welle. Was muss man tun?
++ Den Ring erwärmen
+- Die Welle erwärmen
+- Den Ring abkühlen
+> Beim Erwärmen wird das Loch des Rings weiter. Nach dem Abkühlen umschließt er die Welle fest.
+? Bei welcher Temperatur ist die Dichte von Wasser am größten?
++ 4 °C
+- 0 °C
+- 100 °C
+> Unter 4 °C dehnt sich Wasser wieder aus: Die Moleküle ordnen sich zu einem lockeren Gefüge, das dem Eis ähnelt.
+
+# gases/1 Ideales Gas
+< molecular/matter/5
+Ein ideales Gas ist ein Modell, in dem man Moleküle als winzige Kugeln betrachtet. Sie nehmen kaum Raum ein und wechselwirken nur bei Stößen. Luft unter normalen Bedingungen ist einem solchen Gas sehr ähnlich.
+Der Druck eines Gases entsteht durch die Stöße riesig vieler Moleküle an die Wände.
+$ p = \frac{1}{3} n m_0 \overline{v^2} | $n$ ist die Teilchendichte, m⁻³; $m_0$ die Masse eines Moleküls, kg; $\overline{v^2}$ das mittlere Geschwindigkeitsquadrat
+$ p = n k T | Druck über die Temperatur, Pa
+Die mittlere Geschwindigkeit der Moleküle findet man aus ihrer Energie. In Luft bei Zimmertemperatur ist sie etwa 500 m/s.
+$ v = \sqrt{\frac{3RT}{M}} | $R = 8,31\ \text{J}/(\text{mol} \cdot \text{K})$; $M$ ist die molare Masse, kg/mol
+* Wann das Modell funktioniert
+Das Modell ist gut, solange das Gas dünn und weit von der Verflüssigung entfernt ist. Bei hohen Drücken und tiefen Temperaturen muss man Größe und Anziehung der Moleküle berücksichtigen.
+* Woher die Druckgleichung kommt
+Ein Molekül stößt an die Wand und prallt ab, sein Impuls ändert sich um $2m_0 v$. Je schneller die Moleküle, desto stärker jeder Stoß und desto öfter kommen sie an, daher steht die Geschwindigkeit im Quadrat. Der Faktor $\frac{1}{3}$ entsteht, weil alle drei Raumrichtungen gleichberechtigt sind.
+$ p = \frac{2}{3} n \overline{E} | Druck über die mittlere Energie eines Moleküls $\overline{E}$
+* Gasgemisch
+Jedes Gas im Gemisch drückt so, als gäbe es die anderen nicht. Der Gesamtdruck ist die Summe der einzelnen. Das ist das Gesetz von Dalton.
+$ p = p_1 + p_2 + ... | Druck des Gemischs, Pa
+* Zwei Sprachen der Beschreibung
+Druck, Volumen und Temperatur misst man mit Geräten, das sind makroskopische Größen. Masse, Geschwindigkeit und Energie der Moleküle sind mikroskopisch. Die Grundgleichung der Gastheorie verbindet beide Sprachen.
+* Warum Luft fast ideal ist
+Unter normalen Bedingungen sind Luftmoleküle zehnmal so weit voneinander entfernt, wie sie groß sind. Die Energie der Anziehung ist viel kleiner als die Bewegungsenergie, man darf sie weglassen.
+* Symmetrie hilft
+Ein Gas hat keine Lieblingsrichtung: Die mittleren Geschwindigkeitsquadrate entlang der drei Achsen sind gleich. Deshalb entfällt auf jede Achse ein Drittel. Aus demselben Grund drückt ein Gas auf alle Wände gleich, und das ist das pascalsche Gesetz.
+! Bei gleicher Temperatur haben verschiedene Gase die gleiche mittlere Energie der Moleküle, nicht die gleiche Geschwindigkeit. Leichte Moleküle fliegen schneller.
+@ 42 | 16
+& Druck
+| p = \frac{1}{3} n m_0 \overline{v^2} | Grundgleichung
+| p = \frac{2}{3} n \overline{E} | über die mittlere Energie
+| p = \frac{1}{3} \rho \overline{v^2} | über die Dichte des Gases
+| p = nkT | über die Temperatur
+& Teilchen
+| n = \frac{p}{kT} | Teilchendichte
+| N = \frac{pV}{kT} | Zahl der Moleküle im Gefäß
+| \rho = m_0 n | Dichte eines Gases
+& Gemisch
+| p = p_1 + p_2 | Gesetz von Dalton
+~ Wie leitet man die Grundgleichung her?
+: An eine Wand der Fläche $S$ gelangt in der Zeit $\Delta t$ die Hälfte der Moleküle aus einer Schicht der Dicke $v_x \Delta t$: Das sind $\frac{1}{2} n v_x S \Delta t$.
+: Jedes überträgt beim Stoß den Impuls $2m_0 v_x$. Die Gesamtkraft ist $F = n m_0 v_x^2 S$, der Druck $p = n m_0 v_x^2$.
+: Die Geschwindigkeiten sind verschieden, daher nehmen wir das mittlere Quadrat. Aus Symmetrie ist $\overline{v_x^2} = \frac{1}{3}\overline{v^2}$, und es ergibt sich $p = \frac{1}{3} n m_0 \overline{v^2}$.
+~ Wie viele Moleküle sind in einem Kubikzentimeter Luft?
+: Bei 0 °C und Normaldruck $n = \frac{p}{kT} = \frac{101300}{1,38 \cdot 10^{-23} \cdot 273} \approx 2,7 \cdot 10^{25}\ \text{m}^{-3}$.
+: Ein Kubikmeter hat eine Million Kubikzentimeter, also sind in einem $2,7 \cdot 10^{19}$ Moleküle.
+? Die Teilchendichte ist $2 \cdot 10^{25}$ m⁻³, die Temperatur 300 K. Finde den Druck in Kilopascal.
+= 82,8 kPa
+> $p = nkT = 2 \cdot 10^{25} \cdot 1,38 \cdot 10^{-23} \cdot 300 = 82800\ \text{Pa}$
+> Das sind 82,8 kPa.
+? Die Teilchendichte eines Gases wurde auf das 2-Fache und die Temperatur in Kelvin auf das 1,5-Fache erhöht. Auf das Wievielfache stieg der Druck?
+= 3
+> $p = nkT$, daher stieg der Druck auf das $2 \cdot 1,5 = 3$-Fache.
+? Die mittlere Geschwindigkeit der Moleküle verdoppelte sich. Auf das Wievielfache stieg die Temperatur?
+= 4
+> Die Temperatur ist proportional zum Quadrat der Geschwindigkeit: $2^2 = 4$.
+? In einem Gefäß ist ein Gemisch aus Wasserstoff und Sauerstoff. Wessen Moleküle sind im Mittel schneller?
++ Die von Wasserstoff
+- Die von Sauerstoff
+- Die Geschwindigkeiten sind gleich
+> Die Temperatur ist gemeinsam, also sind die mittleren Energien gleich. Ein Wasserstoffmolekül ist 16-mal leichter, daher bewegt es sich 4-mal so schnell.
+? Die mittlere Energie eines Moleküls ist $6 \cdot 10^{-21}$ J, die Teilchendichte $5 \cdot 10^{25}$ m⁻³. Finde den Gasdruck in Kilopascal.
+= 200 kPa
+> $p = \frac{2}{3} \cdot 5 \cdot 10^{25} \cdot 6 \cdot 10^{-21} = 200000\ \text{Pa}$
+> $\frac{200000}{1000} = 200\ \text{kPa}$
+? Ein Gas wurde auf der Kelvinskala auf das 3-Fache erhitzt, und die Hälfte der Moleküle zerfiel in zwei Atome. Auf das Wievielfache stieg der Druck?
+= 4,5
+> Es wurden $\frac{1 + 2}{2} = 1,5$-mal so viele Teilchen: Von je zwei Molekülen ergab eines zwei Teilchen.
+> $3 \cdot 1,5 = 4,5$
+
+# gases/2 Geschwindigkeit der Moleküle
+Die Moleküle eines Gases bewegen sich sehr verschieden schnell. Um alle zu beschreiben, nimmt man die mittlere quadratische Geschwindigkeit, die Wurzel aus dem mittleren Quadrat. Gerade sie hängt mit der Temperatur zusammen.
+$ v = \sqrt{\frac{3kT}{m_0}} = \sqrt{\frac{3RT}{M}} | $m_0$ ist die Masse eines Moleküls, kg; $M$ die molare Masse, kg/mol
+* Woher die Formel kommt
+Die mittlere Energie eines Moleküls ist einerseits $\frac{m_0 v^2}{2}$, andererseits $\frac{3}{2}kT$. Setze beides gleich und löse nach der Geschwindigkeit auf.
+* Versuch von Stern
+Silber verdampft von einem Draht im Inneren zweier rotierender Zylinder. Während die Atome vom inneren zum äußeren fliegen, dreht sich dieser weiter, und die Spur verschiebt sich. Aus Verschiebung und Drehfrequenz findet man die Geschwindigkeit.
+$ v = \frac{2\pi\nu R (R - r)}{s} | $s$ ist die Verschiebung der Spur; $R$ und $r$ die Radien der Zylinder; $\nu$ die Frequenz
+Die Spur ist verschwommen: Die Atome sind verschieden schnell. Die meisten haben eine Geschwindigkeit nahe der wahrscheinlichsten.
+* Verteilung der Geschwindigkeiten
+Sehr langsame und sehr schnelle Moleküle gibt es wenige, die meisten liegen in der Mitte. Beim Erwärmen werden die schnellen mehr, und die ganze Kurve rückt zu größeren Geschwindigkeiten.
+* Warum es auf dem Mond keine Luft gibt
+Je schwächer die Anziehung und je leichter das Gas, desto leichter fliegen Moleküle davon. Die Erde hielt Stickstoff und Sauerstoff, verlor aber fast allen Wasserstoff und alles Helium.
+* Einzelheiten zum Versuch von Stern
+Der Versuch wurde 1920 gemacht. Das Gerät arbeitete im Vakuum, sonst wären die Atome mit Luft zusammengestoßen. Die Silberatome zeigten Geschwindigkeiten von Hunderten Metern pro Sekunde, wie die Theorie vorhersagte.
+* Die Maxwell-Kurve
+Schon 1859 berechnete Maxwell, welcher Anteil der Moleküle welche Geschwindigkeit hat. Die Kurve gleicht einem schiefen Hügel: Links beginnt sie bei null, rechts fällt sie lange ab. Stern erhielt dieselbe Form aus der Dicke der Silberschicht.
+* Drei Geschwindigkeiten
+Die wahrscheinlichste Geschwindigkeit liegt am Gipfel des Hügels. Die mittlere ist etwas größer, die mittlere quadratische noch größer. Sie verhalten sich etwa wie 1 : 1,13 : 1,22.
+$ v_\text{w} = \sqrt{\frac{2RT}{M}} | wahrscheinlichste Geschwindigkeit, m/s
+* Wie man Isotope trennt
+Leichte Moleküle sind etwas schneller und kommen öfter durch eine poröse Wand. So trennt man Uran-235 von Uran-238: Der Unterschied ist klein, daher treibt man das Gas durch Tausende Wände.
+! Die mittlere quadratische Geschwindigkeit ist nicht das arithmetische Mittel. Für 1 und 7 m/s ist sie 5 m/s, nicht 4.
+@ 93 | 16
+& Mittlere quadratische Geschwindigkeit
+| v = \sqrt{\frac{3kT}{m_0}} | über die Masse eines Moleküls
+| v = \sqrt{\frac{3RT}{M}} | über die molare Masse
+| v = \sqrt{\frac{3p}{\rho}} | über Druck und Dichte
+& Vergleich
+| \frac{v_2}{v_1} = \sqrt{\frac{T_2}{T_1}} | ein Gas bei verschiedenen Temperaturen
+| \frac{v_1}{v_2} = \sqrt{\frac{M_2}{M_1}} | zwei Gase bei gleicher Temperatur
+& Konstanten
+| R = k N_A = 8,31\ \text{J}/(\text{mol} \cdot \text{K}) | universelle Gaskonstante
+~ Wie erhält man beim Versuch von Stern die Formel der Geschwindigkeit?
+: Ein Atom fliegt vom kleinen zum großen Zylinder in der Zeit $t = \frac{R - r}{v}$.
+: In dieser Zeit dreht sich das Gerät um den Winkel $2\pi \nu t$, und ein Punkt der Wand verschiebt sich um $s = 2\pi \nu t R$.
+: Wir setzen die Zeit ein und lösen nach der Geschwindigkeit auf: $v = \frac{2\pi \nu R (R - r)}{s}$.
+~ Wie schnell fliegen Stickstoffmoleküle im Zimmer?
+: $M = 0,028\ \text{kg}/\text{mol}$, $T = 300\ \text{K}$.
+: $v = \sqrt{\frac{3 \cdot 8,31 \cdot 300}{0,028}} \approx 517\ \text{m}/\text{s}$. Das ist anderthalbmal so schnell wie Schall.
+? Finde die mittlere quadratische Geschwindigkeit von Sauerstoffmolekülen bei 300 K. Die molare Masse ist 0,032 kg/mol. Runde auf Ganze.
+= 483 m/s
+> $v = \sqrt{\frac{3 \cdot 8,31 \cdot 300}{0,032}} = 483\ \text{m}/\text{s}$
+? Wievielmal schneller sind Wasserstoffmoleküle als Sauerstoffmoleküle bei gleicher Temperatur? Die molaren Massen sind 2 und 32 g/mol.
+= 4
+> Die Geschwindigkeit ist umgekehrt proportional zur Wurzel aus der molaren Masse: $\sqrt{\frac{32}{2}} = 4$.
+? Ein Gas wurde von 300 K auf 1200 K erhitzt. Auf das Wievielfache wuchs die Geschwindigkeit der Moleküle?
+= 2
+> $\sqrt{\frac{1200}{300}} = 2$
+? Drei Teilchen haben die Geschwindigkeiten 1, 5 und 7 m/s. Finde die mittlere quadratische Geschwindigkeit.
+= 5 m/s
+> $v = \sqrt{\frac{1^2 + 5^2 + 7^2}{3}} = 5\ \text{m}/\text{s}$
+? Die Dichte eines Gases ist 1,2 kg/m³, der Druck 100 kPa. Finde die mittlere quadratische Geschwindigkeit der Moleküle.
+= 500 m/s
+> Aus $p = \frac{1}{3}\rho v^2$ erhalten wir die Geschwindigkeit.
+> $v = \sqrt{\frac{3 \cdot 100000}{1,2}} = 500\ \text{m}/\text{s}$
+? Warum ist der Silberstreifen beim Versuch von Stern verschwommen?
++ Die Atome fliegen verschieden schnell
+- Die Atome haben verschiedene Massen
+- Der Zylinder dreht sich ungleichmäßig
+> Schnelle Atome kommen früher an und verschieben sich weniger, langsame mehr.
+
+# gases/3 Zustandsgleichung
+Druck, Volumen und Temperatur eines Gases verbindet eine Gleichung. Sie heißt Zustandsgleichung des idealen Gases.
+$ pV = \frac{m}{M} RT = \nu RT | $p$ in Pa; $V$ in m³; $T$ in K; $R = 8,31\ \text{J}/(\text{mol} \cdot \text{K})$
+Ändert sich die Gasmenge nicht, ist die Kurzform bequemer: Man darf beliebige gleiche Einheiten für Druck und Volumen einsetzen.
+$ \frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2} | Clapeyron-Gleichung für konstante Gasmasse
+Unter Normalbedingungen, 0 °C und 101 kPa, nimmt ein Mol jedes Gases 22,4 l ein.
+* Woher sie kommt
+Nimm $p = nkT$ und setze $n = \frac{N}{V}$ ein. Es ergibt sich $pV = NkT$. Die Zahl der Moleküle ist die Stoffmenge mal Avogadro-Konstante, und $kN_A = R$. So entsteht die Zustandsgleichung des idealen Gases.
+* Dichte eines Gases
+Teile die Gleichung durch das Volumen, und auf einer Seite bleibt der Druck, auf der anderen die Dichte.
+$ \rho = \frac{pM}{RT} | Dichte eines Gases, kg/m³
+Kalte Luft ist dichter als warme, feuchte leichter als trockene: Ein Wassermolekül ist leichter als ein Stickstoffmolekül.
+* Wenn Gas abgelassen wird
+Ändert sich die Masse, taugt die Kurzform nicht. Dann schreibt man die volle Gleichung für Anfang und Ende und vergleicht sie.
+* Pumpe
+Jeder Hub einer Kolbenpumpe fügt dem Gefäß dieselbe Portion Luft hinzu. Die Zahl der Hübe findet man mit dem Gesetz von Boyle-Mariotte.
+$ p = p_0 + n \frac{p_0 V_\text{P}}{V} | Druck nach $n$ Hüben; $V_\text{P}$ ist das Volumen der Pumpe, $V$ das des Gefäßes
+* Zustand und sein Graph
+Den Zustand eines Gases bestimmen zwei von drei Größen: Die dritte folgt aus der Gleichung. Deshalb ist ein Zustand ein Punkt im Diagramm und ein langsamer Vorgang eine Linie.
+* Was „langsam“ bedeutet
+Ein Molekül braucht etwa drei Zehntausendstelsekunden, um einen 10 cm breiten Zylinder zu durchqueren. Bewegt sich der Kolben wenigstens eine Hundertstelsekunde lang, kommt das Gas ins Gleichgewicht. Einen solchen Vorgang nennt man quasistatisch, und die Gleichung gilt in jedem Moment.
+* Computer statt Gefäß
+Seit den 1950er-Jahren erforscht man Gase und Flüssigkeiten auch durch Rechnen. Für jedes von Tausenden Molekülen berechnet man die Kräfte und findet mit Newtons zweitem Gesetz Schritt für Schritt die Bewegung. So sagt man Eigenschaften von Arzneien und neuen Werkstoffen voraus.
+! Temperatur nur in Kelvin. Rechne die molare Masse in kg/mol um: bei Luft 0,029.
+@ 102 | 17
+& Zustandsgleichung des idealen Gases
+| pV = \nu RT | über die Stoffmenge
+| pV = \frac{m}{M} RT | über die Masse
+| pV = NkT | über die Zahl der Moleküle
+& Nach einer Größe auflösen
+| m = \frac{pVM}{RT} | Masse eines Gases
+| \rho = \frac{pM}{RT} | Dichte
+| V_\text{m} = \frac{RT}{p} | Volumen eines Mols
+& Konstante Masse
+| \frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2} | allgemeines Gasgesetz
+~ Woher kommt die Zahl 22,4 Liter?
+: Normalbedingungen: $T = 273\ \text{K}$, $p = 101300\ \text{Pa}$. Für ein Mol $V = \frac{RT}{p} = \frac{8,31 \cdot 273}{101300} \approx 0,0224\ \text{m}^3$.
+: Die Art des Gases kommt in der Formel nicht vor, daher nehmen ein Mol Wasserstoff und ein Mol Kohlendioxid dasselbe Volumen ein.
+~ Warum entweicht Luft aus einem geheizten Zimmer?
+: Ein Zimmer ist nicht dicht: Druck und Volumen sind konstant. Aus $pV = \frac{m}{M}RT$ folgt, dass sich das Produkt $mT$ nicht ändert.
+: Man heizte von 280 auf 294 K, also um 5 %, und fast um so viel sank die Masse. Die überschüssige Luft ging durch die Ritzen hinaus.
+? Ein Gas nahm bei 300 K und 100 kPa 6 l ein. Es wurde auf 2 l zusammengedrückt und auf 400 K erhitzt. Finde den Druck.
+= 400 kPa
+> $p_2 = \frac{p_1 V_1 T_2}{T_1 V_2} = \frac{100 \cdot 6 \cdot 400}{300 \cdot 2} = 400\ \text{kPa}$
+? Welches Volumen nehmen 2 mol Gas bei 300 K und 100 kPa ein? Gib die Antwort in Litern an, runde auf Ganze.
+= 50 l
+> $V = \frac{\nu RT}{p} = \frac{2 \cdot 8,31 \cdot 300}{100000} = 0,05\ \text{m}^3$
+> In Litern sind das $0,05 \cdot 1000 = 50\ \text{l}$.
+? Der Druck eines Gases stieg auf das 2-Fache, das Volumen sank auf ein Viertel. Wievielmal kleiner wurde die Temperatur?
+= 2
+> Die Temperatur ist proportional zu $pV$: Dieses Produkt änderte sich um den Faktor $\frac{2}{4} = 0,5$.
+> Also wurde die Temperatur $\frac{4}{2} = 2$-mal kleiner.
+? Die Luft im Zimmer wurde erwärmt, das Fenster ist offen. Was geschah mit der Masse der Luft im Zimmer?
++ Sie nahm ab
+- Sie nahm zu
+- Sie blieb gleich
+> Druck und Volumen sind gleich geblieben, daher ist das Produkt $mT$ konstant. Die Temperatur stieg, also ging ein Teil der Luft hinaus.
+? In ein Gefäß von 20 l pumpt man Luft mit einer Pumpe von 0,4 l. Am Anfang herrscht Luftdruck. Wie viele Hübe braucht man, bis der Druck dreimal so groß wie der Luftdruck ist?
+= 100
+> Man muss Luft für zwei Atmosphärendrücke hinzufügen: $\frac{2 \cdot 20}{0,4} = 100$.
+? Finde die Dichte von Helium bei 100 kPa und 300 K. Die molare Masse ist 0,004 kg/mol, runde die Antwort auf Hundertstel.
+= 0,16 kg/m³
+> $\rho = \frac{100000 \cdot 0,004}{8,31 \cdot 300} = 0,16\ \text{kg}/\text{m}^3$
+
+# gases/4 Isothermer Prozess
+Ein isothermer Vorgang läuft bei konstanter Temperatur ab. Drückt man ein Gas langsam zusammen, wächst sein Druck um denselben Faktor, um den das Volumen sinkt. Das ist das Gesetz von Boyle-Mariotte.
+$ p_1 V_1 = p_2 V_2 | bei $T = const$ und konstanter Gasmasse
+Im Diagramm $p(V)$ ist das eine Kurve, eine Hyperbel. Je höher die Temperatur, desto weiter liegt sie von den Achsen entfernt.
+Moleküle erklären das Gesetz einfach: In einem kleineren Volumen stoßen sie öfter an die Wände.
+* Wie man ihn durchführt
+Man drückt das Gas langsam in einem Zylinder zusammen, der Wärme gut leitet. Dann kann die überschüssige Wärme abfließen, und die Temperatur ändert sich nicht.
+* Andere Koordinaten
+Im Diagramm $p(V)$ ist eine Isotherme eine Hyperbel, in den Diagrammen $p(T)$ und $V(T)$ eine Gerade senkrecht zur Temperaturachse. Einen Vorgang in andere Achsen umzuzeichnen ist eine häufige Prüfungsaufgabe.
+* Quecksilbersäule im Rohr
+Die Säule schließt Luft im Rohr ein. Steht das Rohr mit der Öffnung nach oben, drückt das Quecksilber auf die Luft, nach unten hilft es ihr, sich auszudehnen.
+$ p = p_0 \pm \rho g h | Plus bei Öffnung oben, Minus bei Öffnung unten
+* Geschichte
+Robert Boyle drückte 1662 Luft in einem gebogenen Rohr zusammen, indem er Quecksilber nachgoss. 14 Jahre später machte Edme Mariotte die Entdeckung unabhängig noch einmal. Er betonte als Erster, dass die Temperatur konstant sein muss.
+* Thermostat
+Um die Temperatur zu halten, taucht man das Gefäß in ein großes Bad mit Wasser oder Eis. Überschüssige Wärme geht ins Bad, dessen eigene Temperatur sich kaum ändert.
+* Zwei Isothermen
+Für dieselbe Gasmasse ist der Druck bei doppelter Temperatur für jedes Volumen doppelt so hoch. Isothermen schneiden sich nicht: Ein Punkt des Diagramms hat eine Temperatur.
+* Lunge und Spritze
+Das Zwerchfell senkt sich, das Volumen der Lunge wächst, der Druck sinkt etwas, und die Luft strömt von selbst ein. Eine Spritze zieht aus demselben Grund die Arznei auf.
+! Der Vorgang muss langsam ablaufen. Bei plötzlichem Zusammendrücken erwärmt sich das Gas, und das Gesetz gilt nicht.
+@ 112 | 17
+& Gesetz von Boyle-Mariotte
+| pV = const | bei konstantem $T$ und $m$
+| p_2 = p_1 \frac{V_1}{V_2} | neuer Druck
+| \frac{\rho_1}{\rho_2} = \frac{p_1}{p_2} | die Dichte ist proportional zum Druck
+& Verbinden von Gefäßen
+| p = \frac{p_1 V_1 + p_2 V_2}{V_1 + V_2} | man öffnete den Hahn zwischen Gefäßen gleicher Temperatur
+& Blase im Wasser
+| V_2 = V_1 \frac{p_0 + \rho g h}{p_0} | Volumen an der Oberfläche; $h$ ist die Tiefe, aus der sie aufstieg
+~ Auf das Wievielfache wächst eine Blase, die aus 20 m Tiefe aufsteigt?
+: Unten ist der Druck $p_0 + \rho g h = 100 + 200 = 300\ \text{kPa}$, an der Oberfläche 100 kPa.
+: Der Druck sank auf ein Drittel, also wuchs das Volumen auf das Dreifache. Deshalb darf ein Taucher beim Aufsteigen nicht die Luft anhalten.
+~ Warum ist eine Isotherme eine Hyperbel?
+: Aus $pV = const$ erhalten wir $p = \frac{const}{V}$. Das ist umgekehrte Proportionalität.
+: Doppeltes Volumen heißt halber Druck. Die Kurve nähert sich den Achsen, berührt sie aber nie.
+? Ein Gas von 8 l wurde bei 100 kPa langsam auf 2 l zusammengedrückt. Finde den Druck.
+= 400 kPa
+> $p_2 = \frac{p_1 V_1}{V_2} = \frac{100 \cdot 8}{2} = 400\ \text{kPa}$
+? Welches Volumen nimmt ein Gas ein, wenn man den Druck langsam von 300 auf 100 kPa senkt? Am Anfang waren es 5 l.
+= 15 l
+> $V_2 = \frac{p_1 V_1}{p_2} = \frac{300 \cdot 5}{100} = 15\ \text{l}$
+? Eine Luftblase stieg vom Grund eines 20 m tiefen Sees auf. Auf das Wievielfache wuchs ihr Volumen? Nimm an, dass 10 m Wasser 100 kPa ergeben, so viel wie die Atmosphäre.
+= 3
+> Am Grund ist der Druck $100 + 200 = 300\ \text{kPa}$, an der Oberfläche 100 kPa.
+> Das Volumen wuchs auf das $\frac{300}{100} = 3$-Fache.
+? Zwei Isothermen desselben Gases. Welche gehört zur höheren Temperatur?
++ Die weiter von den Achsen entfernte
+- Die näher an den Achsen
+- Aus dem Diagramm ist das nicht zu erkennen
+> Je höher die Temperatur, desto größer das Produkt $pV$, und die Kurve liegt weiter von den Achsen entfernt.
+? Luft im Rohr ist durch eine Quecksilbersäule von 10 cm eingeschlossen. Mit der Öffnung nach oben ist die Luftsäule 26 cm lang. Wie lang wird sie mit der Öffnung nach unten? Der Luftdruck ist 750 mm Hg.
+= 34 cm
+> Drücke: $750 + 100 = 850$ und $750 - 100 = 650$ mm Hg.
+> $l = \frac{850 \cdot 26}{650} = 34\ \text{cm}$
+? Das Volumen eines Gases wurde langsam um 20 % verringert. Auf das Wievielfache stieg der Druck?
+= 1,25
+> Das Volumen wurde 0,8 des früheren: $\frac{1}{0,8} = 1,25$.
+
+# gases/5 Isobarer Prozess
+Ein isobarer Vorgang läuft bei konstantem Druck ab. Das Volumen des Gases wächst proportional zur Temperatur in Kelvin. Das ist das Gesetz von Gay-Lussac.
+$ \frac{V_1}{T_1} = \frac{V_2}{T_2} | bei $p = const$
+So dehnt sich Luft unter einem beweglichen Kolben oder in einem Heißluftballon aus. Im Diagramm $V(T)$ ist das eine Gerade, die zum absoluten Nullpunkt führt.
+Bei der Ausdehnung sinkt die Dichte des Gases. Deshalb steigt warme Luft auf, und ein Heißluftballon fliegt.
+* Wie man ihn durchführt
+Das Gas schließt man mit einem frei beweglichen Kolben ab. Den Druck darunter bestimmen die Atmosphäre und das Gewicht des Kolbens, und solange diese sich nicht ändern, ändert er sich auch nicht.
+$ p = p_0 + \frac{mg}{S} | Druck unter einem Kolben mit der Masse $m$ und der Fläche $S$
+* Diagramm
+Im Diagramm $V(T)$ ist eine Isobare eine Gerade durch den Ursprung. Je höher der Druck, desto näher liegt sie an der Temperaturachse. Nahe null zeichnet man sie gestrichelt: Dort ist das Gas schon flüssig.
+* Volumen und Grad Celsius
+Bei Erwärmung um 1 °C wächst das Volumen jedes Gases um 1/273 des Volumens, das es bei 0 °C hatte.
+$ V = V_0 \left(1 + \frac{t}{273}\right) | $V_0$ ist das Volumen bei 0 °C; $t$ in Grad Celsius
+* Wie es entdeckt wurde
+Jacques Charles und Joseph Gay-Lussac begeisterten sich für Ballons. Gay-Lussac zeigte 1802, dass sich alle Gase pro Grad gleich ausdehnen. Bei Flüssigkeiten und festen Körpern gibt es keine solche Einheit.
+* Heiße Luft
+Unten im Ballon ist der Druck wie außen, die Temperatur aber höher. Also ist die Dichte kleiner. Zum Steigen schaltet der Pilot den Brenner ein, zum Sinken öffnet er oben ein Ventil.
+* Versuch zu Hause
+Zieh einen Luftballon über eine leere Flasche und stell sie in heißes Wasser: Er bläht sich auf. Stell sie in den Kühlschrank, und er wird schlaff und sogar hineingezogen.
+! Steigt die Temperatur von 20 °C auf 40 °C, verdoppelt sich das Volumen nicht, es wächst nur um 7 %: Man muss in Kelvin rechnen.
+@ 112 | 17
+& Gesetz von Gay-Lussac
+| \frac{V}{T} = const | bei konstantem $p$ und $m$
+| V_2 = V_1 \frac{T_2}{T_1} | neues Volumen
+| \frac{\Delta V}{V} = \frac{\Delta T}{T} | die relativen Änderungen sind gleich
+& Dichte
+| \rho_2 = \rho_1 \frac{T_1}{T_2} | heißes Gas ist leichter
+& Heißluftballon
+| m = \rho_1 V \left(1 - \frac{T_1}{T_2}\right) | Tragmasse; $T_1$ außen, $T_2$ innen
+& Kolben
+| p = p_0 + \frac{Mg}{S} | Kolben oben; $M$ ist seine Masse
+~ Welche Last hebt ein Ballon mit 2000 m³?
+: Außen sind es 280 K und eine Dichte von 1,26 kg/m³, innen 350 K.
+: $m = 1,26 \cdot 2000 \cdot (1 - \frac{280}{350}) = 504\ \text{kg}$. Dazu gehören Hülle, Korb, Gasflaschen und Menschen.
+~ Warum zeichnet man die Gerade nahe null gestrichelt?
+: Nach der Formel ist das Gasvolumen bei $T = 0$ null. Aber die Moleküle haben selbst eine Größe.
+: Jedes Gas wird lange vorher flüssig, und das Gesetz von Gay-Lussac gilt nicht mehr.
+? Ein Gas unter einem Kolben nahm bei 27 °C 3 l ein. Es wurde auf 127 °C erwärmt. Finde das Volumen.
+= 4 l
+> $T_1 = 27 + 273 = 300\ \text{K}$, $T_2 = 127 + 273 = 400\ \text{K}$.
+> $V_2 = \frac{V_1 T_2}{T_1} = \frac{3 \cdot 400}{300} = 4\ \text{l}$
+? Auf welche Temperatur in Kelvin muss man ein Gas von 300 K erwärmen, damit das Volumen bei konstantem Druck auf das 1,5-Fache wächst?
+= 450 K
+> $T_2 = 300 \cdot 1,5 = 450\ \text{K}$
+? Die Dichte von Luft bei 300 K ist 1,2 kg/m³. Wie groß ist sie bei 360 K und gleichem Druck?
+= 1 kg/m³
+> Bei konstantem Druck ist die Dichte umgekehrt proportional zur Temperatur.
+> $\rho_2 = \frac{1,2 \cdot 300}{360} = 1\ \text{kg}/\text{m}^3$
+? Warum steigt ein Ballon mit Brenner?
++ Die heiße Luft darin ist weniger dicht
+- Das Feuer schiebt den Ballon hoch
+- Heiße Luft hat kein Gewicht
+> Die heiße Luft im Ballon ist leichter als die verdrängte kalte, daher ist die Auftriebskraft größer als die Schwerkraft.
+? Ein Kolben von 5 kg mit 50 cm² Fläche liegt auf einem Gas. Der Luftdruck ist 100 kPa. Finde den Gasdruck in Kilopascal. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 110 kPa
+> Der Kolben fügt $\frac{5 \cdot 10}{0,005} = 10000\ \text{Pa}$ hinzu, also 10 kPa.
+> $p = 100 + 10 = 110\ \text{kPa}$
+? Ein Gas wurde bei konstantem Druck um 30 K erwärmt, und sein Volumen wuchs um 10 %. Finde die Anfangstemperatur.
+= 300 K
+> Das Volumen wuchs um 0,1, also stieg auch die Temperatur um 0,1 der anfänglichen.
+> $T = \frac{30}{0,1} = 300\ \text{K}$
+
+# gases/6 Isochorer Prozess
+Ein isochorer Vorgang läuft bei konstantem Volumen ab: Man erwärmt ein Gas in einem geschlossenen starren Gefäß. Der Druck wächst proportional zur Temperatur. Das ist das Gesetz von Charles.
+$ \frac{p_1}{T_1} = \frac{p_2}{T_2} | bei $V = const$
+Die Moleküle bewegen sich schneller, daher stoßen sie öfter und stärker an die Wände. Deshalb darf man Spraydosen nicht erhitzen.
+Bei diesem Vorgang verrichtet das Gas keine Arbeit, denn die Wände bewegen sich nicht. Die ganze aufgenommene Wärme geht in die Erwärmung.
+* Diagramm
+Im Diagramm $p(T)$ ist eine Isochore eine Gerade durch den Ursprung. Je größer das Volumen, desto flacher die Gerade. Im Diagramm $p(V)$ ist sie eine senkrechte Strecke.
+* Gasthermometer
+Der Druck eines Gases in einem starren Gefäß ist proportional zur absoluten Temperatur. Ein Druckmesser an einem Heliumkolben ist also ein fertiges Thermometer, und zwar ein sehr genaues.
+* Wie man einen Kreisprozess liest
+Um einen geschlossenen Kreisprozess zu verstehen, geh ihn abschnittsweise durch: Nenne jeweils den Vorgang und sage, wie sich Druck, Volumen und Temperatur ändern. Prüfe dann, ob am Ende alles wieder am Anfang ist.
+$ \frac{\Delta p}{p} = \frac{\Delta T}{T} | die relativen Änderungen von Druck und Temperatur sind gleich
+* Experiment
+Ein Kolben mit Luft wird mit einem Druckmesser verbunden und im Wasser erwärmt. Das Volumen ändert sich nicht, aber der Zeiger steigt. Pro Grad wächst der Druck um 1/273 des Werts bei 0 °C.
+$ p = p_0 \left(1 + \frac{t}{273}\right) | $p_0$ ist der Druck bei 0 °C; $t$ in Grad Celsius
+* Drei Gesetze in einer Formel
+Alle diese Vorgänge stecken in dem Ausdruck $\frac{pV}{T} = const$. Verdecke den Buchstaben, der konstant ist, und du siehst das Gesetz: ohne $T$ das von Boyle-Mariotte, ohne $p$ das von Gay-Lussac, ohne $V$ das von Charles.
+* Im Alltag
+Im Sommer sind Reifen praller als im Winter. Eine Konservendose explodiert im Lagerfeuer. Und der Deckel eines abgekühlten Glases geht schwer ab: Der Druck innen ist kleiner als der Luftdruck geworden.
+! Ein Reifendruckmesser zeigt, um wie viel der Druck über dem Luftdruck liegt. In die Formel setzt man den Gesamtdruck ein.
+@ 112 | 17
+& Gesetz von Charles
+| \frac{p}{T} = const | bei konstantem $V$ und $m$
+| p_2 = p_1 \frac{T_2}{T_1} | neuer Druck
+| \Delta p = p_1 \frac{\Delta T}{T_1} | Zunahme des Drucks
+& Sicherheitsventil
+| F = (p - p_0) S | Kraft, mit der das Gas ein Ventil oder einen Korken hinausdrückt
+& Vergleich der Vorgänge
+| T = const: \quad pV = const | Isotherme
+| p = const: \quad \frac{V}{T} = const | Isobare
+| V = const: \quad \frac{p}{T} = const | Isochore
+~ Auf welche Temperatur muss man eine Flasche erwärmen, damit der Korken herausfliegt?
+: Der Korken fliegt heraus, wenn der Druckunterschied eine Kraft ergibt, die größer als die Reibung ist: $(p - p_0)S = F$.
+: Es sei $F = 12\ \text{N}$, $S = 3\ \text{cm}^2$. Dann $p - p_0 = \frac{12}{0,0003} = 40000\ \text{Pa}$, also $p = 1,4 p_0$.
+: Nach dem Gesetz von Charles ist auch die Temperatur 1,4-mal so hoch: $T = 290 \cdot 1,4 = 406\ \text{K}$, das sind 133 °C.
+~ Wie erkennt man im p(T)-Diagramm, ob das Volumen wächst?
+: Verbinde den Punkt des Vorgangs mit dem Ursprung. Das ist die Isochore durch diesen Punkt.
+: Wurde die Gerade flacher, wuchs das Volumen, wurde sie steiler, nahm es ab.
+? Der Druck in einer Gasflasche ist bei 27 °C 200 kPa. Wie groß ist er bei 177 °C?
+= 300 kPa
+> $T_1 = 300\ \text{K}$, $T_2 = 177 + 273 = 450\ \text{K}$.
+> $p_2 = \frac{p_1 T_2}{T_1} = \frac{200 \cdot 450}{300} = 300\ \text{kPa}$
+? Bei 300 K ist der Druck in einer Lampe 80 kPa. Wie groß ist er in der leuchtenden Lampe bei 600 K?
+= 160 kPa
+> $p_2 = \frac{80 \cdot 600}{300} = 160\ \text{kPa}$
+? Eine Gasflasche hält 500 kPa aus. Bei 280 K ist der Druck darin 400 kPa. Auf welche Temperatur in Kelvin darf man sie erwärmen?
+= 350 K
+> $T_2 = \frac{280 \cdot 500}{400} = 350\ \text{K}$
+? Eine leere geschlossene Flasche brachte man in den Frost, und sie zog sich zusammen. Warum?
++ Der Druck der Luft innen sank
+- Der Kunststoff schrumpfte durch die Kälte
+- Die Luft ging hinaus
+> Die Luft innen kühlte ab, der Druck wurde kleiner als der Luftdruck, und die Luft außen drückte die Wände ein.
+? Beim Erwärmen einer geschlossenen Gasflasche um 60 K stieg der Druck um 20 %. Finde die Anfangstemperatur.
+= 300 K
+> $T = \frac{60}{0,2} = 300\ \text{K}$
+? Ein Reifendruckmesser zeigt 200 kPa bei 300 K. Der Luftdruck ist 100 kPa. Was zeigt er bei 330 K? Das Volumen des Reifens ändert sich nicht.
+= 230 kPa
+> Der Gesamtdruck war $200 + 100 = 300\ \text{kPa}$ und wurde $\frac{300 \cdot 330}{300} = 330\ \text{kPa}$.
+> Druckmesser: $330 - 100 = 230\ \text{kPa}$.
+
+# thermodynamics/1 Innere Energie
+< molecular/gases/1
+Die innere Energie ist die Summe der Bewegungsenergie aller Moleküle und der Energie ihrer Wechselwirkung. Ein ideales Gas hat nur den ersten Teil, daher hängt sie nur von der Temperatur ab.
+$ U = \frac{3}{2} \nu R T = \frac{3}{2} pV | für ein einatomiges Gas, J
+Die innere Energie kann man auf zwei Arten ändern: Wärme übertragen oder Arbeit verrichten. Die Hände kann man an der Heizung wärmen oder aneinanderreiben.
+$ \Delta U = \frac{3}{2} \nu R \Delta T | Änderung der inneren Energie eines einatomigen Gases
+* Warum drei Halbe
+Ein Molekül eines einatomigen Gases fliegt in drei Richtungen, und auf jede entfällt die Energie $\frac{1}{2}kT$. Mal Zahl der Moleküle ergibt das $\frac{3}{2}\nu RT$. Beim zweiatomigen Gas dreht sich das Molekül auch noch, daher ist der Faktor größer: $\frac{5}{2}$.
+$ U = \frac{5}{2} \nu R T | für ein zweiatomiges Gas, J
+* Zustand und Vorgang
+Die innere Energie hängt nur vom Zustand ab. Hat ein Gas einen Kreisprozess durchlaufen und ist wieder am Anfang, hat sie sich nicht geändert. Wärme und Arbeit dagegen hängen vom Weg ab.
+* Reale Körper
+Bei Flüssigkeiten und festen Körpern zählt auch die Energie der Wechselwirkung. Deshalb wächst beim Schmelzen die innere Energie, obwohl die Temperatur stehen bleibt.
+* Wohin ging die Energie?
+Ein Ball springt immer niedriger und bleibt liegen. Die mechanische Energie ist verschwunden, aber Ball und Boden sind etwas wärmer. Die Energie ging auf die Moleküle über und wurde zu innerer.
+* Anfang der Thermodynamik
+Dampfmaschinen baute man, bevor man verstand, wie sie arbeiten. Newcomens Maschine pumpte ab 1712 Wasser aus Bergwerken, Watts Maschine kam in den 1770er-Jahren. Die Wärmelehre entstand aus der Frage, wie man aus Brennstoff mehr Arbeit gewinnt.
+Die Thermodynamik fragt nicht, woraus ein Körper besteht. Deshalb gelten ihre Gesetze gleichermaßen für Gas, Stein und Lebewesen.
+* Versuch mit einer Flasche
+In eine geschlossene Flasche mit einem Tropfen Wasser pumpt man Luft, bis der Korken herausfliegt. In der Flasche erscheint Nebel. Das Gas stieß den Korken hinaus, verbrauchte dafür innere Energie und kühlte ab.
+* Molekül und bewegter Kolben
+Prallt ein Molekül von einem zurückweichenden Kolben ab, fliegt es langsamer, von einem entgegenkommenden schneller. Deshalb kühlt ein Gas beim Ausdehnen ab und erwärmt sich beim Zusammendrücken.
+! Die innere Energie hängt nicht davon ab, ob sich der Körper als Ganzes bewegt. Tee im fliegenden Flugzeug ist nicht heißer als am Boden.
+@ 85, 122 | 21
+& Ideales Gas
+| U = \frac{i}{2} \nu RT | $i$ ist die Zahl der Freiheitsgrade
+| U = \frac{3}{2} \nu RT | einatomig: Helium, Neon, Argon
+| U = \frac{5}{2} \nu RT | zweiatomig: Stickstoff, Sauerstoff, Luft
+| U = \frac{3}{2} pV | einatomig, über den Druck
+& Änderung
+| \Delta U = \frac{3}{2} \nu R \Delta T | einatomiges Gas
+| \Delta U = \frac{3}{2} (p_2 V_2 - p_1 V_1) | über Anfang und Ende des Vorgangs
+| \Delta U = 0 | die Temperatur blieb gleich oder der Kreisprozess ist geschlossen
+~ Hängt die innere Energie der Zimmerluft von der Heizung ab?
+: Für ein zweiatomiges Gas $U = \frac{5}{2} pV$. Der Druck ist gleich dem Luftdruck, das Volumen des Zimmers ist konstant.
+: Also hat sich die Energie der Zimmerluft nicht geändert. Die Moleküle wurden schneller, aber ein Teil ging durch die Ritzen hinaus. Man heizt nicht für die Energie der Luft, sondern für die Temperatur.
+~ Warum haben ein Mol Wasserstoff und ein Mol Sauerstoff dieselbe Energie?
+: Bei gleicher Temperatur hängt die mittlere Energie eines Moleküls nur von der Zahl der Freiheitsgrade ab, und beide Gase sind zweiatomig.
+: Ein Sauerstoffmolekül ist 16-mal schwerer, fliegt aber 4-mal langsamer. Das Produkt $m v^2$ ist dasselbe.
+? Finde die innere Energie eines einatomigen Gases, das bei 200 kPa 4 l einnimmt.
+= 1200 J
+> Volumen in SI-Einheiten: $4 \cdot 10^{-3}$ m³.
+> $U = \frac{3}{2} \cdot 200000 \cdot 0,004 = 1200\ \text{J}$
+? Um wie viel wächst die innere Energie von 2 mol Helium bei Erwärmung um 100 K?
+= 2493 J
+> $\Delta U = \frac{3}{2} \cdot 2 \cdot 8,31 \cdot 100 = 2493\ \text{J}$
+? Die Temperatur eines Gases änderte sich von 300 auf 450 K. Auf das Wievielfache wuchs seine innere Energie?
+= 1,5
+> Die Energie ist proportional zur Temperatur: $\frac{450}{300} = 1,5$.
+? Ein Nagel wurde beim Einschlagen mit dem Hammer warm. Wie änderte man die innere Energie?
++ Man verrichtete Arbeit
+- Man übertrug Wärme vom Hammer
+- Sie änderte sich nicht
+> Der Hammer verrichtete Arbeit am Nagel, und mechanische Energie ging in innere über.
+? Ein einatomiges Gas ist in einer Flasche von 0,2 m³. Der Druck stieg um 10 kPa. Um wie viele Kilojoule wuchs die innere Energie?
+= 3 kJ
+> $\Delta U = \frac{3}{2} V \Delta p = \frac{3}{2} \cdot 0,2 \cdot 10000 = 3000\ \text{J}$
+> $\frac{3000}{1000} = 3\ \text{kJ}$
+? Helium nimmt bei 200 kPa 3 l ein, Neon 5 l. Die inneren Energien sind gleich. Finde den Druck des Neons.
+= 120 kPa
+> Beide Gase sind einatomig, daher sind die Produkte $pV$ gleich.
+> $p = \frac{200 \cdot 3}{5} = 120\ \text{kPa}$
+
+# thermodynamics/2 Arbeit eines Gases
+Dehnt sich ein Gas aus, bewegt es den Kolben und verrichtet Arbeit. Drückt man es zusammen, wird Arbeit an ihm verrichtet.
+$ A = p \Delta V = p (V_2 - V_1) | Arbeit bei konstantem Druck, J
+Im Diagramm $p(V)$ ist die Arbeit gleich der Fläche unter der Linie des Vorgangs. Das gilt auch, wenn sich der Druck ändert.
+Ändert sich das Volumen nicht, ist die Arbeit null. Beim Zusammendrücken ist die Arbeit des Gases negativ.
+$ A = \nu R \Delta T | dieselbe Arbeit über die Temperatur bei $p = const$
+* Woher die Formel kommt
+Das Gas drückt mit der Kraft $pS$ auf den Kolben und schiebt ihn um $\Delta h$ weiter. Die Arbeit ist $pS\Delta h$, und $S\Delta h$ ist die Volumenzunahme.
+* Bedeutung der Gaskonstante
+Nimm 1 mol und erwärme es um 1 K bei konstantem Druck. Das Gas verrichtet 8,31 J Arbeit, und das ist gerade $R$.
+* Arbeit in einem Kreisprozess
+Beim Ausdehnen ist die Arbeit positiv, beim Zusammendrücken negativ. Im Kreisprozess bleibt die Differenz, die Fläche innerhalb der geschlossenen Linie im Diagramm $p(V)$. Läuft er im Uhrzeigersinn, ist die Arbeit des Gases positiv.
+$ A = (p_1 - p_2)(V_2 - V_1) | Arbeit eines rechteckigen Kreisprozesses
+* Wessen Arbeit es ist
+Das Gas schiebt den Kolben, und der Kolben drückt mit derselben Kraft auf das Gas. Deshalb sind die Arbeit des Gases und die der äußeren Kräfte gleich groß mit entgegengesetztem Vorzeichen. Kläre immer, nach welcher gefragt ist.
+* Der Druck ändert sich
+Man teilt den Vorgang in kleine Schritte. In jedem ist der Druck fast konstant, und die Arbeit ist ein schmaler Streifen unter der Kurve. Die Summe der Streifen ergibt die Fläche. So entsteht ein Integral.
+* Motor und Kühlschrank
+Ein Kreisprozess im Uhrzeigersinn liefert Arbeit, das ist ein Motor. Gegen den Uhrzeigersinn verbraucht er Arbeit und bringt Wärme vom Kalten zum Heißen. So arbeiten Kühlschrank und Wärmepumpe.
+! Die Arbeit hängt nicht nur von Anfang und Ende ab, sondern auch vom Weg dazwischen. Verschiedene Vorgänge haben verschiedene Flächen unter der Kurve.
+@ 149 | 21
+& Arbeit eines Gases
+| A = p(V_2 - V_1) | konstanter Druck
+| A = \nu R (T_2 - T_1) | dasselbe über die Temperatur
+| A = 0 | konstantes Volumen
+| A = \frac{p_1 + p_2}{2}(V_2 - V_1) | der Druck ändert sich entlang einer Geraden im Diagramm $p(V)$
+& Arbeit am Gas
+| A' = -A | Zusammendrücken: Die Arbeit der äußeren Kräfte ist positiv
+& Kreisprozess
+| A = S_{\text{Zyklus}} | Fläche innerhalb der Linie im Diagramm $p(V)$
+| A = \frac{1}{2} \Delta p \Delta V | Kreisprozess in Form eines rechtwinkligen Dreiecks
+~ Wie vergleicht man die Arbeit zweier Vorgänge ohne Rechnung?
+: Zeichne beide in das Diagramm $p(V)$ und vergleiche die Flächen unter den Linien bis zur Volumenachse.
+: Bei der Ausdehnung von $V_1$ auf $V_2$ liefert die Isobare vom oberen Punkt mehr Arbeit als die Isotherme und die Isotherme mehr als die Adiabate.
+~ Warum hat die Fläche die Dimension einer Arbeit?
+: Auf einer Achse stehen Pascal, auf der anderen Kubikmeter. $\text{Pa} \cdot \text{m}^3 = \frac{\text{N}}{\text{m}^2} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$.
+: Daher entspricht jedes Kästchen des Diagramms einer bestimmten Zahl von Joule, und die Arbeit kann man einfach durch Kästchenzählen finden.
+? Ein Gas dehnte sich bei 100 kPa von 2 auf 5 l aus. Finde seine Arbeit.
+= 300 J
+> Volumenänderung: 3 l oder 0,003 m³.
+> $A = p \Delta V = 100000 \cdot 0,003 = 300\ \text{J}$
+? Bei konstantem Druck von 200 kPa verrichtete ein Gas 800 J Arbeit. Um wie viele Liter wuchs das Volumen?
+= 4 l
+> $\Delta V = \frac{A}{p} = \frac{800}{200000} = 0,004\ \text{m}^3$
+> Das sind $0,004 \cdot 1000 = 4\ \text{l}$.
+? Der Druck eines Gases stieg gleichmäßig von 100 auf 300 kPa und das Volumen von 1 auf 3 l. Finde die Arbeit.
+= 400 J
+> Unter der Kurve liegt ein Trapez, der mittlere Druck ist $\frac{100 + 300}{2} = 200\ \text{kPa}$.
+> $A = 200000 \cdot 0,002 = 400\ \text{J}$
+? Ein Gas wurde in einer geschlossenen starren Flasche erhitzt. Welche Arbeit verrichtete es?
++ Keine
+- Positive
+- Negative
+> Das Volumen änderte sich nicht, also bewegte das Gas weder Kolben noch Wände.
+? Ein Kreisprozess im Diagramm $p(V)$ ist ein Rechteck: Druck von 100 bis 300 kPa, Volumen von 2 bis 5 l. Finde die Arbeit des Gases pro Umlauf.
+= 600 J
+> Fläche des Rechtecks: $A = (300 - 100) \cdot 10^3 \cdot (5 - 2) \cdot 10^{-3} = 600\ \text{J}$.
+? 2 mol Gas wurden bei konstantem Druck um 50 K erwärmt. Welche Arbeit verrichtete das Gas?
+= 831 J
+> $A = \nu R \Delta T = 2 \cdot 8,31 \cdot 50 = 831\ \text{J}$
+
+# thermodynamics/3 Erster Hauptsatz
+Die Wärme, die ein Gas erhält, geht in zwei Dinge: in die Zunahme der inneren Energie und in Arbeit. Das ist der Energieerhaltungssatz für Wärmevorgänge.
+$ Q = \Delta U + A | $Q$ ist die aufgenommene Wärme; $A$ die Arbeit des Gases, J
+Bei konstanter Temperatur geht alle Wärme in Arbeit. Bei konstantem Volumen in Erwärmung. Bei konstantem Druck in beides.
+Kann Wärme nicht rechtzeitig zu- oder abfließen, heißt der Vorgang adiabatisch. Ein Gas, das sich plötzlich ausdehnt, kühlt ab, bei plötzlichem Zusammendrücken erwärmt es sich.
+$ Q = 0 \;\Rightarrow\; A = -\Delta U | adiabatischer Vorgang
+* Der Hauptsatz für jeden Vorgang
+Konstantes Volumen: $A = 0$ und $Q = \Delta U$. Konstante Temperatur: $\Delta U = 0$ und $Q = A$. Konstanter Druck: Die Wärme teilt sich auf Erwärmung und Arbeit auf.
+$ Q = \frac{5}{2} \nu R \Delta T = \frac{5}{2} p \Delta V | einatomiges Gas bei $p = const$, J
+Drei Fünftel dieser Wärme gehen in die Erwärmung und zwei Fünftel in Arbeit.
+* Warum ein Gas zwei Wärmekapazitäten hat
+Bei konstantem Druck wird das Gas nicht nur wärmer, es verrichtet auch Arbeit. Deshalb braucht dieselbe Erwärmung mehr Wärme als bei konstantem Volumen.
+$ C_p = C_V + R | molare Wärmekapazitäten, J/(mol·K)
+* Perpetuum mobile erster Art
+So nennt man eine Maschine, die arbeitet, ohne etwas zu verbrauchen. Der erste Hauptsatz verbietet sie: Ist $Q = 0$ und das Gas wieder am Anfang, ist auch die Arbeit null.
+* Der Körper und der Hauptsatz
+Nahrung ist Energie, die wir erhalten. Sie geht in Bewegung und Wärme, der Überschuss wird gespeichert. Isst man genau so viel, wie man verbraucht, ändert sich der Vorrat nicht. Auf dem ersten Hauptsatz beruht jede Diät.
+* Die Wärmekapazität hängt vom Vorgang ab
+Dasselbe Gas braucht für ein Grad verschieden viel Wärme. Bei konstantem Volumen am wenigsten. Bei konstantem Druck mehr. Beim isothermen Vorgang fließt Wärme, die Temperatur steht aber: Die Wärmekapazität ist unendlich. Beim adiabatischen ist sie null.
+* Lösungsschritte
+Nenne den Vorgang. Finde die Änderung der inneren Energie aus den Temperaturen. Finde die Arbeit aus Diagramm oder Formel. Addiere beide mit Vorzeichen.
+! Achte auf die Vorzeichen: Gab das Gas Wärme ab, ist $Q$ negativ, wurde es zusammengedrückt, ist seine Arbeit $A$ negativ.
+@ 159, 170 | 21
+& Gesetz
+| Q = \Delta U + A | $A$ ist die Arbeit des Gases selbst
+| \Delta U = Q + A' | $A'$ ist die Arbeit der äußeren Kräfte
+& Nach Vorgängen
+| V = const: \quad Q = \Delta U | keine Arbeit
+| T = const: \quad Q = A | die Energie ändert sich nicht
+| p = const: \quad Q = \Delta U + p\Delta V | erwärmt sich und arbeitet
+| Q = 0: \quad A = -\Delta U | adiabatisch
+& Wärmekapazitäten eines Mols
+| C_V = \frac{i}{2} R | bei konstantem Volumen
+| C_p = \frac{i + 2}{2} R | bei konstantem Druck
+| C_p - C_V = R | die Differenz ist für alle idealen Gase gleich
+~ Welcher Anteil der Wärme geht bei konstantem Druck in Arbeit?
+: Die Arbeit ist $A = \nu R \Delta T$, die ganze Wärme $Q = \frac{i + 2}{2} \nu R \Delta T$. Der Anteil: $\frac{A}{Q} = \frac{2}{i + 2}$.
+: Für ein einatomiges Gas ist das $\frac{2}{5}$, für ein zweiatomiges $\frac{2}{7}$: Einen Teil der Energie nimmt die Drehung.
+~ Kann ein Gas Wärme aufnehmen und dabei abkühlen?
+: Ja, wenn es mehr Arbeit verrichtet, als es Wärme erhält. Dann ist $\Delta U = Q - A$ negativ.
+: Im Diagramm $p(V)$ verläuft ein solcher Abschnitt flacher als eine Adiabate, aber steiler als eine Isotherme.
+? Ein Gas erhielt 500 J Wärme und verrichtete 200 J Arbeit. Wie änderte sich die innere Energie?
+= 300 J
+> $\Delta U = Q - A = 500 - 200 = 300\ \text{J}$
+? An einem Gas wurden 400 J Arbeit verrichtet, und es gab 100 J Wärme ab. Um wie viel wuchs die innere Energie?
+= 300 J
+> Die Arbeit des Gases ist minus 400 J, die Wärme minus 100 J.
+> $\Delta U = -100 + 400 = 300\ \text{J}$
+? Ein Gas dehnt sich bei konstanter Temperatur aus und erhält 250 J Wärme. Welche Arbeit verrichtet es?
+= 250 J
+> Die Temperatur ändert sich nicht, daher $\Delta U = 0$ und $A = Q = 250\ \text{J}$.
+? Warum wird eine Pumpe warm, wenn man einen Reifen schnell aufpumpt?
++ Die Luft wird plötzlich zusammengedrückt und erwärmt sich
+- Die Luft bringt Wärme von außen mit
+- Der Reifen gibt der Pumpe Wärme ab
+> Das Zusammendrücken ist fast adiabatisch: Die Arbeit an der Luft vergrößert ihre innere Energie.
+? Ein einatomiges Gas verrichtete bei konstantem Druck 200 J Arbeit. Wie viel Wärme erhielt es?
+= 500 J
+> Energieänderung: $\Delta U = \frac{3}{2} \cdot 200 = 300\ \text{J}$.
+> $Q = 300 + 200 = 500\ \text{J}$
+? 1 mol eines einatomigen Gases wurde in einer geschlossenen Flasche um 40 K erwärmt. Wie viel Wärme erhielt es? Runde auf Ganze.
+= 499 J
+> Es gibt keine Arbeit, alle Wärme ging in die Erwärmung.
+> $Q = \frac{3}{2} \cdot 1 \cdot 8,31 \cdot 40 = 499\ \text{J}$
+
+# thermodynamics/4 Adiabatischer Prozess
+Ein adiabatischer Vorgang läuft ohne Wärmeaustausch mit der Umgebung ab. Das Gas kann nur auf Kosten seiner inneren Energie arbeiten: Beim Ausdehnen kühlt es ab, beim Zusammendrücken erwärmt es sich.
+$ A = -\Delta U | die Arbeit des Gases ist gleich der Abnahme der inneren Energie
+* Wie man ihn erreicht
+Man braucht gute Wärmedämmung oder hohe Geschwindigkeit: Drückt man das Gas schnell zusammen, kann die Wärme nicht entweichen. Fast adiabatisch wird Luft im Motor und in einer Schallwelle zusammengedrückt.
+* Diagramm
+Im Diagramm $p(V)$ ist eine Adiabate steiler als eine Isotherme. Bei isothermer Ausdehnung sinkt der Druck wegen des Volumens, bei adiabatischer zusätzlich wegen der Abkühlung.
+$ A = \frac{3}{2} \nu R (T_1 - T_2) | Arbeit eines einatomigen Gases, J
+* Wo er vorkommt
+Aufsteigende Luft dehnt sich aus und kühlt ab, daher bilden sich am Himmel Wolken. Im Dieselmotor drückt man Luft so stark zusammen, dass sich der Kraftstoff ohne Zündkerze entzündet. Gas aus einer Spraydose kühlt beim Ausdehnen auch die Dose.
+* Warum eine Adiabate steiler ist
+Bei einer Adiabate ist nicht $pV$ konstant, sondern $pV^\gamma$, wobei $\gamma$ größer als eins ist. Halbiert man das Volumen, steigt der Druck auf mehr als das Doppelte: Pro Volumeneinheit sind doppelt so viele Moleküle da, und sie sind auch noch schneller.
+$ pV^\gamma = const | Adiabatengleichung; für Luft $\gamma = 1,4$
+* Dieselmotor und Feuerkolben
+Ein Dieselmotor drückt Luft etwa 20-fach zusammen, sie erhitzt sich auf 700 °C. Kraftstoff, der in solche Luft eingespritzt wird, entzündet sich von selbst. Darauf beruht auch der Feuerkolben: Ein kräftiger Schlag auf den Kolben entzündet Watte.
+* Wie man flüssige Luft gewinnt
+Man kühlt verdichtete Luft und lässt sie dann plötzlich in einer Turbine expandieren und Arbeit verrichten. Sie wird noch kälter, und nach einigen Runden erscheinen bei –190 °C Tropfen flüssiger Luft.
+! Ein adiabatischer Vorgang ist nicht isotherm. Wärme fließt nicht, aber die Temperatur ändert sich, und zwar stark.
+@ 170 | 21
+& Arbeit und Energie
+| A = U_1 - U_2 | Arbeit auf Kosten der inneren Energie
+| A = \frac{3}{2}(p_1 V_1 - p_2 V_2) | einatomiges Gas
+| A = \frac{5}{2} \nu R (T_1 - T_2) | zweiatomiges Gas
+& Adiabatengleichungen
+| p_1 V_1^\gamma = p_2 V_2^\gamma | Druck und Volumen
+| T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} | Temperatur und Volumen
+| \gamma = \frac{C_p}{C_V} = \frac{i + 2}{i} | Adiabatenexponent
+~ Auf welche Temperatur erhitzt sich Luft im Dieselmotor?
+: Die Anfangstemperatur ist 300 K, die Verdichtung 20-fach, $\gamma = 1,4$. Nach der Formel $T_2 = T_1 \cdot 20^{0,4}$.
+: $20^{0,4} \approx 3,3$, daher $T_2 \approx 1000\ \text{K}$, etwa 720 °C. Dieselkraftstoff entzündet sich schon bei 250 °C.
+~ Warum ist es in den Bergen kälter, obwohl die Sonne näher ist?
+: Luft wird hauptsächlich vom Boden erwärmt, nicht von den Strahlen. Beim Aufsteigen kommt sie dorthin, wo der Druck kleiner ist, und dehnt sich fast ohne Wärmeaustausch aus.
+: Die Ausdehnung kühlt sie um etwa 1 °C je 100 m ab, bis Tropfen zu entstehen beginnen.
+? 2 mol eines einatomigen Gases dehnten sich adiabatisch aus und kühlten von 400 auf 300 K ab. Welche Arbeit verrichtete das Gas?
+= 2493 J
+> $A = \frac{3}{2} \cdot 2 \cdot 8,31 \cdot (400 - 300) = 2493\ \text{J}$
+? Bei adiabatischem Zusammendrücken wurden 350 J Arbeit am Gas verrichtet. Wie änderte sich seine innere Energie?
+= 350 J
+> Das Gas gab keine Wärme ab, alle Arbeit ging in die innere Energie: $\Delta U = 0 + 350 = 350\ \text{J}$.
+? 1 mol Helium verrichtete adiabatisch 1246,5 J Arbeit. Um wie viele Kelvin kühlte es ab?
+= 100 K
+> $\Delta T = \frac{2A}{3 \nu R} = \frac{2 \cdot 1246,5}{3 \cdot 1 \cdot 8,31} = 100\ \text{K}$
+? In einem Dieselmotor wurde das Luftvolumen auf ein Fünfzehntel verringert, und der Druck stieg auf das 45-Fache. Am Anfang waren es 300 K. Wie hoch wurde die Temperatur?
+= 900 K
+> Die Clapeyron-Gleichung gilt auch hier: $\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2}$.
+> $T_2 = \frac{300 \cdot 45}{15} = 900\ \text{K}$
+? Ein Gas wurde auf dasselbe Volumen ausgedehnt: einmal isotherm, einmal adiabatisch. Wann verrichtete es mehr Arbeit?
++ Bei isothermer Ausdehnung
+- Bei adiabatischer Ausdehnung
+- Die Arbeit ist gleich
+> Die Adiabate liegt unter der Isotherme, daher ist die Fläche unter ihr kleiner.
+? Warum erscheint beim Öffnen einer Sprudelflasche Nebel über dem Flaschenhals?
++ Das Gas dehnte sich schnell aus und kühlte ab, der Dampf wurde zu Tropfen
+- Das Gas erwärmte sich und verdampfte Wasser
+- Von außen kam kalte Luft herein
+> Die Ausdehnung geht so schnell, dass keine Wärme nachkommt. Das ist ein adiabatischer Vorgang.
+
+# thermodynamics/5 Zweiter Hauptsatz
+Wärme geht von selbst nur vom heißen zum kalten Körper. Umgekehrt nur, wenn man Arbeit verrichtet, wie im Kühlschrank.
+Alle realen Vorgänge sind nicht umkehrbar: Eine zerbrochene Tasse setzt sich nicht zusammen, ein vermischtes Gas trennt sich nicht. Die Unordnung in einem abgeschlossenen System wächst mit der Zeit. Ihr Maß heißt Entropie.
+$ \Delta S \ge 0 | die Entropie eines abgeschlossenen Systems nimmt nicht ab
+Daraus folgt: Man kann keinen Motor bauen, der alle aufgenommene Wärme in Arbeit umwandelt. Ein Teil geht zwingend an einen kalten Körper.
+* Unumkehrbarkeit
+Ein Pendel kann zurückschwingen, aber kalter Tee wird nicht von selbst heiß. Der Energieerhaltungssatz verbietet das nicht, daher braucht man den zweiten Hauptsatz: Er gibt die Richtung an.
+* Warum die Unordnung wächst
+Es gibt unvorstellbar mehr Möglichkeiten, Moleküle zu mischen, als sie zu ordnen. Deshalb führt zufällige Bewegung fast sicher zur Unordnung.
+* Kühlschrank
+Ein Kühlschrank treibt Wärme vom Kalten zum Warmen, verbraucht dafür aber Arbeit. Wie viel Wärme er je Joule Arbeit aufnimmt, zeigt die Leistungszahl.
+$ \varepsilon = \frac{Q_2}{A} = \frac{T_2}{T_1 - T_2} | die zweite Gleichung gilt für die ideale Maschine; $T_2$ ist die Temperatur innen
+Sie kann größer als eins sein, und das verletzt nichts: Wärme wird nicht erzeugt, sondern befördert.
+* Zwei Formulierungen
+Clausius: Wärme kann nicht von selbst vom kalten zum heißen Körper übergehen. Kelvin: Man kann nicht einem Körper Wärme entziehen und sie ganz in Arbeit umwandeln, ohne dass sich sonst etwas ändert. Verletzt man eines, verletzt man auch das andere.
+* Ein Ozean aus Energie
+Im Ozean steckt ein riesiger Vorrat an innerer Energie. Aber ein Schiff kann damit nicht fahren: Um Wärme zu entnehmen, braucht man einen kälteren Körper, der sie aufnimmt. Eine solche unmögliche Maschine heißt Perpetuum mobile zweiter Art.
+* Ordnung ist stellenweise möglich
+Ein Eiskristall ist geordneter als Wasser, ein Lebewesen komplizierter als seine Nahrung. Das Gesetz ist nicht verletzt: Dabei geht Wärme in die Umgebung, und dort wächst die Unordnung stärker.
+* Der Zeitpfeil
+Die Gesetze der Mechanik unterscheiden Vergangenheit und Zukunft nicht. Der zweite Hauptsatz schon: Er zeigt, ob ein Film vorwärts oder rückwärts läuft.
+! Der erste Hauptsatz verbietet Energie aus dem Nichts. Der zweite verbietet, Wärme vollständig in Arbeit umzuwandeln.
+@ 194 | 21
+& Entropie
+| \Delta S = \frac{Q}{T} | ein Körper nahm Wärme bei konstanter Temperatur auf
+| \Delta S = \frac{Q}{T_2} - \frac{Q}{T_1} > 0 | Wärme ging vom heißen $T_1$ zum kalten $T_2$
+& Kühlschrank
+| Q_1 = Q_2 + A | ans Zimmer geht mehr, als innen entnommen wird
+| \varepsilon = \frac{Q_2}{A} | Leistungszahl
+| \varepsilon_{max} = \frac{T_2}{T_1 - T_2} | ideale Maschine
+& Wärmepumpe
+| k = \frac{Q_1}{A} = \varepsilon + 1 | Wärme fürs Haus je Joule Arbeit
+~ Kann man die Küche mit offenem Kühlschrank kühlen?
+: Der Kühlschrank nimmt die Wärme $Q_2$ aus der Luft vor der Tür und gibt hinten $Q_1 = Q_2 + A$ ab.
+: Er gibt um die Arbeit des Motors mehr ab, als er aufnahm. Die Küche wird wärmer. Eine Klimaanlage kühlt, weil ihr heißer Teil draußen steht.
+~ Wie unwahrscheinlich ist es, dass sich ein Gas von selbst in einer Gefäßhälfte sammelt?
+: Für ein Molekül ist die Wahrscheinlichkeit $\frac{1}{2}$, für zwei $\frac{1}{4}$, für hundert $\frac{1}{2^{100}}$, eine Zahl mit dreißig Nullen nach dem Komma.
+: Im Gefäß sind es nicht hundert, sondern $10^{22}$. Verboten ist ein solches Ereignis nicht, aber darauf zu warten ist sinnlos.
+? Ein Kühlschrank entzieht den Lebensmitteln 300 J Wärme und verrichtet 100 J Arbeit. Wie viel Wärme gibt er dem Zimmer ab?
+= 400 J
+> Nach dem Energieerhaltungssatz: $Q = 300 + 100 = 400\ \text{J}$.
+? Eine Wärmepumpe holt mit 1 kJ Arbeit 3 kJ Wärme von draußen. Wie viel Wärme bekommt das Haus?
+= 4 kJ
+> Ins Haus gelangen die Wärme von draußen und die Arbeit der Pumpe: $Q = 3 + 1 = 4\ \text{kJ}$.
+? In einer geschlossenen Küche ließ man einen laufenden Kühlschrank mit offener Tür stehen. Was geschieht mit der Temperatur in der Küche?
++ Sie steigt
+- Sie sinkt
+- Sie ändert sich nicht
+> Der Kühlschrank gibt dem Zimmer mehr Wärme ab, als er aufnimmt: Die Arbeit des Motors kommt hinzu.
+? Welchen Vorgang verbietet der zweite Hauptsatz nicht?
++ Eis schmilzt in warmem Wasser
+- Warmes Wasser teilt sich von selbst in Eis und kochendes Wasser
+- Ein Stein kühlt von selbst ab und springt hoch
+> Nur im ersten Fall geht Wärme vom warmen zum kalten Körper.
+? Ein idealer Kühlschrank hält innen 270 K, im Zimmer sind 300 K. Wie viele Joule Wärme entzieht er je Joule Arbeit?
+= 9
+> $\varepsilon = \frac{270}{300 - 270} = 9$
+? Eine Klimaanlage verbraucht 500 J Arbeit und entzieht dem Zimmer 1500 J. Wie viel Wärme gibt sie nach draußen ab?
+= 2000 J
+> $Q_1 = Q_2 + A = 1500 + 500 = 2000\ \text{J}$
+
+# thermodynamics/6 Wärmekraftmaschinen
+Eine Wärmekraftmaschine nimmt Wärme vom heißen Speicher auf, wandelt einen Teil in Arbeit um und gibt den Rest an den kalten Speicher ab, meist an Luft oder Wasser.
+$ \eta = \frac{A}{Q_1} = \frac{Q_1 - Q_2}{Q_1} | $Q_1$ ist die Wärme vom heißen Speicher; $Q_2$ die an den kalten abgegebene
+Die meiste Arbeit gäbe eine ideale Carnot-Maschine. Ihr Wirkungsgrad hängt nur von zwei Temperaturen ab.
+$ \eta_{max} = \frac{T_1 - T_2}{T_1} | $T_1$ ist der heiße, $T_2$ der kalte Speicher, K
+Deshalb macht man das Gas im Motor möglichst heiß. Der Wirkungsgrad eines Benzinmotors ist etwa 30 %, der eines Dieselmotors etwa 40 %.
+* Wozu man den kalten Speicher braucht
+Damit ein Motor immer wieder arbeitet, muss man das Gas zum Anfang zurückbringen, also zusammendrücken. Kaltes Gas drückt man leichter zusammen als heißes, daher kühlt man es zuerst. Ohne kalten Speicher ginge alle Arbeit in das Zurückdrücken.
+* Carnot-Prozess
+Er besteht aus zwei Isothermen und zwei Adiabaten. Wärme geht nur zwischen Körpern fast gleicher Temperatur über, daher gibt es keine unnötigen Verluste, und der Wirkungsgrad ist der größtmögliche.
+* Verbrennungsmotor
+Vier Takte: Ansaugen, Verdichten, Arbeiten, Ausstoßen. Arbeit verrichtet nur der dritte, die anderen drei laufen durch die Trägheit des Schwungrads. Im Dieselmotor verdichtet man reine Luft und spritzt den Kraftstoff am Ende ein.
+* Verbrennung von Brennstoff
+Der Heizwert $q$ zeigt, wie viel Wärme 1 kg Brennstoff liefert.
+$ Q = q m, \qquad \eta = \frac{A}{q m} | $q$ ist der Heizwert, J/kg
+* Von Herons Kugel zur Turbine
+Schon in der Antike baute Heron eine Kugel, die Dampfstrahlen drehten, aber sie war ein Spielzeug. Newcomens Maschine hatte einen Wirkungsgrad unter 1 %, die besten Dampfmaschinen etwa 10 %. Eine moderne Dampfturbine mit Dampf über 500 °C erreicht 40 % und mehr.
+Im Kernkraftwerk erhitzt der Reaktor nur Wasser. Dann geht es wie üblich weiter: Dampf dreht die Turbine, die Turbine den Generator.
+* Otto und Diesel
+Nikolaus Otto baute in den 1870er-Jahren einen Viertakt-Benzinmotor. Rudolf Diesel verzichtete 1897 auf die Zündkerze: Verdichtete Luft entzündet den Kraftstoff selbst. Die Verdichtung ist stärker, daher ist auch der Wirkungsgrad höher.
+* Warum man nicht stärker verdichten darf
+Verdichtet man ein Benzingemisch zu stark, explodiert es zu früh. Das ist Klopfen, es zerstört den Motor. Wie klopffest Benzin ist, zeigt die Oktanzahl.
+* Wärmequelle und Umwelt
+Bei der Verbrennung entstehen Kohlendioxid und schädliche Stoffe. Der Wirkungsgrad zählt nicht nur für den Geldbeutel: Je höher er ist, desto weniger Brennstoff braucht dieselbe Arbeit.
+! Der Wirkungsgrad jeder Wärmekraftmaschine ist kleiner als 100 %, selbst ganz ohne Reibung.
+@ 187, 194, 209, 216 | 21
+& Wirkungsgrad
+| \eta = \frac{A}{Q_1} | Definition
+| \eta = 1 - \frac{Q_2}{Q_1} | über die abgegebene Wärme
+| \eta_{max} = 1 - \frac{T_2}{T_1} | Carnot-Prozess
+& Brennstoff
+| Q = qm | Verbrennungswärme
+| \eta = \frac{A}{qm} | Arbeit je Brennstoffmasse
+| \eta = \frac{Nt}{qm} | über Leistung und Zeit
+| m = \frac{Fs}{\eta q} | Kraftstoffverbrauch auf dem Weg $s$ bei der Zugkraft $F$
+~ Was lohnt sich mehr: den heißen Speicher erhitzen oder den kalten kühlen?
+: Es sei $T_1 = 600\ \text{K}$, $T_2 = 300\ \text{K}$, der Carnot-Wirkungsgrad ist 50 %.
+: Wir erhöhen $T_1$ um 100 K: $1 - \frac{300}{700} \approx 57$ %. Wir senken $T_2$ um 100 K: $1 - \frac{200}{600} \approx 67$ %.
+: Kühlen lohnt sich mehr, aber in der Praxis ist der kalte Speicher Luft oder ein Fluss, deren Temperatur man nicht wählt. Deshalb erhöht man $T_1$.
+~ Warum baut man den Carnot-Prozess nicht in reiner Form?
+: Damit Wärme verlustfrei übergeht, müssen die Temperaturen von Gas und Speicher fast gleich sein. Dann fließt sie unendlich langsam.
+: Die Leistung einer solchen Maschine ist fast null. Carnot zeigt die Grenze, die man anstrebt, keinen fertigen Motor.
+? Ein Motor erhielt 1000 J Wärme und gab 700 J an den kalten Speicher ab. Finde den Wirkungsgrad.
+= 30 %
+> $\eta = \frac{1000 - 700}{1000} \cdot 100 = 30 \%$
+? Die Temperatur des heißen Speichers ist 600 K, die des kalten 300 K. Finde den größtmöglichen Wirkungsgrad.
+= 50 %
+> $\eta = \frac{600 - 300}{600} \cdot 100 = 50 \%$
+? Der Wirkungsgrad eines Motors ist 25 %. Wie viel Wärme muss er für 500 J Arbeit erhalten?
+= 2000 J
+> $Q_1 = \frac{A}{\eta} = \frac{500}{0,25} = 2000\ \text{J}$
+? Wie erhöht man den Wirkungsgrad einer Wärmekraftmaschine?
++ Die Temperatur des heißen Speichers erhöhen
+- Die Temperatur des kalten Speichers erhöhen
+- Beide Temperaturen halbieren
+> $\eta = 1 - \frac{T_2}{T_1}$: Je heißer der heiße Speicher, desto größer der Wirkungsgrad. Halbiert man beide Temperaturen, ändert sich das Verhältnis nicht.
+? Ein Motor verbrannte 2 kg Benzin und verrichtete 23 MJ Arbeit. Finde den Wirkungsgrad. Der Heizwert von Benzin ist 46 MJ/kg.
+= 25 %
+> Aufgenommene Wärme: $46 \cdot 2 = 92\ \text{MJ}$.
+> $\eta = \frac{23}{92} \cdot 100 = 25 \%$
+? Ein idealer Motor arbeitet zwischen 127 °C und 27 °C. Der heiße Speicher liefert 800 J. Welche Arbeit verrichtet er?
+= 200 J
+> Die Temperaturen sind 400 und 300 K: $\eta = \frac{400 - 300}{400} = 0,25$.
+> $A = 0,25 \cdot 800 = 200\ \text{J}$
+
+# heat/1 Wärmeübertragung
+< molecular/matter/5
+Wärme wird auf drei Arten übertragen. Bei der Wärmeleitung geht sie von Teilchen zu Teilchen, während der Stoff selbst am Ort bleibt. So wird der Griff einer Pfanne heiß.
+Konvektion ist Wärmetransport durch Ströme einer Flüssigkeit oder eines Gases. Warme Luft steigt vom Heizkörper auf, kalte sinkt an ihre Stelle.
+Strahlung ist Wärmeübertragung durch elektromagnetische Wellen. Sie braucht keinen Stoff, daher erreicht uns die Wärme der Sonne durch den leeren Raum.
+$ Q = P t | $Q$ ist die übertragene Wärme, J; $P$ die Wärmeleistung, W; $t$ die Zeit, s
+Metalle leiten Wärme gut, Luft, Wolle und Holz schlecht. Dunkle Körper nehmen mehr Strahlung auf und geben mehr ab als helle.
+* Wärmeleitung unter dem Mikroskop
+Schnelle Teilchen stoßen langsame Nachbarn an und geben ihnen Energie. Im Metall helfen freie Elektronen, daher leiten Metalle Wärme hundertmal besser als Holz.
+* Konvektion in der Natur
+Am Tag ist das Land wärmer als das Meer, die warme Luft darüber steigt auf, und vom Meer weht eine Brise. Nachts ist es umgekehrt. Genauso funktioniert der Zug im Schornstein.
+* Wie viel Wärme durch eine Wand geht
+Der Wärmestrom ist umso größer, je größer Fläche und Temperaturunterschied sind und je dünner die Wand ist.
+$ P = \frac{\lambda S \Delta t}{d} | $\lambda$ ist die Wärmeleitfähigkeit, W/(m·°C); $d$ die Dicke, m
+* Strahlung
+Jeder Körper strahlt, auch ein kalter. Je heißer er ist, desto stärker strahlt er. Eine Wärmebildkamera sieht Menschen im Dunkeln gerade daran.
+* Stäbe und Wachs
+An Stäbe aus Kupfer und Eisen klebt man mit Wachs kleine Nägel und erhitzt die Enden. Vom Kupfer fallen sie früher ab: Es leitet Wärme besser. Die besten Leiter sind Silber und Kupfer, am schlechtesten leiten Gase.
+* Warum der Heizkörper unter dem Fenster ist
+Kalte Luft sinkt vom Glas herab, warme steigt vom Heizkörper auf und hält die Kälte ab. Durch den Kreislauf wird das ganze Zimmer warm. Hängt man ein Heizgerät unter die Decke, bleibt es unten kalt.
+* Thermoskanne
+Eine Thermoskanne hat doppelte Wände, zwischen denen die Luft abgepumpt ist: Es gibt weder Wärmeleitung noch Konvektion. Eine Spiegelschicht reflektiert die Strahlung. Bleibt nur der Stopfen, daher macht man ihn aus porösem Material.
+* Schwerelosigkeit und Flamme
+Konvektion beruht auf der Auftriebskraft. In der Umlaufbahn steigt warme Luft nicht auf, und eine Kerzenflamme wird zur Kugel. Elektronik kühlt man dort mit Lüftern.
+! Ein Pelz wärmt nicht, er hält die Körperwärme: Die Luft zwischen den Haaren leitet sie schlecht.
+@ 134 | 21
+& Wärmestrom
+| P = \frac{Q}{t} | Wärmeleistung
+| P = \frac{\lambda S \Delta t}{d} | durch eine Wand der Dicke $d$
+| R = \frac{d}{\lambda S} | Wärmewiderstand, °C/W
+| R = R_1 + R_2 | zwei Wandschichten hintereinander
+& Strahlung
+| P = \sigma S T^4 | schwarzer Körper; $\sigma = 5,67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4)$
+| \frac{P_2}{P_1} = \left(\frac{T_2}{T_1}\right)^4 | doppelt so heiß heißt 16-mal so hell
+~ Warum fühlt sich Metall kälter an als Holz?
+: Ihre Temperatur ist gleich, die des Zimmers. Aber Metall leitet die Wärme schnell vom Finger weg, Holz langsam.
+: Die Haut spürt nicht die Temperatur des Gegenstands, sondern wie schnell sie Wärme verliert. Bei Hitze über 37 °C wirkt Metall umgekehrt heißer.
+~ Wozu hat ein Fenster zwei Scheiben?
+: Glas selbst ist dünn und hält Wärme schlecht. Es hält sie die Luftschicht zwischen den Scheiben: Sie leitet Wärme viele Male schlechter als Glas.
+: Die Schicht macht man schmal, damit darin keine Konvektion beginnt. Zwei Schichten addieren ihre Widerstände.
+? Ein Heizkörper gibt dem Zimmer 1500 W ab. Wie viel Wärme überträgt er in 10 Minuten? Gib die Antwort in Kilojoule an.
+= 900 kJ
+> Zeit in Sekunden: $10 \cdot 60 = 600\ \text{s}$.
+> $Q = Pt = 1500 \cdot 600 = 900000\ \text{J}$, also 900 kJ.
+? Durch ein Fenster gehen in einer Stunde 720 kJ Wärme verloren. Finde die Verlustleistung.
+= 200 W
+> $P = \frac{Q}{t} = \frac{720000}{3600} = 200\ \text{W}$
+? Warum stellt man Heizkörper unten am Boden auf?
++ Warme Luft steigt auf und mischt die Luft im Zimmer
+- Unten ist es wärmer
+- So ist die Strahlung stärker
+> Hier wirkt Konvektion: Erwärmte Luft steigt auf, kalte sinkt zum Heizkörper.
+? Wie schützt eine Thermoskanne den Tee vor dem Abkühlen?
++ Zwischen den Wänden ist fast keine Luft, und die Wände sind verspiegelt
+- Die Wände erwärmen den Tee selbst
+- Die Wände leiten Wärme gut
+> Ohne Luft gibt es keine Wärmeleitung und keine Konvektion, und die Spiegelwände reflektieren die Strahlung.
+? Eine Ziegelwand hat 10 m² Fläche und ist 0,5 m dick. Im Haus sind 20 °C, draußen –10 °C. Finde die Verlustleistung. Die Wärmeleitfähigkeit von Ziegel ist 0,7 W/(m·°C).
+= 420 W
+> Temperaturunterschied: $20 + 10 = 30 °C$.
+> $P = \frac{0,7 \cdot 10 \cdot 30}{0,5} = 420\ \text{W}$
+? Warum wirkt ein Metallgriff im Winter kälter als die Holztür?
++ Metall leitet die Wärme schneller von der Hand weg
+- Metall ist wirklich kälter
+- Holz gibt selbst Wärme ab
+> Ihre Temperatur ist gleich, die Wärmeleitfähigkeit aber verschieden.
+
+# heat/2 Wärmemenge
+Um einen Körper zu erwärmen, muss man ihm Wärme zuführen. Je größer die Masse und je stärker die Erwärmung, desto mehr Wärme braucht man.
+$ Q = c m (t_2 - t_1) | $c$ ist die spezifische Wärmekapazität, J/(kg·°C); $m$ die Masse, kg
+Die spezifische Wärmekapazität zeigt, wie viel Wärme man braucht, um 1 kg eines Stoffs um 1 °C zu erwärmen. Bei Wasser ist sie sehr groß: 4200 J/(kg·°C). Deshalb erwärmt sich das Meer langsam und kühlt langsam ab.
+Tauschen Körper nur untereinander Wärme aus, erhält der eine so viel, wie der andere abgibt.
+$ Q_{\text{ab}} = Q_{\text{auf}} | Wärmebilanz
+* Wärmekapazität eines Körpers
+Manchmal ist es praktischer, die Wärmekapazität des ganzen Körpers zu kennen statt die eines Kilogramms Stoff: zum Beispiel die eines Kessels mit Wasser.
+$ C = c m | Wärmekapazität eines Körpers, J/°C
+* Verbrennung von Brennstoff
+Beim Verbrennen verbinden sich Atome mit Sauerstoff, und Energie wird frei. Der Heizwert von Brennholz ist etwa 10 MJ/kg, der von Benzin 46 MJ/kg.
+$ Q = q m | Wärme bei vollständiger Verbrennung von Brennstoff der Masse $m$
+* Wirkungsgrad einer Heizung
+Ein Teil der Wärme geht in Luft und Geschirr. Der Wirkungsgrad zeigt, welcher Anteil bei dem ankam, was man erwärmt.
+$ \eta = \frac{c m \Delta t}{q m_\text{B}} | $m_\text{B}$ ist die Masse des verbrannten Brennstoffs
+* Erwärmen durch Arbeit
+Wärme gibt es auch ohne Feuer. Bei Reibung und Stößen wird mechanische Energie zu innerer: Eine Säge wird heiß, eine Bleikugel schmilzt beim Aufprall.
+* Woher die Zahl 4200 kommt
+Erwärmt man ein Kilogramm Wasser und ein Kilogramm Öl auf derselben Kochplatte, wird das Öl doppelt so schnell warm. Diesen Unterschied zeigt der Koeffizient $c$. Bei Metallen ist er klein: bei Eisen 460, bei Blei 130 J/(kg·°C).
+* Wasser und Klima
+Am Meer ist der Winter milder und der Sommer kühler: Wasser speichert im Sommer Wärme und gibt sie im Winter ab. Aus demselben Grund nutzt man es in Heizkörpern und zum Kühlen von Motoren.
+* Molare Wärmekapazität
+Man kann statt pro Kilogramm auch pro Mol rechnen. Bei den meisten Metallen ist sie fast gleich, etwa 25 J/(mol·K): Es kommt auf die Zahl der Teilchen an, nicht auf ihre Masse.
+* Energie des Brennstoffs
+Brennstoff ist einst gespeichertes Sonnenlicht. Damit er sich entzündet, muss man die Moleküle erst nahe zusammenbringen, daher braucht man ein Streichholz. Dann erhitzt sich die Reaktion selbst. Am meisten Wärme je Kilogramm gibt Wasserstoff, etwa 120 MJ.
+! Mischt man gleiche Massen Wasser, ergibt sich die mittlere Temperatur. Bei verschiedenen Massen oder Stoffen gilt das nicht mehr.
+@ 159, 187 | 21 и 22
+& Erwärmen
+| Q = cm\Delta t | Körper der Masse $m$
+| Q = C\Delta t | über die Wärmekapazität des Körpers
+| Q = c_\nu \nu \Delta T | über die molare Wärmekapazität
+| c = \frac{Q}{m \Delta t} | spezifische Wärmekapazität
+& Verbrennung und Leistung
+| Q = qm | vollständige Verbrennung
+| t = \frac{cm\Delta t^{\circ}}{\eta P} | Heizdauer mit einer Kochplatte der Leistung $P$
+& Von der Mechanik zur Wärme
+| mgh = cm\Delta t | Fall aus der Höhe $h$
+| \frac{mv^2}{2} = cm\Delta t | Bremsen, wenn alle Wärme im Körper bleibt
+~ Um wie viel erwärmt sich Wasser in einem Wasserfall?
+: Die Höhe sei 100 m, und alle Energie gehe in die Erwärmung: $mgh = cm\Delta t$. Die Masse kürzt sich.
+: $\Delta t = \frac{gh}{c} = \frac{10 \cdot 100}{4200} \approx 0,24 °C$. Man erzählt, Joule habe das auf seiner Hochzeitsreise an einem Wasserfall messen wollen.
+~ Wie schnell kocht ein Liter Wasser?
+: Ein Wasserkocher mit 2 kW, Wirkungsgrad 90 %, Wasser von 20 auf 100 °C. Nötig sind $Q = 4200 \cdot 1 \cdot 80 = 336000\ \text{J}$.
+: Nützliche Leistung $0,9 \cdot 2000 = 1800\ \text{W}$. Zeit $\frac{336000}{1800} \approx 187\ \text{s}$, etwas mehr als drei Minuten.
+? Wie viel Wärme braucht man, um 2 kg Wasser von 20 auf 70 °C zu erwärmen? Gib die Antwort in Kilojoule an.
+= 420 kJ
+> $Q = 4200 \cdot 2 \cdot (70 - 20) = 420000\ \text{J}$, also 420 kJ.
+? Man mischte 1 kg Wasser von 80 °C mit 3 kg Wasser von 20 °C. Welche Temperatur ergab sich?
+= 35 °C
+> Die Wärmekapazität kürzt sich, es bleibt das mit den Massen gewichtete Mittel.
+> $t = \frac{1 \cdot 80 + 3 \cdot 20}{1 + 3} = 35$
+? Ein Teil von 0,5 kg erhielt 9,2 kJ Wärme und erwärmte sich um 40 °C. Finde die spezifische Wärmekapazität.
+= 460 J/(kg·°C)
+> $c = \frac{Q}{m \Delta t} = \frac{9200}{0,5 \cdot 40} = 460$
+? Gleiche Massen Wasser und Eisen erhielten gleich viel Wärme. Was erwärmt sich stärker?
++ Eisen
+- Wasser
+- Gleich
+> Die Wärmekapazität von Eisen ist etwa 9-mal kleiner, daher steigt seine Temperatur stärker.
+? Ein Heizgerät mit 700 W erwärmt 2 kg Wasser. Um wie viel Grad erwärmt sich das Wasser in 5 Minuten ohne Verluste?
+= 25 °C
+> Wärme: $Q = 700 \cdot 300 = 210000\ \text{J}$.
+> $\Delta t = \frac{210000}{4200 \cdot 2} = 25 °C$
+? Wie viel Gramm Alkohol muss man verbrennen, um 0,5 kg Wasser bei einem Wirkungsgrad von 42 % um 60 °C zu erwärmen? Der Heizwert von Alkohol ist 30 MJ/kg.
+= 10 g
+> Das Wasser braucht $4200 \cdot 0,5 \cdot 60 = 126000\ \text{J}$.
+> $m = \frac{126000}{0,42 \cdot 30 \cdot 10^6} = 0,01\ \text{kg}$, also $0,01 \cdot 1000 = 10\ \text{g}$.
+
+# heat/3 Wärmebilanz
+Tauschen Körper nur untereinander Wärme aus, kühlen die einen ab, und die anderen erwärmen sich, bis die Temperaturen gleich sind. Die zweiten erhalten so viel Wärme, wie die ersten abgeben.
+$ Q_{\text{ab}} = Q_{\text{auf}} | die Wärmebilanz ist der Energieerhaltungssatz beim Wärmeaustausch
+* Lösungsschritte
+Bestimme, was am Ende da ist: Wasser, Eis oder ein Gemisch. Schreibe alles, was Wärme abgibt, links und alles, was sie aufnimmt, rechts. Teile den Vorgang für jeden Körper in Schritte: erwärmen, schmelzen, weiter erwärmen.
+* Alle Arten von Wärme zusammen
+Erwärmen und Abkühlen geben $cm\Delta t$, Schmelzen und Erstarren $\lambda m$, Verdampfen und Kondensieren $rm$, Verbrennung $qm$.
+$ t = \frac{c_1 m_1 t_1 + c_2 m_2 t_2}{c_1 m_1 + c_2 m_2} | Temperatur des Gemischs, wenn nichts schmilzt und nichts siedet
+* Verluste berücksichtigen
+Geht ein Teil der Wärme in die Luft, führt man einen Wirkungsgrad des Wärmeaustauschs ein. Erwärmt sich auch das Gefäß, addiert man seine Wärmekapazität zur aufgenommenen Wärme.
+$ \eta Q_{\text{ab}} = Q_{\text{auf}} | Bilanz mit Verlusten
+* Zuerst schätzen
+Prüfe vor einer Rechnung mit Eis, ob die Wärme reicht, um alles zu schmelzen. Reicht sie nicht, bleiben Wasser und Eis im Gefäß, und die Temperatur ist 0 °C.
+* Aus dem ersten Hauptsatz
+Aus einer geschlossenen Thermoskanne geht keine Wärme hinaus, und niemand verrichtet Arbeit. Also ist die gesamte innere Energie konstant. Die Bilanz ist der erste Hauptsatz für diesen Fall.
+* Kalorimeter
+Das Gerät besteht aus zwei Bechern, einem inneren aus Metall und einem äußeren, dazwischen ist Luft. Man taucht einen heißen Körper ins Wasser, wartet und misst die gemeinsame Temperatur. So findet man die Wärmekapazität eines unbekannten Metalls.
+$ c_\text{K} = \frac{c_\text{W} m_\text{W} (t - t_1)}{m_\text{K} (t_2 - t)} | $t_1$ ist das Wasser am Anfang, $t_2$ der Körper am Anfang, $t$ die gemeinsame Temperatur
+* Diagramm des Vorgangs
+Zeichne die Temperatur jedes Körpers während des Wärmeaustauschs. Die Linien laufen aufeinander zu und treffen sich in einem gemeinsamen Punkt. Waagerechte Abschnitte sind Schmelzen und Sieden.
+! Nimm den Temperaturunterschied immer positiv: Zieh vom größeren Wert den kleineren ab. Dann geraten die Vorzeichen in der Bilanz nicht durcheinander.
+@ 179 | 22
+& Ausgewogen
+| Q_1 + Q_2 + ... = 0 | abgegebene Wärme nimmt man mit Minus
+| Q_{\text{ab}} = Q_{\text{auf}} | alle Größen sind positiv
+& Mischen
+| t = \frac{t_1 + t_2}{2} | ein Stoff, gleiche Massen
+| t = \frac{m_1 t_1 + m_2 t_2}{m_1 + m_2} | ein Stoff, verschiedene Massen
+| t = \frac{c_1 m_1 t_1 + c_2 m_2 t_2}{c_1 m_1 + c_2 m_2} | verschiedene Stoffe
+& Eis im Wasser
+| m_\text{E} = \frac{c_\text{W} m_\text{W} t}{\lambda} | so viel Eis bei 0 °C schmilzt Wasser mit der Temperatur $t$
+| t = \frac{c_\text{W} m_\text{W} t_1 - \lambda m_\text{E}}{c_\text{W} (m_\text{W} + m_\text{E})} | alles Eis ist geschmolzen
+~ Wie viel Eis schmilzt ein Glas kochendes Wasser?
+: 0,2 kg Wasser geben beim Abkühlen von 100 auf 0 °C $4200 \cdot 0,2 \cdot 100 = 84000\ \text{J}$ ab.
+: Ein Kilogramm Eis braucht 330000 J, also schmelzen $\frac{84000}{330000} \approx 0,25\ \text{kg}$. Mehr, als kochendes Wasser da war.
+~ Warum macht man bei Aufgaben mit Dampf Fehler?
+: Dampf kondensiert zuerst bei 100 °C und kühlt erst danach als Wasser ab. Man vergisst den ersten, größten Teil der Wärme.
+: 10 g Dampf geben beim Kondensieren 23 kJ ab, beim Abkühlen auf 50 °C danach nur 2 kJ.
+? In ein Kalorimeter mit 0,3 kg Wasser von 20 °C legte man ein Kupferstück von 0,42 kg mit 100 °C. Finde die Endtemperatur. Die Wärmekapazität von Kupfer ist 400, von Wasser 4200 J/(kg·°C). Runde auf Zehntel.
+= 29,4 °C
+> Kupfer: $400 \cdot 0,42 = 168$, Wasser: $4200 \cdot 0,3 = 1260$ J/°C.
+> $t = \frac{168 \cdot 100 + 1260 \cdot 20}{168 + 1260} = 29,4 °C$
+? Wie viele Kilogramm kochendes Wasser muss man zu 6 kg Wasser von 20 °C geben, um Wasser von 40 °C zu erhalten?
+= 2 kg
+> Das kochende Wasser kühlt um 60 °C ab, das kalte erwärmt sich um 20 °C.
+> $m = \frac{6 \cdot 20}{60} = 2\ \text{kg}$
+? In 0,66 kg Wasser von 50 °C warf man Eis von 0 °C. Es schmolz ganz, und es wurden 0 °C. Wie viel Eis war es? Die Schmelzwärme ist 330 kJ/kg.
+= 0,42 kg
+> Das Wasser gab $4200 \cdot 0,66 \cdot 50 = 138600\ \text{J}$ ab.
+> $m = \frac{138600}{330000} = 0,42\ \text{kg}$
+? 0,1 kg Wasserdampf von 100 °C leitete man in Wasser von 0 °C. Es wurden 50 °C. Wie viel Wasser war es? Die Verdampfungswärme ist 2,31 MJ/kg. Runde auf Zehntel.
+= 1,2 kg
+> Der Dampf wurde zu Wasser und kühlte ab: $2310000 \cdot 0,1 + 4200 \cdot 0,1 \cdot 50 = 252000\ \text{J}$.
+> $m = \frac{252000}{4200 \cdot 50} = 1,2\ \text{kg}$
+? In einem Ofen mit 30 % Wirkungsgrad verbrannte man 2 kg Brennholz. Wie viele Kilogramm Wasser kann man von 20 auf 100 °C erwärmen? Der Heizwert von Holz ist 10 MJ/kg. Runde auf Zehntel.
+= 17,9 kg
+> Nützliche Wärme: $0,3 \cdot 10 \cdot 10^6 \cdot 2 = 6 \cdot 10^6\ \text{J}$.
+> $m = \frac{6 \cdot 10^6}{4200 \cdot 80} = 17,9\ \text{kg}$
+? In ein Glas Wasser von 0 °C legte man ein Stück Eis von 0 °C. Was geschieht, wenn von außen keine Wärme kommt?
++ Nichts ändert sich
+- Das Eis schmilzt
+- Das Wasser gefriert
+> Die Temperaturen sind gleich, es gibt keinen Wärmeaustausch. Wasser und Eis bei 0 °C können beliebig lange zusammen bestehen.
+
+# heat/4 Schmelzen
+Ein kristalliner Körper schmilzt bei einer bestimmten Temperatur. Solange er schmilzt, steigt die Temperatur nicht: Alle Wärme geht in die Zerstörung des Kristallgitters.
+$ Q = \lambda m | $\lambda$ ist die spezifische Schmelzwärme, J/kg
+Beim Erstarren wird so viel Wärme frei, wie das Schmelzen gebraucht hat. Schmelz- und Erstarrungstemperatur sind gleich.
+Für Eis $\lambda = 330$ kJ/kg. Um ein Kilogramm Eis zu schmelzen, braucht man fast so viel Wärme wie zum Erwärmen von einem Kilogramm Wasser um 80 °C.
+* Warum die Temperatur stehen bleibt
+Alle Wärme geht in die Zerstörung des Gitters. Die Bewegungsenergie der Teilchen wächst nicht, es wächst die Energie ihrer Wechselwirkung.
+* Erwärmungskurve
+Eis erwärmt sich: schräge Linie, es schmilzt: waagerechte, Wasser erwärmt sich: wieder schräge. Je größer die Wärmekapazität, desto flacher die Linie: Wasser erwärmt sich halb so schnell wie Eis.
+* Eis und Druck
+Fast alle Stoffe ziehen sich beim Erstarren zusammen, Wasser aber dehnt sich aus. Deshalb platzen Rohre im Frost. Unter hohem Druck schmilzt Eis etwas unter 0 °C.
+$ Q = c_\text{E} m \Delta t + \lambda m | Eis auf 0 °C erwärmen und schmelzen, J
+* Was man unter dem Mikroskop sieht
+Beim Erwärmen schwingen die Teilchen immer stärker. Bei der Schmelztemperatur hält das Gitter sie nicht mehr, und die Ordnung zerfällt. Die Energie geht in das Lösen der Bindungen, daher steht das Thermometer.
+* Unterkühlung
+Sehr reines Wasser kann man vorsichtig auf –10 °C und tiefer abkühlen: Ein Kristall hat nichts, woran er wachsen kann. Schüttelt man es oder wirft ein Eisstück hinein, gefriert es sofort und erwärmt sich selbst auf 0 °C. Darauf beruhen chemische Handwärmer.
+* Rekordhalter
+Quecksilber schmilzt bei –39 °C, Zinn bei 232 °C, Wolfram bei 3422 °C. Deshalb füllte man Quecksilber in Thermometer, lötet mit Zinn und macht Glühfäden aus Wolfram.
+Salz senkt die Schmelztemperatur von Eis, daher streut man es auf Straßen.
+! Ist Eis kälter als null, muss man es erst auf 0 °C erwärmen, und erst dann beginnt es zu schmelzen.
+@ 17, 179 | 22
+& Schmelzen und Erstarren
+| Q = \lambda m | Schmelzen bei der Schmelztemperatur
+| Q = -\lambda m | Erstarren: Wärme wird frei
+& Der ganze Weg
+| Q = c_\text{K} m (t_{\text{S}} - t_1) + \lambda m | erwärmen und schmelzen
+| Q = c_\text{E} m |t_1| + \lambda m + c_\text{W} m t_2 | Eis von $t_1 < 0$ in Wasser von $t_2$ verwandeln
+& Aufprall
+| \frac{mv^2}{2} = cm(t_{\text{S}} - t_1) + \lambda m | Geschwindigkeit, bei der eine Kugel am Hindernis schmilzt
+~ Warum ist es im Frühling beim Eisgang kalt?
+: Das Eis schmilzt und entzieht der Luft Wärme: Jedes Kilogramm braucht 330 kJ.
+: Im Herbst, wenn Flüsse zufrieren, ist es umgekehrt: Wärme wird frei, und die Kälte wird milder. Aus demselben Grund stellte man Fässer mit Wasser in den Keller, damit das Gemüse nicht erfror.
+~ Wie findet man die Schmelzwärme aus der Erwärmungskurve?
+: Bei konstanter Leistung ist die Zeit proportional zur Wärme. Vergleiche die Länge des waagerechten Abschnitts mit dem schrägen.
+: Erwärmt sich Eis in 1 Minute von –20 auf 0 °C und schmilzt 8 Minuten lang, dann ist $\lambda = 8 \cdot c_\text{E} \cdot 20 = 8 \cdot 2100 \cdot 20 = 336000\ \text{J}/\text{kg}$.
+? Wie viel Wärme braucht man, um 2 kg Eis von 0 °C in Wasser von 20 °C zu verwandeln? Für Eis 330 kJ/kg, für Wasser 4,2 kJ/(kg·°C).
+= 828 kJ
+> Schmelzen: $Q_1 = 330 \cdot 2 = 660\ \text{kJ}$.
+> Erwärmen: $Q_2 = 4,2 \cdot 2 \cdot 20 = 168\ \text{kJ}$.
+> $Q = 660 + 168 = 828\ \text{kJ}$
+? Wie viel Wärme braucht man, um 0,5 kg Eis bei 0 °C zu schmelzen?
+= 165 kJ
+> $Q = 330 \cdot 0,5 = 165\ \text{kJ}$
+? Beim Erstarren von 4 kg Blei wurden 100 kJ frei. Finde die spezifische Schmelzwärme von Blei.
+= 25 kJ/kg
+> $\lambda = \frac{Q}{m} = \frac{100}{4} = 25\ \text{kJ}/\text{kg}$
+? Im Glas ist Wasser mit Eis, alles bei 0 °C. Man brachte es in ein warmes Zimmer. Wie ist die Temperatur, bis das Eis geschmolzen ist?
++ Sie bleibt 0 °C
+- Sie steigt langsam
+- Sie sinkt unter null
+> Alle Wärme aus dem Zimmer geht in das Schmelzen des Eises.
+? Wie viel Wärme braucht man, um 2 kg Eis von –10 °C zu schmelzen? Die Wärmekapazität von Eis ist 2100 J/(kg·°C), die Schmelzwärme 330 kJ/kg. Gib die Antwort in Kilojoule an.
+= 702 kJ
+> Erwärmen: $2100 \cdot 2 \cdot 10 = 42000\ \text{J}$. Schmelzen: $330000 \cdot 2 = 660000\ \text{J}$.
+> $\frac{42000 + 660000}{1000} = 702\ \text{kJ}$
+? Eis von 0 °C schmilzt man mit einem Heizgerät von 1100 W. In wie vielen Minuten schmilzt 1 kg? Die Schmelzwärme ist 330 kJ/kg.
+= 5 min
+> $t = \frac{330000}{1100} = 300\ \text{s}$
+> $\frac{300}{60} = 5\ \text{min}$
+
+# heat/5 Verdampfung
+Eine Flüssigkeit wird auf zwei Arten zu Dampf. Verdunstung geschieht an der Oberfläche bei jeder Temperatur. Sieden geschieht im ganzen Volumen bei einer bestimmten Temperatur.
+$ Q = L m | $L$ ist die spezifische Verdampfungswärme, J/kg
+Aus einer Flüssigkeit fliegen die schnellsten Moleküle heraus, daher kühlt sie ab. So kühlt Schweiß die Haut. Wärme, Wind und eine große Oberfläche beschleunigen die Verdunstung.
+Bei normalem Druck siedet Wasser bei 100 °C. In den Bergen ist der Druck kleiner, und es siedet früher, im Schnellkochtopf später. Für Wasser $L = 2,3$ MJ/kg. Genauso viel Wärme gibt Dampf ab, wenn er zu Wasser wird.
+* Verdunstung
+Von der Oberfläche fliegen die schnellsten Moleküle weg, daher kühlt die übrige Flüssigkeit ab. Wärme, Wind und eine große Oberfläche beschleunigen die Verdunstung. So kühlt uns der Schweiß.
+* Gesättigter Dampf
+In einem geschlossenen Gefäß fliegen Moleküle nicht nur heraus, sie kehren auch zurück. Sind diese Übergänge gleich, heißt der Dampf gesättigt. Sein Druck hängt nur von der Temperatur ab, nicht vom Volumen: Überschüssiger Dampf wird einfach zu Wasser.
+* Wie das Sieden abläuft
+Blasen wachsen, wenn der Dampfdruck in ihnen den Druck außen erreicht. Deshalb siedet Wasser in den Bergen unter und im Schnellkochtopf über 100 °C.
+$ p_\text{S}(t) = p_{\text{ext}} | Bedingung für das Sieden
+* Kritische Temperatur
+Bei starkem Erhitzen unter Druck wird Dampf so dicht wie die Flüssigkeit, und die Grenze zwischen ihnen verschwindet. Über dieser Temperatur kann man ein Gas durch kein Zusammendrücken verflüssigen. Für Wasser sind es 374 °C.
+* Versuch mit Servietten
+Tropfe auf vier Servietten: Alkohol, Wasser, Wasser unter einer Lampe und Wasser unter einem Ventilator. Der Alkohol trocknet zuerst: Seine Moleküle reißen sich leichter los. Auch Lampe und Wind beschleunigen die Sache. Wind trägt den Dampf fort, und weniger Moleküle kehren zurück.
+* Dynamisches Gleichgewicht
+In einem geschlossenen Glas scheint über dem Wasser nichts zu geschehen. In Wirklichkeit fliegen jede Sekunde gleich viele Moleküle heraus und zurück. Drückt man gesättigten Dampf zusammen, wird ein Teil zu Wasser, und der Druck bleibt gleich.
+* Warum der Dampfdruck so schnell wächst
+Bei einem gewöhnlichen Gas wächst beim Erwärmen nur die Geschwindigkeit der Moleküle. Bei gesättigtem Dampf wächst auch ihre Zahl: Die Flüssigkeit verdunstet weiter. Deshalb steigt sein Druck viel steiler als eine Gerade.
+* Der Kessel singt
+Blasen entstehen an Kalk und Kratzern. In der kälteren oberen Schicht fallen sie mit Geräusch zusammen. Ist alles Wasser heiß, erreichen die Blasen die Oberfläche, und das Rauschen wird zum Sprudeln.
+Im Schnellkochtopf ist der Druck doppelt so groß wie der Luftdruck, Wasser siedet bei 120 °C, und das Essen wird schneller gar. In Krankenhäusern sterilisiert man so Instrumente.
+! Beim Sieden steigt die Temperatur nicht, auch wenn man das Feuer aufdreht. Das Wasser verkocht nur schneller.
+@ 232, 246, 260 | 18 и 22
+& Wärme
+| Q = Lm | eine Flüssigkeit bei Siedetemperatur verdampfen
+| Q = cm(t_\text{S} - t_1) + Lm | erwärmen und verdampfen
+| t = \frac{Lm}{\eta P} | Zeit zum Verkochen bei der Leistung $P$
+& Gesättigter Dampf
+| p_\text{S} = nkT | sowohl $n$ als auch $T$ wachsen
+| p_\text{S}(t_\text{S}) = p_{\text{ext}} | Bedingung für das Sieden
+| m = \frac{p_\text{S} V M}{RT} | Masse des Dampfs, der das Volumen $V$ sättigt
+~ Warum ist eine Verbrennung durch Dampf gefährlicher als durch kochendes Wasser?
+: 1 g kochendes Wasser gibt der Haut beim Abkühlen auf 40 °C $4,2 \cdot 60 \approx 250\ \text{J}$ ab.
+: 1 g Dampf kondensiert zuerst und gibt 2300 J ab, danach noch 250. Das ist 10-mal so viel.
+~ Worin unterscheidet sich Gas von Dampf?
+: Über der kritischen Temperatur nennt man einen Stoff Gas: Zusammendrücken macht ihn nicht flüssig. Darunter nennt man ihn Dampf.
+: Bei Stickstoff ist sie –147 °C, daher ist er im Zimmer ein Gas. Bei Kohlendioxid sind es 31 °C, und in der Flasche ist es bei 20 °C flüssig.
+? Wie viel Wärme braucht man, um 1 kg Wasser von 20 °C bis zum Sieden zu erwärmen und ganz zu verdampfen? Gib die Antwort in Kilojoule an.
+= 2636 kJ
+> Erwärmen: $Q_1 = 4,2 \cdot 1 \cdot 80 = 336\ \text{kJ}$.
+> Verdampfen: $Q_2 = 2300 \cdot 1 = 2300\ \text{kJ}$.
+> $Q = 336 + 2300 = 2636\ \text{kJ}$
+? Wie viel Wärme geben 0,2 kg Dampf von 100 °C ab, wenn sie zu Wasser von 100 °C werden? Gib die Antwort in Kilojoule an.
+= 460 kJ
+> $Q = 2300 \cdot 0,2 = 460\ \text{kJ}$
+? Ein Wasserkocher führt siedendem Wasser 2300 W zu. Wie viel Gramm Wasser verkochen in 100 s?
+= 100 g
+> Wärme: $Q = 2300 \cdot 100 = 230000\ \text{J}$.
+> $m = \frac{230000}{2300000} = 0,1\ \text{kg}$, also 100 g.
+? Warum friert man nach dem Baden im Wind?
++ Wasser verdunstet und entzieht der Haut Wärme
+- Wind ist immer kälter als Wasser
+- Die Haut saugt Wasser auf
+> Wind trägt den Dampf fort, die Verdunstung wird schneller, und die Haut gibt mehr Wärme ab.
+? Wasser im Kessel erwärmte sich in 8 Minuten von 20 auf 100 °C. Nach wie vielen Minuten ist es ganz verkocht? Die Wärmekapazität ist 4200 J/(kg·°C), die Verdampfungswärme 2,1 MJ/kg.
+= 50 min
+> In gleicher Zeit erhält das Wasser gleich viel Wärme, die Masse kürzt sich.
+> $t = \frac{8 \cdot 2100000}{4200 \cdot 80} = 50\ \text{min}$
+? Das Volumen von gesättigtem Dampf wurde bei gleicher Temperatur langsam halbiert. Was geschah mit dem Druck?
++ Sie änderte sich nicht
+- Er verdoppelte sich
+- Er halbierte sich
+> Die Hälfte des Dampfs wurde zu Wasser, Dichte und Druck des Rests sind gleich geblieben.
+
+# heat/6 Luftfeuchtigkeit
+In der Luft ist immer Wasserdampf. Aber bei jeder Temperatur kann es nur eine bestimmte Menge davon geben. Solchen Dampf nennt man gesättigt.
+$ \varphi = \frac{p}{p_\text{S}} \cdot 100\% | $p$ ist der Dampfdruck; $p_\text{S}$ der Sättigungsdampfdruck bei gleicher Temperatur
+Die relative Luftfeuchtigkeit zeigt, wie nah der Dampf an der Sättigung ist. Statt der Drücke kann man die Dampfdichten nehmen.
+Kühlt man Luft ab, steigt die Feuchtigkeit. Bei der Temperatur, die Taupunkt heißt, erreicht sie 100 %, und der Dampf wird zu Tropfen: Tau fällt, Fenster beschlagen.
+* Absolute Luftfeuchtigkeit
+Das ist die Masse des Wasserdampfs in einem Kubikmeter Luft. Allein sagt sie aber nicht, ob es feucht oder trocken wirkt: Wichtig ist, wie weit der Dampf von der Sättigung entfernt ist.
+$ \varphi = \frac{\rho}{\rho_\text{S}} \cdot 100\% | Feuchtigkeit über die Dampfdichte
+* Taupunkt
+Kühlt man Luft ab, wird der Dampf bei einer gewissen Temperatur gesättigt, und es fällt Tau. Daraus findet man leicht die Feuchtigkeit: Im Zähler steht der Sättigungsdampfdruck am Taupunkt, im Nenner der bei Lufttemperatur.
+* Geräte
+Im Psychrometer ist ein Thermometer trocken, das andere mit feuchtem Stoff umwickelt. Je trockener die Luft, desto stärker die Verdunstung und desto größer der Unterschied der Anzeigen. Damit findet man die Feuchtigkeit in einer Tabelle.
+* Im Winter ist die Wohnung trocken
+Kalte Luft enthält wenig Dampf. Kommt sie ins Zimmer und erwärmt sich, ist gleich viel Dampf da, bis zur Sättigung ist es aber weit.
+* Mensch und Luftfeuchtigkeit
+Am angenehmsten sind 40–60 %. In zu feuchter Luft verdunstet Schweiß nicht, und Hitze ist schwer zu ertragen. In zu trockener werden Haut und Hals trocken, und es sammelt sich statische Elektrizität.
+* Nebel, Tau, Wolken
+Nachts kühlt der Boden ab, die Luft am Gras erreicht den Taupunkt, und Tau fällt. Kühlt eine ganze Luftschicht ab, entsteht Nebel. Tropfen brauchen Keime, also Staubteilchen, daher ist Nebel in schmutziger Stadtluft häufiger.
+Tau ist ein Zeichen für klares Wetter: Ohne Wolken strahlt der Boden mehr Wärme ab und wird kälter. Gibt es keinen Tau, ändert sich das Wetter.
+* Warum Dampf aus dem Mund kommt
+Die ausgeatmete Luft ist warm und feucht. Im Frost kühlt sie sofort unter den Taupunkt ab, und der Dampf sammelt sich zu Tröpfchen. Was wir sehen, ist kein Dampf mehr, sondern Nebel aus Wasser.
+! Heizt man ein geschlossenes Zimmer, sinkt die relative Feuchtigkeit, obwohl gleich viel Wasser in der Luft ist.
+@ 246, 252 | 18
+& Relative Luftfeuchtigkeit
+| \varphi = \frac{p}{p_\text{S}} \cdot 100\% | über den Dampfdruck
+| \varphi = \frac{\rho}{\rho_\text{S}} \cdot 100\% | über die Dampfdichte
+| \varphi = \frac{p_\text{S}(t_\text{T})}{p_\text{S}(t)} \cdot 100\% | $t_\text{T}$ ist der Taupunkt, $t$ die Lufttemperatur
+& Wassermasse
+| \rho = \frac{pM}{RT} | Dampfdichte aus dem Druck
+| m = \varphi \rho_\text{S} V | Wasser im Zimmer; $\varphi$ nimmt man als Bruchteil
+| \Delta m = (\varphi_2 - \varphi_1) \rho_\text{S} V | wie viel verdunsten muss, um die Luft zu befeuchten
+~ Wie viel Wasser ist in der Luft eines Klassenzimmers?
+: Ein Raum von 200 m³, 20 °C, Feuchtigkeit 50 %. Die Dichte des gesättigten Dampfs bei 20 °C ist 17,3 g/m³.
+: $m = 0,5 \cdot 17,3 \cdot 200 = 1730\ \text{g}$, also fast zwei Liter Wasser.
+~ Warum sinkt die Feuchtigkeit beim Erwärmen?
+: Es ist gleich viel Dampf da, aber der Sättigungsdampfdruck wächst schnell. Der Nenner des Bruchs wird größer.
+: Luft von 0 °C mit 80 % enthält etwa 3,9 g/m³. Auf 20 °C erwärmt hat sie eine Feuchtigkeit von $\frac{3,9}{17,3} \approx 23$ %.
+? Bei 20 °C ist der Sättigungsdampfdruck 2,3 kPa und der Dampfdruck im Zimmer 1,15 kPa. Finde die Feuchtigkeit.
+= 50 %
+> $\varphi = \frac{1,15}{2,3} \cdot 100 = 50 \%$
+? Die Dichte des gesättigten Dampfs bei 20 °C ist 17,3 g/m³. Die Feuchtigkeit ist 60 %. Wie viel Gramm Wasser sind in 1 m³ Luft? Runde auf Zehntel.
+= 10,4 g
+> $m = 17,3 \cdot 0,6 = 10,4\ \text{g}$
+? Ein Zimmer von 50 m³ enthält 400 g Wasserdampf, bei Sättigung wären es 800 g. Finde die Feuchtigkeit.
+= 50 %
+> $\varphi = \frac{400}{800} \cdot 100 = 50 \%$
+? Warum beschlägt eine Brille, wenn man aus dem Frost ins Haus kommt?
++ Die Luft an den kalten Gläsern kühlt unter den Taupunkt ab
+- Die Gläser geben Wasser ab
+- Im Haus ist die Luft trockener
+> Am kalten Glas wird der Dampf gesättigt und zu Tropfen.
+? Ein Zimmer hat 40 m³, die Feuchtigkeit ist 60 %. Wie viel Gramm Wasser müssen verdunsten, damit der Dampf gesättigt ist? Die Dichte des gesättigten Dampfs ist 17,3 g/m³.
+= 276,8 g
+> Es fehlen 40 % bis zur Sättigung.
+> $m = 0,4 \cdot 17,3 \cdot 40 = 276,8\ \text{g}$
+? Die Luftfeuchtigkeit bei 30 °C ist 60 %, die Dichte des gesättigten Dampfs 30 g/m³. Man kühlte die Luft auf 11 °C, wo sie 10 g/m³ ist. Wie viel Gramm Tau fielen aus jedem Kubikmeter?
+= 8 g
+> Es gab $0,6 \cdot 30 = 18\ \text{g}$ Dampf, bleiben können nur 10 g.
+> $18 - 10 = 8\ \text{g}$
+
+# states/1 Oberflächenspannung
+< molecular/matter/1
+Moleküle im Inneren einer Flüssigkeit werden von allen Seiten angezogen, an der Oberfläche vor allem nach innen. Deshalb verhält sich die Oberfläche wie eine gespannte Haut und will möglichst klein werden.
+$ F = \sigma l | $\sigma$ ist die Oberflächenspannung, N/m; $l$ die Länge des Hautrands, m
+Von allen Formen gleichen Volumens hat die Kugel die kleinste Oberfläche. Deshalb sind Tropfen und Seifenblasen rund. Wasserläufer laufen gerade auf dieser Haut.
+Für Wasser bei Zimmertemperatur $\sigma \approx 0,073\ \text{N}/\text{m}$. Wärme und Seife verringern sie.
+* Woher sie kommt
+Ein Molekül im Inneren ziehen die Nachbarn von allen Seiten, an der Oberfläche nur von unten. Deshalb verhält sich die Oberfläche wie eine gespannte Haut und will kleiner werden. Ein Tropfen in der Schwerelosigkeit ist eine Kugel: Sie hat die kleinste Oberfläche.
+* Oberflächenenergie
+Um die Oberfläche zu vergrößern, muss man Moleküle an sie herausholen, also Arbeit verrichten. Diese wird als Oberflächenenergie gespeichert.
+$ W = \sigma S | Oberflächenenergie, J
+* Abreißen eines Tropfens
+Ein Tropfen wächst, bis sein Gewicht gleich der Spannkraft rund um den Hals ist. Aus der Masse der Tropfen findet man den Koeffizienten $\sigma$.
+$ m g = \sigma \pi d | $d$ ist der Durchmesser des Röhrchens, m
+* Seife und Wärme
+Seife verringert die Spannung des Wassers, daher dringt es besser in Stoff ein. Dasselbe tut Erwärmen.
+* Energie der Moleküle am Rand
+Um ein Molekül aus der Tiefe an die Oberfläche zu holen, muss man einen Teil seiner Bindungen lösen. Deshalb haben Moleküle an der Oberfläche zusätzliche Energie. Die Natur will sie verringern, also die Oberfläche verkleinern.
+* Rahmen mit Bügel
+Man spannt eine Seifenhaut auf einen Rahmen mit beweglicher Seite. Die Haut zieht den Bügel mit der Kraft $2\sigma l$ zurück. Schiebt man ihn weg, wächst die Fläche, und das kostet Arbeit. So sieht man: $\sigma$ ist zugleich Kraft pro Meter und Energie pro Quadratmeter.
+$ 1\ \text{N}/\text{m} = 1\ \text{J}/\text{m}^2 | zwei Einheiten eines Koeffizienten
+* Nadel auf Wasser
+Eine trockene Nadel kann man vorsichtig auf Wasser legen, und sie geht nicht unter, obwohl Stahl 8-mal so dicht wie Wasser ist. Ein Tropfen Seife daneben, und die Nadel sinkt. Auch die Ränder eines zerbrochenen Glases schmilzt man an: Im Feuer werden sie von selbst rund.
+! Eine Seifenhaut hat zwei Oberflächen, daher muss man die Randlänge verdoppeln: $F = 2 \sigma l$.
+@ 272 | 19
+& Kraft
+| F = \sigma l | eine Oberfläche, Rand der Länge $l$
+| F = 2\sigma l | Haut mit zwei Seiten
+| F = \sigma (\pi d_1 + \pi d_2) | Abreißen eines dünnen Rings; $d_1$, $d_2$ sind die Durchmesser der Ränder
+& Energie
+| W = \sigma S | Oberflächenenergie
+| A = \sigma \Delta S | Arbeit zum Vergrößern der Oberfläche
+| A = 8\pi \sigma R^2 | eine Seifenblase vom Radius $R$ aufblasen
+& Druck unter einer gekrümmten Oberfläche
+| \Delta p = \frac{2\sigma}{R} | in einem Tropfen
+| \Delta p = \frac{4\sigma}{R} | in einer Seifenblase
+& Tropfen
+| \sigma = \frac{mg}{\pi d} | aus der Masse eines abgerissenen Tropfens
+~ Warum ist der Druck in einer kleinen Blase größer?
+: Wir schneiden einen Tropfen in Gedanken in zwei Hälften. Die Spannung am Rand $\sigma \cdot 2\pi R$ hält sie zusammen, der Druck $\Delta p \cdot \pi R^2$ schiebt sie auseinander.
+: Wir setzen gleich: $\Delta p = \frac{2\sigma}{R}$. Eine Blase hat zwei Oberflächen, daher doppelt so viel. Je kleiner der Radius, desto größer der Druck, und eine kleine Blase strömt in eine große.
+~ Wie viel Energie wird frei, wenn Tropfen verschmelzen?
+: Acht Tropfen vom Radius $r$ ergeben einen vom Radius $2r$: Das Volumen wuchs auf das 8-Fache.
+: Die Oberfläche war $8 \cdot 4\pi r^2$ und wurde $4\pi (2r)^2 = 16\pi r^2$. Sie halbierte sich, und die Energie $16\pi \sigma r^2$ wurde zu Wärme.
+? Eine Seifenhaut ist auf einen Rahmen mit einer beweglichen Seite von 5 cm gespannt. Finde die Kraft, mit der die Haut an ihr zieht. Für Seifenwasser 0,04 N/m, gib die Antwort in Millinewton an.
+= 4 mN
+> Eine Haut hat zwei Oberflächen: $F = 2 \sigma l = 2 \cdot 0,04 \cdot 0,05 = 0,004\ \text{N}$.
+> Das sind 4 mN.
+? Ein 4 cm langes Streichholz schwimmt auf Wasser. Mit welcher Kraft zieht das Wasser auf einer Seite? Die Oberflächenspannung ist 0,073 N/m, gib die Antwort in Millinewton an.
+= 2,92 mN
+> $F = 0,073 \cdot 0,04 \cdot 1000 = 2,92\ \text{mN}$
+? Eine Kraft von 0,006 N wirkt auf einen 0,2 m langen Flüssigkeitsrand. Finde die Oberflächenspannung.
+= 0,03 N/m
+> $\sigma = \frac{F}{l} = \frac{0,006}{0,2} = 0,03\ \text{N}/\text{m}$
+? Auf einer Seite eines schwimmenden Streichholzes tropfte man Seifenwasser hinzu. Wohin schwimmt das Streichholz?
++ Von der Seife weg
+- Zur Seife hin
+- Es bleibt am Ort
+> Seife verringert die Spannung. Auf der anderen Seite zieht das Wasser stärker, daher schwimmt das Streichholz von der Seife weg.
+? Welche Arbeit braucht man, um eine Seifenhaut um 50 cm² zu vergrößern? Der Koeffizient ist 0,04 N/m, die Haut hat zwei Seiten. Gib die Antwort in Millijoule an.
+= 0,4 mJ
+> Neue Oberfläche: $2 \cdot 50 \cdot 10^{-4} = 0,01\ \text{m}^2$.
+> $A = 0,04 \cdot 0,01 \cdot 1000 = 0,4\ \text{mJ}$
+? 8 gleiche Quecksilbertropfen verschmolzen zu einem. Wievielmal kleiner wurde die gesamte Oberfläche?
+= 2
+> Das Volumen wuchs auf das 8-Fache, also der Radius auf das 2-Fache und die Oberfläche eines Tropfens auf das $2^2 = 4$-Fache.
+> Es waren 8 Oberflächen, jetzt sind es 4: $\frac{8}{4} = 2$.
+
+# states/2 Kapillareffekte
+Werden die Moleküle einer Flüssigkeit stärker von der Wand als voneinander angezogen, benetzt die Flüssigkeit die Oberfläche. Wasser benetzt sauberes Glas, Quecksilber nicht.
+In einem dünnen Röhrchen, einer Kapillare, steigt eine benetzende Flüssigkeit von selbst, eine nicht benetzende sinkt. Je dünner das Röhrchen, desto stärker der Effekt.
+$ h = \frac{2 \sigma}{\rho g r} | Steighöhe bei vollständiger Benetzung, m; $r$ ist der Radius des Röhrchens, m
+So gelangt Wasser durch Pflanzenwurzeln, ein Handtuch saugt Feuchtigkeit auf, und ein Docht hebt Wachs.
+* Woher die Formel kommt
+Wasser steigt, bis das Gewicht der Säule gleich der Spannkraft am Rand ist: $\sigma \cdot 2\pi R = \rho g h \cdot \pi R^2$. Kürze $\pi R$ und löse nach der Höhe auf.
+* Randwinkel
+Benetzt eine Flüssigkeit nicht vollständig, trifft die Oberfläche unter dem Winkel $\theta$ auf die Wand, und in der Formel steht sein Kosinus. Ohne Benetzung ist der Kosinus negativ: Die Flüssigkeit sinkt unter das Niveau.
+$ h = \frac{2 \sigma \cos \theta}{\rho g R} | Höhe bei unvollständiger Benetzung, m
+* Kapillaren um uns
+Durch Kapillaren steigt Wasser in Boden, Stängeln, Kerzendocht und Handtuch. Man lockert den Boden, um die Kapillaren zu zerstören und die Feuchtigkeit zu halten. Unter ein Fundament legt man aus demselben Grund eine Abdichtung.
+* Randwinkel und drei Kräfte
+Am Rand eines Tropfens treffen drei Grenzen zusammen: Flüssigkeit und Luft, Flüssigkeit und fester Körper, fester Körper und Luft. Jede zieht den Rand in ihre Richtung. Der Winkel, bei dem sie im Gleichgewicht sind, ist der Randwinkel.
+Weniger als 90° heißt Benetzung, mehr als 90° keine Benetzung. Bei vollständiger Benetzung ist der Winkel null, und der Tropfen zerfließt zu einer hauchdünnen Schicht.
+* Feder und Stoff
+Gänsefedern sind mit Fett überzogen, und Wasser rollt in Kügelchen ab. Wasserdichte Stoffe behandelt man mit einem ähnlichen Mittel: Tropfen dringen nicht in die Poren ein, Luft aber geht durch.
+* Lotosblatt
+Die Blattoberfläche ist mit winzigen Höckern aus Wachs bedeckt. Ein Tropfen berührt nur ihre Spitzen, rollt ab und nimmt den Schmutz mit. Nach diesem Vorbild macht man selbstreinigendes Glas und Farben.
+* Grenze für Bäume
+Wasser steigt Dutzende Meter hoch zu den Blättern, aber Kapillaren allein reichen dafür nicht. Den Hauptzug liefert die Verdunstung an den Blättern: Sie zieht eine ununterbrochene Wassersäule nach.
+! In der Formel steht der Radius des Röhrchens, nicht der Durchmesser.
+@ 281 | 19
+& Steighöhe
+| h = \frac{2\sigma \cos \theta}{\rho g r} | allgemeiner Fall
+| h = \frac{2\sigma}{\rho g r} | vollständige Benetzung
+| h = \frac{4\sigma}{\rho g d} | über den Durchmesser
+| h = \frac{2\sigma}{\rho g d} | zwischen Platten im Abstand $d$
+& Vergleich
+| \frac{h_1}{h_2} = \frac{r_2}{r_1} | eine Flüssigkeit, verschiedene Röhrchen
+| \frac{h_1}{h_2} = \frac{\sigma_1 \rho_2}{\sigma_2 \rho_1} | verschiedene Flüssigkeiten, ein Röhrchen
+& Masse der Säule
+| m = \frac{2\pi r \sigma}{g} | Wasser in der Kapillare bei vollständiger Benetzung
+~ Wie hoch steigt Wasser in einem Röhrchen vom Radius 0,1 mm?
+: $h = \frac{2 \cdot 0,073}{1000 \cdot 10 \cdot 0,0001} \approx 0,15\ \text{m}$, also 15 cm.
+: In einem Röhrchen vom Radius 1 mm ist es 10-mal weniger, anderthalb Zentimeter.
+~ Kann man einen ewigen Springbrunnen bauen, indem man die Kapillare unterhalb von h abbricht?
+: Nein. Das Wasser erreicht den Rand und bleibt stehen: Seine Oberfläche wird flacher.
+: Die Spannkraft sinkt genau auf das Gewicht der kurzen Säule, und es fließt kein Wasser heraus.
+? Wie hoch steigt Wasser in einer Kapillare vom Radius 0,5 mm? Nimm 0,073 N/m und $g = 10\ \text{m}/\text{s}^2$, gib die Antwort in Zentimetern an.
+= 2,92 cm
+> $h = \frac{2 \cdot 0,073}{1000 \cdot 10 \cdot 0,0005} = 0,0292\ \text{m}$
+> Das sind $0,0292 \cdot 100 = 2,92\ \text{cm}$.
+? In einer Kapillare stieg Wasser um 3 cm. Um wie viele Zentimeter steigt es in einer 4-mal dünneren Kapillare?
+= 12 cm
+> Die Höhe ist umgekehrt proportional zum Radius: $h = 3 \cdot 4 = 12\ \text{cm}$.
+? Eine Flüssigkeit mit der Spannung 0,02 N/m und der Dichte 800 kg/m³ stieg im Röhrchen um 1 cm. Finde den Radius des Röhrchens in Millimetern. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 0,5 mm
+> $r = \frac{2 \sigma}{\rho g h} = \frac{2 \cdot 0,02}{800 \cdot 10 \cdot 0,01} = 0,0005\ \text{m}$
+> Das sind $0,0005 \cdot 1000 = 0,5\ \text{mm}$.
+? Wozu lockert man im Frühling den Boden?
++ Um die Kapillaren zu zerstören und die Feuchtigkeit zu halten
+- Damit das Wasser schneller steigt
+- Damit der Boden schwerer wird
+> Durch Kapillaren steigt Wasser an die Oberfläche und verdunstet. Lockern zerstört sie.
+? Alkohol stieg im Röhrchen um 11 mm. Finde den Radius des Röhrchens in Millimetern. Die Spannung ist 0,022 N/m, die Dichte 800 kg/m³, $g = 10\ \text{m}/\text{s}^2$.
+= 0,5 mm
+> $R = \frac{2\sigma}{\rho g h} = \frac{2 \cdot 0,022}{800 \cdot 10 \cdot 0,011} = 0,0005\ \text{m}$
+> $0,0005 \cdot 1000 = 0,5\ \text{mm}$
+? Wozu lockert man im Frühling die Bodenoberfläche?
++ Um die Kapillaren zu zerstören und das Wasser unten zu halten
+- Damit das Wasser schneller steigt
+- Damit der Boden schwerer wird
+> Durch dünne Kanäle steigt Wasser an die Oberfläche und verdunstet. Eine lockere Schicht unterbricht diesen Weg.
+
+# states/3 Kristalle und amorphe Körper
+In Kristallen sind die Teilchen streng geordnet und bilden ein Gitter. So sind Salz, Eis, Diamant und Metalle. Ein Kristall hat eine bestimmte Schmelztemperatur.
+In amorphen Körpern gibt es über große Abstände keine Ordnung. Glas, Harz und Kunststoff werden beim Erwärmen allmählich weich und haben keine genaue Schmelztemperatur.
+$ \rho = \frac{m_0 N}{V} | Dichte eines Kristalls: Masse eines Teilchens mal Zahl der Teilchen pro Volumeneinheit
+Die Eigenschaften eines Kristalls hängen vom Gitter ab. Diamant und Graphit bestehen nur aus Kohlenstoff, aber Diamant ist hart und Graphit weich: Die Atome sind verschieden gebunden.
+Ein einzelner Kristall hat in verschiedenen Richtungen verschiedene Eigenschaften. Metall besteht meist aus vielen kleinen Kristallen, daher ist es im Mittel in alle Richtungen gleich.
+* Vier Arten von Gittern
+Ionengitter: Ionen verschiedener Vorzeichen in den Gitterpunkten, wie bei Salz. Atomgitter: Atome mit festen Bindungen, wie im Diamant. Molekülgitter: schwach gebundene Moleküle, wie im Eis. Metallgitter: Ionen und gemeinsame Elektronen dazwischen.
+* Ein- und Polykristalle
+Ein Einkristall ist ein einziger durchgehender Kristall, seine Eigenschaften hängen von der Richtung ab. Ein Polykristall besteht aus vielen kleinen, beliebig gedrehten, daher sind im Mittel alle Richtungen gleich. Ein gewöhnliches Stück Metall ist ein Polykristall.
+* Polymorphie
+Dieselben Atome können verschiedene Gitter bilden. Aus Kohlenstoff entstehen harter Diamant und weicher Graphit.
+* Amorphe Körper fließen
+Glas und Harz ähneln einer sehr zähen Flüssigkeit. Sie werden allmählich weich und können mit der Zeit kristallisieren: Alter Honig und Bonbons werden trüb.
+* Warum ein Kristall symmetrisch ist
+Ein Gitter lässt sich aus einem kleinen Baustein aufbauen, den man in alle Richtungen verschoben wiederholt. Deshalb treffen sich Kristallflächen immer unter denselben Winkeln, und Schneeflocken sind stets sechseckig.
+* Anisotropie
+In verschiedenen Richtungen stehen die Atome verschieden dicht. Graphit spaltet sich leicht entlang der Schichten, und der Bleistift schreibt. Glimmer teilt sich aus demselben Grund in dünne Blätter. Glas ist in alle Richtungen gleich.
+* Wie man Kristalle züchtet
+Man braucht einen Impfkristall und Geduld. Bei langsamem Abkühlen finden die Moleküle ihre Plätze, und ein großer Kristall wächst. Bei schnellem entstehen Tausende Keime und viele kleine Kristalle. Silizium für Mikrochips zieht man langsam aus der Schmelze.
+* Flüssigkristalle
+1888 bemerkte der Botaniker Reinitzer einen Stoff, der zwischen festem und flüssigem Zustand fließt, aber geordnet ist: Seine langen Moleküle zeigen in eine Richtung.
+Ein elektrisches Feld dreht die Moleküle, und die Schicht lässt Licht durch oder hält es auf. So arbeiten Bildschirme: Jeder Punkt besteht aus einer roten, einer grünen und einer blauen Zelle.
+! Die Form eines Körpers beweist noch nichts: Eine geschliffene Glasvase ist amorph, ein formloses Stück Eisen kristallin.
+@ 292 | 20
+& Dichte und Gitter
+| \rho = \frac{m_0 N}{V} | $N$ Teilchen der Masse $m_0$ im Volumen $V$
+| a = \sqrt[3]{\frac{M}{\rho N_A}} | Abstand der Atome im einfachen kubischen Gitter
+| N = \frac{8}{8} = 1 | Atome je Zelle des einfachen Würfels: Jede Ecke gehört zu acht Zellen
+& Schmelzen
+| Q = \lambda m | beim Kristall bei einer Temperatur
+| \lambda_{\text{Krist}} = \lambda_{\text{Schm}} | ebenso viel Wärme wird beim Wachsen des Kristalls frei
+~ Was geschieht, wenn man Glas und Eis erwärmt?
+: Eis bleibt bei 0 °C, bis es ganz geschmolzen ist: Die Temperaturkurve hat einen waagerechten Abschnitt.
+: Glas wird allmählich weich, eine Stufe im Diagramm gibt es nicht. Am Diagramm unterscheidet man einen Kristall von einem amorphen Körper.
+~ Warum ist Diamant hart und Graphit weich?
+: Im Diamant ist jedes Kohlenstoffatom fest mit vier Nachbarn in allen Richtungen verbunden.
+: Im Graphit gibt es feste Bindungen nur innerhalb einer Schicht, die Schichten selbst haften schwach und gleiten aufeinander.
+? Eine würfelförmige Zelle von Eisen mit der Seite 0,29 nm enthält 2 Atome der Masse $9,3 \cdot 10^{-26}$ kg. Schätze die Dichte von Eisen in kg/m³. Runde auf Hunderter.
+= 7600 kg/m³
+> Volumen der Zelle: $V = (0,29 \cdot 10^{-9})^3 = 2,44 \cdot 10^{-29}\ \text{m}^3$.
+> $\rho = \frac{2 \cdot 9,3 \cdot 10^{-26}}{2,44 \cdot 10^{-29}} \approx 7600\ \text{kg}/\text{m}^3$
+? Wie viele Atomreihen hat ein 1 µm dicker Kristall, wenn der Reihenabstand 0,25 nm ist?
+= 4000
+> Wir rechnen in Nanometer um: 1 µm sind 1000 nm.
+> $N = \frac{1000}{0,25} = 4000$
+? Beim Erwärmen wird ein Körper allmählich weich, und seine Temperatur steigt die ganze Zeit. Was für ein Körper ist das?
++ Ein amorpher
+- Ein kristalliner
+- Ein flüssiger
+> Beim Kristall bleibt die Temperatur während des Schmelzens stehen, ein amorpher Körper hat keinen solchen Halt.
+? Warum kann man mit Graphit schreiben und mit Diamant Glas schneiden?
++ Sie haben verschiedene Kristallgitter
+- Sie bestehen aus verschiedenen Atomen
+- Graphit ist amorph
+> Beide bestehen aus Kohlenstoff. Im Graphit sind die Atomschichten schwach gebunden und lösen sich leicht.
+? Warum ist ein Stück Metall in alle Richtungen gleich fest, obwohl es aus Kristallen besteht?
++ Es besteht aus vielen kleinen, verschieden gedrehten Kristallen
+- Metall hat kein Gitter
+- Metallkristalle haben keine Richtungen
+> Die Eigenschaften jedes kleinen Kristalls hängen von der Richtung ab, aber insgesamt mitteln sie sich.
+? Warum ist Graphit weich und Diamant hart?
++ Sie haben verschiedene Kristallgitter
+- Sie bestehen aus verschiedenen Atomen
+- Graphit enthält Wasser
+> Beide bestehen aus Kohlenstoff. Im Graphit sind die Schichten schwach gebunden und gleiten leicht, im Diamant ist jedes Atom fest mit vier Nachbarn verbunden.
+
+# states/4 Verformungen
+Verformung ist eine Änderung von Form oder Größe eines Körpers unter Belastung. Es gibt Zug, Druck, Scherung, Biegung und Torsion. Kehrt die Form zurück, ist die Verformung elastisch, sonst plastisch.
+$ \varepsilon = \frac{\Delta l}{l_0} | relative Verlängerung
+$ \sigma = \frac{F}{S} | mechanische Spannung, Pa
+Solange die Spannung klein ist, ist sie proportional zur Verlängerung. Auch das ist das hookesche Gesetz, aber für ein Material, nicht für eine einzelne Feder.
+$ \sigma = E \varepsilon | $E$ ist der Elastizitätsmodul, Pa
+Der Elastizitätsmodul hängt nur vom Material ab. Bei Stahl ist er etwa 200 GPa, bei Gummi tausendmal kleiner.
+* Zugdiagramm
+Zuerst wächst die Spannung entlang einer Geraden, hier gilt das hookesche Gesetz. Dann ist die Verformung noch elastisch, aber nicht mehr geradlinig. Danach fließt das Material: Es wird fast ohne mehr Last länger. Die größte Spannung vor dem Reißen ist die Zugfestigkeit.
+* Sicherheitsfaktor
+Teile belastet man nie bis zur Grenze. Der Sicherheitsfaktor zeigt, wievielmal größer die Grenze als die Arbeitsspannung ist.
+$ n = \frac{\sigma_\text{B}}{\sigma} | $\sigma_\text{B}$ ist die Zugfestigkeit, Pa
+* Verformungsenergie
+Ein gedehnter Stab speichert Energie wie eine Feder. Seine Steifigkeit findet man aus Größe und Material.
+$ W = \frac{ES \Delta l^2}{2 l_0} | Energie eines gedehnten Stabs, J
+* Spröde und zähe Stoffe
+Glas und Gusseisen reißen fast ohne Verlängerung, sie sind spröde. Kupfer und Blei lassen sich stark dehnen, sie sind zäh.
+* Hauptarten
+Jede Verformung lässt sich aus zweien zusammensetzen: Zug oder Druck und Scherung. Beim Biegen ist eine Seite des Balkens gedehnt, die andere gestaucht, und in der Mitte liegt eine Schicht, die ihre Länge behält. Deshalb ist die Mitte kaum belastet, und Träger macht man H-förmig, Knochen und Stängel sind Röhren.
+* Das Diagramm lesen
+Bis zur Proportionalitätsgrenze gilt das hookesche Gesetz. Bis zur Elastizitätsgrenze nimmt der Körper seine Form wieder an. Danach beginnt das Fließen, und jenseits der Zugfestigkeit reißt er.
+Aus Material mit langem Fließbereich presst man Töpfe und Karosserien. Sprödes Material kann man so nicht bearbeiten: Es bricht.
+* Wie viel Reserve man nimmt
+Ein Aufzugseil hält etwa das 10-Fache der üblichen Last aus, Flugzeugteile das 1,5- bis 2-Fache: Zusätzliche Masse ist dort zu teuer. Material ermüdet und rostet mit der Zeit, auch das berücksichtigt die Reserve.
+! Die Steifigkeit hängt von der Größe des Körpers ab, der Elastizitätsmodul nur vom Stoff.
+@ 292, 314 | 20
+& Spannung und Verlängerung
+| \sigma = \frac{F}{S} | Spannung, Pa
+| \varepsilon = \frac{\Delta l}{l_0} | relative Verlängerung
+| \sigma = E\varepsilon | hookesches Gesetz für ein Material
+& Verlängerung eines Stabs
+| \Delta l = \frac{F l_0}{ES} | unter der Last $F$
+| k = \frac{ES}{l_0} | Steifigkeit
+| F_{max} = \sigma_\text{B} S | größte Last vor dem Reißen
+& Festigkeit
+| n = \frac{\sigma_\text{B}}{\sigma} | Sicherheitsfaktor
+| l_{max} = \frac{\sigma_\text{B}}{\rho g} | Länge eines Seils, das durch sein eigenes Gewicht reißt
+& Erwärmen eines befestigten Stabs
+| \sigma = E \alpha \Delta t | Spannung, wenn er sich nicht ausdehnen kann
+~ Wie hängen die beiden Formen des hookeschen Gesetzes zusammen?
+: Wir setzen in $\sigma = E\varepsilon$ die Definitionen ein: $\frac{F}{S} = E\frac{\Delta l}{l_0}$.
+: Daraus $F = \frac{ES}{l_0} \Delta l$. Das ist das frühere Gesetz $F = k\Delta l$ mit $k = \frac{ES}{l_0}$.
+: Eine Form beschreibt einen Körper mit seiner Größe, die andere das Material in jedem Punkt.
+~ Wie lang ist ein Stahlseil, das von selbst reißt?
+: Die Zugfestigkeit von gewöhnlichem Stahl ist 500 MPa, die Dichte 7800 kg/m³.
+: $l = \frac{500 \cdot 10^6}{7800 \cdot 10} \approx 6400\ \text{m}$. Die Dicke spielt keine Rolle: Sie vergrößert Festigkeit und Gewicht.
+? Ein 2 m langer Stahldraht mit 1 mm² Querschnitt hält eine Last von 100 N. Um wie viele Millimeter wurde er länger? Der Elastizitätsmodul ist 200 GPa.
+= 1 mm
+> Spannung: $\sigma = \frac{100}{10^{-6}} = 10^8\ \text{Pa}$.
+> $\varepsilon = \frac{10^8}{2 \cdot 10^{11}} = 0,0005$
+> $\Delta l = 0,0005 \cdot 2000 = 1\ \text{mm}$
+? Ein Seil mit 2 cm² Querschnitt hält eine Last von 40 kN. Finde die Spannung in Megapascal.
+= 200 MPa
+> $\sigma = \frac{40000}{0,0002} = 200000000\ \text{Pa}$, also 200 MPa.
+? Ein 4 m langer Stab wurde um 2 mm länger. Finde die relative Verlängerung in Prozent.
+= 0,05 %
+> $\varepsilon = \frac{0,002}{4} \cdot 100 = 0,05 \%$
+? Ein Draht wurde durch einen aus demselben Metall mit doppeltem Durchmesser ersetzt. Wie ändert sich die Verlängerung unter derselben Last?
++ Sie wird 4-mal kleiner
+- Sie wird 2-mal kleiner
+- Sie ändert sich nicht
+> Der Querschnitt wuchs auf das 4-Fache, um denselben Faktor sanken Spannung und Verlängerung.
+? Die Zugfestigkeit von Stahl ist 500 MPa, der Sicherheitsfaktor 5. Welche Last in Tonnen hält ein Seil mit 2 cm² Querschnitt? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 t
+> Zulässige Spannung: $\frac{500}{5} = 100\ \text{MPa}$.
+> $m = \frac{100 \cdot 10^6 \cdot 2 \cdot 10^{-4}}{10 \cdot 1000} = 2\ \text{t}$
+? Ein Draht wurde durch einen aus demselben Material ersetzt, doppelt so lang und mit doppeltem Durchmesser. Wievielmal kleiner wird die Verlängerung unter derselben Last?
+= 2
+> Die Länge verdoppelt die Verlängerung, und der auf das $2^2 = 4$-Fache gewachsene Querschnitt verringert sie auf ein Viertel.
+> $\frac{4}{2} = 2$

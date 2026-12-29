@@ -1,0 +1,509 @@
+Ключ поворачивает гайку. Важна не только сила, но и плечо: расстояние от гайки до линии, вдоль которой тянут. Золотой отрезок показывает плечо. Чтобы сорвать эту гайку, нужно 40 Н·м.
+Ключ повертає гайку. Важлива не тільки сила, а й плече: відстань від гайки до лінії, уздовж якої тягнуть. Золотий відрізок показує плече. Щоб зірвати цю гайку, потрібно 40 Н·м.
+A spanner turns a nut. Not only the force matters but also the arm: the distance from the nut to the line along which you pull. The golden segment shows the arm. 40 N·m are needed to break this nut loose.
+Ein Schlüssel dreht eine Mutter. Wichtig ist nicht nur die Kraft, sondern auch der Hebelarm: der Abstand von der Mutter zur Linie, längs der man zieht. Die goldene Strecke zeigt den Hebelarm. Um diese Mutter zu lösen, braucht man 40 N·m.
+
+Дверная ручка стоит далеко от петель, а на тугую гайку надевают трубу, чтобы удлинить ключ.
+Дверна ручка стоїть далеко від петель, а на тугу гайку надягають трубу, щоб подовжити ключ.
+A door handle is far from the hinges, and a pipe is put on a spanner to lengthen it for a tight nut.
+Die Türklinke sitzt weit weg von den Angeln, und für eine feste Mutter verlängert man den Schlüssel mit einem Rohr.
+
+Короткий ключ
+Короткий ключ
+Short spanner
+Kurzer Schlüssel
+
+Момент только 20 Н·м. Сил вроде бы много, а гайка стоит.
+Момент тільки 20 Н·м. Сили начебто багато, а гайка стоїть.
+The torque is only 20 N·m. The force seems large, but the nut stands.
+Das Drehmoment ist nur 20 N·m. Die Kraft scheint groß, aber die Mutter steht.
+
+Длинный ключ
+Довгий ключ
+Long spanner
+Langer Schlüssel
+
+Плечо вдвое больше, момент тоже вдвое больше, и гайка пошла при той же силе.
+Плече вдвічі більше, момент теж удвічі більший, і гайка пішла за тієї самої сили.
+The arm is twice as long, the torque is twice as great too, and the nut turned with the same force.
+Der Hebelarm ist doppelt so lang, das Drehmoment auch doppelt, und die Mutter dreht sich bei gleicher Kraft.
+
+Тянуть вдоль ключа
+Тягнути вздовж ключа
+Pull along the spanner
+Längs des Schlüssels ziehen
+
+Линия силы проходит почти через гайку, плеча нет, поэтому сила пропадает зря.
+Лінія сили проходить майже через гайку, плеча немає, тому сила пропадає даремно.
+The line of the force passes almost through the nut, there is no arm, so the force is wasted.
+Die Kraftlinie geht fast durch die Mutter, es gibt keinen Hebelarm, daher ist die Kraft vergeudet.
+
+Сила
+Сила
+Force
+Kraft
+
+Н
+Н
+N
+N
+
+Длина ключа
+Довжина ключа
+Length of the spanner
+Schlüssellänge
+
+см
+см
+cm
+cm
+
+Угол к ключу
+Кут до ключа
+Angle to the spanner
+Winkel zum Schlüssel
+
+плечо {0} см
+плече {0} см
+arm {0} cm
+Arm {0} cm
+
+{0} Н
+{0} Н
+{0} N
+{0} N
+
+{0} Н·м
+{0} Н·м
+{0} N·m
+{0} N·m
+
+гайка поворачивается
+гайка повертається
+the nut turns
+die Mutter dreht sich
+
+гайка стоит
+гайка стоїть
+the nut stands
+die Mutter steht
+
+Плечо
+Плече
+Arm
+Hebelarm
+
+Момент силы
+Момент сили
+Moment of force
+Drehmoment
+
+Н·м
+Н·м
+N·m
+N·m
+
+Нужно
+Потрібно
+Needed
+Nötig
+
+40 Н·м
+40 Н·м
+40 N·m
+40 N·m
+
+Доска лежит на двух опорах, по ней ходит человек. Опоры делят вес между собой: чем ближе человек к опоре, тем больше её доля. Перетащи человека за край: левая опора разгрузится, и доска начнёт подниматься.
+Дошка лежить на двох опорах, по ній ходить людина. Опори ділять вагу між собою: чим ближче людина до опори, тим більша її частка. Перетягни людину за край: ліва опора розвантажиться, і дошка почне підніматися.
+A board lies on two supports, and a person walks along it. The supports share the weight: the nearer the person is to a support, the greater its share. Drag the person beyond the edge: the left support is unloaded, and the board begins to rise.
+Ein Brett liegt auf zwei Stützen, darauf geht ein Mensch. Die Stützen teilen sich das Gewicht: Je näher der Mensch an einer Stütze ist, desto größer ihr Anteil. Zieh den Menschen über den Rand: Die linke Stütze wird entlastet, und das Brett beginnt sich zu heben.
+
+Так рассчитывают мосты, балки и краны: каждая опора должна выдержать свою долю в самый плохой момент.
+Так розраховують мости, балки і крани: кожна опора має витримати свою частку в найгірший момент.
+This is how bridges, beams and cranes are calculated: each support must bear its share at the worst moment.
+So berechnet man Brücken, Balken und Kräne: Jede Stütze muss ihren Anteil im schlimmsten Moment aushalten.
+
+Посередине
+Посередині
+In the middle
+In der Mitte
+
+Всё симметрично, и каждая опора держит ровно половину общего веса.
+Усе симетрично, і кожна опора тримає рівно половину загальної ваги.
+Everything is symmetrical, and each support holds exactly half of the total weight.
+Alles ist symmetrisch, und jede Stütze trägt genau die Hälfte des Gesamtgewichts.
+
+Над правой опорой
+Над правою опорою
+Above the right support
+Über der rechten Stütze
+
+Человека целиком держит правая опора, левой остаётся только половина доски.
+Людину цілком тримає права опора, лівій залишається тільки половина дошки.
+The right support holds the whole person, the left one is left with only half of the board.
+Die rechte Stütze trägt den ganzen Menschen, der linken bleibt nur das halbe Brett.
+
+Шаг за край
+Крок за край
+A step beyond the edge
+Ein Schritt über den Rand
+
+Момент человека вокруг правой опоры больше, чем у доски. Левая опора держать вниз не умеет, доска опрокидывается.
+Момент людини навколо правої опори більший, ніж у дошки. Ліва опора тримати вниз не вміє, дошка перекидається.
+The torque of the person round the right support is greater than that of the board. The left support cannot hold down, the board tips over.
+Das Drehmoment des Menschen um die rechte Stütze ist größer als das des Bretts. Die linke Stütze kann nicht nach unten halten, das Brett kippt.
+
+Где человек
+Де людина
+Where the person is
+Wo der Mensch ist
+
+м
+м
+m
+m
+
+Масса человека
+Маса людини
+Mass of the person
+Masse des Menschen
+
+кг
+кг
+kg
+kg
+
+Масса доски
+Маса дошки
+Mass of the board
+Masse des Bretts
+
+{0} кг
+{0} кг
+{0} kg
+{0} kg
+
+Равновесия нет
+Рівноваги немає
+No equilibrium
+Kein Gleichgewicht
+
+Равновесие
+Рівновага
+Equilibrium
+Gleichgewicht
+
+Левая опора
+Ліва опора
+Left support
+Linke Stütze
+
+Правая опора
+Права опора
+Right support
+Rechte Stütze
+
+Общий вес
+Загальна вага
+Total weight
+Gesamtgewicht
+
+x_ц = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}
+x_ц = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}
+x_{c} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}
+x_{S} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}
+
+Палка с двумя шарами лежит на одном пальце. Удержать её можно только в одной точке: под центром тяжести. Подвинь палец и поймай равновесие.
+Палиця з двома кулями лежить на одному пальці. Утримати її можна тільки в одній точці: під центром тяжіння. Посунь палець і впіймай рівновагу.
+A stick with two balls lies on one finger. It can be held only at one point: under the centre of gravity. Move the finger and catch the balance.
+Ein Stab mit zwei Kugeln liegt auf einem Finger. Halten kann man ihn nur in einem Punkt: unter dem Schwerpunkt. Bewege den Finger und finde das Gleichgewicht.
+
+Центр тяжести проверяют у самолётов перед вылетом, а у высоких автобусов его специально опускают вниз.
+Центр тяжіння перевіряють у літаків перед вильотом, а у високих автобусів його спеціально опускають униз.
+The centre of gravity of planes is checked before take-off, and in tall buses it is deliberately put low.
+Den Schwerpunkt prüft man bei Flugzeugen vor dem Start, und bei hohen Bussen legt man ihn absichtlich tief.
+
+Равные шары
+Рівні кулі
+Equal balls
+Gleiche Kugeln
+
+Массы равны, и центр тяжести ровно посередине.
+Маси рівні, і центр тяжіння рівно посередині.
+The masses are equal, and the centre of gravity is exactly in the middle.
+Die Massen sind gleich, und der Schwerpunkt ist genau in der Mitte.
+
+Тяжёлый слева
+Важка ліворуч
+Heavy one on the left
+Schwere links
+
+Палец посередине, а центр тяжести ближе к тяжёлому шару, поэтому палка падает влево.
+Палець посередині, а центр тяжіння ближче до важкої кулі, тому палиця падає вліво.
+The finger is in the middle, but the centre of gravity is nearer the heavy ball, so the stick falls to the left.
+Der Finger ist in der Mitte, der Schwerpunkt aber näher an der schweren Kugel, daher fällt der Stab nach links.
+
+Поймать
+Упіймати
+Catch it
+Fangen
+
+Центр тяжести делит палку обратно массам: 1 к 3, то есть 25 см от тяжёлого шара.
+Центр тяжіння ділить палицю обернено до мас: 1 до 3, тобто 25 см від важкої кулі.
+The centre of gravity divides the stick inversely to the masses: 1 to 3, that is 25 cm from the heavy ball.
+Der Schwerpunkt teilt den Stab umgekehrt zu den Massen: 1 zu 3, also 25 cm von der schweren Kugel.
+
+Левый шар
+Ліва куля
+Left ball
+Linke Kugel
+
+Правый шар
+Права куля
+Right ball
+Rechte Kugel
+
+Палец
+Палець
+Finger
+Finger
+
+центр тяжести
+центр тяжіння
+centre of gravity
+Schwerpunkt
+
+Центр тяжести
+Центр тяжіння
+Centre of gravity
+Schwerpunkt
+
+см от левого
+см від лівої
+cm from the left one
+cm von der linken
+
+Палка
+Палиця
+Stick
+Stab
+
+падает вправо
+падає вправо
+falls to the right
+fällt nach rechts
+
+падает влево
+падає вліво
+falls to the left
+fällt nach links
+
+в равновесии
+у рівновазі
+in balance
+im Gleichgewicht
+
+E_п \to min
+E_п \to min
+E_{p} \to min
+E_{pot} \to min
+
+Шарик стоит в трёх местах. Толкни его. В ямке он вернётся: любое отклонение поднимает его выше. На вершине укатится: любое отклонение опускает. На плоскости остановится где угодно.
+Кулька стоїть у трьох місцях. Штовхни її. У ямці вона повернеться: будь-яке відхилення піднімає її вище. На вершині покотиться: будь-яке відхилення опускає. На площині зупиниться будь-де.
+A ball stands in three places. Push it. In a dip it comes back: any shift lifts it higher. On a top it rolls away: any shift lowers it. On a plane it stops anywhere.
+Eine Kugel steht an drei Stellen. Stoße sie an. In der Mulde kehrt sie zurück: Jede Auslenkung hebt sie an. Auf dem Gipfel rollt sie weg: Jede Auslenkung senkt sie. Auf der Ebene bleibt sie irgendwo liegen.
+
+Неваляшка, корабль с тяжёлым килем и широкая подставка у лампы устойчивы, потому что наклон поднимает их центр тяжести.
+Іграшка-неваляшка, корабель із важким кілем і широка підставка лампи стійкі, бо нахил піднімає їхній центр тяжіння.
+A roly-poly toy, a ship with a heavy keel and a lamp with a wide base are stable because a tilt lifts their centre of gravity.
+Ein Stehaufmännchen, ein Schiff mit schwerem Kiel und eine Lampe mit breitem Fuß sind stabil, weil Neigen ihren Schwerpunkt anhebt.
+
+Ямка
+Ямка
+Dip
+Mulde
+
+Шарик качается и возвращается: внизу его энергия наименьшая.
+Кулька гойдається і повертається: унизу її енергія найменша.
+The ball swings and comes back: its energy is least at the bottom.
+Die Kugel pendelt und kehrt zurück: Unten ist ihre Energie am kleinsten.
+
+Вершина
+Вершина
+Top
+Gipfel
+
+Хватило самого лёгкого толчка. Дальше шарик катится сам, его энергия убывает.
+Вистачило найлегшого поштовху. Далі кулька котиться сама, її енергія зменшується.
+The lightest push was enough. After that the ball rolls by itself, and its energy decreases.
+Der leichteste Stoß genügte. Danach rollt die Kugel von selbst, ihre Energie sinkt.
+
+Плоскость
+Площина
+Plane
+Ebene
+
+Высота не меняется, энергия тоже, поэтому шарик не возвращается и не ускоряется.
+Висота не змінюється, енергія теж, тому кулька не повертається і не прискорюється.
+The height does not change, nor does the energy, so the ball neither comes back nor speeds up.
+Die Höhe ändert sich nicht, die Energie auch nicht, daher kehrt die Kugel nicht zurück und wird nicht schneller.
+
+Место
+Місце
+Place
+Stelle
+
+Толчок
+Поштовх
+Push
+Stoß
+
+м/с
+м/с
+m/s
+m/s
+
+куда тянет
+куди тягне
+pull
+Zug
+
+Устойчивое равновесие
+Стійка рівновага
+Stable equilibrium
+Stabiles Gleichgewicht
+
+Неустойчивое равновесие
+Нестійка рівновага
+Unstable equilibrium
+Labiles Gleichgewicht
+
+Безразличное равновесие
+Байдужа рівновага
+Neutral equilibrium
+Indifferentes Gleichgewicht
+
+Отклонение
+Відхилення
+Shift
+Auslenkung
+
+Высота
+Висота
+Pitch
+Tonhöhe
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+Груз поднимают тремя способами. Механизм позволяет приложить меньшую силу, но руке приходится пройти больший путь. Во сколько раз выиграли в силе, во столько же проиграли в расстоянии.
+Вантаж піднімають трьома способами. Механізм дозволяє докласти меншу силу, але руці доводиться пройти більший шлях. У скільки разів виграли в силі, у стільки ж програли у відстані.
+A load is lifted in three ways. A machine lets you use a smaller force, but the hand has to go a longer way. As many times as you gain in force, you lose in distance.
+Eine Last hebt man auf drei Arten. Eine Maschine erlaubt eine kleinere Kraft, aber die Hand muss einen längeren Weg gehen. Wie viel man an Kraft gewinnt, so viel verliert man am Weg.
+
+Ножницы, пандус, велосипедная передача, подъёмный кран и открывалка: везде один и тот же обмен силы на путь.
+Ножиці, пандус, велосипедна передача, підіймальний кран і відкривачка: усюди той самий обмін сили на шлях.
+Scissors, a ramp, bicycle gears, a crane and a bottle opener: everywhere the same exchange of force for distance.
+Schere, Rampe, Fahrradgetriebe, Kran und Flaschenöffner: überall derselbe Tausch von Kraft gegen Weg.
+
+Рычаг 1 : 4
+Важіль 1 : 4
+Lever 1 : 4
+Hebel 1 : 4
+
+Плечо руки вчетверо длиннее, поэтому сила вчетверо меньше, а путь вчетверо больше.
+Плече руки вчетверо довше, тому сила вчетверо менша, а шлях учетверо більший.
+The arm of the hand is four times longer, so the force is four times smaller and the way four times longer.
+Der Hebelarm der Hand ist viermal länger, daher ist die Kraft viermal kleiner und der Weg viermal länger.
+
+Пологий пандус
+Пологий пандус
+Gentle ramp
+Flache Rampe
+
+Без трения по пандусу длиной 5 м толкать груз впятеро легче, чем поднимать его на 1 м.
+Без тертя по пандусу завдовжки 5 м штовхати вантаж уп’ятеро легше, ніж піднімати його на 1 м.
+Without friction, pushing a load up a ramp 5 m long is five times easier than lifting it 1 m.
+Ohne Reibung ist es fünfmal leichter, eine Last über eine 5 m lange Rampe zu schieben, als sie 1 m zu heben.
+
+Полиспаст
+Поліспаст
+Pulley block
+Flaschenzug
+
+Груз висит сразу на четырёх верёвках, и каждая держит четверть веса.
+Вантаж висить одразу на чотирьох мотузках, і кожна тримає чверть ваги.
+The load hangs on four ropes at once, and each holds a quarter of the weight.
+Die Last hängt an vier Seilen zugleich, und jedes trägt ein Viertel des Gewichts.
+
+Механизм
+Механізм
+Machine
+Maschine
+
+Рычаг
+Важіль
+Lever
+Hebel
+
+Наклон
+Нахил
+Slope
+Schräge
+
+Блоки
+Блоки
+Pulleys
+Rollen
+
+Груз
+Вантаж
+Load
+Last
+
+Выигрыш
+Виграш
+Gain
+Gewinn
+
+раз
+разів
+times
+-fach
+
+1 м
+1 м
+1 m
+1 m
+
+путь {0} м
+шлях {0} м
+path {0} m
+Weg {0} m
+
+Вес груза
+Вага вантажу
+Weight of the load
+Gewicht der Last
+
+Сила руки
+Сила руки
+Force of the hand
+Kraft der Hand
+
+Поднять на 1 м – путь руки
+Підняти на 1 м – шлях руки
+Lift by 1 m: way of the hand
+1 m heben: Weg der Hand
+
+Работа
+Робота
+Work
+Arbeit
+
+Дж
+Дж
+J
+J

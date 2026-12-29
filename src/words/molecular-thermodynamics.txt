@@ -1,0 +1,574 @@
+Внутренняя энергия – это энергия движения всех молекул. Одиночные атомы только летают. Молекулы из двух атомов ещё и вращаются, поэтому при той же температуре запасают больше энергии.
+Внутрішня енергія – це енергія руху всіх молекул. Поодинокі атоми тільки літають. Молекули з двох атомів ще й обертаються, тому за тієї самої температури запасають більше енергії.
+Internal energy is the energy of motion of all the molecules. Single atoms only fly. Molecules of two atoms rotate too, so at the same temperature they store more energy.
+Die innere Energie ist die Bewegungsenergie aller Moleküle. Einzelne Atome fliegen nur. Moleküle aus zwei Atomen drehen sich auch, daher speichern sie bei gleicher Temperatur mehr Energie.
+
+Поэтому двухатомный воздух нагреть труднее, чем столько же моль гелия.
+Тому двоатомне повітря нагріти важче, ніж стільки ж моль гелію.
+So diatomic air is harder to heat than as many moles of helium.
+Deshalb ist zweiatomige Luft schwerer zu erwärmen als gleich viele Mol Helium.
+
+Гелий
+Гелій
+Helium
+Helium
+
+Три направления полёта, значит три степени свободы: энергия 3,7 кДж на моль.
+Три напрямки польоту, отже три ступені свободи: енергія 3,7 кДж на моль.
+Three directions of flight mean three degrees of freedom: an energy of 3.7 kJ per mole.
+Drei Flugrichtungen heißen drei Freiheitsgrade: 3,7 kJ Energie pro Mol.
+
+Азот
+Азот
+Nitrogen
+Stickstoff
+
+К полёту добавились два вращения: степеней стало пять, и энергия в 5/3 раза больше.
+До польоту додалися два обертання: ступенів стало п’ять, і енергія в 5/3 раза більша.
+Two rotations were added to flight: there are five degrees now, and the energy is 5/3 times greater.
+Zum Flug kamen zwei Drehungen: Es sind nun fünf Freiheitsgrade, und die Energie ist 5/3-mal so groß.
+
+Нагреть вдвое
+Нагріти вдвічі
+Heat to twice
+Doppelt so heiß
+
+Энергия зависит только от температуры, а не от объёма или давления. Кельвинов вдвое больше, и энергии тоже.
+Енергія залежить тільки від температури, а не від об’єму чи тиску. Кельвінів удвічі більше, і енергії теж.
+The energy depends only on temperature and not on volume or pressure. Twice the kelvins means twice the energy.
+Die Energie hängt nur von der Temperatur ab, nicht von Volumen oder Druck. Doppelt so viele Kelvin, doppelt so viel Energie.
+
+Температура
+Температура
+Temperature
+Temperatur
+
+К
+К
+K
+K
+
+Количество
+Кількість
+Amount
+Menge
+
+моль
+моль
+mole
+Mol
+
+Газ
+Газ
+Gas
+Gas
+
+Гелий (атомы)
+Гелій (атоми)
+Helium (atoms)
+Helium (Atome)
+
+Азот (пары)
+Азот (пари)
+Nitrogen (pairs)
+Stickstoff (Paare)
+
+полёт
+політ
+flight
+Flug
+
+вращ.
+оберт.
+rotation
+Drehung
+
+всего
+усього
+total
+alles
+
+Степеней свободы
+Ступенів свободи
+Degrees of freedom
+Freiheitsgrade
+
+Внутренняя энергия
+Внутрішня енергія
+Internal energy
+Innere Energie
+
+кДж
+кДж
+kJ
+kJ
+
+Нагреть на 1 К
+Нагріти на 1 К
+Heat by 1 K
+Erwärmen um 1 K
+
+Дж
+Дж
+J
+J
+
+Газ толкает поршень и поднимает груз, то есть совершает работу. На графике эта работа равна закрашенной площади. От одного и того же начала к одному и тому же объёму можно прийти разными путями, и работа будет разной.
+Газ штовхає поршень і піднімає вантаж, тобто виконує роботу. На графіку ця робота дорівнює зафарбованій площі. Від того самого початку до того самого об’єму можна прийти різними шляхами, і робота буде різною.
+A gas pushes a piston and lifts a load, that is, it does work. On the graph this work equals the shaded area. You can go from the same start to the same volume by different paths, and the work will be different.
+Ein Gas schiebt den Kolben und hebt eine Last, verrichtet also Arbeit. Im Graphen ist diese Arbeit gleich der gefärbten Fläche. Vom selben Anfang zum selben Volumen führen verschiedene Wege, und die Arbeit ist dann verschieden.
+
+Площадь на таком графике показывает, сколько работы даёт цилиндр двигателя за один ход.
+Площа на такому графіку показує, скільки роботи дає циліндр двигуна за один хід.
+The area on such a graph shows how much work an engine cylinder gives in one stroke.
+Die Fläche in so einem Diagramm zeigt, wie viel Arbeit ein Motorzylinder pro Hub liefert.
+
+Изобара
+Ізобара
+Isobar
+Isobare
+
+Давление постоянно, площадь – прямоугольник, работа наибольшая.
+Тиск сталий, площа – прямокутник, робота найбільша.
+The pressure is constant, the area is a rectangle, the work is greatest.
+Der Druck ist konstant, die Fläche ein Rechteck, die Arbeit am größten.
+
+Изотерма
+Ізотерма
+Isotherm
+Isotherme
+
+Давление по дороге падает, поэтому площадь меньше.
+Тиск дорогою падає, тому площа менша.
+The pressure falls on the way, so the area is smaller.
+Der Druck sinkt unterwegs, daher ist die Fläche kleiner.
+
+Сжать
+Стиснути
+Compress
+Zusammendrücken
+
+Объём уменьшается, работа отрицательная: теперь это мы толкаем поршень, а не газ.
+Об’єм зменшується, робота від’ємна: тепер це ми штовхаємо поршень, а не газ.
+The volume decreases, the work is negative: now it is we who push the piston and not the gas.
+Das Volumen nimmt ab, die Arbeit ist negativ: Jetzt schieben wir den Kolben und nicht das Gas.
+
+Конечный объём
+Кінцевий об’єм
+Final volume
+Endvolumen
+
+л
+л
+L
+l
+
+Путь
+Шлях
+Path
+Weg
+
+Сначала изохора
+Спочатку ізохора
+Isochore first
+Zuerst Isochore
+
+V, л
+V, л
+V, L
+V, l
+
+p, кПа
+p, кПа
+p, kPa
+p, kPa
+
+Работа газа
+Робота газу
+Work of a gas
+Arbeit eines Gases
+
+Объём
+Об’єм
+Volume
+Volumen
+
+Давление
+Тиск
+Pressure
+Druck
+
+кПа
+кПа
+kPa
+kPa
+
+Кто работает
+Хто працює
+Who does the work
+Wer arbeitet
+
+газ
+газ
+the gas
+das Gas
+
+мы
+ми
+we do
+wir
+
+никто
+ніхто
+nobody
+niemand
+
+Тепло, которое получил газ, расходуется на два дела: разогреть молекулы и поднять поршень. Если поршень закреплён, всё идёт в нагрев. Если свободен, часть уходит в работу, и температура растёт меньше.
+Тепло, яке отримав газ, витрачається на дві справи: розігріти молекули і підняти поршень. Якщо поршень закріплений, усе йде в нагрівання. Якщо вільний, частина йде в роботу, і температура зростає менше.
+The heat received by a gas goes on two things: heating the molecules and lifting the piston. If the piston is fixed, everything goes into heating. If it is free, part goes into work, and the temperature grows less.
+Die Wärme, die ein Gas erhält, geht in zwei Dinge: Moleküle erhitzen und den Kolben heben. Ist der Kolben fest, geht alles in die Erwärmung. Ist er frei, geht ein Teil in Arbeit, und die Temperatur steigt weniger.
+
+Это закон сохранения энергии для тепла. Он запрещает двигатель, который работает без топлива.
+Це закон збереження енергії для тепла. Він забороняє двигун, який працює без палива.
+This is the law of conservation of energy for heat. It forbids an engine that works without fuel.
+Das ist der Energieerhaltungssatz für Wärme. Er verbietet einen Motor, der ohne Brennstoff läuft.
+
+Поршень закреплён
+Поршень закріплений
+Piston fixed
+Kolben fest
+
+Работы нет: все 2000 Дж пошли в нагрев, +160 К.
+Роботи немає: усі 2000 Дж пішли в нагрівання, +160 К.
+There is no work: all 2000 J went into heating, +160 K.
+Es gibt keine Arbeit: Alle 2000 J gingen in die Erwärmung, +160 K.
+
+Поршень свободен
+Поршень вільний
+Piston free
+Kolben frei
+
+Пятая доля в 800 Дж ушла на подъём груза, поэтому нагрев только на 96 К.
+Частина у 800 Дж пішла на підйом вантажу, тому нагрівання тільки на 96 К.
+A share of 800 J went on lifting the load, so the heating is only 96 K.
+Ein Anteil von 800 J ging in das Heben der Last, daher sind es nur 96 K mehr.
+
+Постоянная температура
+Стала температура
+Constant temperature
+Konstante Temperatur
+
+Груз снимают так, чтобы газ не грелся. Тогда всё тепло превращается в работу.
+Вантаж знімають так, щоб газ не грівся. Тоді все тепло перетворюється на роботу.
+The load is taken off so that the gas does not heat up. Then all the heat turns into work.
+Die Last nimmt man so weg, dass sich das Gas nicht erwärmt. Dann wird die ganze Wärme zu Arbeit.
+
+Тепло
+Тепло
+Heat
+Wärme
+
+Поршень
+Поршень
+Piston
+Kolben
+
+Закреплён
+Закріплений
+Fixed
+Fest
+
+Свободен
+Вільний
+Free
+Frei
+
+Q = {0} Дж
+Q = {0} Дж
+Q = {0} J
+Q = {0} J
+
+нагрев ΔU
+нагрівання ΔU
+heating ΔU
+Erwärmung ΔU
+
+работа A
+робота A
+work A
+Arbeit A
+
+{0} → {1} К
+{0} → {1} К
+{0} → {1} K
+{0} → {1} K
+
+{0} → {1} л
+{0} → {1} л
+{0} → {1} L
+{0} → {1} l
+
+Газ сжимают так быстро, что тепло не успевает уйти. Вся наша работа достаётся молекулам: поршень налетает на них, и они отскакивают быстрее. Газ раскаляется, и вата вспыхивает без спички.
+Газ стискають так швидко, що тепло не встигає піти. Уся наша робота дістається молекулам: поршень налітає на них, і вони відскакують швидше. Газ розжарюється, і вата спалахує без сірника.
+A gas is compressed so fast that heat has no time to leave. All our work goes to the molecules: the piston runs into them, and they bounce off faster. The gas gets very hot, and cotton wool flares up without a match.
+Das Gas wird so schnell zusammengedrückt, dass keine Wärme entweichen kann. Unsere ganze Arbeit bekommen die Moleküle: Der Kolben prallt auf sie, und sie fliegen schneller zurück. Das Gas wird glühend heiß, und Watte entflammt ohne Streichholz.
+
+Так поджигает топливо дизельный двигатель. А при быстром расширении воздух остывает, поэтому в небе рождаются облака.
+Так запалює паливо дизельний двигун. А під час швидкого розширення повітря охолоджується, тому в небі народжуються хмари.
+This is how a diesel engine lights its fuel. And in a fast expansion air cools, so clouds are born in the sky.
+So zündet ein Dieselmotor den Kraftstoff. Und bei schneller Ausdehnung kühlt Luft ab, daher entstehen am Himmel Wolken.
+
+Резко сжать
+Різко стиснути
+Compress sharply
+Schnell zusammendrücken
+
+Объём в 8 раз меньше, температура почти 690 К. Вата загорается при 500 К.
+Об’єм у 8 разів менший, температура майже 690 К. Вата загоряється за 500 К.
+The volume is 8 times smaller, the temperature almost 690 K. Cotton wool catches fire at 500 K.
+Das Volumen ist 8-mal kleiner, die Temperatur fast 690 K. Watte entzündet sich bei 500 K.
+
+Сжать медленно
+Стиснути повільно
+Compress slowly
+Langsam zusammendrücken
+
+Тепло успевает уйти, температура прежняя: это изотерма, она на графике ниже.
+Тепло встигає піти, температура та сама: це ізотерма, вона на графіку нижче.
+The heat has time to leave, the temperature is the same: this is an isotherm, it is lower on the graph.
+Die Wärme kann entweichen, die Temperatur bleibt gleich: Das ist eine Isotherme, sie liegt im Graphen tiefer.
+
+Расширить
+Розширити
+Expand
+Ausdehnen
+
+Газ сам толкает поршень и тратит на это свою энергию, поэтому остывает.
+Газ сам штовхає поршень і витрачає на це свою енергію, тому охолоджується.
+The gas itself pushes the piston and spends its energy on this, so it cools.
+Das Gas schiebt den Kolben selbst und gibt dafür Energie aus, daher kühlt es ab.
+
+Как
+Як
+How
+Wie
+
+Быстро
+Швидко
+Fast
+Schnell
+
+Медленно
+Повільно
+Slow
+Langsam
+
+{0} К
+{0} К
+{0} K
+{0} K
+
+загорелась!
+загорілася!
+it caught fire!
+entzündet!
+
+изотерма
+ізотерма
+isotherm
+Isotherme
+
+адиабата
+адіабата
+adiabat
+Adiabate
+
+{0} К, {1} °C
+{0} К, {1} °C
+{0} K, {1} °C
+{0} K, {1} °C
+
+Сжатие
+Стискання
+Compression
+Kompression
+
+Все молекулы сначала слева. Они просто летают как попало, но обратно влево сами никогда не соберутся. Запрета нет, просто таких расположений ничтожно мало по сравнению с перемешанными.
+Усі молекули спочатку ліворуч. Вони просто літають як попало, але назад ліворуч самі ніколи не зберуться. Заборони немає, просто таких розташувань мізерно мало порівняно з перемішаними.
+At first all the molecules are on the left. They simply fly about anyhow, but they will never gather on the left again by themselves. It is not forbidden, there are just vanishingly few such arrangements compared with the mixed ones.
+Zuerst sind alle Moleküle links. Sie fliegen einfach irgendwie umher, sammeln sich aber nie wieder von selbst links. Es ist nicht verboten, es gibt nur verschwindend wenige solche Anordnungen im Vergleich zu den gemischten.
+
+Поэтому тепло само идёт только от горячего к холодному, чашка разбивается, а сама не склеивается.
+Тому тепло само йде тільки від гарячого до холодного, чашка розбивається, а сама не склеюється.
+That is why heat goes by itself only from hot to cold, and a cup breaks but does not glue itself together.
+Deshalb geht Wärme von selbst nur vom Heißen zum Kalten, und eine Tasse zerbricht, klebt sich aber nicht von selbst zusammen.
+
+4 молекулы
+4 молекули
+4 molecules
+4 Moleküle
+
+Подожди немного: иногда все четыре случайно оказываются слева. Вероятность 1 к 16.
+Зачекай трохи: іноді всі чотири випадково опиняються ліворуч. Імовірність 1 до 16.
+Wait a little: sometimes all four happen to be on the left. The probability is 1 in 16.
+Warte etwas: Manchmal sind zufällig alle vier links. Die Wahrscheinlichkeit ist 1 zu 16.
+
+20 молекул
+20 молекул
+20 molecules
+20 Moleküle
+
+Уже миллион вариантов на один удачный. Ждать придётся очень долго.
+Уже мільйон варіантів на один вдалий. Чекати доведеться дуже довго.
+There are already a million variants for one lucky one. You will have to wait very long.
+Auf eine günstige Möglichkeit kommt schon eine Million. Du müsstest sehr lange warten.
+
+200 молекул
+200 молекул
+200 molecules
+200 Moleküle
+
+График дрожит у половины. Для настоящего газа с 10²³ молекул даже отклонение на долю процента невероятно.
+Графік тремтить біля половини. Для справжнього газу з 10²³ молекул навіть відхилення на частку відсотка неймовірне.
+The graph trembles near one half. For a real gas of 10²³ molecules even a shift by a fraction of a per cent is unbelievable.
+Der Graph zittert um die Hälfte. Bei echtem Gas mit 10²³ Molekülen ist selbst eine Abweichung um einen Bruchteil eines Prozents unglaublich.
+
+Молекул
+Молекул
+Molecules
+Moleküle
+
+t, с
+t, с
+t, s
+t, s
+
+доля слева
+частка ліворуч
+share on the left
+Anteil links
+
+Слева
+Ліворуч
+On the left
+Links
+
+{0} из {1}
+{0} із {1}
+{0} of {1}
+{0} von {1}
+
+Шанс, что все слева
+Шанс, що всі ліворуч
+Chance that all are on the left
+Chance, dass alle links sind
+
+1 к {0}
+1 до {0}
+1 in {0}
+1 zu {0}
+
+Случилось раз
+Сталося разів
+Happened, times
+Geschah, Male
+
+Горячий газ расширяется и толкает поршень, потом остывает и сжимается. Часть тепла превращается в работу, остальное двигатель обязан отдать холодильнику. Площадь внутри петли на графике и есть работа за один цикл.
+Гарячий газ розширюється і штовхає поршень, потім охолоджується і стискається. Частина тепла перетворюється на роботу, решту двигун мусить віддати холодильнику. Площа всередині петлі на графіку і є роботою за один цикл.
+A hot gas expands and pushes the piston, then it cools and is compressed. Part of the heat turns into work, the rest the engine has to give to the cooler. The area inside the loop on the graph is the work in one cycle.
+Heißes Gas dehnt sich aus und schiebt den Kolben, dann kühlt es ab und wird zusammengedrückt. Ein Teil der Wärme wird zu Arbeit, den Rest muss der Motor an den Kühler abgeben. Die Fläche in der Schleife im Graphen ist die Arbeit in einem Zyklus.
+
+Так живут моторы, турбины электростанций и паровозы. Холодильник – тот же цикл, запущенный в обратную сторону.
+Так живуть мотори, турбіни електростанцій і паровози. Холодильник – той самий цикл, запущений у зворотний бік.
+Motors, power station turbines and steam locomotives live like this. A fridge is the same cycle run backwards.
+So arbeiten Motoren, Kraftwerksturbinen und Dampflokomotiven. Ein Kühlschrank ist derselbe Zyklus rückwärts.
+
+Паровая машина
+Парова машина
+Steam engine
+Dampfmaschine
+
+Разница температур небольшая: даже идеальная машина вернёт только треть тепла.
+Різниця температур невелика: навіть ідеальна машина поверне тільки третину тепла.
+The temperature difference is small: even an ideal engine gives back only a third of the heat.
+Der Temperaturunterschied ist klein: Selbst eine ideale Maschine gibt nur ein Drittel der Wärme zurück.
+
+Турбина
+Турбіна
+Turbine
+Turbine
+
+Чем горячее газ, тем лучше: предел 67 %. Поэтому инженеры борются за жаропрочные лопатки.
+Чим гарячіший газ, тим краще: межа 67 %. Тому інженери борються за жароміцні лопатки.
+The hotter the gas, the better: the limit is 67 %. That is why engineers struggle for heat-resistant blades.
+Je heißer das Gas, desto besser: Die Grenze ist 67 %. Deshalb sucht man hitzefeste Schaufeln.
+
+Без разницы
+Без різниці
+No difference
+Kein Unterschied
+
+Почти одинаковые температуры: двигатель не работает, сколько бы тепла в нём ни было.
+Майже однакові температури: двигун не працює, скільки б тепла в ньому не було.
+The temperatures are almost equal: the engine does not work, however much heat it has.
+Fast gleiche Temperaturen: Der Motor arbeitet nicht, egal wie viel Wärme in ihm ist.
+
+Нагреватель
+Нагрівник
+Heater
+Heizgerät
+
+Холодильник
+Холодильник
+Fridge
+Kühlschrank
+
+отдаёт тепло
+віддає тепло
+gives off heat
+gibt Wärme ab
+
+берёт тепло
+бере тепло
+takes heat
+nimmt Wärme auf
+
+остывает сам
+охолоджується сам
+cools by itself
+kühlt selbst ab
+
+сжимается
+стискається
+is compressed
+wird zusammengedrückt
+
+тепло 100 %
+тепло 100 %
+heat 100 %
+Wärme 100 %
+
+работа {0}
+робота {0}
+work {0}
+Arbeit {0}
+
+V (сжатая шкала)
+V (стиснута шкала)
+V (compressed)
+V (gestauchte Skala)
+
+Наибольший КПД
+Найбільший ККД
+Greatest efficiency
+Größter Wirkungsgrad
+
+Из 1000 Дж тепла в работу
+З 1000 Дж тепла в роботу
+Of 1000 J of heat into work
+Von 1000 J Wärme in Arbeit
+
+Температура газа
+Температура газу
+Temperature of the gas
+Temperatur des Gases

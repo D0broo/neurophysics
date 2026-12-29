@@ -1,0 +1,489 @@
+На проволочной рамке натянута плёнка. Она стягивается, как резиновая, и тянет вверх подвижную перекладину. Причина в молекулах: у поверхности соседи есть только снизу, поэтому их втягивает внутрь.
+На дротяній рамці натягнута плівка. Вона стягується, як гумова, і тягне вгору рухому перекладину. Причина в молекулах: біля поверхні сусіди є тільки знизу, тому їх втягує всередину.
+A film is stretched on a wire frame. It shrinks like rubber and pulls the movable bar up. The reason is in the molecules: at the surface they have neighbours only below, so they are drawn inwards.
+Auf einem Drahtrahmen ist eine Haut gespannt. Sie zieht sich zusammen wie Gummi und zieht den beweglichen Steg nach oben. Der Grund liegt in den Molekülen: An der Oberfläche haben sie nur unten Nachbarn, daher werden sie nach innen gezogen.
+
+Поэтому капли круглые, водомерка бегает по воде, а мыло помогает воде смачивать ткань.
+Тому краплі круглі, водомірка бігає по воді, а мило допомагає воді змочувати тканину.
+That is why drops are round, a pond skater runs on water, and soap helps water to wet cloth.
+Deshalb sind Tropfen rund, Wasserläufer laufen auf dem Wasser, und Seife hilft dem Wasser, Stoff zu benetzen.
+
+Равновесие
+Рівновага
+Equilibrium
+Gleichgewicht
+
+У плёнки две стороны, поэтому сила 2σl = 0,04 · 2 · 0,05 = 4 мН. Ровно столько весит грузик 0,4 г.
+У плівки дві сторони, тому сила 2σl = 0,04 · 2 · 0,05 = 4 мН. Рівно стільки важить тягарець 0,4 г.
+A film has two sides, so the force is 2σl = 0.04 · 2 · 0.05 = 4 mN. A small load of 0.4 g weighs exactly as much.
+Die Haut hat zwei Seiten, daher ist die Kraft 2σl = 0,04 · 2 · 0,05 = 4 mN. Genau so viel wiegt ein Gewichtsstück von 0,4 g.
+
+Лишний груз
+Зайвий вантаж
+Too much load
+Zu viel Last
+
+Вес больше силы плёнки: перекладина едет вниз, и плёнка лопается.
+Вага більша за силу плівки: перекладина їде вниз, і плівка лопає.
+The weight is greater than the force of the film: the bar goes down, and the film bursts.
+Das Gewicht ist größer als die Kraft der Haut: Der Steg fährt nach unten, und die Haut platzt.
+
+Длиннее
+Довша
+Longer
+Länger
+
+Перекладина вдвое длиннее, плёнка держит вдвое больше и сама поднимает груз.
+Перекладина вдвічі довша, плівка тримає вдвічі більше і сама піднімає вантаж.
+The bar is twice as long, the film holds twice as much and lifts the load by itself.
+Der Steg ist doppelt so lang, die Haut hält doppelt so viel und hebt die Last von selbst.
+
+Жидкость
+Рідина
+Liquid
+Flüssigkeit
+
+Мыльная вода
+Мильна вода
+Soapy water
+Seifenwasser
+
+Вода
+Вода
+Water
+Wasser
+
+Ртуть
+Ртуть
+Mercury
+Quecksilber
+
+Длина перекладины
+Довжина перекладини
+Length of the bar
+Länge des Stegs
+
+см
+см
+cm
+cm
+
+Грузик
+Тягарець
+Small load
+Gewichtsstück
+
+мг
+мг
+mg
+mg
+
+{0} мг
+{0} мг
+{0} mg
+{0} mg
+
+{0} см
+{0} см
+{0} cm
+{0} cm
+
+лопнула
+лопнула
+burst
+geplatzt
+
+держит
+тримає
+holds
+hält
+
+растягивается
+розтягується
+stretching
+dehnt sich
+
+стягивается
+стягується
+shrinking
+zieht sich zusammen
+
+почему: молекулы у поверхности
+чому: молекули біля поверхні
+why: molecules at the surface
+warum: Moleküle an der Oberfläche
+
+Сила плёнки 2σl
+Сила плівки 2σl
+Force of the film 2σl
+Kraft der Haut 2σl
+
+мН
+мН
+mN
+mN
+
+Вес груза
+Вага вантажу
+Weight of the load
+Gewicht der Last
+
+σ жидкости
+σ рідини
+σ of the liquid
+σ der Flüssigkeit
+
+мН/м
+мН/м
+mN/m
+mN/m
+
+Вода тянется к стеклу сильнее, чем к самой себе, и лезет по стенке вверх, увлекая за собой столбик. Чем тоньше трубка, тем выше она поднимется. Ртуть стекла «боится», поэтому опускается.
+Вода тягнеться до скла сильніше, ніж до самої себе, і лізе по стінці вгору, захоплюючи за собою стовпчик. Чим тонша трубка, тим вище вона підніметься. Ртуть скла «боїться», тому опускається.
+Water is drawn to glass more than to itself, and it climbs up the wall, pulling a column after it. The thinner the tube, the higher it rises. Mercury is “afraid” of glass, so it goes down.
+Wasser wird vom Glas stärker angezogen als von sich selbst und klettert an der Wand hoch und zieht eine Säule mit. Je dünner das Rohr, desto höher steigt es. Quecksilber hat vor Glas „Angst“, daher sinkt es.
+
+Так вода поднимается по стеблям растений, впитывается в полотенце и поднимается по фитилю свечи.
+Так вода піднімається по стеблах рослин, вбирається в рушник і піднімається по ґноту свічки.
+This is how water rises in the stems of plants, soaks into a towel and wax rises up a candle wick.
+So steigt Wasser in Pflanzenstängeln auf, zieht in ein Handtuch ein, und Wachs steigt im Kerzendocht.
+
+В трубке радиусом 0,5 мм вода поднялась почти на 3 см.
+У трубці радіусом 0,5 мм вода піднялася майже на 3 см.
+In a tube with a radius of 0.5 mm water rose almost 3 cm.
+In einem Rohr mit 0,5 mm Radius stieg das Wasser fast 3 cm.
+
+Волосок
+Волосинка
+Thin as a hair
+Haardünn
+
+Радиус в 2,5 раза меньше, и высота во столько же раз больше.
+Радіус у 2,5 раза менший, і висота в стільки ж разів більша.
+The radius is 2.5 times smaller, and the height as many times greater.
+Der Radius ist 2,5-mal kleiner und die Höhe entsprechend größer.
+
+Ртуть не смачивает стекло: поверхность выгнута горбом, а столбик ниже уровня в чашке.
+Ртуть не змочує скло: поверхня вигнута горбом, а стовпчик нижчий за рівень у чашці.
+Mercury does not wet glass: its surface bulges, and the column is lower than the level in the cup.
+Quecksilber benetzt Glas nicht: Die Oberfläche wölbt sich, und die Säule steht tiefer als der Spiegel in der Schale.
+
+Радиус средней трубки
+Радіус середньої трубки
+Radius of the middle tube
+Radius des mittleren Rohrs
+
+мм
+мм
+mm
+mm
+
+Спирт
+Спирт
+Alcohol
+Alkohol
+
+r = {0} мм
+r = {0} мм
+r = {0} mm
+r = {0} mm
+
+{0} мм
+{0} мм
+{0} mm
+{0} mm
+
+r, мм
+r, мм
+r, mm
+r, mm
+
+h, мм
+h, мм
+h, mm
+h, mm
+
+Высота в средней
+Висота в середній
+Height in the middle one
+Höhe im mittleren
+
+Краевой угол
+Крайовий кут
+Contact angle
+Randwinkel
+
+Смачивает стекло
+Змочує скло
+Wets glass
+Benetzt Glas
+
+нет
+немає
+none
+keiner
+
+да
+так
+yes
+ja
+
+\text{кристалл} \to t_{пл}, \quad \text{стекло} \to \text{размягчение}
+\text{кристал} \to t_{пл}, \quad \text{скло} \to \text{розм’якшення}
+\text{crystal} \to t_{melt}, \quad \text{glass} \to \text{softening}
+\text{Kristall} \to t_{Schm}, \quad \text{Glas} \to \text{Erweichung}
+
+Поверни решётку мышкой. В кристалле атомы стоят правильными рядами, и порядок повторяется далеко. В стекле порядка нет. Алмаз и графит состоят из одного углерода: разница только в том, как он уложен.
+Поверни ґратку мишкою. У кристалі атоми стоять правильними рядами, і порядок повторюється далеко. У склі порядку немає. Алмаз і графіт складаються з самого вуглецю: різниця тільки в тому, як він укладений.
+Turn the lattice with the mouse. In a crystal atoms stand in regular rows, and the order repeats far away. In glass there is no order. Diamond and graphite both consist of carbon alone: the only difference is how it is arranged.
+Drehe das Gitter mit der Maus. Im Kristall stehen die Atome in regelmäßigen Reihen, und die Ordnung wiederholt sich weithin. Im Glas gibt es keine Ordnung. Diamant und Graphit bestehen beide nur aus Kohlenstoff: Verschieden ist nur, wie er angeordnet ist.
+
+Порядок атомов решает всё: алмаз режет стекло, а слоистый графит оставляет след на бумаге.
+Порядок атомів вирішує все: алмаз ріже скло, а шаруватий графіт залишає слід на папері.
+The order of atoms decides everything: diamond cuts glass, and layered graphite leaves a trace on paper.
+Die Ordnung der Atome entscheidet alles: Diamant schneidet Glas, und geschichteter Graphit hinterlässt eine Spur auf Papier.
+
+Соль
+Сіль
+Salt
+Salz
+
+Ионы натрия и хлора чередуются в кубиках. Поэтому крупинки соли тоже кубические.
+Йони натрію і хлору чергуються в кубиках. Тому крупинки солі теж кубічні.
+Sodium and chlorine ions alternate in cubes. That is why grains of salt are cubic too.
+Natrium- und Chlorionen wechseln sich in Würfeln ab. Deshalb sind auch Salzkörner würfelförmig.
+
+Графит
+Графіт
+Graphite
+Graphit
+
+Прочные слои держатся друг за друга слабо и скользят. Карандаш пишет этими слоями.
+Міцні шари тримаються один за одного слабко і ковзають. Олівець пише цими шарами.
+Strong layers hold on to each other weakly and slide. A pencil writes with these layers.
+Feste Schichten halten nur schwach aneinander und gleiten. Mit diesen Schichten schreibt ein Bleistift.
+
+Стекло
+Скло
+Glass
+Glas
+
+Кольца разной формы, порядка нет. Поэтому у стекла нет точной температуры плавления, оно постепенно размягчается.
+Кільця різної форми, порядку немає. Тому у скла немає точної температури плавлення, воно поступово розм’якшується.
+The rings have different shapes, there is no order. So glass has no exact melting point, it softens gradually.
+Ringe verschiedener Form, keine Ordnung. Deshalb hat Glas keine genaue Schmelztemperatur, es wird allmählich weich.
+
+Вещество
+Речовина
+Substance
+Stoff
+
+Алмаз
+Алмаз
+Diamond
+Diamant
+
+Температура
+Температура
+Temperature
+Temperatur
+
+К
+К
+K
+K
+
+Порядок
+Порядок
+Order
+Ordnung
+
+только ближний
+тільки ближній
+only nearby
+nur in der Nähe
+
+во всём кристалле
+у всьому кристалі
+in the whole crystal
+im ganzen Kristall
+
+Плавится
+Плавиться
+Melts
+Schmilzt
+
+размягчается с 800 К
+розм’якшується з 800 К
+softens from 800 K
+wird ab 800 K weich
+
+при {0} К
+за {0} К
+at {0} K
+bei {0} K
+
+Дрожание атомов
+Тремтіння атомів
+Trembling of the atoms
+Zittern der Atome
+
+Твёрдость
+Твердість
+Hardness
+Härte
+
+2 из 10
+2 з 10
+2 of 10
+2 von 10
+
+10 из 10
+10 з 10
+10 of 10
+10 von 10
+
+1 из 10
+1 з 10
+1 of 10
+1 von 10
+
+6 из 10
+6 з 10
+6 of 10
+6 von 10
+
+Проволоку растягивают. Сначала она удлиняется послушно и вернётся назад, если отпустить: здесь работает закон Гука. Дальше металл начинает течь, вытягивается шейка, и проволока рвётся.
+Дріт розтягують. Спочатку він довшає слухняно і повернеться назад, якщо відпустити: тут працює закон Гука. Далі метал починає текти, витягується шийка, і дріт рветься.
+A wire is stretched. At first it lengthens obediently and comes back if let go: here Hooke’s law works. Then the metal begins to flow, a neck forms, and the wire breaks.
+Ein Draht wird gedehnt. Zuerst wird er brav länger und kehrt beim Loslassen zurück: Hier gilt das hookesche Gesetz. Dann beginnt das Metall zu fließen, es bildet sich ein Hals, und der Draht reißt.
+
+По этой кривой выбирают сталь для мостов и тросов, а запас прочности берут в несколько раз.
+За цією кривою вибирають сталь для мостів і тросів, а запас міцності беруть у кілька разів.
+This curve is used to choose steel for bridges and cables, and the safety factor is several times.
+Nach dieser Kurve wählt man Stahl für Brücken und Seile und nimmt mehrfache Sicherheit.
+
+Упруго
+Пружно
+Elastic
+Elastisch
+
+200 МПа: сталь удлинилась на 0,1 %. Отпустишь, и всё вернётся.
+200 МПа: сталь видовжилася на 0,1 %. Відпустиш, і все повернеться.
+200 MPa: the steel lengthened by 0.1 %. Let go, and everything comes back.
+200 MPa: Der Stahl wurde um 0,1 % länger. Lass los, und alles kehrt zurück.
+
+Течёт
+Тече
+Flows
+Fließt
+
+Предел упругости пройден. Сталь вытянулась, и эта деформация останется навсегда.
+Межу пружності пройдено. Сталь витягнулася, і ця деформація залишиться назавжди.
+The elastic limit is passed. The steel has stretched, and this deformation will stay for ever.
+Die Elastizitätsgrenze ist überschritten. Der Stahl hat sich gedehnt, und diese Verformung bleibt für immer.
+
+Порвать
+Порвати
+Break it
+Zerreißen
+
+Напряжение выше предела прочности. В самом тонком месте оно растёт ещё быстрее, и проволока лопается.
+Напруження вище за межу міцності. У найтоншому місці воно зростає ще швидше, і дріт лопає.
+The stress is above the ultimate strength. At the thinnest place it grows faster still, and the wire snaps.
+Die Spannung liegt über der Zugfestigkeit. An der dünnsten Stelle wächst sie noch schneller, und der Draht reißt.
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+МПа
+МПа
+MPa
+MPa
+
+Материал
+Матеріал
+Material
+Material
+
+Сталь
+Сталь
+Steel
+Stahl
+
+Медь
+Мідь
+Copper
+Kupfer
+
+сталь
+сталь
+steel
+Stahl
+
+медь
+мідь
+copper
+Kupfer
+
+стекло
+скло
+glass
+Glas
+
+порвалась
+порвався
+broken
+gerissen
+
+течёт: деформация останется
+тече: деформація залишиться
+flows: the deformation stays
+fließt: die Verformung bleibt
+
+упругая: вернётся назад
+пружна: повернеться назад
+elastic: comes back
+elastisch: kehrt zurück
+
+удлинение, %
+видовження, %
+extension, %
+Dehnung, %
+
+σ, МПа
+σ, МПа
+σ, MPa
+σ, MPa
+
+Удлинение
+Видовження
+Extension
+Verlängerung
+
+Модуль Юнга
+Модуль Юнга
+Young’s modulus
+Elastizitätsmodul
+
+ГПа
+ГПа
+GPa
+GPa
+
+Предел прочности
+Межа міцності
+Ultimate strength
+Zugfestigkeit
+
+Проволока 1 мм² выдержит
+Дріт 1 мм² витримає
+A wire of 1 mm² will hold
+Ein Draht von 1 mm² hält
+
+кг
+кг
+kg
+kg

@@ -1,0 +1,599 @@
+\text{поперечная: } \vec s \perp \vec v, \quad \text{продольная: } \vec s \parallel \vec v
+\text{поперечна: } \vec s \perp \vec v, \quad \text{поздовжня: } \vec s \parallel \vec v
+\text{transverse: } \vec s \perp \vec v, \quad \text{longitudinal: } \vec s \parallel \vec v
+\text{transversal: } \vec s \perp \vec v, \quad \text{longitudinal: } \vec s \parallel \vec v
+
+Волна бежит вправо, но ни одна частица с ней не уходит. Следи за красными: они качаются около своих мест. Поперёк движения – волна поперечная, вдоль – продольная, со сгущениями и разрежениями.
+Хвиля біжить праворуч, але жодна частинка з нею не йде. Стеж за червоними: вони гойдаються біля своїх місць. Упоперек руху – хвиля поперечна, уздовж – поздовжня, зі згущеннями і розрідженнями.
+The wave runs to the right, but not one particle goes with it. Watch the red ones: they swing about their places. Across the motion the wave is transverse, along it longitudinal, with dense and thin places.
+Die Welle läuft nach rechts, aber kein Teilchen geht mit. Beobachte die roten: Sie schwingen um ihre Plätze. Quer zur Bewegung ist die Welle transversal, längs longitudinal, mit Verdichtungen und Verdünnungen.
+
+Звук – продольная волна, волна на верёвке и свет – поперечные. При землетрясении продольная приходит первой и предупреждает о сильной.
+Звук – поздовжня хвиля, хвиля на мотузці і світло – поперечні. Під час землетрусу поздовжня приходить першою і попереджає про сильну.
+Sound is a longitudinal wave, a wave on a rope and light are transverse. In an earthquake the longitudinal one comes first and warns of the strong one.
+Schall ist eine Longitudinalwelle, eine Seilwelle und Licht sind transversal. Bei einem Erdbeben kommt die longitudinale zuerst und warnt vor der starken.
+
+Поперечная
+Поперечна
+Transverse
+Transversal
+
+Частицы ходят вверх-вниз, а горб бежит вправо.
+Частинки ходять угору-вниз, а горб біжить праворуч.
+The particles go up and down, and the hump runs to the right.
+Die Teilchen gehen auf und ab, und der Buckel läuft nach rechts.
+
+Продольная
+Поздовжня
+Longitudinal
+Longitudinal
+
+Частицы ходят вправо-влево. Там, где они столпились, давление больше: это и есть звук.
+Частинки ходять праворуч-ліворуч. Там, де вони скупчилися, тиск більший: це і є звук.
+The particles go right and left. Where they crowd, the pressure is greater: this is sound.
+Die Teilchen gehen hin und her. Wo sie sich drängen, ist der Druck größer: Das ist Schall.
+
+На воде
+На воді
+On water
+Auf dem Wasser
+
+Частицы воды ходят по кругам, и чем глубже, тем круг меньше. Поэтому на глубине шторма не видно.
+Частинки води ходять по колах, і чим глибше, тим коло менше. Тому на глибині шторму не видно.
+Water particles go in circles, and the deeper, the smaller the circle. That is why no storm is seen in the depth.
+Wasserteilchen laufen auf Kreisen, und je tiefer, desto kleiner der Kreis. Deshalb bemerkt man in der Tiefe keinen Sturm.
+
+Волна
+Хвиля
+Wave
+Welle
+
+Размах
+Розмах
+Swing
+Weite
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+Гц
+Гц
+Hz
+Hz
+
+волна
+хвиля
+wave
+Welle
+
+Скорость волны
+Швидкість хвилі
+Speed of the wave
+Geschwindigkeit der Welle
+
+м/с
+м/с
+m/s
+m/s
+
+Длина волны
+Довжина хвилі
+Wavelength
+Die Wellenlänge
+
+м
+м
+m
+m
+
+Частицы
+Частинки
+Particles
+Teilchen
+
+ходят поперёк
+ходять упоперек
+move across
+bewegen sich quer
+
+ходят вдоль
+ходять уздовж
+move along
+bewegen sich längs
+
+ходят по кругам
+ходять по колах
+move in circles
+laufen auf Kreisen
+
+Рука качает конец верёвки. За один период волна проходит ровно одну свою длину. Скорость зависит только от верёвки: натянешь сильнее – побежит быстрее. Если качать чаще, волна станет короче, но не быстрее.
+Рука гойдає кінець мотузки. За один період хвиля проходить рівно одну свою довжину. Швидкість залежить тільки від мотузки: натягнеш сильніше – побіжить швидше. Якщо гойдати частіше, хвиля стане коротшою, але не швидшою.
+A hand swings the end of a rope. In one period the wave covers exactly one wavelength. The speed depends only on the rope: pull it tighter, and the wave runs faster. If you swing more often, the wave gets shorter but not faster.
+Eine Hand schwingt das Seilende. In einer Periode legt die Welle genau eine Wellenlänge zurück. Die Geschwindigkeit hängt nur vom Seil ab: Spannst du es stärker, läuft sie schneller. Schwingst du öfter, wird die Welle kürzer, aber nicht schneller.
+
+Зная скорость и частоту, находят длину волны: у радио она метры, у ультразвука доли миллиметра.
+Знаючи швидкість і частоту, знаходять довжину хвилі: у радіо вона метри, в ультразвуку частки міліметра.
+The speed and the frequency give the wavelength: for radio it is metres, for ultrasound fractions of a millimetre.
+Aus Geschwindigkeit und Frequenz findet man die Wellenlänge: Beim Radio sind es Meter, bei Ultraschall Bruchteile eines Millimeters.
+
+Качать чаще
+Гойдати частіше
+Swing more often
+Öfter schwingen
+
+Частота вдвое больше, длина вдвое меньше. Скорость прежняя.
+Частота вдвічі більша, довжина вдвічі менша. Швидкість та сама.
+The frequency is twice as great, the length half as great. The speed is the same.
+Die Frequenz ist doppelt so groß, die Länge halb so groß. Die Geschwindigkeit ist gleich.
+
+Натянуть
+Натягнути
+Pull tight
+Spannen
+
+Натяжение вчетверо больше: скорость и длина волны удвоились.
+Натяг учетверо більший: швидкість і довжина хвилі подвоїлися.
+The tension is four times greater: the speed and the wavelength doubled.
+Die Spannkraft ist viermal größer: Geschwindigkeit und Wellenlänge verdoppelten sich.
+
+Тяжёлая верёвка
+Важка мотузка
+Heavy rope
+Schweres Seil
+
+Масса метра вчетверо больше: волна вдвое медленнее.
+Маса метра вчетверо більша: хвиля вдвічі повільніша.
+The mass of a metre is four times greater: the wave is twice as slow.
+Ein Meter hat viermal mehr Masse: Die Welle ist halb so schnell.
+
+Натяжение
+Натяг
+Tension
+Spannkraft
+
+Н
+Н
+N
+N
+
+Масса метра
+Маса метра
+Mass of a metre
+Masse pro Meter
+
+кг/м
+кг/м
+kg/m
+kg/m
+
+λ = {0} м
+λ = {0} м
+λ = {0} m
+λ = {0} m
+
+λ = {0} м: не помещается
+λ = {0} м: не вміщується
+λ = {0} m: does not fit
+λ = {0} m: passt nicht hinein
+
+v = {0} м/с
+v = {0} м/с
+v = {0} m/s
+v = {0} m/s
+
+ν, Гц
+ν, Гц
+ν, Hz
+ν, Hz
+
+λ, м
+λ, м
+λ, m
+λ, m
+
+Период
+Період
+Period
+Periode
+
+с
+с
+s
+s
+
+Время на экране
+Час на екрані
+Time on the screen
+Zeit auf dem Bildschirm
+
+в 5 раз медленнее
+у 5 разів повільніше
+5 times slower
+5-mal langsamer
+
+Два поплавка качаются в такт и гонят круги по воде. Где горб встречает горб, вода качается вдвое сильнее. Где горб встречает впадину, она стоит неподвижно. Передвинь точку и посмотри на разность путей.
+Два поплавці гойдаються в такт і женуть кола по воді. Де горб зустрічає горб, вода гойдається вдвічі сильніше. Де горб зустрічає западину, вона стоїть нерухомо. Пересунь точку і подивися на різницю шляхів.
+Two floats swing in step and send circles over the water. Where a hump meets a hump, the water swings twice as much. Where a hump meets a trough, it stands still. Move the point and look at the path difference.
+Zwei Schwimmer schwingen im Takt und schicken Kreise über das Wasser. Wo Berg auf Berg trifft, schwingt das Wasser doppelt so stark. Wo Berg auf Tal trifft, steht es still. Verschiebe den Punkt und sieh auf den Gangunterschied.
+
+Так подавляют шум в наушниках, направляют антенны 5G и измеряют расстояния с точностью до доли волны.
+Так пригнічують шум у навушниках, напрямляють антени 5G і вимірюють відстані з точністю до частки хвилі.
+This is how noise is cancelled in headphones, 5G antennas are aimed and distances are measured to a fraction of a wave.
+So unterdrückt man Lärm in Kopfhörern, richtet 5G-Antennen aus und misst Abstände auf Bruchteile einer Welle genau.
+
+Максимум
+Максимум
+Maximum
+Maximum
+
+До точки от обоих поплавков одинаково, волны приходят в такт.
+До точки від обох поплавців однаково, хвилі приходять у такт.
+It is equally far from both floats to the point, the waves come in step.
+Der Punkt ist von beiden Schwimmern gleich weit, die Wellen kommen im Takt an.
+
+Шире расставить
+Ширше розставити
+Set wider
+Weiter auseinander
+
+Расстояние между источниками больше, и полос стало больше.
+Відстань між джерелами більша, і смуг стало більше.
+The distance between the sources is greater, and there are more fringes.
+Der Abstand der Quellen ist größer, und es gibt mehr Streifen.
+
+Длинные волны
+Довгі хвилі
+Long waves
+Lange Wellen
+
+Волна длиннее, и полосы разошлись.
+Хвиля довша, і смуги розійшлися.
+The wave is longer, and the fringes moved apart.
+Die Welle ist länger, und die Streifen rückten auseinander.
+
+Между источниками
+Між джерелами
+Between the sources
+Zwischen den Quellen
+
+Точка вправо
+Точка праворуч
+Point right
+Punkt rechts
+
+Точка вниз
+Точка вниз
+Point down
+Punkt runter
+
+Разность путей
+Різниця шляхів
+Path difference
+Gangunterschied
+
+Размах в точке
+Розмах у точці
+Swing at the point
+Ausschlag im Punkt
+
+{0} % от наибольшего
+{0} % від найбільшого
+{0} % of the greatest
+{0} % des größten
+
+Здесь
+Тут
+Here
+Hier
+
+максимум
+максимум
+maximum
+Maximum
+
+минимум, вода стоит
+мінімум, вода стоїть
+minimum, the water stands still
+Minimum, das Wasser steht
+
+между ними
+між ними
+between them
+dazwischen
+
+Волна бежит по струне, отражается от конца и идёт навстречу себе. Они складываются, и получается волна, которая никуда не бежит. В узлах струна неподвижна, в пучностях размах наибольший. Так получается только на подходящих частотах.
+Хвиля біжить по струні, відбивається від кінця і йде назустріч собі. Вони додаються, і виходить хвиля, яка нікуди не біжить. У вузлах струна нерухома, у пучностях розмах найбільший. Так виходить тільки на відповідних частотах.
+A wave runs along a string, is reflected from its end and goes towards itself. They add up into a wave that runs nowhere. At the nodes the string is still, at the antinodes the swing is greatest. This happens only at suitable frequencies.
+Eine Welle läuft die Saite entlang, wird am Ende reflektiert und läuft sich selbst entgegen. Sie addieren sich zu einer Welle, die nirgendwohin läuft. In den Knoten ruht die Saite, in den Bäuchen ist der Ausschlag am größten. Das gelingt nur bei passenden Frequenzen.
+
+На гитаре струна даёт сразу основной тон и обертоны, поэтому её не спутаешь с флейтой. В микроволновке из-за стоячих волн еда греется пятнами.
+На гітарі струна дає відразу основний тон і обертони, тому її не сплутаєш із флейтою. У мікрохвильовці через стоячі хвилі їжа гріється плямами.
+A guitar string gives its fundamental tone and overtones at once, so you cannot confuse it with a flute. In a microwave oven standing waves heat food in spots.
+Eine Gitarrensaite gibt Grundton und Obertöne zugleich, daher verwechselt man sie nicht mit einer Flöte. In der Mikrowelle wird Essen wegen stehender Wellen fleckig warm.
+
+Основной тон
+Основний тон
+Fundamental tone
+Grundton
+
+Половина волны на всю струну: один горб, самый низкий звук.
+Половина хвилі на всю струну: один горб, найнижчий звук.
+Half a wave over the whole string: one hump, the lowest sound.
+Eine halbe Welle auf der ganzen Saite: ein Buckel, der tiefste Ton.
+
+Третья гармоника
+Третя гармоніка
+Third harmonic
+Dritte Harmonische
+
+Три горба, частота втрое выше. Между ними два неподвижных узла.
+Три горби, частота втричі вища. Між ними два нерухомі вузли.
+Three humps, the frequency is three times higher. There are two still nodes between them.
+Drei Buckel, die Frequenz ist dreimal höher. Dazwischen sind zwei ruhende Knoten.
+
+Бумажки
+Папірці
+Bits of paper
+Papierchen
+
+Насади бумажки на струну: они слетят отовсюду, кроме узлов.
+Насади папірці на струну: вони злетять звідусіль, крім вузлів.
+Put bits of paper on the string: they will fly off everywhere except the nodes.
+Setze Papierchen auf die Saite: Sie fliegen überall ab, nur nicht an den Knoten.
+
+Число горбов
+Кількість горбів
+Number of humps
+Zahl der Buckel
+
+Встречные волны
+Зустрічні хвилі
+Opposite waves
+Gegenläufige Wellen
+
+Скрыть
+Сховати
+Hide
+Ausblenden
+
+Показать
+Показати
+Show
+Zeigen
+
+узел
+вузол
+node
+Knoten
+
+пучность
+пучність
+antinode
+Bauch
+
+частота не подходит: волны гасят друг друга
+частота не підходить: хвилі гасять одна одну
+the frequency does not suit: the waves cancel each other
+die Frequenz passt nicht: Die Wellen löschen sich aus
+
+бежит вправо
+біжить праворуч
+runs to the right
+läuft nach rechts
+
+отразилась
+відбилася
+reflected
+reflektiert
+
+Частота струны 65 см
+Частота струни 65 см
+Frequency of a 65 cm string
+Frequenz einer 65-cm-Saite
+
+Стоячая волна
+Стояча хвиля
+Standing wave
+Stehende Welle
+
+есть
+є
+yes
+ja
+
+не складывается
+не складається
+does not form
+entsteht nicht
+
+Плоские волны подходят к мелководью под углом. Край, который зашёл первым, уже тормозит, а остальной фронт ещё бежит быстро. Поэтому волна разворачивается. А часть её отражается под тем же углом.
+Плоскі хвилі підходять до мілини під кутом. Край, який зайшов першим, уже гальмує, а решта фронту ще біжить швидко. Тому хвиля розвертається. А частина її відбивається під тим самим кутом.
+Plane waves come to shallow water at an angle. The edge that got in first is already slowing down, and the rest of the front still runs fast. So the wave turns. And part of it is reflected at the same angle.
+Ebene Wellen kommen schräg in flaches Wasser. Der Rand, der zuerst ankam, wird schon langsamer, der Rest der Front läuft noch schnell. Deshalb dreht sich die Welle. Ein Teil wird unter demselben Winkel reflektiert.
+
+Из-за этого волны всегда выходят на пляж почти прямо, а звук в глубине океана идёт по дуге.
+Через це хвилі завжди виходять на пляж майже прямо, а звук у глибині океану йде по дузі.
+Because of this waves always come to a beach almost straight, and sound deep in the ocean goes along an arc.
+Deshalb laufen Wellen am Strand immer fast gerade an, und Schall läuft tief im Ozean auf einem Bogen.
+
+На мелкое место
+На мілке місце
+Into shallow water
+Ins flache Wasser
+
+Скорость упала вдвое: волна повернула круче и стала вдвое короче. Частота не изменилась.
+Швидкість упала вдвічі: хвиля повернула крутіше і стала вдвічі коротшою. Частота не змінилася.
+The speed fell to half: the wave turned more steeply and became half as long. The frequency did not change.
+Die Geschwindigkeit halbierte sich: Die Welle drehte sich und wurde halb so lang. Die Frequenz änderte sich nicht.
+
+Прямо
+Прямо
+Straight
+Gerade
+
+Фронт вошёл весь сразу: волна укоротилась, но не повернула.
+Фронт увійшов увесь відразу: хвиля вкоротилася, але не повернула.
+The whole front went in at once: the wave got shorter but did not turn.
+Die ganze Front trat auf einmal ein: Die Welle wurde kürzer, drehte sich aber nicht.
+
+На глубокое
+На глибоке
+Into deep water
+Ins tiefe Wasser
+
+Там волна быстрее. Синус угла получился больше единицы, и вся волна отразилась.
+Там хвиля швидша. Синус кута вийшов більшим за одиницю, і вся хвиля відбилася.
+There the wave is faster. The sine of the angle came out greater than one, and the whole wave was reflected.
+Dort ist die Welle schneller. Der Sinus des Winkels wurde größer als eins, und die ganze Welle wurde reflektiert.
+
+Угол падения
+Кут падіння
+Angle of incidence
+Einfallswinkel
+
+Скорость справа
+Швидкість праворуч
+Speed on the right
+Geschwindigkeit rechts
+
+мелко
+мілко
+shallow
+flach
+
+глубоко
+глибоко
+deep
+tief
+
+Угол отражения
+Кут відбивання
+Angle of reflection
+Reflexionswinkel
+
+Угол преломления
+Кут заломлення
+Angle of refraction
+Brechungswinkel
+
+нет, всё отразилось
+немає, усе відбилося
+none, all reflected
+keiner, alles reflektiert
+
+Длина волны справа
+Довжина хвилі праворуч
+Wavelength on the right
+Wellenlänge rechts
+
+не меняется
+не змінюється
+does not change
+ändert sich nicht
+
+\text{дифракция заметна при } d \lesssim \lambda
+\text{дифракцію помітно, якщо } d \lesssim \lambda
+\text{diffraction is noticeable if } d \lesssim \lambda
+\text{Beugung ist merklich bei } d \lesssim \lambda
+
+Волна проходит через щель. Если щель намного шире волны, она идёт прямо, и по бокам тень. Если щель сравнима с длиной волны, то за ней волна расходится во все стороны.
+Хвиля проходить крізь щілину. Якщо щілина набагато ширша за хвилю, вона йде прямо, і з боків тінь. Якщо щілина порівнянна з довжиною хвилі, то за нею хвиля розходиться в усі боки.
+A wave passes through a gap. If the gap is much wider than the wave, it goes straight, and there is shadow at the sides. If the gap is comparable with the wavelength, the wave spreads in all directions behind it.
+Eine Welle geht durch einen Spalt. Ist der Spalt viel breiter als die Welle, läuft sie gerade, und an den Seiten ist Schatten. Ist er mit der Wellenlänge vergleichbar, läuft die Welle dahinter nach allen Seiten.
+
+Поэтому слышно, что говорят за углом, а увидеть нельзя: звуковая волна около метра, а световая меньше микрона.
+Тому чути, що говорять за рогом, а побачити не можна: звукова хвиля близько метра, а світлова менша за мікрон.
+So we hear what is said round the corner but cannot see it: a sound wave is about a metre, and a light wave less than a micron.
+Deshalb hört man, was um die Ecke gesprochen wird, sieht es aber nicht: Eine Schallwelle ist etwa einen Meter lang, eine Lichtwelle weniger als einen Mikrometer.
+
+Узкая щель
+Вузька щілина
+Narrow gap
+Schmaler Spalt
+
+Щель меньше волны: за ней почти ровные полукруги.
+Щілина менша за хвилю: за нею майже рівні півкола.
+The gap is smaller than the wave: almost even semicircles are behind it.
+Der Spalt ist kleiner als die Welle: Dahinter sind fast gleichmäßige Halbkreise.
+
+Широкая щель
+Широка щілина
+Wide slit
+Breiter Spalt
+
+Волна идёт пучком, по бокам спокойная вода.
+Хвиля йде пучком, з боків спокійна вода.
+The wave goes as a beam, the water at the sides is calm.
+Die Welle läuft als Bündel, an den Seiten ist ruhiges Wasser.
+
+Препятствие
+Перешкода
+Obstacle
+Hindernis
+
+Маленький столб волна просто обходит и смыкается за ним. Большой оставляет тень.
+Маленький стовп хвиля просто обходить і змикається за ним. Великий залишає тінь.
+The wave simply goes round a small post and closes behind it. A large one leaves a shadow.
+Einen kleinen Pfosten umläuft die Welle einfach und schließt sich dahinter. Ein großer hinterlässt Schatten.
+
+Размер
+Розмір
+Size
+Größe
+
+Что на пути
+Що на шляху
+What is in the way
+Was im Weg ist
+
+Щель
+Щілина
+Slit
+Spalt
+
+Столб
+Стовп
+Post
+Pfosten
+
+Размер в длинах волны
+Розмір у довжинах хвилі
+Size in wavelengths
+Größe in Wellenlängen
+
+Расходится на угол
+Розходиться на кут
+Spreads by an angle of
+Öffnet sich um den Winkel
+
+огибает края
+огинає краї
+goes round the edges
+geht um die Kanten
+
+во все стороны
+в усі боки
+in all directions
+nach allen Seiten
+
+Дифракция
+Дифракція
+Diffraction
+Beugung
+
+сильная
+сильна
+strong
+stark
+
+заметная
+помітна
+noticeable
+merklich
+
+слабая
+слабка
+weak
+schwach

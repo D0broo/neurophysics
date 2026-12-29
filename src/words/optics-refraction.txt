@@ -1,0 +1,489 @@
+вода
+вода
+water
+Wasser
+
+стекло
+скло
+glass
+Glas
+
+алмаз
+алмаз
+diamond
+Diamant
+
+Вода
+Вода
+Water
+Wasser
+
+Стекло
+Скло
+Glass
+Glas
+
+Алмаз
+Алмаз
+Diamond
+Diamant
+
+На границе свет меняет направление. В воде он медленнее, и луч прижимается к перпендикуляру. Как тележка, которая одним колесом въехала в песок. Часть света всегда отражается.
+На межі світло змінює напрямок. У воді воно повільніше, і промінь притискається до перпендикуляра. Як візок, який одним колесом в’їхав у пісок. Частина світла завжди відбивається.
+At the border light changes its direction. In water it is slower, and the ray is pressed towards the perpendicular. Like a trolley that has run into sand with one wheel. Part of the light is always reflected.
+An der Grenze ändert Licht seine Richtung. Im Wasser ist es langsamer, und der Strahl wird zum Lot hin gebrochen. Wie ein Wagen, der mit einem Rad in Sand gefahren ist. Ein Teil des Lichts wird immer reflektiert.
+
+Из-за этого ложка в чае кажется сломанной, а рыба в воде не там, где видна. На преломлении работают все линзы.
+Через це ложка в чаї здається зламаною, а риба у воді не там, де її видно. На заломленні працюють усі лінзи.
+Because of this a spoon in tea looks broken, and a fish in water is not where it is seen. All lenses work on refraction.
+Deshalb sieht ein Löffel im Tee geknickt aus, und ein Fisch ist im Wasser nicht dort, wo man ihn sieht. Auf der Brechung beruhen alle Linsen.
+
+Прямо вниз
+Просто вниз
+Straight down
+Gerade nach unten
+
+Луч идёт по перпендикуляру: он тормозит, но не поворачивает.
+Промінь іде по перпендикуляру: він гальмує, але не повертає.
+The ray goes along the perpendicular: it slows down but does not turn.
+Der Strahl läuft längs des Lots: Er wird langsamer, aber nicht abgelenkt.
+
+Полого в воду
+Полого у воду
+At a low angle into water
+Flach ins Wasser
+
+Угол падения 80°, а в воде всего 48°. Отражается уже больше трети света.
+Кут падіння 80°, а у воді всього 48°. Відбивається вже більше третини світла.
+The angle of incidence is 80°, but in water only 48°. More than a third of the light is reflected already.
+Der Einfallswinkel ist 80°, im Wasser sind es nur 48°. Schon mehr als ein Drittel des Lichts wird reflektiert.
+
+В алмаз
+В алмаз
+Into diamond
+In Diamant
+
+Алмаз преломляет сильнее всех: из 60° получился 21°.
+Алмаз заломлює найсильніше: із 60° вийшов 21°.
+Diamond refracts most of all: 60° became 21°.
+Diamant bricht am stärksten: Aus 60° wurden 21°.
+
+Угол падения
+Кут падіння
+Angle of incidence
+Einfallswinkel
+
+Среда
+Середовище
+Medium
+Medium
+
+воздух
+повітря
+air
+Luft
+
+Угол преломления
+Кут заломлення
+Angle of refraction
+Brechungswinkel
+
+Скорость в среде
+Швидкість у середовищі
+Speed in the medium
+Geschwindigkeit im Medium
+
+км/с
+км/с
+km/s
+km/s
+
+Отразилось
+Відбилося
+Reflected
+Reflektiert
+
+Показатель преломления говорит, во сколько раз свет в веществе медленнее, чем в пустоте. Сверху бегут две вспышки: одна по воздуху, другая сквозь брусок. А внизу следствие: монета на дне кажется ближе, чем она есть.
+Показник заломлення каже, у скільки разів світло в речовині повільніше, ніж у порожнечі. Угорі біжать два спалахи: один повітрям, інший крізь брусок. А внизу наслідок: монета на дні здається ближчою, ніж вона є.
+The refractive index tells how many times light in a substance is slower than in empty space. At the top two flashes run: one through air, the other through a bar. At the bottom is the result: a coin on the bottom looks nearer than it is.
+Die Brechzahl sagt, wievielmal langsamer Licht in einem Stoff ist als im Vakuum. Oben laufen zwei Blitze: einer durch Luft, einer durch einen Block. Unten sieht man die Folge: Eine Münze am Grund scheint näher, als sie ist.
+
+Поэтому речка всегда глубже, чем кажется. А по показателю преломления узнают сахар в соке и поддельные камни.
+Тому річка завжди глибша, ніж здається. А за показником заломлення дізнаються цукор у соку і підроблені камені.
+So a river is always deeper than it looks. And the refractive index reveals sugar in juice and false gems.
+Deshalb ist ein Fluss immer tiefer, als er aussieht. Und an der Brechzahl erkennt man Zucker im Saft und falsche Edelsteine.
+
+Свет медленнее в 1,33 раза. Два метра глубины кажутся полутора.
+Світло повільніше в 1,33 раза. Два метри глибини здаються півтора.
+Light is 1.33 times slower. Two metres of depth look like one and a half.
+Licht ist 1,33-mal langsamer. Zwei Meter Tiefe sehen wie anderthalb aus.
+
+В полтора раза медленнее: 200 000 км/с.
+У півтора раза повільніше: 200 000 км/с.
+One and a half times slower: 200 000 km/s.
+Anderthalbmal langsamer: 200 000 km/s.
+
+Свет почти в 2,5 раза медленнее, вспышка сильно отстала.
+Світло майже у 2,5 раза повільніше, спалах сильно відстав.
+Light is almost 2.5 times slower, the flash is far behind.
+Licht ist fast 2,5-mal langsamer, der Blitz blieb weit zurück.
+
+Вещество
+Речовина
+Substance
+Stoff
+
+Глубина
+Глибина
+Depth
+Tiefe
+
+м
+м
+m
+m
+
+кажется
+здається
+looks
+scheinbar
+
+Показатель
+Показник
+Index
+Brechzahl
+
+Скорость света
+Швидкість світла
+Speed of light
+Lichtgeschwindigkeit
+
+Кажется глубиной
+Здається глибиною
+Looks as deep as
+Scheint tief
+
+Фонарик под водой светит вверх. Чем больше наклон, тем сильнее вышедший луч прижимается к поверхности. После предельного угла выйти некуда, и вода становится идеальным зеркалом: отражается весь свет до последнего фотона.
+Ліхтарик під водою світить угору. Чим більший нахил, тим сильніше промінь, що вийшов, притискається до поверхні. Після граничного кута вийти нікуди, і вода стає ідеальним дзеркалом: відбивається все світло до останнього фотона.
+A torch under water shines upwards. The greater the tilt, the more the ray that comes out is pressed to the surface. After the critical angle there is no way out, and water becomes a perfect mirror: all the light is reflected to the last photon.
+Eine Lampe unter Wasser leuchtet nach oben. Je größer die Neigung, desto mehr wird der austretende Strahl an die Oberfläche gedrückt. Hinter dem Grenzwinkel gibt es keinen Ausweg, und Wasser wird zum idealen Spiegel: Alles Licht wird reflektiert, bis zum letzten Photon.
+
+Свет внутри стекловолокна отражается миллионы раз и приносит интернет через океан. Поэтому же сверкает огранённый алмаз.
+Світло всередині скловолокна відбивається мільйони разів і приносить інтернет через океан. Тому ж виблискує огранений алмаз.
+Light inside a glass fibre is reflected millions of times and carries the internet across the ocean. A cut diamond sparkles for the same reason.
+Licht in einer Glasfaser wird millionenfach reflektiert und bringt das Internet über den Ozean. Aus demselben Grund funkelt ein geschliffener Diamant.
+
+Почти предел
+Майже межа
+Almost the limit
+Fast die Grenze
+
+Для воды предельный угол 48,8°. Луч идёт вдоль самой поверхности.
+Для води граничний кут 48,8°. Промінь іде вздовж самої поверхні.
+For water the critical angle is 48.8°. The ray goes along the very surface.
+Für Wasser ist der Grenzwinkel 48,8°. Der Strahl läuft genau an der Oberfläche entlang.
+
+Полное отражение
+Повне відбивання
+Total reflection
+Totalreflexion
+
+Ни капли света не вышло наружу.
+Ні краплі світла не вийшло назовні.
+Not a drop of light came out.
+Kein Tropfen Licht kam hinaus.
+
+Световод
+Світловод
+Light guide
+Lichtleiter
+
+Луч скачет от стенки к стенке и не может выйти, даже если волокно согнуто.
+Промінь скаче від стінки до стінки і не може вийти, навіть якщо волокно зігнуте.
+The ray jumps from wall to wall and cannot get out, even if the fibre is bent.
+Der Strahl springt von Wand zu Wand und kann nicht hinaus, selbst wenn die Faser gebogen ist.
+
+Угол
+Кут
+Angle
+Winkel
+
+Опыт
+Дослід
+Experiment
+Experiment
+
+Фонарик
+Ліхтарик
+Torch
+Lampe
+
+Предельный угол
+Граничний кут
+Critical angle
+Grenzwinkel
+
+Отражений
+Відбивань
+Reflections
+Reflexionen
+
+Дошло света
+Дійшло світла
+Light that arrived
+Angekommenes Licht
+
+окно в небо
+вікно в небо
+window to the sky
+Fenster zum Himmel
+
+Угол снаружи
+Кут зовні
+Angle outside
+Winkel außen
+
+луч не выходит
+промінь не виходить
+the ray does not come out
+der Strahl tritt nicht aus
+
+Луч преломился на входе и ровно настолько же, но в другую сторону, на выходе. Поэтому он идёт параллельно прежнему, только сдвинут вбок. Чем толще стекло и чем больше угол, тем сильнее сдвиг.
+Промінь заломився на вході й рівно настільки ж, але в інший бік, на виході. Тому він іде паралельно попередньому, тільки зсунутий убік. Чим товстіше скло і чим більший кут, тим сильніший зсув.
+The ray was refracted at the entry and exactly as much, but the other way, at the exit. So it goes parallel to the old one, only shifted sideways. The thicker the glass and the greater the angle, the greater the shift.
+Der Strahl wurde beim Eintritt gebrochen und beim Austritt genauso stark zur anderen Seite. Deshalb läuft er parallel zum alten, nur seitlich verschoben. Je dicker das Glas und je größer der Winkel, desto größer die Verschiebung.
+
+Поэтому через окно предметы не искажаются. А фотограф, снимающий сквозь толстое стекло аквариума под углом, видит сдвиг.
+Тому крізь вікно предмети не спотворюються. А якщо фотографувати крізь товсте скло акваріума під кутом, зсув помітно.
+So things are not distorted through a window. But if you take a photo at an angle through the thick glass of an aquarium, the shift is visible.
+Deshalb sieht man durch ein Fenster nichts verzerrt. Fotografiert man aber schräg durch das dicke Glas eines Aquariums, sieht man die Verschiebung.
+
+Прямо
+Прямо
+Straight
+Gerade
+
+Луч идёт насквозь без сдвига.
+Промінь іде наскрізь без зсуву.
+The ray goes right through without a shift.
+Der Strahl geht ohne Verschiebung hindurch.
+
+Толстое стекло
+Товсте скло
+Thick glass
+Dickes Glas
+
+Сдвиг больше 5 см: он растёт вместе с толщиной.
+Зсув більший за 5 см: він зростає разом із товщиною.
+The shift is over 5 cm: it grows with the thickness.
+Die Verschiebung ist größer als 5 cm: Sie wächst mit der Dicke.
+
+Тонкое окно
+Тонке вікно
+Thin window
+Dünnes Fenster
+
+Сдвиг всего 5 мм, поэтому его и не замечают.
+Зсув усього 5 мм, тому його й не помічають.
+The shift is only 5 mm, so nobody notices it.
+Die Verschiebung ist nur 5 mm, daher bemerkt man sie nicht.
+
+Толщина
+Товщина
+Thickness
+Dicke
+
+см
+см
+cm
+cm
+
+Сдвиг луча
+Зсув променя
+Shift of the ray
+Verschiebung des Strahls
+
+Угол внутри
+Кут усередині
+Angle inside
+Winkel innen
+
+Угол на выходе
+Кут на виході
+Angle at the exit
+Austrittswinkel
+
+Грани призмы не параллельны, поэтому второе преломление не отменяет первое, а добавляет. Луч всегда отклоняется к широкой части. Покрути угол: у отклонения есть наименьшее значение, когда луч идёт внутри симметрично.
+Грані призми не паралельні, тому друге заломлення не скасовує перше, а додає. Промінь завжди відхиляється до широкої частини. Покрути кут: у відхилення є найменше значення, коли промінь іде всередині симетрично.
+The faces of a prism are not parallel, so the second refraction does not cancel the first but adds to it. The ray always turns towards the wide part. Change the angle: the deviation is least when the ray inside is symmetrical.
+Die Flächen eines Prismas sind nicht parallel, daher hebt die zweite Brechung die erste nicht auf, sondern verstärkt sie. Der Strahl wird immer zum breiten Teil abgelenkt. Drehe am Winkel: Die Ablenkung ist am kleinsten, wenn der Strahl innen symmetrisch läuft.
+
+Призмы переворачивают картинку в биноклях и раскладывают свет в спектроскопах.
+Призми перевертають картинку в біноклях і розкладають світло у спектроскопах.
+Prisms turn the picture over in binoculars and split light in spectroscopes.
+Prismen drehen das Bild in Ferngläsern um und zerlegen Licht in Spektroskopen.
+
+Наименьшее отклонение
+Найменше відхилення
+Least deviation
+Kleinste Ablenkung
+
+Луч внутри призмы идёт параллельно основанию. Отклонение 37°, меньше не бывает.
+Промінь усередині призми йде паралельно основі. Відхилення 37°, меншого не буває.
+The ray inside the prism is parallel to the base. The deviation is 37°, it cannot be less.
+Der Strahl im Prisma läuft parallel zur Basis. Die Ablenkung ist 37°, weniger geht nicht.
+
+Тонкая призма
+Тонка призма
+Thin prism
+Dünnes Prisma
+
+Отклонение около 5°: для тонкой призмы это просто (n − 1)φ.
+Відхилення близько 5°: для тонкої призми це просто (n − 1)φ.
+The deviation is about 5°: for a thin prism it is simply (n − 1)φ.
+Die Ablenkung ist etwa 5°: Beim dünnen Prisma ist sie einfach (n − 1)φ.
+
+Луч заперт
+Промінь замкнений
+Ray locked in
+Strahl gefangen
+
+На второй грани полное отражение, и луч наружу не вышел. На этом построены бинокли.
+На другій грані повне відбивання, і промінь назовні не вийшов. На цьому побудовані біноклі.
+There is total reflection at the second face, and the ray did not come out. Binoculars are built on this.
+An der zweiten Fläche ist Totalreflexion, und der Strahl kam nicht heraus. Darauf beruhen Ferngläser.
+
+Угол призмы
+Кут призми
+Angle of the prism
+Prismenwinkel
+
+Показатель n
+Показник n
+Index n
+Brechzahl n
+
+полное отражение
+повне відбивання
+total reflection
+Totalreflexion
+
+Отклонение
+Відхилення
+Shift
+Auslenkung
+
+луч не вышел через вторую грань
+промінь не вийшов через другу грань
+the ray did not come out through the second face
+der Strahl trat nicht durch die zweite Fläche aus
+
+Наименьшее возможное
+Найменше можливе
+Least possible
+Kleinste mögliche
+
+луч не проходит
+промінь не проходить
+the ray does not pass
+der Strahl geht nicht durch
+
+Граница теперь изогнута, как поверхность глаза или капли. На каждой высоте перпендикуляр свой, поэтому лучи поворачивают по-разному и сходятся в одной точке. Линза – это просто две такие поверхности.
+Межа тепер вигнута, як поверхня ока або краплі. На кожній висоті перпендикуляр свій, тому промені повертають по-різному і сходяться в одній точці. Лінза – це просто дві такі поверхні.
+The border is now curved like the surface of an eye or a drop. At each height the perpendicular is different, so the rays turn differently and meet at one point. A lens is simply two such surfaces.
+Die Grenze ist jetzt gekrümmt wie die Oberfläche des Auges oder eines Tropfens. In jeder Höhe ist das Lot anders, daher werden die Strahlen verschieden abgelenkt und treffen sich in einem Punkt. Eine Linse besteht einfach aus zwei solchen Flächen.
+
+Две трети работы в глазу делает именно выпуклая роговица, а не хрусталик. Капля на листе собирает солнце.
+Дві третини роботи в оці виконує саме опукла рогівка, а не кришталик. Крапля на листку збирає сонце.
+Two thirds of the work in the eye is done by the convex cornea and not by the lens. A drop on a leaf gathers sunlight.
+Zwei Drittel der Arbeit im Auge leistet die gewölbte Hornhaut und nicht die Augenlinse. Ein Tropfen auf einem Blatt sammelt Sonnenlicht.
+
+Выпуклая
+Опукла
+Convex
+Konvex
+
+Лучи прижались к своим перпендикулярам и сошлись в фокусе.
+Промені притиснулися до своїх перпендикулярів і зійшлися у фокусі.
+The rays were pressed towards their perpendiculars and met at the focus.
+Die Strahlen wurden zu ihren Loten hin gebrochen und trafen sich im Brennpunkt.
+
+Больше радиус
+Більший радіус
+Larger radius
+Größerer Radius
+
+Поверхность почти плоская, и фокус ушёл дальше.
+Поверхня майже плоска, і фокус пішов далі.
+The surface is almost flat, and the focus has moved farther.
+Die Fläche ist fast eben, und der Brennpunkt rückte weiter weg.
+
+Вогнутая
+Увігнута
+Concave
+Konkav
+
+Лучи разошлись, будто вышли из одной точки слева.
+Промені розійшлися, ніби вийшли з однієї точки ліворуч.
+The rays spread as if they came from one point on the left.
+Die Strahlen liefen auseinander, als kämen sie aus einem Punkt links.
+
+Радиус
+Радіус
+Radius
+Radius
+
+Поверхность
+Поверхня
+Surface
+Oberfläche
+
+Лучи
+Промені
+Rays
+Strahlen
+
+Издалека
+Здалеку
+From afar
+Von weit her
+
+От лампы
+Від лампи
+From a lamp
+Von einer Lampe
+
+сошлись
+зійшлися
+met
+treffen sich
+
+Фокус внутри
+Фокус усередині
+Focus inside
+Brennpunkt innen
+
+Лучи сходятся
+Промені сходяться
+Rays meet
+Strahlen treffen sich
+
+через {0}
+через {0}
+in {0}
+in {0}
+
+расходятся
+розходяться
+spread
+laufen auseinander
+
+Сильнее гнёт
+Сильніше гне
+Bends more
+Bricht stärker
+
+меньший радиус и больший n
+менший радіус і більший n
+a smaller radius and a larger n
+kleinerer Radius und größeres n

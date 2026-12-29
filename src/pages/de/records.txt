@@ -1,0 +1,164 @@
+# law
+Trägheitsgesetz | \vec{F} = 0 \;\Rightarrow\; \vec{v} = const | Es gibt Bezugssysteme, in denen ein Körper ruht oder sich gleichförmig und geradlinig bewegt, wenn keine Kräfte auf ihn wirken oder sie ausgeglichen sind. Das ist das erste newtonsche Gesetz. | mechanics/dynamics/1
+Zweites newtonsches Gesetz | \vec{F} = m \vec{a} | Die Resultierende aller Kräfte ist gleich dem Produkt aus Masse und Beschleunigung des Körpers. | mechanics/dynamics/2
+Drittes newtonsches Gesetz | \vec{F}_{12} = -\vec{F}_{21} | Körper wirken aufeinander mit Kräften gleicher Art, gleichen Betrags und entgegengesetzter Richtung. Diese Kräfte greifen an verschiedenen Körpern an. | mechanics/dynamics/3
+Hookesches Gesetz | F_x = -k x | Bei kleiner Verformung ist die Federkraft proportional zur Dehnung und ihr entgegen gerichtet. | mechanics/dynamics/4
+Gesetz der trockenen Reibung | F_{\text{R}} = \mu N | Die Gleitreibungskraft ist proportional zur Normalkraft und hängt kaum von der Berührungsfläche ab. | mechanics/dynamics/5
+Gravitationsgesetz | F = G \frac{m_1 m_2}{r^2} | Zwei Massenpunkte ziehen sich mit einer Kraft an, die proportional zu ihren Massen und umgekehrt proportional zum Quadrat des Abstands ist. | mechanics/dynamics/6
+Gesetz der Addition von Geschwindigkeiten | \vec{v} = \vec{v}_{\text{rel}} + \vec{v}_{\text{Bez}} | Die Geschwindigkeit eines Körpers im ruhenden System ist gleich der Summe seiner Geschwindigkeit im bewegten System und der Geschwindigkeit dieses Systems. | mechanics/kinematics/2
+Impulserhaltungssatz | m_1 \vec{v}_1 + m_2 \vec{v}_2 = const | In einem abgeschlossenen System ändert sich die Vektorsumme der Impulse bei keiner inneren Wechselwirkung. | mechanics/conservation/1
+Satz über die kinetische Energie | A = E_{\text{kin}2} - E_{\text{kin}1} | Die Arbeit der resultierenden Kraft ist gleich der Änderung der kinetischen Energie des Körpers. | mechanics/conservation/3
+Erhaltungssatz der mechanischen Energie | E_\text{kin} + E_\text{pot} = const | Verrichten nur Schwerkraft und Federkraft Arbeit, ist die Summe aus kinetischer und potentieller Energie eines abgeschlossenen Systems konstant. | mechanics/conservation/5
+Momentensatz | M_1 + M_2 + \ldots = 0 | Ein Körper mit fester Achse dreht sich nicht, wenn die Summe der Drehmomente mit Vorzeichen null ist. | mechanics/statics/2
+Goldene Regel der Mechanik | A_1 = A_2 | Eine einfache Maschine spart keine Arbeit: Was man an Kraft gewinnt, verliert man am Weg. | mechanics/statics/5
+Pascalsches Gesetz | \frac{F_1}{S_1} = \frac{F_2}{S_2} | Flüssigkeiten und Gase übertragen den Druck einer äußeren Kraft unverändert auf alle Punkte und in alle Richtungen. | mechanics/fluids/2
+Archimedisches Prinzip | F_A = \rho_\text{Fl} g V | Auf einen eingetauchten Körper wirkt nach oben eine Kraft gleich dem Gewicht der verdrängten Flüssigkeit oder des Gases. | mechanics/fluids/5
+Bernoulli-Gesetz | p + \rho g h + \frac{\rho v^2}{2} = const | In einer Strömung ohne Reibung ist der Druck dort kleiner, wo die Geschwindigkeit größer ist. | mechanics/fluids/6
+Zustandsgleichung des idealen Gases | p V = \frac{m}{M} R T | Verbindet Druck, Volumen und Temperatur einer gegebenen Masse eines idealen Gases. | molecular/gases/3
+Gesetz von Boyle-Mariotte | p V = const | Bei konstanter Temperatur ist der Druck einer gegebenen Gasmasse umgekehrt proportional zum Volumen. | molecular/gases/4
+Gesetz von Gay-Lussac | \frac{V}{T} = const | Bei konstantem Druck ist das Volumen einer gegebenen Gasmasse proportional zur absoluten Temperatur. | molecular/gases/5
+Gesetz von Charles | \frac{p}{T} = const | Bei konstantem Volumen ist der Druck einer gegebenen Gasmasse proportional zur absoluten Temperatur. | molecular/gases/6
+Gesetz von Dalton | p = p_1 + p_2 + \ldots | Der Druck eines Gasgemischs ist gleich der Summe der Drücke, die jedes Gas allein erzeugen würde. | molecular/gases/3
+Erster Hauptsatz | \Delta U = Q - A | Die innere Energie wächst um die aufgenommene Wärme und sinkt um die Arbeit, die das Gas verrichtet. | molecular/thermodynamics/3
+Zweiter Hauptsatz | \Delta S \ge 0 | Wärme geht nicht von selbst vom kalten zum heißen Körper über. Die Entropie eines abgeschlossenen Systems nimmt nicht ab. | molecular/thermodynamics/5
+Satz von Carnot | \eta \le 1 - \frac{T_2}{T_1} | Der Wirkungsgrad einer Wärmekraftmaschine kann nicht größer sein als der einer idealen Maschine mit demselben Heizer und Kühler. | molecular/thermodynamics/6
+Wärmebilanzgleichung | Q_1 + Q_2 + \ldots = 0 | Beim Wärmeaustausch ohne Verluste und ohne Arbeit ist die Summe der abgegebenen und aufgenommenen Wärme mit Vorzeichen null. | molecular/heat/3
+Ladungserhaltungssatz | q_1 + q_2 + \ldots = const | Die Summe der Ladungen eines abgeschlossenen Systems mit Vorzeichen ändert sich nicht. | electrodynamics/electrostatics/1
+Coulombsches Gesetz | F = k \frac{|q_1| |q_2|}{r^2} | Zwei ruhende Punktladungen im Vakuum wirken mit einer Kraft aufeinander, die proportional zu ihren Beträgen und umgekehrt proportional zum Quadrat des Abstands ist. | electrodynamics/electrostatics/2
+Ohmsches Gesetz für einen Leiter | I = \frac{U}{R} | Die Stromstärke ist proportional zur Spannung und umgekehrt proportional zum Widerstand. | electrodynamics/current/2
+Joule-Lenz-Gesetz | Q = I^2 R t | Die Wärme eines stromführenden Leiters ist proportional zum Quadrat der Stromstärke, zum Widerstand und zur Zeit. | electrodynamics/current/5
+Ohmsches Gesetz für den Stromkreis | I = \frac{\mathcal{E}}{R + r} | Die Stromstärke ist gleich der Quellenspannung geteilt durch die Summe aus äußerem und innerem Widerstand. | electrodynamics/current/6
+Faradaysches Gesetz der Elektrolyse | m = k I t | Die Masse des an einer Elektrode abgeschiedenen Stoffs ist proportional zur geflossenen Ladung. | electrodynamics/media/2
+Ampèresches Gesetz | F = B I l \sin \alpha | Auf einen stromführenden Leiter im Magnetfeld wirkt eine Kraft. Ihre Richtung findet man mit der Linke-Hand-Regel. | electrodynamics/magnetism/2
+Induktionsgesetz | \mathcal{E} = -\frac{\Delta \Phi}{\Delta t} | Die Induktionsspannung in einer Leiterschleife ist gleich der Änderungsrate des magnetischen Flusses mit umgekehrtem Vorzeichen. | electrodynamics/induction/2
+Lenzsche Regel |  | Der Induktionsstrom ist so gerichtet, dass sein Magnetfeld die Flussänderung hemmt, die ihn verursacht hat. | electrodynamics/induction/3
+Thomsonsche Formel | T = 2 \pi \sqrt{L C} | Die Schwingungsdauer in einem Schwingkreis ohne Widerstand hängt nur von Induktivität und Kapazität ab. | waves/alternating-current/1
+Reflexionsgesetz des Lichts | \alpha = \beta | Der Einfallswinkel ist gleich dem Reflexionswinkel. Beide Strahlen und das Lot auf die Oberfläche liegen in einer Ebene. | optics/reflection/4
+Brechungsgesetz des Lichts | n_1 \sin \alpha = n_2 \sin \gamma | Das Verhältnis der Sinus von Einfalls- und Brechungswinkel ist für zwei gegebene Medien konstant. | optics/refraction/1
+Wiensches Gesetz | \lambda_{max} T = b | Je heißer ein Körper, desto kürzer die Welle, bei der er am hellsten leuchtet. | atomic/quanta/1
+Gesetz von Malus | I = I_0 \cos^2 \alpha | Die Intensität polarisierten Lichts hinter einem Polarisator ist proportional zum Quadrat des Kosinus des Winkels zwischen ihren Richtungen. | optics/wave-optics/5
+Gesetze des Fotoeffekts | h \nu = A + \frac{m v_{max}^2}{2} | Die Zahl der herausgelösten Elektronen ist proportional zur Lichtintensität. Ihre größte Energie hängt von der Frequenz ab, nicht von der Helligkeit. Unterhalb der Grenzfrequenz gibt es keinen Fotoeffekt. | atomic/quanta/4
+Gesetz des radioaktiven Zerfalls | N = N_0 \cdot 2^{-t/T} | In jeder Halbwertszeit bleibt im Mittel die Hälfte der Kerne übrig. Wann ein einzelner Kern zerfällt, kann man nicht vorhersagen. | atomic/radioactivity/3
+Verschiebungssätze |  | Beim Alphazerfall rückt das Element um zwei Felder zum Anfang des Periodensystems, beim Betazerfall um ein Feld zum Ende. | atomic/radioactivity/2
+Zusammenhang von Masse und Energie | E = m c^2 | Jeder Masse entspricht eine Ruheenergie. Gibt ein System Energie ab, nimmt seine Masse ab. | mechanics/relativity/6
+Stefan-Boltzmann-Gesetz | R = \sigma T^4 | Die Leistung, die ein Quadratmeter eines Schwarzen Körpers abstrahlt, ist proportional zur vierten Potenz seiner Temperatur. | atomic/quanta/1
+Brewstersches Gesetz | \tan\, \alpha_\text{B} = \frac{n_2}{n_1} | Bei diesem Einfallswinkel ist das reflektierte Licht vollständig polarisiert und steht senkrecht zum gebrochenen. | optics/wave-optics/6
+# principle
+Galileisches Relativitätsprinzip |  | Alle Gesetze der Mechanik sind in allen Inertialsystemen gleich. Kein mechanischer Versuch im Waggon zeigt, ob er steht oder gleichförmig fährt. | mechanics/dynamics/1
+Superpositionsprinzip der Kräfte | \vec{F} = \vec{F}_1 + \vec{F}_2 + \ldots | Mehrere Kräfte kann man durch eine ersetzen, die ihrer Vektorsumme gleicht. Jede wirkt so, als gäbe es die anderen nicht. | mechanics/dynamics/2
+Superpositionsprinzip der Felder | \vec{E} = \vec{E}_1 + \vec{E}_2 + \ldots | Das Feld mehrerer Ladungen ist gleich der Vektorsumme ihrer einzelnen Felder. | electrodynamics/electrostatics/3
+Grundsätze der Molekulartheorie |  | Stoffe bestehen aus Teilchen. Die Teilchen bewegen sich ständig und ungeordnet. Sie ziehen sich an und stoßen sich ab. | molecular/matter/1
+Huygens-Fresnel-Prinzip |  | Jeder Punkt einer Wellenfront wird selbst zur Quelle von Wellen. Sie addieren sich und ergeben eine neue Front. | optics/wave-optics/3
+Postulat der konstanten Lichtgeschwindigkeit | c = const | Die Lichtgeschwindigkeit im Vakuum ist in allen Inertialsystemen gleich und hängt nicht von der Bewegung der Quelle ab. | mechanics/relativity/1
+Erstes bohrsches Postulat | m v r = n \hbar | Ein Elektron im Atom kann nur auf bestimmten Bahnen sein und strahlt dort nicht. | atomic/atom/2
+Zweites bohrsches Postulat | h \nu = E_k - E_n | Ein Atom sendet ein Photon aus oder absorbiert es, wenn ein Elektron von einer Bahn auf eine andere übergeht. | atomic/atom/2
+Plancks Hypothese | E = h \nu | Körper strahlen Energie nicht stetig ab, sondern in einzelnen Portionen, den Quanten. | atomic/quanta/2
+Hypothese von de Broglie | \lambda = \frac{h}{p} | Jedes bewegte Teilchen hat Eigenschaften einer Welle. | atomic/atom/5
+Unschärferelation | \Delta x \, \Delta p \ge \frac{\hbar}{2} | Man kann Ort und Impuls eines Teilchens nicht gleichzeitig genau kennen. | atomic/atom/5
+# definition
+Bezugssystem |  | Ein Bezugskörper, ein damit verbundenes Koordinatensystem und eine Uhr. | mechanics/kinematics/1
+Massenpunkt |  | Ein Körper, dessen Größe man in der Aufgabe vernachlässigen kann. | mechanics/kinematics/1
+Bahnkurve |  | Die Linie, auf der sich ein Körper bewegt. | mechanics/kinematics/1
+Verschiebung | \vec{S} | Der Vektor von der Anfangs- zur Endlage eines Körpers. | mechanics/kinematics/1
+Beschleunigung | \vec{a} = \frac{\Delta \vec{v}}{\Delta t} | Wie schnell sich die Geschwindigkeit ändert. | mechanics/kinematics/3
+Freier Fall | a = g | Bewegung eines Körpers nur unter der Schwerkraft. | mechanics/kinematics/4
+Trägheit |  | Eigenschaft der Körper, ihre Geschwindigkeit zu behalten, solange keine anderen Körper auf sie wirken. | mechanics/dynamics/1
+Masse | m | Maß für die Trägheit eines Körpers und seine Fähigkeit, andere Körper anzuziehen. | mechanics/dynamics/2
+Kraft | \vec{F} | Maß für die Wirkung eines Körpers auf einen anderen. Sie ist durch Betrag, Richtung und Angriffspunkt gegeben. | mechanics/dynamics/2
+Gewicht | \vec{P} | Kraft, mit der ein Körper auf die Unterlage drückt oder an der Aufhängung zieht. | mechanics/dynamics/6
+Schwerelosigkeit | P = 0 | Zustand, in dem ein Körper nicht auf die Unterlage drückt, weil er sich mit ihr mit der Fallbeschleunigung bewegt. | mechanics/dynamics/6
+Impuls eines Körpers | \vec{p} = m \vec{v} | Produkt aus Masse und Geschwindigkeit eines Körpers. | mechanics/conservation/1
+Arbeit einer Kraft | A = F s \cos \alpha | Produkt der Beträge von Kraft und Verschiebung mit dem Kosinus des Winkels zwischen ihnen. | mechanics/conservation/2
+Leistung | P = \frac{A}{t} | Arbeit pro Zeiteinheit. | mechanics/conservation/2
+Energie |  | Größe, die zeigt, welche Arbeit ein Körper oder System verrichten kann. | mechanics/conservation/3
+Drehmoment | M = F d | Produkt aus dem Betrag der Kraft und dem Hebelarm, dem kürzesten Abstand der Achse von der Wirkungslinie. | mechanics/statics/1
+Schwerpunkt |  | Punkt, in dem die Resultierende der Schwerkräfte aller Teile eines Körpers angreift. | mechanics/statics/3
+Druck | p = \frac{F}{S} | Kraft, die senkrecht auf eine Flächeneinheit wirkt. | mechanics/fluids/1
+Mol | \nu = 1\ \text{mol} | Stoffmenge mit $6,02 \cdot 10^{23}$ Teilchen. | molecular/matter/2
+Diffusion |  | Vermischung von Stoffen von selbst durch die Bewegung der Moleküle. | molecular/matter/4
+Temperatur | T | Maß für die mittlere kinetische Energie der ungeordneten Molekülbewegung. | molecular/matter/5
+Ideales Gas |  | Modell: Moleküle sind Punkte, die nur bei Stößen aufeinander wirken. | molecular/gases/1
+Innere Energie | U | Summe der kinetischen Energie der Teilchen eines Körpers und der Energie ihrer Wechselwirkung. | molecular/thermodynamics/1
+Spezifische Wärmekapazität | c = \frac{Q}{m \Delta T} | Wärme, die 1 kg eines Stoffs um 1 K erwärmt. | molecular/heat/2
+Gesättigter Dampf |  | Dampf im Gleichgewicht mit seiner Flüssigkeit: Es kehren so viele Moleküle zurück, wie herausfliegen. | molecular/heat/5
+Relative Luftfeuchtigkeit | \varphi = \frac{p}{p_\text{S}} \cdot 100 \% | Verhältnis des Wasserdampfdrucks in der Luft zum Druck des gesättigten Dampfs bei gleicher Temperatur. | molecular/heat/6
+Feldstärke | \vec{E} = \frac{\vec{F}}{q} | Kraft, die im gegebenen Punkt auf eine positive Einheitsladung wirkt. | electrodynamics/electrostatics/3
+Potential | \varphi = \frac{W}{q} | Potentielle Energie einer positiven Einheitsladung im gegebenen Punkt des Felds. | electrodynamics/electrostatics/4
+Elektrische Kapazität | C = \frac{q}{U} | Verhältnis der Ladung eines Kondensators zur Spannung zwischen seinen Platten. | electrodynamics/electrostatics/5
+Elektrischer Strom | I = \frac{\Delta q}{\Delta t} | Geordnete Bewegung geladener Teilchen. Die Stromstärke ist die Ladung, die pro Sekunde durch den Querschnitt fließt. | electrodynamics/current/1
+Quellenspannung (EMK) | \mathcal{E} = \frac{A_{\text{fremd}}}{q} | Arbeit der nichtelektrischen Kräfte beim Verschieben einer positiven Einheitsladung. | electrodynamics/current/6
+Magnetische Flussdichte | B = \frac{F_{max}}{I l} | Größte Kraft auf eine Längeneinheit eines Leiters mit 1 A Strom. | electrodynamics/magnetism/1
+Magnetischer Fluss | \Phi = B S \cos \alpha | Beschreibt die Zahl der Feldlinien, die durch eine Leiterschleife gehen. | electrodynamics/induction/1
+Selbstinduktion |  | Entstehen einer Induktionsspannung in einer Leiterschleife, wenn sich der Strom in ihr selbst ändert. | electrodynamics/induction/4
+Harmonische Schwingungen | x = A \cos(\omega t + \varphi_0) | Schwingungen, bei denen sich eine Größe nach Sinus oder Kosinus ändert. | waves/oscillations/1
+Resonanz | \nu_{\text{Kraft}} = \nu_0 | Starkes Anwachsen der Amplitude, wenn die Frequenz der äußeren Kraft gleich der Eigenfrequenz des Systems ist. | waves/oscillations/5
+Die Wellenlänge | \lambda = v T | Strecke, die eine Welle in einer Periode zurücklegt. | waves/mechanical-waves/2
+Interferenz |  | Addition abgestimmter Wellen, bei der sie sich an manchen Stellen verstärken und an anderen auslöschen. | waves/mechanical-waves/3
+Beugung |  | Beugung von Wellen um Hindernisse, merklich, wenn das Hindernis etwa so groß wie die Wellenlänge ist. | optics/wave-optics/3
+Dispersion |  | Abhängigkeit der Brechzahl von der Lichtfrequenz. Ihretwegen zerlegt ein Prisma weißes Licht. | optics/dispersion/1
+Brechungsindex | n = \frac{c}{v} | Zeigt, wievielmal langsamer Licht in einem Stoff läuft als im Vakuum. | optics/refraction/2
+Brennweite | F | Abstand von der Linse zu dem Punkt, in dem sich achsenparallele Strahlen oder ihre Verlängerungen treffen. | optics/lenses/1
+Photoeffekt |  | Herauslösen von Elektronen aus einem Stoff durch Licht. | atomic/quanta/3
+Photon | E = h \nu | Lichtteilchen: Es hat keine Ruhemasse und bewegt sich immer mit Lichtgeschwindigkeit. | atomic/quanta/5
+Isotope |  | Atome eines Elements mit verschieden vielen Neutronen im Kern. | atomic/nucleus/2
+Bindungsenergie | E = \Delta m \, c^2 | Energie, die man braucht, um einen Kern in einzelne Protonen und Neutronen zu zerlegen. | atomic/nucleus/4
+Halbwertszeit | T | Zeit, in der die Hälfte der radioaktiven Kerne zerfällt. | atomic/radioactivity/3
+Kettenreaktion |  | Spaltungsreaktion, bei der neue Neutronen die nächsten Spaltungen auslösen. | atomic/reactions/3
+Interferenz des Lichts |  | Addition abgestimmter Wellen, bei der Licht an manchen Stellen stärker wird und an anderen erlischt. | optics/wave-optics/1
+Polarisation des Lichts |  | Ordnung in der Schwingungsrichtung des Felds einer Lichtwelle. | optics/wave-optics/5
+Antiteilchen |  | Teilchen gleicher Masse und entgegengesetzter Ladung. Treffen sich beide, werden sie zu Photonen. | atomic/particles/1
+Neutrinos | \nu | Teilchen ohne Ladung und fast ohne Masse, das an der schwachen Wechselwirkung teilnimmt. | atomic/particles/2
+Eigenzeit | \tau_0 | Zeit einer Uhr, die sich mit dem Körper bewegt. Sie ist die kürzeste. | mechanics/relativity/3
+# symbol
+Weg | s | Meter, m | mechanics/kinematics/1
+Geschwindigkeit | v | Meter pro Sekunde, m/s | mechanics/kinematics/2
+Beschleunigung | a | Meter pro Sekunde zum Quadrat, m/s² | mechanics/kinematics/3
+Fallbeschleunigung | g | Meter pro Sekunde zum Quadrat, m/s² | mechanics/kinematics/4
+Winkelgeschwindigkeit | \omega | Radiant pro Sekunde, rad/s | mechanics/kinematics/6
+Masse | m | Kilogramm, kg | mechanics/dynamics/2
+Kraft | F | Newton, N = kg·m/s² | mechanics/dynamics/2
+Federkonstante | k | Newton pro Meter, N/m | mechanics/dynamics/4
+Reibungszahl | \mu | ohne Einheit | mechanics/dynamics/5
+Impuls | p | Kilogrammmeter pro Sekunde, kg·m/s | mechanics/conservation/1
+Arbeit | A | Joule, J = N·m | mechanics/conservation/2
+Leistung | P | Watt, W = J/s | mechanics/conservation/2
+Energie | E | Joule, J | mechanics/conservation/3
+Drehmoment | M | Newtonmeter, N·m | mechanics/statics/1
+Druck | p | Pascal, Pa = N/m² | mechanics/fluids/1
+Dichte | \rho | Kilogramm pro Kubikmeter, kg/m³ | mechanics/fluids/1
+Stoffmenge | \nu | Mol | molecular/matter/2
+Molare Masse | M | Kilogramm pro Mol, kg/mol | molecular/matter/2
+Teilchendichte | n | Teilchen pro Kubikmeter, m⁻³ | molecular/gases/1
+Absolute Temperatur | T | Kelvin, K | molecular/matter/5
+Innere Energie | U | Joule, J | molecular/thermodynamics/1
+Wärmemenge | Q | Joule, J | molecular/heat/2
+Spezifische Wärmekapazität | c | J/(kg·K) | molecular/heat/2
+Spezifische Schmelzwärme | \lambda | Joule pro Kilogramm, J/kg | molecular/heat/4
+Oberflächenspannung | \sigma | Newton pro Meter, N/m | molecular/states/1
+Elektrische Ladung | q | Coulomb, C = A·s | electrodynamics/electrostatics/1
+Feldstärke | E | Volt pro Meter, V/m = N/C | electrodynamics/electrostatics/3
+Potential | \varphi | Volt, V | electrodynamics/electrostatics/4
+Spannung | U | Volt, V = J/C | electrodynamics/electrostatics/4
+Elektrische Kapazität | C | Farad, F = C/V | electrodynamics/electrostatics/5
+Stromstärke | I | Ampere, A | electrodynamics/current/1
+Widerstand | R | Ohm, Ω = V/A | electrodynamics/current/2
+Spezifischer Widerstand | \rho | Ohmmeter, Ω·m | electrodynamics/current/2
+Quellenspannung (EMK) | \mathcal{E} | Volt, V | electrodynamics/current/6
+Magnetische Flussdichte | B | Tesla, T = N/(A·m) | electrodynamics/magnetism/1
+Magnetischer Fluss | \Phi | Weber, Wb = T·m² | electrodynamics/induction/1
+Induktivität | L | Henry, H = Wb/A | electrodynamics/induction/4
+Periode | T | Sekunde, s | waves/oscillations/1
+Die Frequenz | \nu | Hertz, Hz = 1/s | waves/oscillations/1
+Die Wellenlänge | \lambda | Meter, m | waves/mechanical-waves/2
+Brechungsindex | n | ohne Einheit | optics/refraction/2
+Brechkraft | D | Dioptrie, dpt = 1/m | optics/lenses/1
+Brennweite | F | Meter, m | optics/lenses/1
+Austrittsarbeit | A | Joule, J, oder Elektronenvolt, eV | atomic/quanta/4
+Massenzahl | A | ohne Einheit | atomic/nucleus/1
+Ladungszahl | Z | ohne Einheit | atomic/nucleus/1
+Aktivität | A | Becquerel, Bq = 1/s | atomic/radioactivity/3
+Energiedosis | D | Gray, Gy = J/kg | atomic/radioactivity/4
+Äquivalentdosis | H | Sievert, Sv | atomic/radioactivity/4
+Beleuchtungsstärke | E | Lux, lx = lm/m² | optics/reflection/3
+Lichtstrom | \Phi | Lumen, lm | optics/reflection/3
+Lichtstärke | I | Candela, cd | optics/reflection/3

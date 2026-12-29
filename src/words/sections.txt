@@ -1,0 +1,1094 @@
+Механика
+Механіка
+Mechanics
+Mechanik
+
+Кинематика
+Кінематика
+Kinematics
+Kinematik
+
+Путь и перемещение
+Шлях і переміщення
+Distance and displacement
+Weg und Verschiebung
+
+Равномерное движение
+Рівномірний рух
+Uniform motion
+Gleichförmige Bewegung
+
+Равноускоренное движение
+Рівноприскорений рух
+Uniformly accelerated motion
+Gleichmäßig beschleunigte Bewegung
+
+Свободное падение
+Вільне падіння
+Free fall
+Freier Fall
+
+Движение под углом к горизонту
+Рух під кутом до горизонту
+Projectile motion
+Schiefer Wurf
+
+Движение по окружности
+Рух по колу
+Circular motion
+Kreisbewegung
+
+Динамика
+Динаміка
+Dynamics
+Dynamik
+
+Первый закон Ньютона
+Перший закон Ньютона
+Newton’s first law
+Erstes newtonsches Gesetz
+
+Второй закон Ньютона
+Другий закон Ньютона
+Newton’s second law
+Zweites newtonsches Gesetz
+
+Третий закон Ньютона
+Третій закон Ньютона
+Newton’s third law
+Drittes newtonsches Gesetz
+
+Сила упругости
+Сила пружності
+Elastic force
+Elastische Kraft
+
+Сила трения
+Сила тертя
+Friction force
+Reibungskraft
+
+Всемирное тяготение
+Всесвітнє тяжіння
+Universal gravitation
+Gravitation
+
+Законы сохранения
+Закони збереження
+Conservation laws
+Erhaltungssätze
+
+Импульс
+Імпульс
+Momentum
+Impuls
+
+Работа и мощность
+Робота і потужність
+Work and power
+Arbeit und Leistung
+
+Кинетическая энергия
+Кінетична енергія
+Kinetic energy
+Kinetische Energie
+
+Потенциальная энергия
+Потенціальна енергія
+Potential energy
+Potentielle Energie
+
+Закон сохранения энергии
+Закон збереження енергії
+Conservation of energy
+Energieerhaltungssatz
+
+Столкновения
+Зіткнення
+Collisions
+Stöße
+
+Статика
+Статика
+Statics
+Statik
+
+Момент силы
+Момент сили
+Moment of force
+Drehmoment
+
+Условия равновесия
+Умови рівноваги
+Equilibrium conditions
+Gleichgewichtsbedingungen
+
+Центр тяжести
+Центр тяжіння
+Centre of gravity
+Schwerpunkt
+
+Виды равновесия
+Види рівноваги
+Types of equilibrium
+Arten des Gleichgewichts
+
+Простые механизмы
+Прості механізми
+Simple machines
+Einfache Maschinen
+
+Жидкости и газы
+Рідини і гази
+Liquids and gases
+Flüssigkeiten und Gase
+
+Давление
+Тиск
+Pressure
+Druck
+
+Закон Паскаля
+Закон Паскаля
+Pascal’s law
+Pascalsches Gesetz
+
+Сообщающиеся сосуды
+Сполучені посудини
+Communicating vessels
+Verbundene Gefäße
+
+Атмосферное давление
+Атмосферний тиск
+Atmospheric pressure
+Luftdruck
+
+Сила Архимеда
+Сила Архімеда
+Buoyant force
+Auftriebskraft
+
+Закон Бернулли
+Закон Бернуллі
+Bernoulli’s law
+Bernoulli-Gesetz
+
+Теория относительности
+Теорія відносності
+Theory of relativity
+Relativitätstheorie
+
+Постулаты Эйнштейна
+Постулати Ейнштейна
+Einstein’s postulates
+Einsteins Postulate
+
+Относительность одновременности
+Відносність одночасності
+Relativity of simultaneity
+Relativität der Gleichzeitigkeit
+
+Замедление времени
+Сповільнення часу
+Time dilation
+Zeitdilatation
+
+Сокращение длины
+Скорочення довжини
+Length contraction
+Längenkontraktion
+
+Сложение скоростей
+Додавання швидкостей
+Addition of velocities
+Addition der Geschwindigkeiten
+
+Масса и энергия
+Маса та енергія
+Mass and energy
+Masse und Energie
+
+Молекулярная физика и термодинамика
+Молекулярна фізика і термодинаміка
+Molecular physics and thermodynamics
+Molekularphysik und Thermodynamik
+
+Строение вещества
+Будова речовини
+Structure of matter
+Aufbau der Stoffe
+
+Молекулы и атомы
+Молекули і атоми
+Molecules and atoms
+Moleküle und Atome
+
+Количество вещества
+Кількість речовини
+Amount of substance
+Stoffmenge
+
+Броуновское движение
+Броунівський рух
+Brownian motion
+Brownsche Bewegung
+
+Диффузия
+Дифузія
+Diffusion
+Diffusion
+
+Температура
+Температура
+Temperature
+Temperatur
+
+Тепловое расширение
+Теплове розширення
+Thermal expansion
+Wärmeausdehnung
+
+Газовые законы
+Газові закони
+Gas laws
+Gasgesetze
+
+Идеальный газ
+Ідеальний газ
+Ideal gas
+Ideales Gas
+
+Скорость молекул
+Швидкість молекул
+Speed of molecules
+Geschwindigkeit der Moleküle
+
+Уравнение состояния
+Рівняння стану
+Equation of state
+Zustandsgleichung
+
+Изотермический процесс
+Ізотермічний процес
+Isothermal process
+Isothermer Prozess
+
+Изобарный процесс
+Ізобарний процес
+Isobaric process
+Isobarer Prozess
+
+Изохорный процесс
+Ізохорний процес
+Isochoric process
+Isochorer Prozess
+
+Термодинамика
+Термодинаміка
+Thermodynamics
+Thermodynamik
+
+Внутренняя энергия
+Внутрішня енергія
+Internal energy
+Innere Energie
+
+Работа газа
+Робота газу
+Work of a gas
+Arbeit eines Gases
+
+Первый закон термодинамики
+Перший закон термодинаміки
+First law of thermodynamics
+Erster Hauptsatz
+
+Адиабатный процесс
+Адіабатний процес
+Adiabatic process
+Adiabatischer Prozess
+
+Второй закон термодинамики
+Другий закон термодинаміки
+Second law of thermodynamics
+Zweiter Hauptsatz
+
+Тепловые двигатели
+Теплові двигуни
+Heat engines
+Wärmekraftmaschinen
+
+Тепловые явления
+Теплові явища
+Thermal phenomena
+Wärmevorgänge
+
+Теплопередача
+Теплопередача
+Heat transfer
+Wärmeübertragung
+
+Количество теплоты
+Кількість теплоти
+Quantity of heat
+Wärmemenge
+
+Тепловой баланс
+Тепловий баланс
+Heat balance
+Wärmebilanz
+
+Плавление
+Плавлення
+Melting
+Schmelzen
+
+Парообразование
+Пароутворення
+Vaporization
+Verdampfung
+
+Влажность воздуха
+Вологість повітря
+Air humidity
+Luftfeuchtigkeit
+
+Жидкости и твёрдые тела
+Рідини і тверді тіла
+Liquids and solids
+Flüssigkeiten und Festkörper
+
+Поверхностное натяжение
+Поверхневий натяг
+Surface tension
+Oberflächenspannung
+
+Капиллярные явления
+Капілярні явища
+Capillary phenomena
+Kapillareffekte
+
+Кристаллы и аморфные тела
+Кристали та аморфні тіла
+Crystals and amorphous solids
+Kristalle und amorphe Körper
+
+Деформации
+Деформації
+Deformations
+Verformungen
+
+Электродинамика
+Електродинаміка
+Electrodynamics
+Elektrodynamik
+
+Электростатика
+Електростатика
+Electrostatics
+Elektrostatik
+
+Электрический заряд
+Електричний заряд
+Electric charge
+Elektrische Ladung
+
+Закон Кулона
+Закон Кулона
+Coulomb’s law
+Coulombsches Gesetz
+
+Электрическое поле
+Електричне поле
+Electric field
+Elektrisches Feld
+
+Потенциал и напряжение
+Потенціал і напруга
+Potential and voltage
+Potential und Spannung
+
+Конденсаторы
+Конденсатори
+Capacitors
+Kondensatoren
+
+Соединение конденсаторов
+З’єднання конденсаторів
+Connecting capacitors
+Schaltung von Kondensatoren
+
+Постоянный ток
+Постійний струм
+Direct current
+Gleichstrom
+
+Сила тока
+Сила струму
+Electric current
+Stromstärke
+
+Закон Ома для участка цепи
+Закон Ома для ділянки кола
+Ohm’s law for a conductor
+Ohmsches Gesetz für einen Leiter
+
+Соединения проводников
+З’єднання провідників
+Connecting conductors
+Schaltung von Leitern
+
+Измерение тока и напряжения
+Вимірювання струму і напруги
+Measuring current and voltage
+Messung von Strom und Spannung
+
+Работа и мощность тока
+Робота і потужність струму
+Work and power of current
+Arbeit und Leistung des Stroms
+
+Закон Ома для полной цепи
+Закон Ома для повного кола
+Ohm’s law for a full circuit
+Ohmsches Gesetz im Stromkreis
+
+Ток в средах
+Струм у середовищах
+Current in media
+Strom in Medien
+
+Ток в металлах
+Струм у металах
+Current in metals
+Strom in Metallen
+
+Ток в электролитах
+Струм в електролітах
+Current in electrolytes
+Strom in Elektrolyten
+
+Ток в газах
+Струм у газах
+Current in gases
+Strom in Gasen
+
+Ток в вакууме
+Струм у вакуумі
+Current in vacuum
+Strom im Vakuum
+
+Полупроводники
+Напівпровідники
+Semiconductors
+Halbleiter
+
+Магнитное поле
+Магнітне поле
+Magnetic field
+Magnetfeld
+
+Магнитная индукция
+Магнітна індукція
+Magnetic flux density
+Magnetische Flussdichte
+
+Сила Ампера
+Сила Ампера
+Ampère force
+Ampere-Kraft
+
+Рамка с током
+Рамка зі струмом
+Loop with current
+Leiterschleife mit Strom
+
+Сила Лоренца
+Сила Лоренца
+Lorentz force
+Lorentzkraft
+
+Магнитные свойства вещества
+Магнітні властивості речовини
+Magnetic properties of matter
+Magnetismus der Stoffe
+
+Электромагнитная индукция
+Електромагнітна індукція
+Electromagnetic induction
+Elektromagnetische Induktion
+
+Магнитный поток
+Магнітний потік
+Magnetic flux
+Magnetischer Fluss
+
+Закон Фарадея
+Закон Фарадея
+Faraday’s law
+Faradaysches Gesetz
+
+Правило Ленца
+Правило Ленца
+Lenz’s rule
+Lenzsche Regel
+
+Самоиндукция
+Самоіндукція
+Self-induction
+Selbstinduktion
+
+Энергия магнитного поля
+Енергія магнітного поля
+Energy of a magnetic field
+Energie des Magnetfeldes
+
+Колебания и волны
+Коливання і хвилі
+Oscillations and waves
+Schwingungen und Wellen
+
+Механические колебания
+Механічні коливання
+Mechanical oscillations
+Mechanische Schwingungen
+
+Гармонические колебания
+Гармонічні коливання
+Harmonic oscillations
+Harmonische Schwingungen
+
+Математический маятник
+Математичний маятник
+Simple pendulum
+Mathematisches Pendel
+
+Пружинный маятник
+Пружинний маятник
+Spring pendulum
+Federpendel
+
+Энергия колебаний
+Енергія коливань
+Energy of oscillations
+Energie der Schwingungen
+
+Резонанс
+Резонанс
+Resonance
+Resonanz
+
+Сложение колебаний
+Додавання коливань
+Adding oscillations
+Überlagerung von Schwingungen
+
+Механические волны
+Механічні хвилі
+Mechanical waves
+Mechanische Wellen
+
+Поперечные и продольные волны
+Поперечні та поздовжні хвилі
+Transverse and longitudinal waves
+Quer- und Längswellen
+
+Длина и скорость волны
+Довжина і швидкість хвилі
+Wavelength and wave speed
+Wellenlänge und Geschwindigkeit
+
+Интерференция волн
+Інтерференція хвиль
+Interference of waves
+Interferenz von Wellen
+
+Стоячие волны
+Стоячі хвилі
+Standing waves
+Stehende Wellen
+
+Отражение и преломление волн
+Відбивання і заломлення хвиль
+Reflection and refraction of waves
+Reflexion und Brechung von Wellen
+
+Дифракция и рефракция
+Дифракція та рефракція
+Diffraction and bending of waves
+Beugung und Refraktion
+
+Звук
+Звук
+Sound
+Schall
+
+Источники звука
+Джерела звуку
+Sources of sound
+Schallquellen
+
+Скорость звука
+Швидкість звуку
+Speed of sound
+Schallgeschwindigkeit
+
+Громкость и высота
+Гучність і висота
+Loudness and pitch
+Lautstärke und Tonhöhe
+
+Эхо
+Луна
+Echo
+Echo
+
+Ультразвук и инфразвук
+Ультразвук та інфразвук
+Ultrasound and infrasound
+Ultraschall und Infraschall
+
+Эффект Доплера
+Ефект Доплера
+Doppler effect
+Dopplereffekt
+
+Переменный ток
+Змінний струм
+Alternating current
+Wechselstrom
+
+Колебательный контур
+Коливальний контур
+Oscillating circuit
+Schwingkreis
+
+Генератор переменного тока
+Генератор змінного струму
+AC generator
+Wechselstromgenerator
+
+Резистор, катушка, конденсатор
+Резистор, котушка, конденсатор
+Resistor, coil, capacitor
+Widerstand, Spule, Kondensator
+
+Резонанс напряжений
+Резонанс напруг
+Voltage resonance
+Spannungsresonanz
+
+Мощность переменного тока
+Потужність змінного струму
+AC power
+Leistung des Wechselstroms
+
+Трансформатор
+Трансформатор
+Transformer
+Transformator
+
+Электромагнитные волны
+Електромагнітні хвилі
+Electromagnetic waves
+Elektromagnetische Wellen
+
+Вихревое поле и ток смещения
+Вихрове поле і струм зміщення
+Vortex field, displacement current
+Wirbelfeld und Verschiebungsstrom
+
+Излучение волн
+Випромінювання хвиль
+Emission of waves
+Abstrahlung von Wellen
+
+Свойства волн
+Властивості хвиль
+Properties of waves
+Eigenschaften der Wellen
+
+Шкала излучений
+Шкала випромінювань
+Spectrum of radiation
+Strahlungsspektrum
+
+Радиосвязь
+Радіозв’язок
+Radio communication
+Funkverbindung
+
+Радиолокация и телевидение
+Радіолокація і телебачення
+Radar and television
+Radar und Fernsehen
+
+Оптика
+Оптика
+Optics
+Optik
+
+Свет и отражение
+Світло і відбивання
+Light and reflection
+Licht und Reflexion
+
+Прямолинейность света
+Прямолінійність світла
+Straight path of light
+Geradlinigkeit des Lichts
+
+Скорость света
+Швидкість світла
+Speed of light
+Lichtgeschwindigkeit
+
+Освещённость
+Освітленість
+Illuminance
+Beleuchtungsstärke
+
+Закон отражения
+Закон відбивання
+Law of reflection
+Reflexionsgesetz
+
+Плоское зеркало
+Плоске дзеркало
+Plane mirror
+Ebener Spiegel
+
+Сферические зеркала
+Сферичні дзеркала
+Spherical mirrors
+Sphärische Spiegel
+
+Преломление света
+Заломлення світла
+Refraction of light
+Lichtbrechung
+
+Закон преломления
+Закон заломлення
+Law of refraction
+Brechungsgesetz
+
+Показатель преломления
+Показник заломлення
+Refractive index
+Brechungsindex
+
+Полное внутреннее отражение
+Повне внутрішнє відбивання
+Total internal reflection
+Totalreflexion
+
+Плоская пластинка
+Плоска пластинка
+Flat plate
+Planparallele Platte
+
+Призма
+Призма
+Prism
+Prisma
+
+Сферическая поверхность
+Сферична поверхня
+Spherical surface
+Sphärische Fläche
+
+Линзы
+Лінзи
+Lenses
+Linsen
+
+Виды линз
+Види лінз
+Types of lenses
+Arten von Linsen
+
+Построение изображений
+Побудова зображень
+Constructing images
+Bildkonstruktion
+
+Формула тонкой линзы
+Формула тонкої лінзи
+Thin lens formula
+Linsengleichung
+
+Недостатки линз
+Недоліки лінз
+Defects of lenses
+Linsenfehler
+
+Глаз и очки
+Око та окуляри
+Eye and glasses
+Auge und Brille
+
+Оптические приборы
+Оптичні прилади
+Optical instruments
+Optische Geräte
+
+Дисперсия и спектры
+Дисперсія і спектри
+Dispersion and spectra
+Dispersion und Spektren
+
+Дисперсия света
+Дисперсія світла
+Dispersion of light
+Dispersion des Lichts
+
+Радуга
+Веселка
+Rainbow
+Regenbogen
+
+Цвета тел
+Кольори тіл
+Colours of bodies
+Farben der Körper
+
+Виды спектров
+Види спектрів
+Types of spectra
+Arten von Spektren
+
+Спектральный анализ
+Спектральний аналіз
+Spectral analysis
+Spektralanalyse
+
+Невидимые лучи
+Невидимі промені
+Invisible rays
+Unsichtbare Strahlen
+
+Волновая оптика
+Хвильова оптика
+Wave optics
+Wellenoptik
+
+Интерференция света
+Інтерференція світла
+Interference of light
+Interferenz des Lichts
+
+Тонкие плёнки
+Тонкі плівки
+Thin films
+Dünne Schichten
+
+Дифракция света
+Дифракція світла
+Diffraction of light
+Beugung des Lichts
+
+Дифракционная решётка
+Дифракційна ґратка
+Diffraction grating
+Beugungsgitter
+
+Поляризация света
+Поляризація світла
+Polarization of light
+Polarisation des Lichts
+
+Угол Брюстера
+Кут Брюстера
+Brewster’s angle
+Brewster-Winkel
+
+Атомная и ядерная физика
+Атомна і ядерна фізика
+Atomic and nuclear physics
+Atom- und Kernphysik
+
+Кванты света
+Кванти світла
+Light quanta
+Lichtquanten
+
+Тепловое излучение
+Теплове випромінювання
+Thermal radiation
+Wärmestrahlung
+
+Гипотеза Планка
+Гіпотеза Планка
+Planck’s hypothesis
+Plancks Hypothese
+
+Фотоэффект
+Фотоефект
+Photoelectric effect
+Photoeffekt
+
+Уравнение Эйнштейна
+Рівняння Ейнштейна
+Einstein’s equation
+Einsteins Gleichung
+
+Фотоны
+Фотони
+Photons
+Photonen
+
+Давление света
+Тиск світла
+Light pressure
+Lichtdruck
+
+Строение атома
+Будова атома
+Structure of the atom
+Aufbau des Atoms
+
+Опыт Резерфорда
+Дослід Резерфорда
+Rutherford’s experiment
+Rutherfords Versuch
+
+Постулаты Бора
+Постулати Бора
+Bohr’s postulates
+Bohrs Postulate
+
+Уровни энергии
+Рівні енергії
+Energy levels
+Energieniveaus
+
+Спектр водорода
+Спектр водню
+Hydrogen spectrum
+Wasserstoffspektrum
+
+Волны частиц
+Хвилі частинок
+Particle waves
+Teilchenwellen
+
+Лазеры
+Лазери
+Lasers
+Laser
+
+Атомное ядро
+Атомне ядро
+Atomic nucleus
+Atomkern
+
+Протоны и нейтроны
+Протони і нейтрони
+Protons and neutrons
+Protonen und Neutronen
+
+Изотопы
+Ізотопи
+Isotopes
+Isotope
+
+Ядерные силы
+Ядерні сили
+Nuclear forces
+Kernkräfte
+
+Энергия связи
+Енергія зв’язку
+Binding energy
+Bindungsenergie
+
+Радиоактивность
+Радіоактивність
+Radioactivity
+Radioaktivität
+
+Альфа-, бета- и гамма-излучение
+Альфа-, бета- і гамма-промені
+Alpha, beta and gamma radiation
+Alpha-, Beta- und Gammastrahlung
+
+Правила смещения
+Правила зміщення
+Displacement rules
+Verschiebungssätze
+
+Закон распада
+Закон розпаду
+Decay law
+Zerfallsgesetz
+
+Действие излучения
+Дія випромінювання
+Effects of radiation
+Wirkung der Strahlung
+
+Счётчики и камеры
+Лічильники і камери
+Counters and chambers
+Zähler und Kammern
+
+Ядерные реакции
+Ядерні реакції
+Nuclear reactions
+Kernreaktionen
+
+Энергия реакции
+Енергія реакції
+Reaction energy
+Reaktionsenergie
+
+Деление урана
+Поділ урану
+Fission of uranium
+Spaltung von Uran
+
+Цепная реакция
+Ланцюгова реакція
+Chain reaction
+Kettenreaktion
+
+Ядерный реактор
+Ядерний реактор
+Nuclear reactor
+Kernreaktor
+
+Термоядерный синтез
+Термоядерний синтез
+Nuclear fusion
+Kernfusion
+
+Элементарные частицы
+Елементарні частинки
+Elementary particles
+Elementarteilchen
+
+Частицы и античастицы
+Частинки та античастинки
+Particles and antiparticles
+Teilchen und Antiteilchen
+
+Нейтрино
+Нейтрино
+Neutrinos
+Neutrinos
+
+Виды взаимодействий
+Види взаємодій
+Types of interactions
+Arten der Wechselwirkungen
+
+Кварки и лептоны
+Кварки і лептони
+Quarks and leptons
+Quarks und Leptonen
+
+Ускорители
+Прискорювачі
+Accelerators
+Beschleuniger

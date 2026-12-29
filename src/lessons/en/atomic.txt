@@ -1,0 +1,1971 @@
+# quanta/1 Thermal radiation
+< waves/electromagnetic-waves/4
+Iron in a furnace is at first simply hot, then cherry red, orange, yellow, almost white. The hotter a body, the brighter it shines and the shorter its main wave.
+$ R = \sigma T^4 | Stefan–Boltzmann law: power from 1 m² of a black body; $\sigma = 5.67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4)$
+$ \lambda_{max} = \frac{b}{T} | Wien’s displacement law; $b = 2.9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+These two laws were found by experiment. The old physics could not explain them, and quanta were born of this failure.
+* Everything shines
+Any body warmer than absolute zero radiates: a table, ice, you. At room temperature the waves are simply long, about 10 μm, and the eye does not see them.
+* Perfect black body
+This is a body that absorbs all light. A good model is a small hole in a closed box: a ray goes in and gets lost inside. Heat the box red-hot, and the hole will shine brighter than anything around.
+* A good absorber is a good radiator
+A black stove warms a room better than a shiny one. And a thermos is silvered so that it hardly radiates. Balance demands it: as much as a body can absorb, so much it can give away.
+* The fourth power
+Double the temperature, and the power grows 16 times. So a lamp filament at 3000 K shines dazzlingly, and an iron at 500 K only gives heat.
+* Heat exchange
+A body not only radiates but also catches the radiation of the walls. The difference matters. An undressed person in a room loses about 130 W by radiation, more than goes to the air.
+* The ultraviolet catastrophe
+By the laws of the nineteenth century any furnace should shine the more strongly, the shorter the wave, and give away infinite energy at once. In experiment the curve reaches a peak and falls. Physicists called this a catastrophe.
+* Temperature by colour
+A metallurgist looks at molten metal through a pyrometer, an astronomer at a star. The peak of the spectrum gives the temperature at once, and nothing has to be touched.
+! Take the temperature only in kelvins. In degrees Celsius the fourth power gives nonsense.
+@ 328, 331
+& Laws
+| R = \sigma T^4 | power from a square metre of a black body
+| \lambda_{max} T = b | where the peak of the spectrum is
+| \sigma = 5.67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4) | Stefan–Boltzmann constant
+& Real bodies
+| P = \varepsilon \sigma S T^4 | $\varepsilon$ is the emissivity, from 0 to 1
+| P = \varepsilon \sigma S (T^4 - T_0^4) | with the radiation of walls at the temperature $T_0$
+& Comparison
+| \frac{R_1}{R_2} = \left( \frac{T_1}{T_2} \right)^4 | powers of two bodies
+| \frac{\lambda_1}{\lambda_2} = \frac{T_2}{T_1} | main waves
+& Star
+| P = 4 \pi r^2 \sigma T^4 | total power of a star of radius $r$
+| I = \sigma T^4 \frac{r^2}{d^2} | how much comes to the distance $d$
+~ How do we know how much light the Sun gives at the Earth?
+: The surface at 5800 K gives $64\ \text{MW}$ from every square metre. On the way to the Earth this flux spreads over a sphere $\left( \frac{1.5 \cdot 10^{11}}{7 \cdot 10^8} \right)^2 \approx 46000$ times larger.
+: This gives about 1400 W/m². Satellites show just as much.
+~ Why are coals in a campfire red but a gas flame blue?
+: Coals shine as a heated body: at 1000 K only the red part of the spectrum is seen.
+: The blue colour of gas is of another nature. These are lines of separate molecules, so the colour of such a flame does not show its temperature.
+? The temperature of a star is 2900 K. At what wavelength does it shine brightest? Give the answer in nanometres.
+= 1000 nm
+> $\lambda = \frac{2.9 \cdot 10^{-3} \cdot 10^9}{2900} = 1000\ \text{nm}$, these are infrared rays.
+? The temperature of a filament was raised from 1500 K to 3000 K. How many times did the power of its radiation grow?
+= 16
+> $\left( \frac{3000}{1500} \right)^4 = 2^4 = 16$
+? How many watts does a square metre of a black body radiate at 1000 K? Give the answer in kilowatts, round to tenths.
+= 56.7 kW
+> $R = 5.67 \cdot 10^{-8} \cdot 1000^4 = 56700\ \text{W}$
+> $\frac{56700}{1000} = 56.7\ \text{kW}$
+? Two stars have the same size, one is red and one blue. Which radiates more?
++ The blue one
+- The red one
+- The same
+> The blue one is hotter, and the power grows as the fourth power of the temperature.
+? A body radiates 81 times more than at 300 K. Find its temperature.
+= 900 K
+> $\sqrt{\sqrt{81}} = 3$, so $T = 3 \cdot 300 = 900\ \text{K}$.
+? The main wave of a star is 290 nm, and that of the Sun is 500 nm at 5800 K. Find the temperature of the star.
+= 10000 K
+> $T = \frac{5800 \cdot 500}{290} = 10000\ \text{K}$
+
+# quanta/2 Planck’s hypothesis
+< atomic/quanta/1
+In 1900 Max Planck suggested that bodies give off light not continuously but in separate portions, quanta. Only in this way could the radiation of heated bodies be explained.
+$ E = h \nu = \frac{h c}{\lambda} | $E$ is the energy of a quantum, J; $h = 6.63 \cdot 10^{-34}\ \text{J} \cdot \text{s}$ is the Planck constant
+The higher the frequency, the larger the portion. A quantum of violet light carries almost twice as much energy as a quantum of red.
+The portions are very small, and there is a huge number of them. So the light of a lamp seems continuous to us, as sand seems solid from afar.
+$ E = \frac{1240}{\lambda} | quick calculation: $E$ in electronvolts, $\lambda$ in nanometres
+* The birthday of quanta
+On 14 December 1900 Planck showed a formula that matched experiment exactly. To derive it, he had to assume that energy is given away in portions. For many years he himself hoped that this was only a handy trick of counting.
+* Why portions save us from the catastrophe
+A short wave needs a large portion. At a given temperature so much energy almost never gathers in one place. A body simply “cannot afford” short waves, and the spectrum breaks off.
+* Like money in a machine
+Imagine a machine that takes only hundreds. With small change you can buy nothing, however much you have. An oscillation of an atom is like this: it changes its energy only by whole portions.
+* How small a portion is
+A quantum of green light is $3.6 \cdot 10^{-19}\ \text{J}$. A lamp throws out more than $10^{19}$ of them a second. Noticing separate portions is as hard as seeing grains of sand on a beach from a plane.
+* Electronvolt
+It is awkward to count in joules. An electronvolt is the energy an electron gets by passing 1 volt: $1.6 \cdot 10^{-19}\ \text{J}$. A quantum of visible light carries from 1.6 to 3.3 eV.
+* Quanta and chemistry
+In a photograph, in the leaf of a plant and in tanning a single quantum matters. If it has enough energy, a molecule changes. So red light in a photo laboratory is safe for the paper, and blue is not.
+* The Planck constant today
+Since 2019 its value has been taken as exact, and the kilogram is defined through it. The standard weight in Paris was sent to a well-earned rest.
+! The brightness of light is the number of quanta, and the energy of each depends only on the frequency.
+@ 328, 333 | 41
+& Energy of a quantum
+| E = h \nu | through the frequency
+| E = \frac{h c}{\lambda} | through the wavelength
+| E = \hbar \omega | $\hbar = \frac{h}{2 \pi} = 1.05 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+| E = \frac{1240}{\lambda} | in electronvolts, $\lambda$ in nanometres
+& Number of quanta
+| N = \frac{W}{h \nu} | in a portion of light with the energy $W$
+| \frac{N}{t} = \frac{P \lambda}{h c} | in a second from a source with the power $P$
+& Electronvolt
+| 1\ \text{eV} = 1.6 \cdot 10^{-19}\ \text{J} | conversion to joules
+| 1\ \text{eV} \to 1240\ \text{nm} | what wavelength such a quantum has
+~ How many quanta does the eye notice?
+: In complete darkness a person sees a flash if 5–10 quanta reach the retina at once. This is almost the limit of the possible.
+: In ordinary light thousands of billions fly into the pupil every second, and the world seems continuous.
+~ Why are radio waves not detected in portions?
+: A portion of a station at 100 MHz is $6.6 \cdot 10^{-26}\ \text{J}$. The thermal motion of molecules in the receiver is tens of thousands of times greater.
+: A transmitter of 1 kW gives off $10^{28}$ of them a second. A single portion cannot be noticed against this background.
+? Find the energy of a quantum of light with a wavelength of 620 nm in electronvolts.
+= 2 eV
+> $E = \frac{1240}{620} = 2\ \text{eV}$
+? The energy of a quantum is 3.1 eV. Find the wavelength in nanometres.
+= 400 nm
+> $\lambda = \frac{1240}{3.1} = 400\ \text{nm}$
+? How many times greater is the energy of an X-ray quantum with a wavelength of 0.1 nm than that of a quantum of light with a wavelength of 500 nm?
+= 5000
+> Energy is inversely proportional to the wavelength: $\frac{500}{0.1} = 5000$.
+? A lamp was made twice as bright, its colour did not change. What changed?
++ The number of quanta per second
+- The energy of each quantum
+- The frequency of the light
+> Colour sets the frequency and with it the energy of a quantum. It is the same, there are simply more quanta.
+? A lamp radiates 3.6 W of green light, the energy of a quantum is $3.6 \cdot 10^{-19}$ J. How many quanta fly out per second? Give the answer in units of $10^{19}$.
+= 1
+> $N = \frac{3.6}{3.6 \cdot 10^{-19}} = 10^{19}$
+? The energy of a quantum is $4.8 \cdot 10^{-19}$ J. How many electronvolts is this?
+= 3 eV
+> $\frac{4.8 \cdot 10^{-19}}{1.6 \cdot 10^{-19}} = 3\ \text{eV}$
+
+# quanta/3 Photoelectric effect
+< atomic/quanta/2
+Light can knock electrons out of a metal. This is the photoelectric effect. Hertz discovered it, and Stoletov studied it in detail.
+Experiment gave three laws. The number of electrons knocked out is proportional to the brightness of the light. Their greatest energy depends on the frequency but not on the brightness. Every metal has a threshold: if the frequency is lower, there is no photoelectric effect.
+$ \nu_{min} = \frac{A}{h}, \qquad \lambda_{max} = \frac{h c}{A} | threshold; $A$ is the work function, the energy to tear off an electron
+The wave theory could not explain these laws. By it even weak red light would sooner or later knock out an electron.
+$ e U_\text{s} = \frac{m v^2}{2} | stopping voltage, which stops the fastest electrons
+* A chance discovery
+In 1887 Heinrich Hertz noticed that a spark jumps between two balls more easily if they are lit with ultraviolet. Hertz had no time to explain it. It was understood later: light knocks electrons out of the metal.
+* Stoletov’s experiment
+A zinc plate was charged and lit with an arc. A negative charge soon vanished, a positive one stayed. Glass was put in the way, and the effect was gone: it stopped the ultraviolet.
+* How the curve was measured
+In a tube without air light falls on the cathode, and the voltage between the electrodes is changed. The current grows and hits a ceiling: all the electrons torn out have already been collected. This is the saturation current.
+* Current at a reverse voltage
+Swap the poles, and the current does not vanish at once: fast electrons fly up against the field. At the voltage $U_\text{s}$ even the fastest stop. This is how their energy is measured.
+* What was expected of waves
+A wave swings an electron, and the higher it is, the more strongly. Then bright red light would knock out fast electrons, and with weak blue light one would wait for minutes. In experiment it is the other way round, and electrons fly out at once.
+* Internal photoelectric effect
+In a semiconductor light is enough to free an electron without knocking it out. The substance begins to conduct better. Light sensors and the sensors of cameras work on this.
+* Solar cell
+Light gives birth to electron–hole pairs at the boundary of two semiconductors, and the field of the boundary draws them apart. A voltage of about half a volt per cell appears, with no moving parts.
+! The threshold wavelength is also called the “red limit”, but it need not be red. For many metals it lies in the ultraviolet.
+@ 335, 338, 343, 346 | 41
+& Threshold
+| \nu_{min} = \frac{A}{h} | lowest frequency
+| \lambda_{max} = \frac{h c}{A} | longest wavelength
+| \nu < \nu_{min} | there is no photoelectric effect at any brightness
+& Current and voltage
+| e U_\text{s} = \frac{m v_{max}^2}{2} | stopping voltage
+| I_{\text{sat}} = \frac{N e}{t} | saturation current; $N$ is the number of electrons torn out in the time $t$
+& Laws of the photoelectric effect
+| I_{\text{sat}} \sim \Phi | first: the saturation current is proportional to the luminous flux
+| E_{max} \sim \nu | second: the energy of the electrons grows with frequency but not with brightness
+| \nu \ge \nu_{min} | third: every substance has its own threshold
+& Quantum yield
+| \eta = \frac{N_e}{N_\text{ph}} | how many electrons per photon
+~ How do the gates in the metro know that you are coming?
+: A ray shines across the passage on a light sensor. While it is lit, current flows. You break the ray, the current falls, and the relay releases the gates.
+: Parts on a conveyor are counted in the same way, and street lamps are switched on at dusk.
+~ Why does bare zinc not lose its charge in the sun, but sodium does?
+: The work function of zinc is 4.2 eV, its threshold is 295 nm. Such ultraviolet hardly passes through the atmosphere.
+: Sodium has 2.3 eV and a threshold of 540 nm. Green light is enough for it.
+? The work function of caesium is 2 eV. Find the threshold wavelength in nanometres.
+= 620 nm
+> $\lambda = \frac{1240}{2} = 620\ \text{nm}$
+? The threshold wavelength for a metal is 310 nm. Find the work function in electronvolts.
+= 4 eV
+> $A = \frac{1240}{310} = 4\ \text{eV}$
+? The stopping voltage is 1.5 V. What is the greatest energy of the electrons in electronvolts?
+= 1.5 eV
+> The charge of an electron multiplied by 1.5 V gives $E = 1.5\ \text{eV}$.
+? Red light does not knock electrons out of zinc. What will help?
++ Taking ultraviolet
+- Taking brighter red light
+- Shining longer
+> The energy of one quantum of red light is not enough, and the number of quanta will not change that.
+? Light tears out $5 \cdot 10^{13}$ electrons per second, and all of them reach the anode. Find the saturation current in microamperes.
+= 8 μA
+> $I = 5 \cdot 10^{13} \cdot 1.6 \cdot 10^{-19} = 8 \cdot 10^{-6}\ \text{A}$
+? The lowest frequency for a metal is $6 \cdot 10^{14}$ Hz. Find the threshold wavelength in nanometres.
+= 500 nm
+> $\lambda = \frac{3 \cdot 10^8 \cdot 10^9}{6 \cdot 10^{14}} = 500\ \text{nm}$
+
+# quanta/4 Einstein’s equation
+< atomic/quanta/3
+Einstein explained the photoelectric effect simply: one quantum is absorbed by one electron. Part of the energy goes to tear out the electron, the rest becomes its motion.
+$ h \nu = A + \frac{m v_{max}^2}{2} | $A$ is the work function; the second term is the greatest energy of an electron
+All the laws are seen from this. A higher frequency means faster electrons. Greater brightness means more electrons. If $h \nu < A$, there is no photoelectric effect.
+The graph of the greatest energy against frequency is a straight line. Its slope is the same for all metals and equals the Planck constant.
+$ U_\text{s} = \frac{h \nu - A}{e} | stopping voltage
+* One to one
+A quantum is not shared among electrons and does not wait for a partner. It gives all its energy to one electron. If that is not enough to get out, the electron stays in the metal and shares the energy as heat.
+* What the energy is spent on
+Positive ions keep an electron from leaving. The work function is the price of the exit. All that is left of the quantum the electron takes along as speed.
+* Why the “greatest” energy
+An electron from the depth collides with its neighbours on the way and loses part. The equation describes those that were at the very surface and came out without losses.
+* Millikan’s test
+Robert Millikan did not believe Einstein and spent ten years trying to disprove the equation by experiment. In 1916 Millikan got a straight line and, from its slope, the Planck constant to within a per cent.
+* A prize not for relativity
+Einstein received the Nobel Prize for 1921 precisely for the law of the photoelectric effect. The committee did not dare to mention the theory of relativity.
+* Graph of voltages
+Plot the stopping voltage against frequency. The line crosses the frequency axis at the threshold, and continued downwards it cuts off the work function. For all metals the lines are parallel.
+* When there are too many quanta
+A powerful laser can make an electron absorb two quanta at once. Then even what lacked energy with one flies out. But for ordinary light this is almost impossible.
+! It is handy to count everything in electronvolts. But to find the speed of an electron, the energy must be converted to joules.
+@ 340, 341 | 41
+& Equation
+| h \nu = A + \frac{m v_{max}^2}{2} | Einstein’s equation
+| h \nu = A + e U_\text{s} | through the stopping voltage
+| h \nu = h \nu_{min} + e U_\text{s} | through the threshold
+& Speed of an electron
+| v_{max} = \sqrt{\frac{2 (h \nu - A)}{m}} | while it is much less than the speed of light
+& The Planck constant from experiment
+| h = e \frac{\Delta U_\text{s}}{\Delta \nu} | slope of the graph of voltage against frequency
+& Ready numbers
+| E_{max} = \frac{1240}{\lambda} - A | in electronvolts, $\lambda$ in nanometres
+| v_{max} = 5.9 \cdot 10^5 \sqrt{E_{max}} | in m/s, $E_{max}$ in electronvolts
+~ To what charge will a ball be charged under ultraviolet?
+: Electrons fly away, the ball becomes positive and begins to pull them back. When its potential equals $U_\text{s}$, they stop flying out.
+: For zinc and light of 200 nm: $\frac{1240}{200} - 4.2 = 2\ \text{eV}$. The ball charges to 2 V and stops.
+~ How does a photoelectron differ from an ordinary one?
+: In nothing. It is the same electron with the same charge and mass. The name only says how it flew out.
+: If a metal has lost many electrons and is not earthed, it becomes charged. So in experiments the cathode is connected to a battery.
+? Light with a wavelength of 400 nm falls on a metal with a work function of 2.1 eV. Find the greatest energy of the electrons in eV.
+= 1 eV
+> Energy of a quantum: $\frac{1240}{400} = 3.1\ \text{eV}$.
+> $E = 3.1 - 2.1 = 1\ \text{eV}$
+? The energy of a quantum is 5 eV, the work function 3.2 eV. Find the stopping voltage.
+= 1.8 V
+> $U = 5 - 3.2 = 1.8\ \text{V}$
+? With a quantum energy of 4 eV electrons fly out with an energy of 1.5 eV. With what energy will they fly out if the quantum energy becomes 6 eV?
+= 3.5 eV
+> Work function: $A = 4 - 1.5 = 2.5\ \text{eV}$.
+> $E = 6 - 2.5 = 3.5\ \text{eV}$
+? The brightness of light was increased 2 times, its frequency is the same. What happened to the greatest speed of the electrons?
++ It did not change
+- It grew 2 times
+- It grew 4 times
+> The speed depends on the energy of one quantum. Only the number of electrons has grown.
+? Photons of 4.3 eV fall on a metal with a work function of 2.3 eV. Find the speed of the fastest electrons in units of $10^5$ m/s. Round to tenths.
+= 8.4
+> $E = 4.3 - 2.3 = 2\ \text{eV} = 3.2 \cdot 10^{-19}\ \text{J}$
+> $v = \sqrt{\frac{2 \cdot 3.2 \cdot 10^{-19}}{9.1 \cdot 10^{-31}}} = 8.4 \cdot 10^5\ \text{m}/\text{s}$
+? At a frequency of $6 \cdot 10^{14}$ Hz the stopping voltage is 0.5 V, at $11 \cdot 10^{14}$ Hz it is 2.57 V. Find the Planck constant in units of $10^{-34}$ J·s. Round to tenths.
+= 6.6
+> $h = \frac{1.6 \cdot 10^{-19} \cdot (2.57 - 0.5)}{5 \cdot 10^{14}} = 6.6 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+
+# quanta/5 Photons
+< atomic/quanta/4
+A quantum of light behaves like a particle. It was called a photon. A photon always moves at the speed of light, its mass is zero, but it has energy and momentum.
+$ p = \frac{h}{\lambda} = \frac{E}{c} | momentum of a photon, kg·m/s
+Light shows itself both as a wave and as a stream of particles. When it travels, its wave properties are noticeable, when it is absorbed, the properties of particles.
+De Broglie suggested that ordinary particles have wave properties too. Experiments confirmed it: electrons give diffraction.
+$ \lambda = \frac{h}{m v} | wavelength of a particle, m
+* A photon’s passport
+It has no charge and no mass and cannot stand still. It lives as long as it likes: the light of distant galaxies flies for billions of years. It is born and vanishes only as a whole.
+* A mass that is not there
+In school problems a photon is sometimes given the mass $\frac{h \nu}{c^2}$. This is only its energy in other units. In the exact sense its mass is zero.
+* Compton’s experiment
+In 1923 Arthur Compton sent X-rays at graphite. The scattered rays became slightly longer. A photon had hit an electron as one ball hits another and given it part of its energy.
+* Light one by one
+Weaken light so that one photon at a time flies through two slits. A single point appears on the film, then another. In an hour the points build up the same interference fringes.
+* Wave or particle
+Neither the one nor the other in the usual sense. The wave tells where the photon will most probably be, but it always lands in one place and whole. Physicists call this wave–particle duality.
+* When which is more noticeable
+Radio waves have tiny portions, only the wave is seen. With gamma rays, on the contrary, each quantum is like a bullet, and wave properties are hard to catch. Visible light shows both.
+* Intensity and photons
+The brightness of light is how many photons fall on a square metre in a second. Double it, and there will be twice as many hits, but each will stay the same.
+! A photon cannot be stopped. It either flies at the speed of light or is absorbed and vanishes.
+@ 341, 355, 411 | 41
+& Photon
+| p = \frac{h}{\lambda} | momentum through the wavelength
+| p = \frac{E}{c} | momentum through the energy
+| m_0 = 0 | a photon has no rest mass
+& Compton effect
+| \Delta \lambda = \frac{h}{m_e c} (1 - \cos \theta) | a scattered photon loses energy; $\theta$ is the scattering angle
+& Energy and mass
+| E = h \nu = \frac{h c}{\lambda} | energy of one photon
+| \frac{E}{c^2} = \frac{h \nu}{c^2} | “mass” of a photon from school problems
+& Flow
+| I = N h \nu | $N$ is the number of photons per second per square metre
+~ Can a free electron swallow a whole photon?
+: No. The electron would get both energy and momentum, but for one particle they do not match: there is too little momentum.
+: So the photoelectric effect happens only in an atom or a metal, where the nucleus takes the extra momentum. A free electron only scatters a photon.
+~ How are single photons counted?
+: In a photomultiplier a photon knocks out one electron. It hits a plate and knocks out 3–4 new ones, and so ten times over.
+: A million electrons come out, and this is already a noticeable pulse of current.
+? A laser with a power of 1 mW shines at a wavelength of 663 nm. How many photons does it give off per second? Give the answer in units of $10^{15}$, round to tenths.
+= 3.3
+> Energy of a photon: $E = \frac{6.63 \cdot 10^{-34} \cdot 3 \cdot 10^8}{663 \cdot 10^{-9}} = 3 \cdot 10^{-19}\ \text{J}$.
+> $N = \frac{10^{-3}}{3 \cdot 10^{-19}} = 3.33 \cdot 10^{15}$
+? The wavelength of a photon decreased 3 times. How many times did its momentum grow?
+= 3
+> Momentum is inversely proportional to the wavelength, so it grew 3 times.
+? An electron was accelerated so that its speed grew 4 times. How many times did its wavelength decrease?
+= 4
+> $\lambda = \frac{h}{mv}$, so it decreased 4 times.
+? Why do we not notice the wave properties of a flying ball?
++ Its wavelength is unimaginably small
+- A ball does not consist of particles
+- A ball flies too fast
+> The mass of a ball is huge compared with an electron, and its wave is about $10^{24}$ times smaller than an atom.
+? The momentum of a photon is $1.326 \cdot 10^{-27}$ kg·m/s. Find the wavelength in nanometres.
+= 500 nm
+> $\lambda = \frac{6.63 \cdot 10^{-34} \cdot 10^9}{1.326 \cdot 10^{-27}} = 500\ \text{nm}$
+? An X-ray photon of 0.1 nm was scattered by an electron at a right angle. By how many picometres did its wavelength grow? The Compton wavelength of the electron is 2.43 pm.
+= 2.43 pm
+> $\Delta \lambda = 2.43 \cdot (1 - \cos 90^\circ) = 2.43$ pm.
+
+# quanta/6 Light pressure
+< atomic/quanta/5
+Photons carry momentum, so light presses on a surface. Lebedev was the first to measure this pressure, in 1899.
+$ p = \frac{I}{c} (1 + \rho) | $I$ is the intensity of light, W/m²; $\rho$ is the reflected share of light
+If a body absorbs light, a photon gives it all its momentum. If it reflects, the momentum of the photon changes direction, and twice as much is passed on. So light presses on a mirror twice as strongly as on a black surface.
+On the Earth this pressure is tiny, about 5 μPa from sunlight. But in space it bends the tails of comets and can speed up ships with a solar sail.
+* Who suggested it first
+Kepler noticed that the tails of comets always point away from the Sun and decided that light pushes them away. 250 years later Maxwell calculated this pressure from his equations.
+* Why a wave presses
+The electric field of a wave drives electrons in a metal, and the magnetic field acts on this current. The Ampère force points the way the light goes. Both pictures, wave and quantum, give one formula.
+* Lebedev’s experiment
+Light vanes on a very thin thread stood in a vessel with almost no air. The light of an arc was directed at them, and the turn of the thread gave the force. The chief enemy was heated gas, it pushed more strongly than light.
+* Bouncing and sticking
+A ball that has bounced off a wall has pushed it more than a lump of clay that has stuck. So it is with a photon: reflected, it passes on double momentum, absorbed, single.
+* A sail in space
+In 2010 the Japanese craft IKAROS unfolded a thin film of 14 by 14 metres and flew under the pressure of the Sun. The force is less than a millinewton per hundred square metres, but it acts for months and needs no fuel.
+* Inside stars
+In the centre of a heavy star light presses so strongly that it rivals gravity. So stars heavier than 150–300 Suns do not live: light tears their shell off.
+* Optical tweezers
+A focused laser beam holds a transparent bead or a living cell. Biologists hold a bacterium like this without touching it. In 2018 the Nobel Prize was given for this.
+! The little vane in a glass bulb does not turn because of the pressure of light. It is pushed by heated gas at the dark sides of its blades.
+@ 351, 353, 355 | 41
+& Pressure
+| p = \frac{I}{c} | black surface
+| p = \frac{2 I}{c} | mirror
+| p = \frac{I}{c} (1 + \rho) | surface with the reflectance $\rho$
+& Force
+| F = \frac{P}{c} (1 + \rho) | the whole beam of power $P$ falls straight on the body
+& Momentum given by a photon
+| \Delta p = \frac{h}{\lambda} | the photon was absorbed
+| \Delta p = \frac{2h}{\lambda} | the photon was reflected back
+& Slanting incidence
+| p = \frac{I}{c} (1 + \rho) \cos^2 \alpha | $\alpha$ is the angle of incidence
+& Through the number of photons
+| F = \frac{N h}{t \lambda} (1 + \rho) | $N$ photons in the time $t$
+& Sunlight at the Earth
+| \frac{I}{c} \approx 4.7\ \text{μPa} | black surface
+~ Why does the light of a lamp not move paper?
+: A lamp gives 10 W of light, all on a black sheet: $F = \frac{10}{3 \cdot 10^8} \approx 3.3 \cdot 10^{-8}\ \text{N}$.
+: This is the weight of a speck of dust of three micrograms. A person’s breath is a million times stronger.
+~ What does the Sun push more strongly than it attracts?
+: Attraction depends on the volume of a speck of dust, pressure on its area. The smaller it is, the more the area matters.
+: The Sun pushes out specks smaller than half a micrometre. So the dust tail of a comet points away from it.
+? The intensity of sunlight is 1400 W/m². Find the pressure on a perfect mirror in micropascals. Round to tenths.
+= 9.3 μPa
+> Everything is reflected, so $\rho = 1$.
+> $p = \frac{1400 \cdot 2 \cdot 10^6}{3 \cdot 10^8} = 9.3\ \text{μPa}$
+? A laser beam with an intensity of 6 MW/m² falls on a black surface. Find the pressure in millipascals.
+= 20 mPa
+> $p = \frac{6 \cdot 10^6 \cdot 1000}{3 \cdot 10^8} = 20\ \text{mPa}$
+? A solar sail with an area of 1000 m² reflects light completely, the pressure is 9 μPa. Find the force in millinewtons.
+= 9 mN
+> $F = pS = 9 \cdot 10^{-6} \cdot 1000 \cdot 1000 = 9\ \text{mN}$
+? On which surface does light press more strongly?
++ On a mirror
+- On a black one
+- The same
+> On reflection the momentum of a photon is reversed, and the surface gets twice as much.
+? A laser with a power of 3 kW shines on a mirror. Find the force of pressure in micronewtons.
+= 20 μN
+> $F = \frac{2 P}{c} = \frac{2 \cdot 3000 \cdot 10^6}{3 \cdot 10^8} = 20\ \text{μN}$
+? A surface reflects 60 % of light, the intensity is 1500 W/m². Find the pressure in micropascals.
+= 8 μPa
+> $p = \frac{1500 \cdot 1.6 \cdot 10^6}{3 \cdot 10^8} = 8\ \text{μPa}$
+
+# atom/1 Rutherford’s experiment
+< electrodynamics/electrostatics/2
+The atom was once imagined as a positive ball in which electrons sit like raisins in a bun. Rutherford decided to check this and sent alpha particles at a thin gold foil.
+Almost all the particles went right through, some were deflected, and about one in eight thousand flew back. So almost all the mass and all the positive charge of an atom are gathered in a tiny nucleus.
+$ r_{\text{nucleus}} \sim 10^{-15}\ \text{m}, \;\; r_{\text{atom}} \sim 10^{-10}\ \text{m} | the nucleus is about a hundred thousand times smaller than the atom
+So the planetary model appeared: electrons move round the nucleus. The charge of the nucleus equals the number of the element in the periodic table.
+$ q = +Z e | $Z$ is the atomic number of the element
+* Thomson’s model
+Having discovered the electron, Joseph John Thomson pictured the atom as positive dough with electrons stuck in it. In such a soft mush a fast particle has nothing to bounce off.
+* The shell
+An alpha particle is a heavy nucleus of helium, it flies 15 times slower than light and is 7000 times heavier than an electron. Electrons will not knock it off its path, as flies will not knock a lorry off the road.
+* How flashes were counted
+Geiger and Marsden sat in the dark at a microscope and counted sparks on a zinc sulphide screen. Before work their eyes got used to the dark for half an hour. In months they counted hundreds of thousands of flashes.
+* A shell bounced off paper
+Rutherford spoke of being as amazed as if a fifteen-inch shell had bounced off tissue paper and come back. There is one explanation: the charge and mass are gathered at a point, and the field near it is huge.
+* Why the foil is thin
+Gold can be rolled to fractions of a micrometre, that is only a thousand layers of atoms. Then a particle meets no more than one nucleus, and the calculation becomes simple.
+* What is wrong with the planets
+An electron circling a nucleus moves with acceleration and must radiate. It would fall on the nucleus in a hundred-billionth of a second. But atoms live for ever. The planetary model turned out to be only half of the answer.
+* As many electrons as the number of the square
+The charge of the nucleus matched the number of the element’s square in the periodic table. The table, made from chemistry, suddenly got a physical meaning.
+! An atom is almost empty. If the nucleus were enlarged to the size of a pea, the atom would be the size of a stadium.
+@ 363, 365, 370 | 42
+& Sizes
+| r_{\text{atom}} \sim 10^{-10}\ \text{m} | atom
+| r_{\text{nucleus}} \sim 10^{-15}\ \text{m} | nucleus
+& Charge
+| q = Z e | nucleus
+| N_e = Z | electrons in a neutral atom
+& Scattering of an alpha particle
+| r_{min} = k \frac{2 Z e^2}{E_\text{k}} | it will not come nearer to the nucleus than this; $E_\text{k}$ is its energy
+& Density
+| m_{\text{nucleus}} \approx 0.9997 \, m_{\text{atom}} | almost all the mass is in the nucleus
+| \frac{V_{\text{nucleus}}}{V_{\text{atom}}} \sim 10^{-14} | share of the volume, approximately
+& Electron in an orbit
+| \frac{m v^2}{r} = k \frac{Z e^2}{r^2} | the attraction of the nucleus gives centripetal acceleration
+~ How near does an alpha particle come to a gold nucleus?
+: All the energy of 7.7 MeV goes into repulsion: $r = \frac{9 \cdot 10^9 \cdot 2 \cdot 79 \cdot (1.6 \cdot 10^{-19})^2}{7.7 \cdot 1.6 \cdot 10^{-13}} \approx 3 \cdot 10^{-14}\ \text{m}$.
+: The nucleus is smaller still, about $7 \cdot 10^{-15}\ \text{m}$. The particle did not even touch it, but the experiment gave an upper limit for its size.
+~ Why do we not fall through the floor if atoms are empty?
+: The emptiness is relative: the field of electrons fills it. When atoms come close, their shells repel, and the force grows quickly.
+: In the sense of nuclei your foot does not really touch the floor. Fractions of a nanometre are left between them.
+? A nucleus has a size of $10^{-15}$ m, an atom $10^{-10}$ m. What size in metres will the atom be if the nucleus is enlarged to 1 mm?
+= 100 m
+> An atom is $\frac{10^{-10}}{10^{-15}} = 100000$ times larger than a nucleus.
+> $0.001 \cdot 100000 = 100\ \text{m}$
+? The atomic number of gold is 79. How many electrons are there in a neutral atom?
+= 79
+> In a neutral atom the number of electrons equals the charge of the nucleus: 79.
+? One particle in 8000 bounced back. How many out of 400 thousand will bounce back?
+= 50
+> $\frac{400000}{8000} = 50$
+? Why did most alpha particles go straight through the foil?
++ An atom is almost empty
+- The foil is very soft
+- The particles have no charge
+> The nucleus takes up a tiny part of the atom, it is hard to get close to it.
+? How many layers of atoms are there in gold foil 0.3 μm thick if the diameter of an atom is 0.3 nm?
+= 1000
+> $\frac{300}{0.3} = 1000$
+? The energy of an alpha particle was doubled. How many times nearer will it come to the nucleus?
+= 2
+> $r_{min}$ is inversely proportional to the energy: $\frac{2}{1} = 2$ times.
+
+# atom/2 Bohr’s postulates
+< atomic/atom/1
+By the laws of ordinary physics an electron flying round a nucleus must radiate and soon fall on it. But atoms are stable. Bohr proposed two rules.
+The first: an electron can be only in special states with a definite energy. In them the atom does not radiate.
+The second: in a transition between states the atom gives off or absorbs one photon.
+$ h \nu = E_k - E_n | the energy of the photon equals the difference of the energies of the levels
+To rise to an upper level, an atom absorbs a photon. When it returns down, it gives it off. So the spectrum of a gas consists of separate lines.
+$ r_n = n^2 r_1 | radii of the orbits of hydrogen; $r_1 = 0.053\ \text{nm}$
+* Courage instead of a derivation
+In 1913 the twenty-seven-year-old Niels Bohr did not argue with the fact that the atom is stable. Bohr took it as a rule: in an allowed orbit an electron does not radiate, and that is all. Why would become clear ten years later.
+* Which orbits are allowed
+The angular momentum of an electron $m v r$ can equal only a whole number of portions $\hbar$. One portion is the first orbit, two the second. There are none in between, as there is no step number one and a half.
+* Radius of the first orbit
+Put Bohr’s condition together with Coulomb’s law, and you get 0.053 nm. This was exactly the size of the hydrogen atom known from experiments. It was the first triumph of the theory.
+* Speed of an electron
+In the first orbit it is 2200 km/s, this is $\frac{1}{137}$ of the speed of light. In a second an electron would make six and a half million billion turns.
+* The Franck–Hertz experiment
+Electrons were sent through mercury vapour while the voltage was raised smoothly. The current grew but fell sharply at 4.9 V, then at 9.8 V. The atoms took energy only in portions of 4.9 eV. And the vapour itself began to shine at a wavelength of 254 nm.
+* Why this is a direct proof
+$\frac{1240}{4.9} = 253\ \text{nm}$. As much as the atom took from the electron, so much it gave away as a photon. The levels exist whether they are excited by light or by a blow.
+* Where the theory ended
+It described hydrogen brilliantly but helium with its two electrons no longer. There are no orbits like tracks in an atom, there are clouds of probability. But the energy levels and the rule of frequencies have stayed for ever.
+! An atom does not absorb any photon but only one whose energy exactly equals the difference of two levels.
+@ 376, 379, 401 | 42
+& Radiation
+| h \nu = E_k - E_n | transition from the upper level $k$ to the lower level $n$
+| \nu = \frac{E_k - E_n}{h} | frequency
+| \lambda = \frac{h c}{E_k - E_n} | wavelength
+& Orbits
+| m v r = n \hbar | allowed orbits
+| r_n = n^2 r_1 | hydrogen, $r_1 = 0.053\ \text{nm}$
+| v_n = \frac{v_1}{n} | hydrogen, $v_1 = 2.2 \cdot 10^6\ \text{m}/\text{s}$
+& Atom with the nuclear charge Z and one electron
+| r_n = \frac{n^2}{Z} r_1 | radius of the orbit
+| v_n = \frac{Z}{n} v_1 | speed
+| E_n = -\frac{13.6 Z^2}{n^2} | energy, eV
+& The Franck–Hertz experiment
+| e \Delta U = E_2 - E_1 | distance between the drops of the current
+| \lambda = \frac{1240}{\Delta U} | wave at which the vapour shines, nm
+~ Why does the gas in a lamp shine only when the current is switched on?
+: At room temperature the average energy of a molecule is 0.04 eV, and several electronvolts are needed to reach the first excited level.
+: In a discharge electrons are accelerated by the field, strike atoms and raise them to upper levels. Returning, the atoms shine.
+~ What wave does an electron have in a stationary orbit?
+: Exactly one wave of the electron fits into the length of the first orbit $2\pi \cdot 0.053 = 0.33\ \text{nm}$, two into the second.
+: So orbits in between are impossible: the wave would cancel itself. This is how de Broglie explained Bohr’s condition.
+? An atom passed from the level –1.5 eV to the level –3.4 eV. Find the energy of the photon.
+= 1.9 eV
+> $E = -1.5 + 3.4 = 1.9\ \text{eV}$. The energy of the atom decreased, so a photon was given off.
+? The difference of the energies of two levels is 2.48 eV. Find the wavelength of the radiation in nanometres.
+= 500 nm
+> $\lambda = \frac{1240}{2.48} = 500\ \text{nm}$
+? How many times larger is the radius of the third orbit of hydrogen than that of the first?
+= 9
+> $\frac{r_3}{r_1} = 3^2 = 9$
+? When does an atom radiate light?
++ In a transition from an upper level to a lower one
+- All the time while the electron moves
+- In a transition from a lower level to an upper one
+> A photon carries away the extra energy.
+? Find the radius of the fourth orbit of hydrogen in nanometres. The radius of the first is 0.053 nm, round to hundredths.
+= 0.85 nm
+> $r = 4^2 \cdot 0.053 = 0.85\ \text{nm}$
+? In an experiment with a vapour the current drops every 2.1 V. Find the wavelength at which the vapour shines in nanometres. Round to a whole number.
+= 590 nm
+> $\lambda = \frac{1240}{2.1} = 590\ \text{nm}$. This is the yellow light of sodium.
+
+# atom/3 Energy levels
+< atomic/atom/2
+A simple formula gives the energies of the levels of the hydrogen atom. The lowest level is called the ground level, the others are excited.
+$ E_n = -\frac{13.6}{n^2} | energy of the level $n$ in electronvolts
+The minus means that the electron is bound to the nucleus. To tear it off an unexcited atom, 13.6 eV are needed. This is the ionisation energy.
+Transitions to the second level give the visible lines of hydrogen: a red one, a light blue one and two violet ones. Transitions to the first give ultraviolet.
+$ N = \frac{n (n - 1)}{2} | how many different lines a gas can give off if its atoms are excited to the level $n$
+* A staircase with different steps
+Levels are drawn as steps. The lowest is the ground state. There are 10.2 eV between the first and second, 1.9 between the second and third, then they get closer and closer and merge near zero.
+* Why the energy is negative
+Zero is an electron that has already left and stopped. A bound one lacks energy to be free, and this is written with a minus. The deeper it is, the greater the debt.
+* How long an excited atom lives
+Usually about $10^{-8}\ \text{s}$. Then the electron falls down, straight or by steps. There are levels where it stays hundreds of thousands of times longer, without them there would be no lasers.
+* Two ways to rise
+A photon must fit exactly, like a key in a lock. But the blow of an electron may be stronger than needed: the rest stays with the one that struck. So in a discharge all levels are excited at once.
+* Ionisation
+If the energy is more than 13.6 eV, the electron leaves altogether. Any such photon will do: the excess becomes the speed of the electron. Above zero there are no steps, any energy is possible.
+* Atoms with many electrons
+Sodium, iron and neon have their own staircases. There is no common formula, but the rule of frequencies is the same. Each element is known by its own set of differences.
+* Glowing colours
+A highlighter pen absorbs ultraviolet and rises high but comes down in two steps. The second step gives visible light. So it seems brighter than paper.
+! The higher the levels, the closer they are to each other. The largest gap is between the first and the second.
+@ 383, 394, 404 | 42
+& Hydrogen
+| E_n = -\frac{13.6}{n^2} | eV
+| E_{\text{ion}} = 13.6\ \text{eV} | to tear off an electron from the first level
+| E = 13.6 \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | energy of a photon in eV, $k > n$
+& Number of lines
+| N = \frac{n (n - 1)}{2} | from the level $n$ down by all paths
+& Ionisation by light
+| h \nu = E_{\text{ion}} + \frac{m v^2}{2} | the electron carries away the excess
+| \lambda_{max} = \frac{1240}{E_{\text{ion}}} | longest wave that still ionises, nm
+& Blow of an electron
+| \frac{m v^2}{2} \ge E_k - E_1 | to excite the level $k$
+~ What will happen to hydrogen if photons of 11 eV shine on it?
+: Nothing. 10.2 are needed to reach the second level, 12.1 to reach the third. There is no step like 11, and the gas is transparent.
+: But an electron with an energy of 11 eV will excite an atom: it gives away 10.2 and flies off with 0.8.
+~ Why does a watch glow in the dark?
+: The paint was charged with light: electrons rose and got stuck in traps of the crystal.
+: Heat gradually pushes them out, and they fall down giving off light. In a few hours the store runs out.
+? A hydrogen atom passed from the third level to the second. Find the energy of the photon, round to hundredths.
+= 1.89 eV
+> $E_2 = -\frac{13.6}{4} = -3.4\ \text{eV}$, $E_3 = -\frac{13.6}{9} = -1.51\ \text{eV}$.
+> $E = 3.4 - 1.51 = 1.89\ \text{eV}$. This is the red line.
+? What energy is needed to take a hydrogen atom from the first level to the second?
+= 10.2 eV
+> $E = 13.6 - 3.4 = 10.2\ \text{eV}$
+? Hydrogen atoms are excited to the fourth level. How many different lines can be seen in their spectrum?
+= 6
+> $N = \frac{4 \cdot 3}{2} = 6$
+? A photon with an energy of 5 eV met a hydrogen atom at the ground level. What will happen?
++ The atom will not absorb it
+- The atom will pass to the second level
+- The atom will lose its electron
+> At least 10.2 eV are needed, and there are no levels in between.
+? A photon of 15 eV tore an electron out of an unexcited hydrogen atom. With what energy did the electron fly away?
+= 1.4 eV
+> $E = 15 - 13.6 = 1.4\ \text{eV}$
+? What energy is needed to tear an electron off a hydrogen atom at the second level?
+= 3.4 eV
+> $E = \frac{13.6}{2^2} = 3.4\ \text{eV}$
+
+# atom/4 Hydrogen spectrum
+< atomic/atom/3
+The simplest atom gives the simplest spectrum. In visible light hydrogen has four lines: 656, 486, 434 and 410 nm. The schoolteacher Balmer guessed a formula for them, and 28 years later Bohr explained it.
+$ \frac{1}{\lambda} = R \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | $R = 1.097 \cdot 10^7\ \text{m}^{-1}$ is the Rydberg constant; $k > n$
+$ E = 13.6 \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | energy of the photon in electronvolts
+All lines with the same lower level $n$ are called a series.
+* To guess a formula from four numbers
+In 1885 Balmer noticed that the wavelengths are related like simple fractions. Balmer also predicted a fifth line, and it turned out to have been measured already. Why the formula works Balmer did not know.
+* The first three series
+Transitions to the first level give ultraviolet, the Lyman series. To the second, visible light, the Balmer series. To the third, infrared rays, the Paschen series.
+* Limit of a series
+The lines of each series crowd towards one edge. This is a transition from the very top, where the electron is almost free. For Balmer the edge is at 365 nm, for Lyman at 91 nm.
+* Adding frequencies
+A jump from the third level to the first gives a frequency equal to the sum of two: from the third to the second and from the second to the first. Ritz found this rule before levels appeared.
+* Ions like hydrogen
+Helium without one electron has one left, and the formula is the same, only the energies are four times greater. The lines of such helium were found in the light of stars and at first taken for a new kind of hydrogen.
+* The line that shows the Galaxy
+Cold hydrogen also radiates a radio wave of 21 cm. Dust does not stop it. The spiral arms of the Milky Way were drawn from this line.
+* The red colour of nebulae
+There are many pink clouds in pictures of space. This is hydrogen: the ultraviolet of hot stars tears off electrons, and as they return they pass the step 3 → 2 and shine at 656 nm.
+! In absorption cold hydrogen shows only the Lyman series: almost all its atoms are at the first level.
+@ 386, 387, 391 | 42
+& Wavelengths
+| \frac{1}{\lambda} = R \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | Balmer–Rydberg formula
+| \nu = R c \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | frequency; $R c = 3.29 \cdot 10^{15}\ \text{Hz}$
+| \lambda = \frac{1240}{E} | from the energy of the photon, nm
+& Series
+| n = 1 | Lyman series, ultraviolet
+| n = 2 | Balmer series, four lines are seen by the eye
+| n = 3 | Paschen series, infrared
+& Edges of the series
+| k = n + 1 | longest wave of a series
+| k \to \infty: \quad \lambda = \frac{n^2}{R} | shortest wave of a series
+& Connection of the lines
+| \nu_{31} = \nu_{32} + \nu_{21} | Ritz’s rule
+| \frac{1}{\lambda_{31}} = \frac{1}{\lambda_{32}} + \frac{1}{\lambda_{21}} | the same for wavelengths
+& Similar ions
+| E = 13.6 Z^2 \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | one electron, nuclear charge $Z$
+~ Why does hydrogen have only one electron but many lines?
+: Each atom gives off one photon at a time. But there are billions of billions of atoms in the tube, and they stand on different steps.
+: We see all the transitions at once. One single atom would shine in turn now with one line, now with another.
+~ How was it found that the formula is true for invisible lines too?
+: Balmer knew only the visible ones. Put in $n = 1$, and you get waves shorter than 122 nm.
+: Lyman looked for them in a vacuum, because air absorbs such ultraviolet, and in 1906 found them exactly where the formula promised.
+? A hydrogen atom passed from the fourth level to the second. Find the wavelength in nanometres. Round to a whole number.
+= 486 nm
+> $E = 13.6 \cdot \left( \frac{1}{4} - \frac{1}{16} \right) = 2.55\ \text{eV}$
+> $\lambda = \frac{1240}{2.55} = 486\ \text{nm}$, the light blue line.
+? Find the photon energy of the line of the Lyman series with the longest wave.
+= 10.2 eV
+> Transition 2 → 1: $E = 13.6 \cdot \left( 1 - \frac{1}{4} \right) = 10.2\ \text{eV}$.
+? The transition 3 → 2 gives a photon of 1.89 eV, 2 → 1 gives 10.2 eV. Find the energy of the photon in the transition 3 → 1. Round to tenths.
+= 12.1 eV
+> $E = 1.89 + 10.2 = 12.1\ \text{eV}$
+? Which lines of hydrogen are seen by the eye?
++ Transitions to the second level
+- Transitions to the first level
+- Transitions to the third level
+> This is the Balmer series: the energies of its photons are from 1.9 to 3 eV.
+? Find the shortest wavelength of the Balmer series in nanometres. Round to a whole number.
+= 365 nm
+> $E = \frac{13.6}{4} = 3.4\ \text{eV}$
+> $\lambda = \frac{1240}{3.4} = 365\ \text{nm}$
+? A helium ion with one electron passed from the second level to the first. Find the energy of the photon. The nuclear charge is 2.
+= 40.8 eV
+> $E = 13.6 \cdot 2^2 \cdot \left( 1 - \frac{1}{4} \right) = 40.8\ \text{eV}$
+
+# atom/5 Particle waves
+< atomic/quanta/5
+Light turned out to be both a wave and a particle. In 1924 Louis de Broglie asked: what if an electron is a wave too? Three years later electrons gave diffraction on a crystal.
+$ \lambda = \frac{h}{p} = \frac{h}{m v} | de Broglie wavelength
+$ \lambda = \frac{1.23}{\sqrt{U}} | electron that has passed a voltage of $U$ volts; $\lambda$ in nanometres
+The heavier and faster a body, the shorter its wave. That of an electron is the size of an atom, that of a ball unimaginably small.
+* A crystal instead of a grating
+Slits cannot be made for such a short wave. But in a crystal atoms stand in regular rows fractions of a nanometre apart. Davisson and Germer sent electrons at nickel, and they were reflected only at certain angles, like X-rays.
+* Rings on the screen
+George Thomson sent fast electrons through thin foil and saw rings. His father received the Nobel Prize for the electron being a particle, and the son for its being a wave.
+* One by one through two slits
+Send electrons one at a time. Each leaves a point on the screen. But thousands of points build up fringes. The electron did not split, but its wave went through both slits.
+* What kind of wave it is
+It is not matter that is spread out but probability. Where the wave is higher, the electron is found more often. The place of one hit cannot be predicted, only the share.
+* The answer to Bohr’s question
+A whole number of waves must fit into the orbit of an electron, otherwise the wave cancels itself. The allowed orbits follow at once: $2 \pi r = n \lambda$.
+* Uncertainty
+A wave cannot be gathered into a point without mixing different lengths. So the more exactly the place of a particle is known, the worse its momentum is known. This is a law of nature and not a weakness of instruments.
+* Electron microscope
+Accelerate electrons to 100 kV, and their wave becomes a hundred thousand times shorter than that of light. They are focused with magnets instead of glass. In this way viruses and single atoms were seen.
+! Momentum gives the wavelength, not size. A large molecule shows interference too if it flies slowly.
+@ 409, 411, 415, 418 | 41
+& Wavelength
+| \lambda = \frac{h}{m v} | any particle at $v$ much smaller than $c$
+| \lambda = \frac{h}{\sqrt{2 m E}} | through the kinetic energy
+| \lambda = \frac{h}{\sqrt{2 m e U}} | the charge $e$ has passed the voltage $U$
+| \lambda = \frac{1.23}{\sqrt{U}} | electron, in nanometres
+& Diffraction on a crystal
+| 2 d \sin \theta = k \lambda | Bragg’s condition
+& Wave in an orbit
+| 2 \pi r = n \lambda | a whole number of waves on the circle
+| m v r = n \hbar | the same condition in Bohr’s form
+& Uncertainty relation
+| \Delta x \, \Delta p \ge \frac{\hbar}{2} | place and momentum; $\hbar = 1.05 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+~ Why does a football not bend round the goal?
+: A ball of 0.43 kg flies at 20 m/s: $\lambda = \frac{6.63 \cdot 10^{-34}}{0.43 \cdot 20} \approx 8 \cdot 10^{-35}\ \text{m}$.
+: This is $10^{20}$ times smaller than the nucleus of an atom. There are no obstacles of such a size, and there is nowhere to notice the wave.
+~ Why does an electron not fall on the nucleus?
+: Lock it in the volume of the nucleus, and the uncertainty of its momentum becomes huge. Its energy would grow to tens of megaelectronvolts.
+: Attraction cannot hold so much. So the electron takes up a cloud the size of an atom, the smallest that pays.
+? An electron was accelerated by a voltage of 100 V. Find its wavelength in nanometres. Round to thousandths.
+= 0.123 nm
+> $\lambda = \frac{1.23}{\sqrt{100}} = 0.123\ \text{nm}$
+? A particle with a mass of $6.63 \cdot 10^{-27}$ kg flies at 1000 m/s. Find the wavelength in nanometres.
+= 0.1 nm
+> $\lambda = \frac{6.63 \cdot 10^{-34} \cdot 10^9}{6.63 \cdot 10^{-27} \cdot 1000} = 0.1\ \text{nm}$
+? The accelerating voltage was increased 9 times. How many times did the wavelength of the electron decrease?
+= 3
+> $\sqrt{9} = 3$
+? A proton and an electron fly at the same speed. Which has the longer wavelength?
++ The electron
+- The proton
+- It is the same
+> The mass of an electron is 1836 times smaller, so its momentum is smaller and its wave longer.
+? Two waves of an electron fit into the second orbit of hydrogen. The radius of the orbit is 0.212 nm. Find the wavelength. Round to hundredths, give the answer in nanometres.
+= 0.67 nm
+> $\lambda = \frac{2 \cdot 3.14 \cdot 0.212}{2} = 0.67\ \text{nm}$
+? Electrons with a wavelength of 0.2 nm are reflected from the layers of a crystal 0.2 nm apart. Find the glancing angle for the first order in degrees.
+= 30 °
+> $\sin \theta = \frac{0.2}{2 \cdot 0.2} = 0.5$, the angle is 30 degrees.
+
+# atom/6 Lasers
+< atomic/atom/3
+An excited atom can give off a photon by itself or under the action of a photon flying past. In the second case the new photon exactly repeats the first: the same frequency, phase and direction. This is stimulated emission, Einstein predicted it.
+If there are more excited atoms than ordinary ones, one photon gives birth to an avalanche of identical ones. To make it grow, the substance is put between two mirrors, one of them half-transparent. This is how a laser works.
+$ N = 2^k | number of photons after $k$ doublings
+A laser beam has one colour, is narrow and very bright. It is used to cut metal, treat eyes, send data along fibre and read discs.
+$ E = P t | energy of a pulse; $P$ is the power, $t$ is the duration
+* Three ways to meet a photon
+An atom at the bottom can absorb a photon. An atom at the top can fall by itself when it likes. Or it can fall from the push of a photon flying past and give off its exact copy. Einstein predicted the third way in 1916.
+* Why an ordinary medium does not amplify
+There are always more atoms at the bottom, so there are more absorptions than copies. For light to grow, there must be more upper ones than lower ones. This is called inversion.
+* Two levels are not enough
+Pump two levels with light, and at best they will be equal: a photon raises and lowers equally readily. A third level is needed where an atom stays while the others gather.
+* Ruby laser
+In 1960 Theodore Maiman wound a flash lamp round a ruby rod. Chromium ions flew up, quickly slid to a long-lived level and waited there for thousandths of a second. Then they all shone at once at 694 nm.
+* Mirrors
+They drive light along the rod to and fro, and it is stronger with every pass. The other directions fly out sideways. One mirror lets through a per cent or two, and this is the beam.
+* What kinds there are
+A helium–neon laser shines red, a carbon dioxide one cuts steel with an invisible beam of 10.6 μm. A semiconductor laser is smaller than a grain of rice, it is used in checkout scanners and in fibre links.
+* What light marching in step can do
+Measure the distance to the Moon, record a three-dimensional hologram, weld a retina, cool atoms almost to zero. All this is because its waves keep in step.
+! A laser does not create energy. It only gathers it into a narrow beam, and its efficiency is often low.
+@ 432, 435, 437 | 42
+& Stimulated emission
+| h \nu = E_2 - E_1 | one photon causes another, exactly the same
+| N_2 > N_1 | inversion: there are more atoms at the upper level
+| N = 2^k | photons after $k$ doublings
+& Beam
+| P = \frac{E}{t} | power of a pulse
+| I = \frac{P}{S} | intensity
+| \varphi \sim \frac{\lambda}{D} | divergence of a beam of width $D$
+& Ruby
+| \lambda = 694\ \text{nm} | red beam
+| h \nu = 1.79\ \text{eV} | energy of a quantum
+& Number of photons
+| N = \frac{P t \lambda}{h c} | in a pulse with the power $P$ and the length $t$
+& Spot
+| d \approx D + \varphi L | diameter at the distance $L$; $\varphi$ is the divergence, rad
+~ Why must you not look even at a weak laser pointer?
+: The power of a pointer is 5 mW, that of a lamp 10 W. But the lens of the eye gathers the beam into a point of 10–20 μm, and the intensity there is hundreds of times greater than from the Sun.
+: There is no pain, but the cells of the retina die in fractions of a second and do not recover.
+~ How many atoms are needed for a ruby to flash?
+: A pulse of 1 J has $\frac{1}{1.79 \cdot 1.6 \cdot 10^{-19}} \approx 3.5 \cdot 10^{18}$ photons. As many chromium ions must come down.
+: A cubic centimetre of ruby has $1.6 \cdot 10^{19}$ of them, so a rod as thick as a pencil is enough.
+? A laser pulse lasts 10 ns and carries an energy of 0.5 J. Find the power in megawatts.
+= 50 MW
+> $P = \frac{0.5}{10 \cdot 10^{-9}} = 5 \cdot 10^7\ \text{W}$, that is 50 MW.
+? A laser takes 20 W from the mains and gives a beam with a power of 5 W. Find the efficiency.
+= 25 %
+> $\eta = \frac{5}{20} \cdot 100 = 25 \%$
+? One photon started an avalanche in which their number doubled 8 times. How many photons are there now?
+= 256
+> $2^8 = 256$
+? How does laser light differ from the light of a lamp?
++ All its waves are the same and in step
+- It is faster
+- It is always red
+> The photons of a laser are exact copies of each other, so the beam is narrow and has one colour.
+? A laser beam has a divergence of 0.001 rad and a width of 2 mm at the start. How wide will the spot be at 100 m? Give the answer in centimetres.
+= 10.2 cm
+> $d = 0.2 + 0.001 \cdot 10000 = 10.2\ \text{cm}$
+? A transition in a laser gives photons of 1.24 eV. Find the wavelength in nanometres.
+= 1000 nm
+> $\lambda = \frac{1240}{1.24} = 1000\ \text{nm}$, an invisible infrared beam.
+
+# nucleus/1 Protons and neutrons
+< atomic/atom/1
+A nucleus consists of protons and neutrons. Together they are called nucleons. A proton has a positive charge, a neutron has no charge. Their masses are almost equal and about 1840 times greater than the mass of an electron.
+$ A = Z + N | $A$ is the mass number; $Z$ is the number of protons; $N$ is the number of neutrons
+A nucleus is written like this: ${}^{A}_{Z}X$. The mass number is above, the charge below. For example, the nucleus ${}^{23}_{11}Na$ has 11 protons and 12 neutrons.
+The volume of a nucleus is proportional to the number of nucleons, so all nuclei are equally dense. A cubic centimetre of such matter would weigh hundreds of millions of tons.
+$ R \approx 1.2 \cdot 10^{-15} \sqrt[3]{A} | radius of a nucleus, m
+* How the proton was found
+In 1919 Rutherford bombarded nitrogen with alpha particles. Light particles with a charge of +1 flew out of it, nuclei of hydrogen. They turned out to be a building block of all nuclei, and Rutherford called them protons.
+* Something was missing
+The charge of helium is 2, but its mass is 4. Where did two more units come from? Physicists thought that there were extra protons in the nucleus together with electrons. But such a light electron cannot be locked in a nucleus: it has not enough room.
+* How the neutron was caught
+In 1932 James Chadwick studied strange rays from beryllium. They went through lead but knocked protons out of paraffin wax. From the recoil Chadwick found a mass almost equal to that of a proton. The particle had no charge.
+* Why the neutron is so useful
+The nucleus does not repel it. Even a very slow neutron comes right up and goes inside. That is why it starts the fission of uranium.
+* A lonely neutron does not live
+Outside a nucleus it turns into a proton, an electron and an antineutrino in about 15 minutes. But in a firm nucleus it stays for ever: decay does not pay there.
+* A drop
+A nucleus is like a drop of water: its density is the same everywhere, the particles hold on to their neighbours. Add nucleons, and the drop grows but does not get denser.
+* A star of neutrons
+When a big star collapses, its heart is squeezed into a ball with a radius of about 10 km. This is almost one giant nucleus, one and a half times heavier than the Sun.
+! The number of protons defines the element. If it changes, you get another element.
+@ 495, 500, 502 | 43
+& Composition
+| A = Z + N | mass number
+| N = A - Z | neutrons
+| {}^{A}_{Z}X | notation of a nucleus
+& Size and density
+| R \approx 1.2 \cdot 10^{-15} \sqrt[3]{A} | radius, m
+| \rho \approx 2.3 \cdot 10^{17}\ \text{kg}/\text{m}^3 | almost the same for all nuclei
+& Masses
+| m_p = 1.00728\ \text{u} | proton, this is 938.27 MeV
+| m_n = 1.00866\ \text{u} | neutron, this is 939.57 MeV
+| 1\ \text{u} = 1.66 \cdot 10^{-27}\ \text{kg} | a twelfth of the mass of a carbon-12 atom
+~ How was a particle without a charge weighed?
+: A neutron collided with nuclei of hydrogen and nitrogen. It gave them different speeds, and Chadwick measured these speeds.
+: The laws of conservation of momentum and energy for two collisions gave two equations with two unknowns: the speed and mass of the neutron.
+~ Why are neutrons slowed down with water and not lead?
+: A small ball bounces off a wall with almost no loss of speed. But to a ball of the same mass it can pass on all its motion.
+: A hydrogen nucleus weighs as much as a neutron, so water slows it down in about twenty collisions. In lead thousands would be needed.
+? How many neutrons are there in the uranium nucleus ${}^{238}_{92}U$?
+= 146
+> $N = 238 - 92 = 146$
+? A nucleus has 26 protons and 30 neutrons. Find the mass number.
+= 56
+> $A = 26 + 30 = 56$. This is iron.
+? How many times larger is the radius of a nucleus with the mass number 216 than with the mass number 8?
+= 3
+> Cube roots: $6$ and $2$. The ratio of the radii is $\frac{6}{2} = 3$.
+? What defines the place of an element in the periodic table?
++ The number of protons
+- The number of neutrons
+- The mass of the atom
+> The atomic number equals the charge of the nucleus, that is the number of protons.
+? Find the radius of a nucleus with the mass number 27 in units of $10^{-15}$ m.
+= 3.6
+> $R = 1.2 \cdot \sqrt[3]{27} = 1.2 \cdot 3 = 3.6$
+? How many nucleons in all are there in a molecule of water made of hydrogen-1 and oxygen-16?
+= 18
+> $2 \cdot 1 + 16 = 18$
+
+# nucleus/2 Isotopes
+< atomic/nucleus/1
+Isotopes are varieties of one element with equal numbers of protons but different numbers of neutrons. Chemically they hardly differ, but their nuclear properties can be quite different.
+Hydrogen has three isotopes: the ordinary one, deuterium with one neutron and tritium with two. Tritium is radioactive. Water with deuterium is about 11 % heavier than ordinary water.
+$ M = \frac{p_1 M_1 + p_2 M_2}{100} | average atomic mass; $p_1$ and $p_2$ are the shares of the isotopes in per cent
+So the masses in the periodic table are often fractional: chlorine has 35.5.
+Isotopes help to find the age of finds by carbon-14, to follow the movement of substances in the body and to treat tumours.
+* One place in the table
+The word “isotope” means “the same place” in Greek. Soddy invented it on seeing that substances with different radioactivity cannot be told apart chemically and belong in one square.
+* How they were seen
+Aston sent neon ions through an electric and a magnetic field. Instead of one line two appeared on the plate, with masses 20 and 22. Ordinary neon turned out to be a mixture.
+* Why chemistry does not tell them apart
+Electrons decide the chemistry, and isotopes have equal numbers of them. The nucleus in the middle is slightly heavier, that is all. Hydrogen is an exception: deuterium is twice as heavy, and the difference is noticeable.
+* Separating uranium
+The mass of uranium-235 is only 1.3 % less than that of 238. For the fuel of power stations its share is raised from 0.7 to 3–5 %. A gas with uranium is spun in centrifuges, and the heavy one goes to the wall slightly more readily.
+* A clock inside a tree
+Cosmic rays make carbon-14 in the air all the time. A living tree gets it by breathing. After its death the store is not refilled and decreases, and what is left shows the age.
+* Labelled atoms
+Add a little radioactive phosphorus to a fertiliser, and a counter will show where it went in the plant. In this way a doctor watches how the thyroid gland collects iodine.
+* The temperature of ancient seas
+Water has light and heavy oxygen. The colder the sea, the more of the heavy one goes into shells. They tell the climate of millions of years ago.
+! Isotopes also have equal numbers of electrons, so they can hardly be separated chemically.
+@ 498, 502 | 43
+& Isotopes
+| Z_1 = Z_2, \quad N_1 \ne N_2 | one element, different numbers of neutrons
+| M = \frac{p_1 M_1 + p_2 M_2}{100} | average mass; $p$ are the shares in per cent
+& Number of nuclei
+| N = \frac{m}{M} N_A | in a sample of mass $m$
+& Separation by mass
+| R = \frac{m v}{q B} | the heavy isotope goes along an arc of larger radius
+& Hydrogen
+| {}^{1}_{1}H, \; {}^{2}_{1}H, \; {}^{3}_{1}H | protium, deuterium, tritium
+~ Why is the mass of chlorine 35.5 if there is no half of a nucleon?
+: No atom of chlorine weighs 35.5. Three quarters weigh 35, a quarter 37.
+: The table gives the average. In the same way “2.3 children per family” does not mean that somewhere there is 0.3 of a child.
+~ Can one drink heavy water?
+: A sip will do no harm, ordinary water has it too, about 0.015 %.
+: But if it replaces a noticeable part of the water in the body, reactions in the cells slow down. Mice die when about a third is replaced.
+? Chlorine consists of 75 % of an isotope with mass 35 and 25 % of one with mass 37. Find the average mass.
+= 35.5
+> $M = \frac{75 \cdot 35 + 25 \cdot 37}{100} = 35.5$
+? By how many neutrons does the uranium-238 nucleus have more than the uranium-235 nucleus?
+= 3
+> The protons are equal in number: $238 - 235 = 3$.
+? Boron consists of 20 % boron-10 and 80 % boron-11. Find the average mass.
+= 10.8
+> $M = \frac{20 \cdot 10 + 80 \cdot 11}{100} = 10.8$
+? How do the nuclei of isotopes of one element differ?
++ The number of neutrons
+- The number of protons
+- In charge
+> The charge of their nuclei is the same, otherwise they would be different elements.
+? The average mass of an element is 63.6. It consists of isotopes with masses 63 and 65. Find the share of the heavy one in per cent.
+= 30 %
+> $p = \frac{63.6 - 63}{65 - 63} \cdot 100 = 30 \%$
+? How many atoms are there in 1 g of uranium-238? Give the answer in units of $10^{21}$, round to hundredths.
+= 2.53
+> $N = \frac{1}{238} \cdot 6.02 \cdot 10^{23} = 2.53 \cdot 10^{21}$
+
+# nucleus/3 Nuclear forces
+< atomic/nucleus/1
+Protons repel each other, but a nucleus does not fly apart. Nuclear forces hold it, the strongest in nature.
+They are about 100 times stronger than electric ones but act only at very small distances, the size of a nucleon itself.
+$ r \approx 2 \cdot 10^{-15}\ \text{m} | range of the nuclear forces
+These forces do not care whether they meet a proton or a neutron. Each nucleon attracts only its nearest neighbours.
+$ F = k \frac{e^2}{r^2} | force of repulsion of two protons
+In large nuclei all protons repel one another, but the nuclear forces hold only neighbours. So heavy nuclei need extra neutrons, and the heaviest are unstable.
+* Hook-and-loop tape
+Two strips of hook-and-loop tape feel nothing until they touch. Once they touch, you cannot tear them apart. Nuclear forces behave alike: beyond two or three femtometres there are none.
+* Only with neighbours
+Each nucleon has no more than about ten close neighbours and holds nobody farther away. So the binding energy grows in proportion to the number of nucleons and not to its square.
+* Why nucleons do not stick together into a point
+Nearer than half a femtometre attraction gives way to strong repulsion. So nucleons keep their distance, and the density of all nuclei is the same.
+* The carrier
+In 1935 Hideki Yukawa suggested that nucleons exchange a particle more than two hundred times heavier than an electron. Twelve years later the pi meson was found in cosmic rays. The heavier the carrier, the shorter its path.
+* Where they really come from
+Nucleons are made of quarks held by gluons. The nuclear force is a weak echo of this bond outside, as the attraction of molecules is an echo of the electric forces inside them.
+* The limit for a nucleus
+The repulsion of protons grows faster than the attraction. After lead and bismuth with its 83 protons there are no more stable nuclei. The heaviest element ever made has the number 118.
+* Magic numbers
+Nuclei with 2, 8, 20, 28, 50, 82 protons or 126 neutrons are especially firm. Nucleons in a nucleus fill shells too, like electrons in an atom.
+! Nuclear forces are neither a continuation of electric ones nor gravity. This is another kind of interaction, the strong one.
+@ 504, 505 | 43
+& Comparison of forces
+| F_{\text{nuc}} \approx 100 F_{\text{el}} | at distances inside a nucleus
+| r \approx 2 \cdot 10^{-15}\ \text{m} | farther away nuclear forces vanish
+| F = k \frac{e^2}{r^2} | repulsion of two protons
+& Independence of charge
+| F_{pp} \approx F_{nn} \approx F_{pn} | charge does not matter to nuclear forces
+& The carrier
+| r \approx \frac{\hbar}{m c} | range of the force through the mass of the carrier $m$
+| m_\pi \approx 140\ \text{MeV}/c^2 | pi meson: this gives about $1.4 \cdot 10^{-15}\ \text{m}$
+& Stable nuclei
+| N \approx Z | light nuclei
+| N \approx 1.5 Z | the heaviest
+~ Why is there no nucleus of neutrons alone?
+: The attraction between two neutrons is just slightly weaker than needed to hold them together. And an extra neutron also turns into a proton.
+: A neutron star is an exception. There gravity holds the neutrons together.
+~ How many times greater is the electric force of two protons than their gravity?
+: $\frac{k e^2}{G m^2} = \frac{9 \cdot 10^9 \cdot 2.56 \cdot 10^{-38}}{6.67 \cdot 10^{-11} \cdot 2.79 \cdot 10^{-54}} \approx 1.2 \cdot 10^{36}$.
+: So in the world of nuclei gravity is forgotten altogether.
+? With what force do two protons repel each other at a distance of $2 \cdot 10^{-15}$ m? Round to tenths.
+= 57.6 N
+> $F = \frac{9 \cdot 10^9 \cdot (1.6 \cdot 10^{-19})^2}{(2 \cdot 10^{-15})^2} = 57.6\ \text{N}$
+> A huge force for a particle: this is what nuclear attraction overcomes.
+? How many neutrons are there per proton in lead ${}^{208}_{82}Pb$? Round to hundredths.
+= 1.54
+> $N = 208 - 82 = 126$
+> $\frac{126}{82} = 1.54$
+? The distance between protons grew 5 times. How many times weaker did the electric repulsion become?
+= 25
+> $5^2 = 25$. And nuclear forces would vanish almost completely at such a distance.
+? Between which particles do nuclear forces act?
++ Between any nucleons
+- Only between protons
+- Between protons and electrons
+> The strong interaction does not depend on charge, but it does not act on electrons.
+? Find the energy of repulsion of two protons at a distance of $2 \cdot 10^{-15}$ m in MeV. Round to hundredths.
+= 0.72 MeV
+> $E = \frac{9 \cdot 10^9 \cdot 1.6 \cdot 10^{-19}}{2 \cdot 10^{-15} \cdot 10^6} = 0.72\ \text{MeV}$
+? The electric force of two protons is $1.2 \cdot 10^{36}$ times greater than their gravity, and the nuclear force is another 100 times stronger. How many times greater is the nuclear force than gravity? Give the answer in units of $10^{38}$.
+= 1.2
+> $1.2 \cdot 10^{36} \cdot 100 = 1.2 \cdot 10^{38}$
+
+# nucleus/4 Binding energy
+< atomic/nucleus/3
+The mass of a nucleus is always less than the sum of the masses of its protons and neutrons. This difference is called the mass defect. It turned into the energy given off when the nucleus was put together.
+$ \Delta m = Z m_p + N m_n - m_{\text{nuc}} | mass defect
+$ E = \Delta m \, c^2 | binding energy; so much is needed to take the nucleus apart
+It is handy to count in atomic mass units: 931.5 MeV correspond to one unit.
+$ E = 931.5 \cdot \Delta m | $E$ in megaelectronvolts, $\Delta m$ in u
+The binding energy per nucleon shows how firm a nucleus is. It is greatest for nuclei near iron, about 8.8 MeV. So both the fission of heavy nuclei and the fusion of light ones give energy.
+* Where the mass has gone
+Weigh two protons and two neutrons separately, then a helium nucleus. The nucleus is almost one per cent lighter. When it was put together, energy flew away, and mass with it: this is how $E = m c^2$ works.
+* A pit
+A ball in a pit will not come out by itself, it must be lifted. A nucleon in a nucleus is in a pit too. The binding energy is how much must be spent to pull everyone up.
+* How much this is
+Putting together one gram of helium from nucleons gives off 680 billion joules. This is the burning of more than twenty tons of coal.
+* The hill of iron
+Plot the energy per nucleon against the mass number. The graph grows quickly, reaches its peak at iron and nickel and slowly comes down to uranium. One can climb this hill from two sides.
+* Two roads to energy
+On the left light nuclei fuse, on the right heavy ones split. In both cases nucleons settle deeper, and the difference is given off. Nothing can be got from iron.
+* Why helium is special
+Helium-4 has an energy of 7.1 MeV per nucleon, much more than its neighbours. So heavy nuclei throw out precisely helium and not single protons.
+* The end of a star
+Step by step a star fuses hydrogen into helium, helium into carbon, and so on up to iron. At iron the fuel ends, and the heart of a big star collapses in a second.
+! Binding energy is not a store inside a nucleus but what it lacks to fall apart into single nucleons.
+@ 500, 505, 507 | 43
+& Mass defect
+| \Delta m = Z m_p + N m_n - m_{\text{nuc}} | through the mass of the nucleus
+| \Delta m = Z m_H + N m_n - m_{\text{at}} | through the mass of the atom; $m_H$ is the mass of a hydrogen atom
+& Energy
+| E_{\text{b}} = \Delta m \, c^2 | in joules
+| E_{\text{b}} = 931.5 \cdot \Delta m | in MeV if $\Delta m$ is in u
+| \varepsilon = \frac{E_{\text{b}}}{A} | binding energy per nucleon: the greater it is, the firmer the nucleus
+| \varepsilon_{max} \approx 8.8\ \text{MeV} | for nuclei near iron
+& Tearing off one particle
+| E_n = 931.5 (m_{A-1} + m_n - m_A) | neutron separation energy, MeV
+& Energy per nucleon, MeV
+| \varepsilon({}^{2}H) = 1.1 | deuterium
+| \varepsilon({}^{4}He) = 7.1 | helium
+| \varepsilon({}^{56}Fe) = 8.8 | iron
+| \varepsilon({}^{235}U) = 7.6 | uranium
+~ Why is mass not checked when coal burns?
+: It decreases too, but by a tiny amount. A ton of coal gives $3 \cdot 10^{10}\ \text{J}$, this is $\frac{3 \cdot 10^{10}}{9 \cdot 10^{16}} \approx 3 \cdot 10^{-7}\ \text{kg}$.
+: Scales will not notice a third of a milligram per ton. For nuclei the difference reaches one per cent.
+~ Where do gold and uranium come from if a star stops at iron?
+: Energy must be spent to put together a heavier nucleus. There is enough of it in the explosion of a star or the collision of two neutron stars.
+: There are so many neutrons there that nuclei snatch them up before they can decay. The gold in a ring once lived through such a catastrophe.
+? The mass defect of the helium-4 nucleus is 0.0304 u. Find the binding energy per nucleon, round to tenths.
+= 7.1 MeV
+> $E = 931.5 \cdot 0.0304 = 28.3\ \text{MeV}$
+> Per nucleon: $\frac{28.3}{4} = 7.1\ \text{MeV}$.
+? The mass defect of a nucleus is 0.1 u. Find its binding energy.
+= 93.15 MeV
+> $E = 931.5 \cdot 0.1 = 93.15\ \text{MeV}$
+? The binding energy of the iron-56 nucleus is 492 MeV. How much is there per nucleon? Round to tenths.
+= 8.8 MeV
+> $\frac{492}{56} = 8.8\ \text{MeV}$
+? Which nuclei are the firmest?
++ Medium ones, near iron
+- The heaviest
+- The lightest
+> They have the greatest binding energy per nucleon.
+? The mass of the deuterium nucleus is 0.00239 u less than the sum of the masses of a proton and a neutron. Find its binding energy. Round to hundredths.
+= 2.23 MeV
+> $E = 931.5 \cdot 0.00239 = 2.23\ \text{MeV}$
+? The binding energy of a nucleus is 1800 MeV, 7.5 MeV per nucleon. Find the mass number.
+= 240
+> $A = \frac{1800}{7.5} = 240$
+
+# radioactivity/1 Alpha, beta and gamma radiation
+< atomic/nucleus/1
+Some nuclei are unstable and decay by themselves. This is radioactivity, Becquerel discovered it, and Marie and Pierre Curie studied it.
+Alpha particles are nuclei of helium ${}^4_2He$. A sheet of paper stops them. Beta particles are fast electrons, aluminium several millimetres thick protects from them. Gamma rays are photons of high energy, and a thick layer of lead or concrete is needed for protection.
+In a magnetic field alpha and beta particles are deflected opposite ways, but gamma rays go straight: they have no charge.
+$ I = \frac{I_0}{2^{x/d}} | attenuation of gamma rays; $d$ is the thickness of the layer that stops half; $x$ is the thickness of the shield
+* A plate in a drawer
+In 1896 Henri Becquerel wrapped a photographic plate in black paper, put a uranium salt on top and waited for the sun. The weather turned bad, so it all went into a drawer, and later the plate was developed. There was a clear trace on it: the salt radiated by itself.
+* Polonium and radium
+Marie and Pierre Curie noticed that uranium ore radiates more strongly than uranium itself. They processed tons of ore in a shed and separated two new elements. Radium glowed in the dark.
+* Three rays
+Rutherford put a sample in a lead well and switched on a magnetic field. The ray split into three. One went slightly aside, the second strongly the other way, the third did not notice the field.
+* How each loses energy
+An alpha particle is heavy and has a double charge. It tears electrons out of every atom it meets and goes only a few centimetres in air. An electron flies metres, a gamma quantum hundreds of metres.
+* Where gamma rays come from
+After a decay the nucleus often stays excited, like an atom. Coming down to a lower level, it gives off a photon. But the step here is hundreds of thousands of times greater, so this is not light but a gamma ray.
+* Beta plus
+If there are too many protons in a nucleus, one turns into a neutron, and a positron flies out. Such nuclei are made in accelerators and used in scanners.
+* How an alpha particle gets out
+It has not enough energy to climb over the barrier of the nucleus. But the particle has a wave, and a tiny part of the wave seeps through the wall. This is the tunnel effect, without it uranium would not decay.
+! The electron of beta decay did not sit in the nucleus beforehand. It is born when a neutron turns into a proton.
+@ 446, 449, 452 | 43
+& Radiations
+| \alpha: \; {}^{4}_{2}He | nuclei of helium, a sheet of paper stops them
+| \beta: \; {}^{0}_{-1}e | electrons, several millimetres of aluminium stop them
+| \gamma: \; E = h \nu | photons, lead weakens them
+& Protection
+| I = \frac{I_0}{2^{x/d}} | $d$ is the half-value layer
+| I = \frac{I_0}{2^n} | $n$ such layers
+| \frac{I_1}{I_2} = \frac{r_2^2}{r_1^2} | protection by distance
+& Speeds and range
+| v_\alpha \approx 0.05 c | goes 3–8 cm in air
+| v_\beta \text{to} 0.99 c | goes metres in air
+| v_\gamma = c | about 100 m of air stop half
+~ Why did Marie Curie fall ill, and why are her notebooks still kept in lead?
+: The harm of radiation was not known then. She carried test tubes with radium in her pocket and kept them in her desk.
+: The half-life of radium is 1600 years. In a hundred years its amount in the notebooks has decreased by only 4 %.
+~ Why is the Earth hot inside?
+: Uranium, thorium and potassium-40 are still decaying in its depths. This gives about half of the heat that comes from inside.
+: Without it the planet would have cooled much more, so there would be fewer volcanoes and less motion of the continents.
+? A layer of lead 1.3 cm thick weakens gamma rays twofold. How many times will a layer of 3.9 cm weaken them?
+= 8
+> Half-value layers: $\frac{3.9}{1.3} = 3$.
+> $2^3 = 8$
+? How many nucleons in all do two alpha particles carry away from a nucleus?
+= 8
+> There are 4 nucleons in each: $2 \cdot 4 = 8$.
+? Concrete 6 cm thick weakens rays twofold. What layer will weaken them 16 times? Give the answer in centimetres.
+= 24 cm
+> $16 = 2^4$, four layers are needed: $4 \cdot 6 = 24\ \text{cm}$.
+? Which radiation goes deepest?
++ Gamma radiation
+- Alpha radiation
+- Beta radiation
+> Photons have no charge, so they interact with matter less often.
+? A sheet of a material with a half-value layer of 2 cm is 10 cm thick. What part of gamma rays will pass? Give the answer in per cent, round to tenths.
+= 3.1 %
+> $\frac{100}{2^5} = 3.1 \%$
+? A counter 2 m from a small source shows 900 pulses a minute. How many will it show at 6 m? Neglect absorption.
+= 100
+> $\frac{900}{3^2} = 100$
+
+# radioactivity/2 Displacement rules
+< atomic/radioactivity/1
+In a decay the charge and the number of nucleons are conserved. So the sums of the upper and lower numbers on the left and right are equal.
+$ {}^{A}_{Z}X \to {}^{A-4}_{Z-2}Y + {}^{4}_{2}He | alpha decay: the element shifts two squares towards the beginning of the table
+$ {}^{A}_{Z}X \to {}^{A}_{Z+1}Y + {}^{0}_{-1}e | beta decay: one square towards the end of the table
+In beta decay an antineutrino also flies out, an almost elusive particle without charge. Gamma radiation does not change the numbers: the nucleus simply drops its extra energy.
+Heavy nuclei decay many times in a row until a stable one comes out, usually lead.
+* Who noticed the rule
+In 1913 Frederick Soddy and Kasimir Fajans collected data on dozens of transformations and saw an order: alpha is always two squares back, beta one forward. So chemistry got a map of decays.
+* The alchemists’ dream came true
+One element really turns into another. When Soddy understood this and exclaimed “Rutherford, this is transmutation!”, Rutherford asked not to say that word, lest they be taken for alchemists.
+* How to check an equation
+Add the upper numbers on the right and left, then the lower ones. If they do not agree, you have forgotten a particle. An electron has –1 below, and this helps to balance the charge.
+* What the neutron does
+In beta decay one neutron becomes a proton. There are as many nucleons but one more proton. So the mass is almost the same, and the element is already different.
+* Beta plus and capture
+The reverse change is possible too: a proton becomes a neutron. The nucleus either gives off a positron or pulls in an electron from the nearest shell. In both cases the shift is one square back.
+* Four families
+The mass number changes only by 4, so all heavy nuclei fall into four series. Uranium-238 ends with lead-206, uranium-235 with lead-207, thorium-232 with lead-208. The fourth series has almost died out, it is too short-lived.
+* Gas from the basement
+The uranium series has radon, a heavy radioactive gas. It seeps out of the ground and gathers in basements. An open window solves almost the whole problem.
+! Only alpha decay changes the mass number, by 4 at once. Begin with it when you count the decays.
+@ 477, 480, 483 | 43
+& Rules
+| {}^{A}_{Z}X \to {}^{A-4}_{Z-2}Y + {}^{4}_{2}He | alpha decay
+| {}^{A}_{Z}X \to {}^{A}_{Z+1}Y + {}^{0}_{-1}e + \overline{\nu} | beta decay, an antineutrino flies out too
+| {}^{A}_{Z}X^* \to {}^{A}_{Z}X + \gamma | gamma radiation: the nucleus is the same
+& Chain of decays
+| N_\alpha = \frac{A_1 - A_2}{4} | number of alpha decays
+| N_\beta = 2 N_\alpha - (Z_1 - Z_2) | number of beta decays
+& Beta plus decay
+| {}^{A}_{Z}X \to {}^{A}_{Z-1}Y + {}^{0}_{+1}e + \nu | a positron and a neutrino fly out
+| {}^{A}_{Z}X + {}^{0}_{-1}e \to {}^{A}_{Z-1}Y + \nu | capture of an electron from a shell
+& Series
+| A = 4n + 2 | uranium-238 series, to lead-206
+| A = 4n + 3 | uranium-235 series, to lead-207
+| A = 4n | thorium-232 series, to lead-208
+~ How does radium get into ore if it lives only 1600 years?
+: It is born from uranium all the time and decays all the time. When as much comes as goes, its amount does not change.
+: It is like water in a bath with the tap and the drain open. There is about a third of a gram of radium per ton of uranium.
+~ Can the same element come out after decays?
+: Yes. One alpha decay is minus two, two beta decays are plus two. The charge is the same, and the mass number is 4 less.
+: In this way uranium-238 turns through thorium and protactinium into uranium-234, an isotope of the same uranium.
+? Uranium ${}^{238}_{92}U$ became lead ${}^{206}_{82}Pb$ after a chain of decays. How many beta decays were there?
+= 6
+> Alpha decays: $\frac{238 - 206}{4} = 8$.
+> They would decrease the charge by 16, to $92 - 16 = 76$.
+> But it is 82, so there were $82 - 76 = 6$ beta decays.
+? The nucleus ${}^{226}_{88}Ra$ underwent alpha decay. Find the charge of the new nucleus.
+= 86
+> $Z = 88 - 2 = 86$. This is radon.
+? The nucleus ${}^{14}_{6}C$ underwent beta decay. Find the charge of the new nucleus.
+= 7
+> $Z = 6 + 1 = 7$. Carbon became nitrogen.
+? How does the mass number change in beta decay?
++ It does not change
+- It decreases by 1
+- It decreases by 4
+> A neutron turns into a proton, the total number of nucleons stays the same.
+? Thorium ${}^{232}_{90}Th$ became lead ${}^{208}_{82}Pb$ after a chain of decays. How many alpha decays were there?
+= 6
+> $\frac{232 - 208}{4} = 6$
+? The nucleus ${}^{22}_{11}Na$ gave off a positron. Find the charge of the new nucleus.
+= 10
+> $Z = 11 - 1 = 10$. Sodium became neon.
+
+# radioactivity/3 Decay law
+< atomic/radioactivity/1
+It is impossible to predict when a single nucleus will decay. But if there are many, exactly half decay in a certain time. This time is the half-life.
+$ N = N_0 \cdot 2^{-t/T} | $N_0$ is the number of nuclei at the start; $T$ is the half-life; $N$ is the number left
+After two half-lives a quarter is left, after three an eighth. The half-lives of different substances run from fractions of a second to billions of years. Neither heating nor pressure affects them.
+$ A = \frac{0.693 N}{T} | activity: number of decays per second, Bq; $T$ in seconds
+Carbon-14 with its half-life of 5700 years tells the age of ancient finds.
+* Coins
+Toss a hundred coins and take away all the heads. About fifty are left. Toss them, and about twenty-five are left. No coin knows its fate, but the law for all of them is exact.
+* Nuclei do not grow old
+A nucleus that has lived a billion years does not differ from a new one. The probability of decaying in the next second is the same for both. It is not like this with people and machines.
+* A huge range
+Polonium-214 lives fractions of a millisecond, iodine-131 8 days, caesium-137 30 years, uranium-238 4.5 billion years. So with some the first days are dangerous, with others centuries.
+* Fast or long
+The shorter the half-life, the more decays a second. A substance that lives for billions of years radiates weakly. The middle is the most dangerous: it radiates noticeably and does not vanish within a human life.
+* Ten half-lives
+In ten half-lives there is a thousand times less of a substance: $2^{10} = 1024$. This rule is used to decide how long to store waste.
+* The age of the Earth
+In minerals uranium turns into lead. Compare how much is left and how much has gathered, and you learn when the stone became solid. For meteorites this gives 4.55 billion years.
+* The limit of the carbon clock
+Carbon-14 is good up to 50 thousand years: after that less than a per cent is left, and noise is stronger than the signal. Dinosaur bones cannot be checked with it, potassium is taken for them.
+! In two half-lives not all the substance decays but three quarters. Each time half of what is left decays.
+@ 486, 489, 492 | 43
+& Law
+| N = N_0 \cdot 2^{-t/T} | nuclei left
+| N_{\text{dec}} = N_0 (1 - 2^{-t/T}) | decayed
+| m = m_0 \cdot 2^{-t/T} | mass of what has not decayed
+| N = N_0 e^{-\lambda t} | the same through the decay constant
+& Decay constant
+| \lambda = \frac{\ln 2}{T} = \frac{0.693}{T} | probability of decay per second
+| \tau = \frac{1}{\lambda} | mean lifetime of a nucleus
+& Activity
+| A = \lambda N | number of decays per second, Bq
+| A = A_0 \cdot 2^{-t/T} | decreases just as the number of nuclei does
+& Age of a find
+| t = T \log_2 \frac{A_0}{A} | for carbon-14 $T \approx 5730$ years
+& Number of half-lives
+| n = \frac{t}{T} = \log_2 \frac{N_0}{N} | how many times it was halved
+~ Why is activity not measured by weighing?
+: One gram of radium gives 37 billion decays a second, and in a year its mass decreases by less than half a milligram.
+: A counter notices every single decay. It is billions of times more sensitive than scales.
+~ Can a radioactive substance vanish completely?
+: By the formula never: half of a half and so on. But the number of nuclei is finite, and the last one will decay some day.
+: One gram has about $10^{21}$ of them, this is $2^{70}$. So about 70 half-lives will be needed.
+? The half-life of iodine-131 is 8 days. What part will be left after 24 days? Give the answer in per cent.
+= 12.5 %
+> $\frac{24}{8} = 3$ half-lives have passed.
+> $\frac{100}{2^3} = 12.5 \%$
+? There were 80 g of a substance, 5 g are left. How many half-lives have passed?
+= 4
+> $\frac{80}{5} = 16$, and $16 = 2^4$. $4$ half-lives have passed.
+? A quarter of the carbon-14 is left in an ancient tree. Find its age. The half-life is 5700 years.
+= 11400 years
+> A quarter is left after two half-lives: $2 \cdot 5700 = 11400$ years.
+? A radioactive sample was cooled strongly. What happened to its half-life?
++ It did not change
+- It grew
+- It fell
+> Decay goes on inside the nucleus, and temperature affects only the motion of atoms.
+? The activity of a sample fell from 800 to 100 Bq in 6 hours. Find the half-life in hours.
+= 2 h
+> $\frac{800}{100} = 8 = 2^3$, three half-lives have passed.
+> $T = \frac{6}{3} = 2\ \text{h}$
+? A sample has $10^{15}$ nuclei, the half-life is 693 s. Find the activity in units of $10^{12}$ Bq.
+= 1
+> $A = \frac{0.693 \cdot 10^{15}}{693} = 10^{12}\ \text{Bq}$
+
+# radioactivity/4 Effects of radiation
+< atomic/radioactivity/1
+Radiation knocks electrons out of atoms in cells. A cell can repair the damage, die or change. So large doses are dangerous.
+$ D = \frac{E}{m} | absorbed dose, Gy: energy per kilogram of substance
+Different radiations do different harm, so a quality factor is introduced. It is 1 for gamma and beta rays and 20 for alpha particles.
+$ H = k D | equivalent dose, Sv
+The natural background gives a person about 2–3 mSv a year: from stones, air and space. An X-ray picture of a tooth adds about 0.005 mSv. Time, distance and a barrier protect you: stay near for less time, stand farther away, put up a screen.
+* What happens in a cell
+Two thirds of a cell is water. Radiation breaks its molecules into very active fragments, and these spoil the DNA. The cell repairs most of the damage itself in several hours.
+* Few joules, much harm
+A deadly dose of 5 Gy is only 350 J per person, the heat from a sip of hot tea. It is not the heat that is dangerous: every portion strikes exactly one molecule.
+* Where our dose comes from
+Radon from the ground gives almost half, space, stones, food and medicine the rest. A banana has potassium-40, and about 8000 nuclei decay in your body every second. This is normal.
+* Dose and time
+The same dose acts differently in a second and in a lifetime. So people also speak of the dose rate. The usual background is 0.1–0.2 μSv an hour.
+* Flights and mountains
+At a height of 10 km there is little air overhead, and there are more cosmic rays. A flight across the ocean adds about 0.05 mSv, like several X-ray pictures of a tooth.
+* Treatment
+Tumour cells divide often and repair themselves worse. Beams are sent from different sides so that they meet in the tumour. Healthy tissue gets a little, the tumour gets everything at once.
+* Other jobs of radiation
+It is used to sterilise syringes right in their packets, check the seams of pipes and make spices keep longer. An object does not become radioactive after gamma rays.
+! From outside alpha particles are almost harmless, the skin stops them. But if their source has got inside with food or air, it is more dangerous than others.
+@ 457, 460 | 43
+& Doses
+| D = \frac{E}{m} | absorbed, Gy = J/kg
+| H = k D | equivalent, Sv; $k$ is the quality factor
+| k = 1 | X-rays, gamma and beta rays
+| k = 20 | alpha particles
+& Dose rate
+| P = \frac{D}{t} | dose per unit of time
+& Other units
+| 1\ \text{Sv} = 100\ \text{rem} | old unit of equivalent dose
+| 1\ \text{R} = 2.58 \cdot 10^{-4}\ \text{C}/\text{kg} | röntgen: charge of the ions in a kilogram of air
+& Safe distance
+| H = \frac{P_1 t}{r^2} | dose at $r$ metres; $P_1$ is the dose rate at 1 m
+~ Why are iodine tablets given out in an accident?
+: Among the products of fission is radioactive iodine-131. The thyroid gland collects any iodine and does not tell isotopes apart.
+: If it is filled with ordinary iodine beforehand, there is no room for the radioactive one. The tablets do not protect from other substances, and they may be taken only on the instructions of doctors and the authorities.
+~ How does contamination differ from irradiation?
+: Irradiation is light from a lamp: you have left, and it is all over. Contamination is paint on your hands: the source has stayed on you.
+: So dust is washed off, clothes are taken off, and food is checked.
+? A body with a mass of 60 kg absorbed 0.3 J of the energy of alpha radiation. Find the equivalent dose in sieverts. The quality factor is 20.
+= 0.1 Sv
+> $D = \frac{0.3}{60} = 0.005\ \text{Gy}$
+> $H = 20 \cdot 0.005 = 0.1\ \text{Sv}$
+? Tissue with a mass of 2 kg absorbed 0.01 J. Find the dose in milligrays.
+= 5 mGy
+> $D = \frac{0.01 \cdot 1000}{2} = 5\ \text{mGy}$
+? At 1 m from a small source the dose per hour is 0.9 mSv. What is it at 3 m?
+= 0.1 mSv
+> Radiation spreads over a sphere and weakens as the square of the distance: $\frac{0.9}{3^2} = 0.1\ \text{mSv}$.
+? What is the best way to reduce the dose from a source of gamma rays?
++ Move farther away
+- Put on rubber gloves
+- Switch on a fan
+> The dose falls as the square of the distance. Gloves do not stop gamma rays.
+? The dose rate in a plane is 5 μSv an hour. What dose will a passenger get in 10 hours? Give the answer in millisieverts.
+= 0.05 mSv
+> $H = \frac{5 \cdot 10}{1000} = 0.05\ \text{mSv}$
+? The background dose is 2.4 mSv a year. How many millisieverts is this in 70 years?
+= 168 mSv
+> $2.4 \cdot 70 = 168\ \text{mSv}$
+
+# radioactivity/5 Counters and chambers
+< atomic/radioactivity/1
+A single particle can be neither seen nor weighed: its energy is billions of times less than the needle of an instrument needs. But it can start an avalanche, like one small stone in the mountains.
+In a Geiger counter a particle knocks several electrons out of a gas. The field accelerates them, they knock out new ones, and the current clicks in a loudspeaker.
+$ N = 2^n | electrons in the avalanche after $n$ doublings
+$ \eta = \frac{N_{\text{det}}}{N} | what share of the particles the instrument has noticed
+Other instruments show not a click but the whole path of a particle.
+* Geiger counter
+A tube with gas, along its axis a thin wire under a voltage of hundreds of volts. Near the wire the field is very strong, and the avalanche is born there. After a click the instrument needs about one ten-thousandth of a second to recover.
+* What it cannot do
+A Geiger counter only counts. It does not tell the energy of a particle: the avalanche is always the same. It notices gamma rays badly, about one in a hundred, the rest fly right through.
+* Flashes and multiplication
+A crystal flashes when a particle strikes it. The light knocks out an electron, that hits a plate and knocks out several new ones, and so ten times over. The brighter the flash, the greater the energy, and the instrument measures it.
+* Cloud chamber
+Vapour is cooled so that fog is just about to form. A particle has flown through, droplets have settled on the ions, and a white track is seen, as behind a plane. A thick short one is alpha, a thin winding one an electron.
+* A track in a magnetic field
+Put the chamber between the poles of a magnet, and the track bends. Which way tells the sign of the charge, how much tells the momentum. In 1932 the positron was found like this: a track like that of an electron but bent the other way.
+* Bubble chamber
+Instead of vapour there is superheated liquid, and bubbles boil up along the track. A liquid is denser than a gas, and collisions happen in it more often. Electronic detectors have replaced it: millions of silicon points and a computer.
+* Blue glow
+Light is slower in water than in empty space, and a fast particle can outrun it. Then a cone of blue light trails behind it, like a shock wave behind a supersonic plane. The angle of the cone gives the speed.
+$ \cos \theta = \frac{c}{n v} | angle of Cherenkov radiation
+! A particle does not outrun light in empty space. It outruns it only inside a substance.
+@ 462, 465, 469 | 43
+& Counting particles
+| \eta = \frac{N_{\text{det}}}{N} | efficiency of the counter
+| A = \frac{n - n_\text{b}}{\eta} | activity if the detector surrounds the source; $n_\text{b}$ is the background
+| \Delta N \approx \sqrt{N} | random spread when $N$ particles are counted
+& Amplification
+| N = 2^n | avalanche in a gas
+| M = \delta^k | photomultiplier: $k$ plates, each gives $\delta$ electrons
+& A track in a magnetic field
+| R = \frac{m v}{q B} | radius of the track
+| p = q B R | momentum of the particle
+& Cherenkov radiation
+| v > \frac{c}{n} | when it appears
+| \cos \theta = \frac{c}{n v} | at what angle the light goes
+~ Why does a counter click even if there is nothing nearby?
+: This is the background: cosmic rays, radon, potassium in the walls. Usually 20–40 clicks a minute.
+: So first the background is measured, then the source, and one is subtracted from the other. And people count for longer: the spread grows more slowly than the count itself.
+~ Why is a detector hidden deep underground?
+: Neutrinos are caught one a day, and cosmic particles fly in thousands. A kilometre of rock stops them, and a neutrino goes through.
+: In Japan a tank with 50 thousand tons of water stands under a mountain. Thousands of photomultipliers wait for a blue flash.
+? A photomultiplier has 8 plates, each turns one electron into 4. How many electrons will come from one?
+= 65536
+> $M = 4^8 = 65536$
+? A counter showed 1240 pulses in 10 minutes, the background is 24 pulses a minute. How many pulses a minute does the source itself give?
+= 100
+> $\frac{1240}{10} - 24 = 100$
+? A counter notices 2 % of gamma quanta. 5000 quanta have passed through it. How many will it count?
+= 100
+> $5000 \cdot 0.02 = 100$
+? How is a positron told from an electron in a chamber with a magnetic field?
++ The track is bent the other way
+- The track is thicker
+- The track is straight
+> The masses are the same, the signs of the charges are different, and the force of the field points the opposite way.
+? At what lowest speed does an electron glow in glass with an index of 1.5? Give the answer as a fraction of the speed of light, round to hundredths.
+= 0.67
+> $\frac{v}{c} = \frac{1}{1.5} = 0.67$
+? 10000 particles were counted. What is the random spread in per cent of this number?
+= 1 %
+> $\Delta N = \sqrt{10000} = 100$
+> $\frac{100}{10000} \cdot 100 = 1 \%$
+
+# reactions/1 Reaction energy
+< atomic/nucleus/4
+A nuclear reaction is a transformation of nuclei in a collision with particles or with each other. The charge and number of nucleons are conserved.
+$ {}^{14}_{7}N + {}^{4}_{2}He \to {}^{17}_{8}O + {}^{1}_{1}H | first artificial reaction, Rutherford, 1919
+If the mass of the products is less than that of the initial nuclei, energy is given off. If it is greater, the reaction goes only when energy is spent.
+$ Q = (m_{\text{before}} - m_{\text{after}}) c^2 = 931.5 \cdot \Delta m | $Q$ in MeV, $\Delta m$ in u
+Nuclear reactions give millions of times more energy than chemical ones: the nuclei themselves change and not only the bonds between atoms.
+* The first reaction
+In 1919 Rutherford noticed flashes in a vessel with nitrogen where alpha particles could no longer reach. These were protons coming. Nitrogen had become oxygen: for the first time a human had deliberately turned one element into another.
+* A balance as in accounts
+Everything must agree on the left and right: charge, number of nucleons, energy and momentum. Mass by itself need not: part of it can become motion and back again.
+* Threshold
+If a reaction absorbs energy, it is not enough to give the particle exactly $|Q|$. After the blow the fragments go on flying forwards, and part of the energy goes into this. Slightly more is needed.
+* Barrier
+The charge of the nucleus hinders a proton and an alpha particle, they have to be accelerated. A neutron passes freely even if it almost stands still. So reactions with neutrons are the easiest.
+* Compound nucleus
+The projectile has flown in, and its energy is shared among all the nucleons. For a moment there is a hot nucleus, like a drop that has begun to boil. Then one particle by chance gathers enough energy and flies out.
+* Artificial radioactivity
+In 1934 Irène and Frédéric Joliot-Curie irradiated aluminium and took the source away, but the foil went on radiating. They had made a new radioactive isotope, phosphorus-30. Now medicines are made in this way.
+* Millions of times
+In burning one molecule gives several electronvolts, in a nuclear reaction one nucleus gives several million. Hence the difference between a wagon of coal and a pellet of uranium.
+! Compare the upper and the lower numbers in the equation separately. It is easy to find an unknown particle like this.
+@ 509, 511 | 43
+& Conservation laws
+| A_1 + A_2 = A_3 + A_4 | sum of the upper numbers
+| Z_1 + Z_2 = Z_3 + Z_4 | sum of the lower numbers
+& Energy
+| Q = (m_{\text{before}} - m_{\text{after}}) c^2 | energy of the reaction
+| Q = E_{\text{b}. \text{after}} - E_{\text{b}. \text{before}} | through the binding energies
+| Q > 0 | energy is given off
+| Q < 0 | the reaction needs energy from outside
+& Well-known reactions
+| {}^{14}_{7}N + {}^{4}_{2}He \to {}^{17}_{8}O + {}^{1}_{1}H | discovery of the proton
+| {}^{9}_{4}Be + {}^{4}_{2}He \to {}^{12}_{6}C + {}^{1}_{0}n | discovery of the neutron
+& Threshold of a reaction
+| E_{\text{th}} = |Q| \frac{m + M}{M} | $m$ is the incoming particle, $M$ is the nucleus at rest
+~ Can gold be made from mercury?
+: Yes, if mercury-196 is bombarded with neutrons. You get mercury-197, it captures an electron and becomes gold-197.
+: But only 0.15 % of natural mercury is mercury-196, and a reactor costs millions of times more than the gold obtained.
+~ Why can the masses of atoms be used in the formula instead of those of nuclei?
+: Atoms have electrons, but there are equal numbers of them on the left and right: the sum of the charges is conserved.
+: In the subtraction the masses of the electrons cancel. One must be careful only with positrons.
+? The mass of the particles is 5.0301 u before a reaction and 5.0113 u after it. Find the energy given off, round to tenths.
+= 17.5 MeV
+> $\Delta m = 5.0301 - 5.0113 = 0.0188$ u.
+> $Q = 931.5 \cdot 0.0188 = 17.5\ \text{MeV}$
+? In the reaction ${}^{9}_{4}Be + {}^{4}_{2}He \to {}^{12}_{6}C + X$ find the mass number of the particle $X$.
+= 1
+> Upper numbers: $9 + 4 - 12 = 1$. Lower ones: $4 + 2 - 6 = 0$. This is a neutron.
+? The mass of the products is 0.002 u less than the initial mass. How much energy was given off? Round to hundredths.
+= 1.86 MeV
+> $Q = 931.5 \cdot 0.002 = 1.86\ \text{MeV}$
+? The mass of the nuclei became greater after a reaction. What does this mean?
++ The reaction absorbed energy
+- The reaction gave off energy
+- A conservation law was broken
+> The missing mass was taken from the kinetic energy of the particles.
+? A reaction absorbs 1.2 MeV, the nucleus is 4 times heavier than the incoming particle. Find the threshold energy in MeV.
+= 1.5 MeV
+> $E = 1.2 \cdot \frac{1 + 4}{4} = 1.5\ \text{MeV}$
+? The binding energy of the nuclei is 40 MeV before a reaction and 47.5 MeV after it. How much energy was given off?
+= 7.5 MeV
+> $Q = 47.5 - 40 = 7.5\ \text{MeV}$
+
+# reactions/2 Fission of uranium
+< atomic/reactions/1
+When a uranium-235 nucleus absorbs a slow neutron, it stretches like a drop and breaks into two fragments. 2–3 new neutrons fly out and about 200 MeV are given off.
+$ {}^{235}_{92}U + {}^{1}_{0}n \to {}^{144}_{56}Ba + {}^{89}_{36}Kr + 3\,{}^{1}_{0}n | one of the many ways of fission
+Most of the energy goes into the motion of the fragments: having like charges, they repel each other with huge force. The fragments are slowed down in the substance and heat it.
+$ E = N \cdot 200\ \text{MeV} | $N$ is the number of nuclei that have split
+One gram of uranium-235 in complete fission gives as much heat as about 2.5–3 tons of coal.
+* The mistake that revealed everything
+Fermi irradiated uranium with neutrons and thought that new heavy elements were being made. In 1938 Otto Hahn and Fritz Strassmann found barium in a sample, an element half as heavy as uranium. This seemed impossible.
+* A walk in the snow
+Lise Meitner and her nephew Otto Frisch understood the matter on a winter walk. A nucleus is a drop. A neutron set it swinging, it stretched into a dumbbell, and the repulsion of protons tore the neck.
+* Why a slow neutron is enough
+When it enters uranium-235, 6.5 MeV of binding energy are given off. This is enough to tear the drop. In uranium-238 less is given off, 4.8 MeV, and it needs a fast neutron.
+* The fragments are different
+A nucleus rarely splits in half. Usually one fragment is about 95, the other about 140. There are dozens of variants, and almost all the fragments are radioactive: they have too many neutrons.
+* Where 200 MeV go
+About 170 are carried off by the fragments, 5 by the neutrons, the rest by gamma rays and later decays. A fragment goes a hundredth of a millimetre in uranium and gives everything away as heat.
+* Delayed neutrons
+Almost all the neutrons fly out at once, but about 0.65 % come seconds later, from the decays of the fragments. It seems a trifle, but without them a reactor could not be controlled.
+* Fission without a push
+Uranium sometimes splits by itself, but very rarely. Flerov and Petrzhak found this in 1940, working in the metro to hide from cosmic rays.
+! Natural uranium is almost all uranium-238, which slow neutrons do not split. Only 0.7 % of it is uranium-235.
+@ 511, 514, 515 | 43
+& Fission
+| {}^{235}_{92}U + {}^{1}_{0}n \to {}^{144}_{56}Ba + {}^{89}_{36}Kr + 3\,{}^{1}_{0}n | one of the variants
+| E_1 \approx 200\ \text{MeV} = 3.2 \cdot 10^{-11}\ \text{J} | one uranium nucleus
+& Energy of fuel
+| N = \frac{m}{M} N_A | nuclei in the mass $m$
+| E = \frac{m}{M} N_A E_1 | if all have split
+& Where the energy goes
+| E_{\text{frag}} \approx 170\ \text{MeV} | motion of the fragments
+| E_n \approx 5\ \text{MeV} | motion of the neutrons
+& Comparison with fuel
+| 1\ \text{g} {}^{235}U \approx 8.2 \cdot 10^{10}\ \text{J} | in complete fission
+~ Why are the fragments radioactive?
+: Uranium has 1.55 neutrons per proton, and nuclei of medium size need about 1.3. The fragments have got the extra neutrons.
+: They get rid of the excess by beta decays, one after another. So used fuel is kept in water for years.
+~ How does the formula of a drop show that uranium is at the limit?
+: The surface pulls the drop together, and the charge stretches it. Their ratio grows as $\frac{Z^2}{A}$.
+: For uranium it is 36, and at 45–50 a nucleus would fall apart at once. So there are no nuclei much heavier than uranium in nature.
+? In the reaction ${}^{235}_{92}U + {}^{1}_{0}n \to {}^{140}_{54}Xe + {}^{94}_{38}Sr + k \, {}^{1}_{0}n$ find the number of neutrons $k$.
+= 2
+> Upper numbers: $235 + 1 = 236$, fragments: $140 + 94 = 234$.
+> $k = 236 - 234 = 2$
+? How much energy is given off in the fission of 5 uranium nuclei if each gives 200 MeV?
+= 1000 MeV
+> $E = 5 \cdot 200 = 1000\ \text{MeV}$
+? How many fissions a second give a power of 3.2 W? One fission is $3.2 \cdot 10^{-11}$ J. Give the answer in units of $10^{11}$.
+= 1
+> $N = \frac{3.2}{3.2 \cdot 10^{-11}} = 10^{11}$
+> In units of $10^{11}$ this is 1.
+? Where does the energy come from in the fission of uranium?
++ The fragments are firmer, their total mass is less
+- Electrons burn up
+- The neutron brings it along
+> The fragments have a greater binding energy per nucleon. The difference in mass turns into energy.
+? How much energy will 1 g of uranium-235 give off if all of it splits? There are $2.56 \cdot 10^{21}$ nuclei, one gives $3.2 \cdot 10^{-11}$ J. Give the answer in units of $10^{10}$ J, round to tenths.
+= 8.2
+> $E = 2.56 \cdot 10^{21} \cdot 3.2 \cdot 10^{-11} = 8.2 \cdot 10^{10}\ \text{J}$
+? The fragments carry off 170 MeV of 200. What percentage is this?
+= 85 %
+> $\frac{170}{200} \cdot 100 = 85 \%$
+
+# reactions/3 Chain reaction
+< atomic/reactions/2
+Neutrons that have flown out in fission can split new nuclei, those give more neutrons, and the reaction keeps itself going. This is a chain reaction.
+$ k = \frac{N_{i+1}}{N_i} | multiplication factor: how many times more neutrons there are in the next generation
+If $k < 1$, the reaction dies out. If $k = 1$, it goes steadily. If $k > 1$, it grows like an avalanche.
+$ N = N_0 k^n | number of neutrons after $n$ generations
+Some of the neutrons fly out. The larger the piece, the fewer such losses. The smallest mass at which the reaction goes by itself is called critical. A neutron reflector makes it smaller.
+* Dominoes
+One domino pushes two, those push four, and after twenty rows a million fall. But if each pushes less than one on average, the wave dies away. The whole question is the number $k$.
+* Where neutrons are lost
+One flies out, another is swallowed by uranium-238 or an impurity, a third enters a nucleus but does not split it. For the reaction to live, at least one of the two or three new ones must reach its target.
+* A natural reactor
+Almost two billion years ago in Oklo, in Africa, a reaction went by itself in deposits of uranium with groundwater. There was more uranium-235 then, about 3 %. It heats up, the water boils away and the reaction dies down, it cools, and all begins again.
+* The first start
+On 2 December 1942 under the stands of a stadium in Chicago Enrico Fermi built a pile of graphite and uranium 6 metres high. The rods were slowly pulled out, the counters clicked faster and faster. The reaction lasted 28 minutes at a power of half a watt.
+* How exactly one is kept
+Prompt neutrons live thousandths of a second, nobody can keep up with them. But a reactor is set so that just the delayed ones are lacking to reach one. Then the power changes over minutes.
+* Size matters
+Neutrons are born in the whole volume but escape through the surface. Make a piece twice as large in size, and its volume grows 8 times, its surface 4 times. The share of losses falls.
+* Slowing down helps
+A slow neutron finds uranium-235 hundreds of times more easily than a fast one. So with water or graphite the reaction goes even on weakly enriched fuel.
+! At $k = 1$ the reaction has not stopped. It goes at constant power, just as it should in a reactor.
+@ 518, 521 | 43
+& Multiplication factor
+| k = \frac{N_{i+1}}{N_i} | ratio of neighbouring generations
+| k < 1 | the reaction dies out
+| k = 1 | it goes steadily, as in a reactor
+| k > 1 | it grows
+& Growth
+| N = N_0 k^n | after $n$ generations
+| t = n \tau | $\tau$ is the time of one generation
+& Losses of neutrons
+| \frac{S}{V} = \frac{3}{R} | surface per volume of a ball: the larger the ball, the fewer the losses
+& Margin of a reactor
+| \rho = \frac{k - 1}{k} | reactivity: 0 in steady operation
+| \rho < 0.0065 | while this is so, delayed neutrons control the reactor
+~ Why does the reaction not go by itself in natural uranium?
+: Only 0.7 % of it is uranium-235, the rest is uranium-238, which absorbs neutrons without fission.
+: With ordinary water it falls just short. With heavy water or pure graphite, which hardly absorb, the reaction goes on natural uranium too.
+~ How many generations of neutrons pass in a reactor in a second?
+: A prompt neutron lives about one ten-thousandth of a second in an ordinary water reactor. Ten thousand generations follow one another in a second.
+: At $k = 1.001$ the power would grow $1.001^{10000} \approx 22000$ times. Delayed neutrons save us.
+? At first there was one neutron, the multiplication factor is 2. How many neutrons will there be in the tenth generation?
+= 1024
+> $N = 1 \cdot 2^{10} = 1024$
+? There are 500 neutrons in one generation and 600 in the next. Find the multiplication factor.
+= 1.2
+> $k = \frac{600}{500} = 1.2$
+? The multiplication factor is 0.5, at first there are 800 neutrons. How many will there be after 3 generations?
+= 100
+> $N = 800 \cdot 0.5^3 = 100$
+? Why does a small piece of uranium-235 not explode?
++ Too many neutrons fly out
+- It has no neutrons
+- It is too cold
+> Its mass is less than critical, the multiplication factor is less than one.
+? How many times will the ratio of surface to volume fall if the radius of a ball grows 3 times?
+= 3
+> $\frac{S}{V} = \frac{3}{R}$, so the ratio falls $\frac{3}{1} = 3$ times.
+? Of 250 neutrons 80 flew out, 70 were absorbed without fission, the rest caused fission. Each fission gives 2.5 neutrons. Find the multiplication factor.
+= 1
+> $\frac{(250 - 80 - 70) \cdot 2.5}{250} = 1$. The reaction goes steadily.
+
+# reactions/4 Nuclear reactor
+< atomic/reactions/3
+In a reactor the chain reaction goes under control. The heat of fission heats water, steam turns a turbine, and that turns a generator.
+These are the main parts. The fuel is enriched uranium. The moderator, water or graphite, slows neutrons down so that they split nuclei better. Control rods of boron or cadmium absorb extra neutrons. The coolant carries heat away.
+$ \eta = \frac{P_{\text{el}}}{P_{\text{th}}} | efficiency of the power station, usually about 33 %
+$ P_{\text{th}} = \frac{N E_1}{t} | $N$ is the number of fissions in the time $t$; $E_1 = 3.2 \cdot 10^{-11}\ \text{J}$
+To shut a reactor down, the rods are lowered completely. Heat is given off after the stop too: the fragments go on decaying, so they must be cooled for a long time.
+* Fuel pellet
+Uranium dioxide is pressed into small cylinders the size of a fingernail, and these are put into thin zirconium tubes. One pellet weighs several grams and replaces almost a ton of coal.
+* Two circuits
+Water at the fuel, under a pressure of 160 atmospheres and at 320 °C, does not boil. In the steam generator it gives its heat to other water, and the steam that goes to the turbine is already clean. The radioactive water stays inside.
+* Rods
+Boron and cadmium swallow neutrons greedily. Push the rods in, and the power falls, pull them out, and it grows. The emergency ones hang on electromagnets: if the current is gone, they fall by themselves.
+* Water as a protector
+In a water reactor water both cools and slows neutrons down. If it boils or leaves, neutrons are no longer slowed down, and the reaction dies out by itself. Such a safety margin is built into the design.
+* Heat after the stop
+Right after the stop the fragments give about 6 % of the former heat, a day later less than a per cent. For a large reactor this is still tens of megawatts. In Fukushima it was the cooling that failed.
+* Fast neutrons
+A reactor without a moderator can turn uranium-238 into plutonium, which also splits. So the part of uranium that makes up 99.3 % is put to use too. It is cooled with liquid sodium.
+* Waste
+In a year a large unit leaves about 20–25 tons of used fuel. At first it is kept in a pool for years, then it is reprocessed or stored in strong containers. The main care is that water should not carry it outside.
+! A reactor cannot explode like an atomic bomb: there is too little uranium-235 in its fuel. The dangers are overheating and a leak of radioactive substances.
+@ 521, 524 | 43
+& Power
+| P_{\text{th}} = \frac{N E_1}{t} | heat of the fissions
+| P_{\text{el}} = \eta P_{\text{th}} | electric
+| \eta = \frac{P_{\text{el}}}{P_{\text{th}}} | efficiency of the power station
+& Fuel consumption
+| m = \frac{P_{\text{el}} t M}{\eta E_1 N_A} | mass of uranium-235 split in the time $t$
+& Making new fuel
+| {}^{238}_{92}U + {}^{1}_{0}n \to {}^{239}_{92}U \to {}^{239}_{93}Np \to {}^{239}_{94}Pu | plutonium comes out after two beta decays
+& Heat after the stop
+| P \approx 0.06 P_0 | right after the stop
+| P \approx 0.005 P_0 | a day later
+~ Why does the water in a reactor pool glow blue?
+: Electrons from the fragments fly in water faster than light does in water. Cherenkov radiation appears.
+: Two metres of water above the fuel already protect reliably, so one can look at this glow from above.
+~ How is a uranium power station better and worse than a coal one?
+: It gives off no carbon dioxide, and it needs tens of tons of fuel a year instead of millions of tons of coal.
+: But it is expensive to build, its waste is kept for centuries, and a rare accident can be very grave. So countries settle this question differently.
+? The heat power of a reactor is 3000 MW, the efficiency of the station is 33 %. Find the electric power.
+= 990 MW
+> $P = 3000 \cdot 0.33 = 990\ \text{MW}$
+? A station gives 1000 MW of electric power at an efficiency of 40 %. Find the heat power.
+= 2500 MW
+> $P = \frac{1000}{0.4} = 2500\ \text{MW}$
+? A reactor uses 3 kg of uranium-235 a day. How many kilograms will it use in 300 days?
+= 900 kg
+> $m = 3 \cdot 300 = 900\ \text{kg}$
+? Why does a reactor need a moderator?
++ Slow neutrons split uranium-235 better
+- To stop the reaction
+- To cool the steam
+> A fast neutron more often flies past or is absorbed by uranium-238 without fission.
+? The heat power of a reactor is 3000 MW. How many megawatts of heat does it give right after it is stopped if this is 6 %?
+= 180 MW
+> $P = 3000 \cdot 0.06 = 180\ \text{MW}$
+? How many fissions a second are needed for a heat power of 3200 MW? One fission gives $3.2 \cdot 10^{-11}$ J. Give the answer in units of $10^{20}$.
+= 1
+> $N = \frac{3200 \cdot 10^6}{3.2 \cdot 10^{-11}} = 10^{20}$
+
+# reactions/5 Nuclear fusion
+< atomic/reactions/1
+Light nuclei can fuse into a heavier one. This gives several times more energy per kilogram of fuel than the fission of uranium. This is how stars shine.
+$ {}^{2}_{1}H + {}^{3}_{1}H \to {}^{4}_{2}He + {}^{1}_{0}n + 17.6\ \text{MeV} | fusion of deuterium and tritium
+Nuclei repel each other, and it is hard to bring them together. A temperature of about a hundred million degrees is needed. The substance then becomes plasma, and a magnetic field can hold it. A device shaped like a doughnut is called a tokamak.
+In the Sun hydrogen turns into helium. Every second the Sun loses more than 4 million tons of mass: it leaves with the light.
+$ \Delta m = \frac{E}{c^2} | mass that has turned into energy
+* Why it is hard
+Two hydrogen nuclei repel each other like two magnets with the same poles. To lock together they must be brought within $10^{-15}\ \text{m}$. At room temperature they do not come even a hundredth as close as needed.
+* Help from waves
+It is 15 million degrees at the centre of the Sun, and by a simple calculation this is too little. But nuclei are waves too, and now and then they seep through the barrier. So the Sun burns slowly, for billions of years.
+* The kitchen of the Sun
+Two protons fuse into deuterium, a third joins it, and helium-3 comes out. Two of these give helium-4 and return two protons. The first step is the longest: a proton waits for it for billions of years.
+* Tokamak
+Plasma is a charged gas, and a magnetic field keeps it in a ring and does not let it touch the walls. The word was made from the Russian for “toroidal chamber with magnetic coils”. The largest one, ITER, is being built in France.
+* The laser way
+A capsule with deuterium and tritium is struck by lasers from all sides. It is squeezed and flares up before it can fly apart. In December 2022 in the USA more energy was got for the first time than the laser light had brought.
+* Fuel from the sea
+Every litre of water has 0.03 g of deuterium, in energy this is like 300 litres of petrol. There is almost no tritium in nature, it is made from lithium right in the walls of the device.
+* Lawson criterion
+Plasma must be hot enough, dense enough and live long enough. What matters is the product of density and time. If you lose in one, make it up in the other.
+! Fusion goes on in stars and bombs, but there is no power station that uses it yet: it is very hard to hold plasma for long and with a gain.
+@ 526, 530, 531 | 43
+& Fusion
+| {}^{2}_{1}H + {}^{3}_{1}H \to {}^{4}_{2}He + {}^{1}_{0}n + 17.6\ \text{MeV} | deuterium and tritium
+| 4\,{}^{1}_{1}H \to {}^{4}_{2}He + 2 e^+ + 2 \nu | 26.7 MeV are given off: the sum of the reactions in the Sun, together with the annihilation of positrons
+& Conditions
+| T \sim 10^8\ \text{K} | temperature of the plasma in the device
+| E = \frac{3}{2} k T | average energy of the particles
+| n \tau > 10^{20}\ \text{s}/\text{m}^3 | Lawson criterion for deuterium with tritium
+& The Sun
+| \Delta m = \frac{P t}{c^2} | loss of mass by radiation; $P = 3.8 \cdot 10^{26}\ \text{W}$
+& Other reactions
+| {}^{2}_{1}H + {}^{2}_{1}H \to {}^{3}_{2}He + {}^{1}_{0}n + 3.3\ \text{MeV} | two deuterium nuclei
+| {}^{6}_{3}Li + {}^{1}_{0}n \to {}^{4}_{2}He + {}^{3}_{1}H + 4.8\ \text{MeV} | making tritium
+~ Why can a fusion power station not explode?
+: At every moment there is about a gram of fuel in the chamber, enough for several seconds of work. Any fault cools the plasma, and the reaction goes out.
+: It is hard to keep going and easy to put out. With the fission of uranium it is just the opposite.
+~ How much longer will the Sun last?
+: It loses 4.3 million tons a second, but it weighs $2 \cdot 10^{30}\ \text{kg}$. In 10 billion years less than a thousandth of its mass will go.
+: It is not the mass that will run out but the hydrogen at the centre. This will happen in about 5 billion years.
+? The fusion of a pair of nuclei gives 17.6 MeV, and the pair has 5 nucleons. The fission of uranium gives 200 MeV for 236 nucleons. How many times better is fusion per nucleon? Round to tenths.
+= 4.2
+> Fusion: $\frac{17.6}{5} = 3.52\ \text{MeV}$. Fission: $\frac{200}{236} = 0.847\ \text{MeV}$.
+> $\frac{3.52}{0.847} = 4.2$
+? A star radiates $9 \cdot 10^{25}$ J a second. How much mass does it lose a second in millions of tons?
+= 1 million t
+> $m = \frac{9 \cdot 10^{25}}{(3 \cdot 10^8)^2} = 10^9\ \text{kg}$
+> This is $\frac{10^9}{10^9} = 1$ million tons.
+? A neutron carries off 80 % of the 17.6 MeV of a reaction. How many MeV is this? Round to tenths.
+= 14.1 MeV
+> $E = 17.6 \cdot 0.8 = 14.1\ \text{MeV}$
+? Why does fusion need such a high temperature?
++ So that the nuclei overcome their repulsion
+- So that the hydrogen catches fire
+- To evaporate the walls
+> Only very fast nuclei come so close that nuclear forces begin to act.
+? How much energy will the fusion of $10^{20}$ pairs of deuterium and tritium give? There are 17.6 MeV per pair. Give the answer in megajoules, round to a whole number.
+= 282 MJ
+> $E = \frac{10^{20} \cdot 17.6 \cdot 1.6 \cdot 10^{-13}}{10^6} = 282\ \text{MJ}$
+? What energy does the helium nucleus carry off if the neutron gets 14.1 MeV of 17.6 MeV?
+= 3.5 MeV
+> $17.6 - 14.1 = 3.5\ \text{MeV}$
+
+# particles/1 Particles and antiparticles
+< atomic/quanta/5
+Every particle has an antiparticle: its mass is the same, its charge opposite. For an electron this is the positron, for a proton the antiproton. Some particles, for example the photon, are the same as their antiparticle.
+When a particle and an antiparticle meet, they vanish, and their energy turns into photons. This is annihilation. The reverse is possible too: a photon of high energy gives birth to a pair.
+$ e^- + e^+ \to 2 \gamma | annihilation of an electron and a positron
+$ E = 2 m c^2 | energy given off if the particles are almost at rest; for an electron $m c^2 = 0.511\ \text{MeV}$
+Positrons help doctors: in a scanner two photons flying opposite ways show where the diseased organ is.
+* An extra root
+In 1928 Paul Dirac joined quanta with the theory of relativity. The equation gave two solutions: one for the electron, the other for the same kind of particle with a plus. Dirac did not throw away the second root but believed it.
+* A track the wrong way
+Four years later Carl Anderson was looking at pictures of cosmic rays. One track bent in the magnetic field like that of an electron but the other way. This was the positron.
+* A fork in a picture
+A gamma quantum went into a lead plate and vanished, and two particles flew out of it. Their tracks parted in equal arcs. Energy had become matter before one’s eyes.
+* Antimatter
+The antiproton was discovered in 1955, the antineutron a year later. Antihydrogen is put together from a positron and an antiproton and kept in a magnetic trap for minutes. Its spectrum does not differ from the usual one.
+* The densest fuel
+Half a gram of matter and half a gram of antimatter give $9 \cdot 10^{13}\ \text{J}$, hundreds of times more than fusion. But antimatter has to be made, and in all these years only billionths of a gram have been produced.
+* Where it has gone
+At the beginning of the Universe there were almost equal numbers of particles and antiparticles. Almost all vanished, and one extra particle in a billion was left. The stars and you are made of these extra ones. Why there was a surplus is not known yet.
+* CT scanner
+A person is given sugar with an isotope that gives off positrons. A tumour eats sugar more readily. Every positron meets an electron, two photons fly opposite ways, and the instrument draws a line between them.
+! Annihilation in empty space cannot give a single photon: momentum would not be conserved.
+@ 535, 538, 540 | 43
+& Annihilation and birth of pairs
+| e^- + e^+ \to 2 \gamma | annihilation
+| \gamma \to e^- + e^+ | birth of a pair, only near a nucleus
+| h \nu \ge 2 m c^2 | photon energy needed; for an electron $1.02\ \text{MeV}$
+& Antiparticles
+| m_{\overline{p}} = m_p | the masses are equal
+| q_{\overline{p}} = -q_p | the charges are opposite
+& Rest energy
+| m_e c^2 = 0.511\ \text{MeV} | electron and positron
+| m_p c^2 = 938\ \text{MeV} | proton and antiproton
+& Annihilation of matter
+| E = 2 m c^2 | mass $m$ of matter and as much antimatter
+~ Why does a neutron differ from an antineutron if neither has a charge?
+: Inside a neutron there are quarks with charges, inside an antineutron there are antiquarks. Both add up to zero, but the structure is opposite.
+: So they annihilate when they meet. But a photon has nothing to differ in, it is its own antiparticle.
+~ Could there be a galaxy of antimatter somewhere?
+: Its light would be exactly the same, so it could not be told apart by that. But there is thin gas between galaxies.
+: At the border of two worlds it would annihilate and shine brightly in gamma rays. No such borders have been found.
+? What energy does a photon need to give birth to an electron and positron pair?
+= 1.022 MeV
+> $E = 2 \cdot 0.511 = 1.022\ \text{MeV}$
+? An electron and a positron are almost at rest and annihilate into two photons. What is the energy of each photon?
+= 0.511 MeV
+> The energy is shared equally: $\frac{1.022}{2} = 0.511\ \text{MeV}$.
+? A photon with an energy of 3.022 MeV gave birth to an electron and a positron. What kinetic energy did they get together?
+= 2 MeV
+> $E = 3.022 - 1.022 = 2\ \text{MeV}$
+? How does a positron differ from an electron?
++ In the sign of its charge
+- In mass
+- In size
+> A particle and its antiparticle have equal masses and opposite charges.
+? How much energy is given off in the annihilation of 1 g of matter with 1 g of antimatter? Give the answer in units of $10^{14}$ J.
+= 1.8
+> $E = 2 \cdot 0.001 \cdot (3 \cdot 10^8)^2 = 1.8 \cdot 10^{14}\ \text{J}$
+? A proton and an antiproton are almost at rest and annihilate. How much energy is given off if the rest energy of each is 938 MeV?
+= 1876 MeV
+> $E = 2 \cdot 938 = 1876\ \text{MeV}$
+
+# particles/2 Neutrinos
+< atomic/particles/1
+About 60 billion neutrinos from the Sun go through your fingernail every second. You do not feel them, nor do they feel you: such a particle can fly through the Earth and touch nothing.
+A neutrino has no charge and almost no mass and takes part only in the weak interaction and in gravity.
+$ n \to p + e^- + \overline{\nu} | decay of a neutron: an antineutrino flies out together with the electron
+$ E_e + E_\nu = E | the energy of the decay is shared between the electron and the antineutrino differently every time
+* The missing energy
+In beta decay electrons flew out with different energies, though all should have had the same. Part of the energy was lost. Niels Bohr was ready to admit that the conservation law was broken.
+* A desperate remedy
+In 1930 Wolfgang Pauli suggested that an invisible particle without charge carries the energy away. Pauli called the idea desperate and doubted that such a particle would ever be caught. The name “neutrino”, little neutron, was invented by Fermi.
+* The catch
+In 1956 Reines and Cowan put a tank of water next to a reactor. Of trillions of antineutrinos a second several an hour collided with protons. Each time there were two flashes in a row, and no mistake was possible.
+* Two thirds are missing
+For thirty years Raymond Davis caught solar neutrinos in a tank of cleaning fluid underground. There were three times fewer than the calculation promised. Neither Davis nor the theory of the Sun was wrong.
+* Three kinds
+There are electron, muon and tau neutrinos. In flight one kind turns into another, and two thirds change their kind on the way from the Sun. If they change, they must have mass, however tiny.
+* News from a star
+Light takes thousands of years to get out of the centre of the Sun, neutrinos take two seconds. In 1987 they told of the explosion of a star three hours before it was seen in telescopes.
+* An ice telescope
+At the South Pole thousands of sensors were lowered into a cube of ice with a side of a kilometre. A rare neutrino gives birth to a particle in the ice, and that trails a blue flash behind it. The flash shows where the neutrino came from.
+! A neutrino and a neutron are different particles. A neutron has the mass of a proton, and a neutrino is at least a million times lighter than an electron.
+@ 542, 545 | 43
+& Reactions with neutrinos
+| n \to p + e^- + \overline{\nu}_e | beta minus decay
+| p \to n + e^+ + \nu_e | beta plus decay, only inside a nucleus
+| \overline{\nu}_e + p \to n + e^+ | this is how the antineutrino was caught
+& Conservation laws
+| Q = E_e + E_\nu | energy of the decay
+| \vec{p}_{\text{nucleus}} + \vec{p}_e + \vec{p}_\nu = 0 | momentum if the nucleus was at rest
+| L_e = const | leptons minus antileptons
+& Kinds
+| \nu_e, \; \nu_\mu, \; \nu_\tau | electron, muon, tau neutrinos
+| m_\nu < 1\ \text{eV}/c^2 | mass; for an electron 511 000
+& Flow
+| \Phi \approx 6 \cdot 10^{10}\ \text{cm}^{-2}\ \text{s}^{-1} | from the Sun, near the Earth
+~ Where do the neutrinos in our homes come from?
+: Most of all from the Sun. Also from cosmic rays, from reactors and from the depths of the Earth.
+: You are a source too: potassium-40 in your body gives off several thousand antineutrinos a second.
+~ How thick a wall would stop neutrinos?
+: Half of the solar neutrinos would be stopped by a layer of lead about a light year thick.
+: So they are caught not by thickness but by quantity: thousands of tons of water and years of waiting.
+? A beta decay gave off 0.78 MeV. The electron got 0.3 MeV. How much did the antineutrino carry off? Neglect the recoil of the nucleus.
+= 0.48 MeV
+> $0.78 - 0.3 = 0.48\ \text{MeV}$
+? $6 \cdot 10^{10}$ neutrinos a second go through 1 cm². How many will go through a palm of 100 cm² in 10 seconds? Give the answer in units of $10^{13}$.
+= 6
+> $6 \cdot 10^{10} \cdot 100 \cdot 10 = 6 \cdot 10^{13}$
+? Davis expected 90 events and got a third of them. How many neutrinos did Davis catch?
+= 30
+> $\frac{90}{3} = 30$
+? Why did Pauli suggest that a new particle exists?
++ The energy in beta decay did not add up
+- A new track was found in a chamber
+- Electric charge was missing
+> The energies of the electrons were different. Something had to carry off the rest.
+? A star exploded 160 thousand light years away. The neutrinos came 3 hours before the light. How many years did they fly, in thousands?
+= 160
+> Their speed is almost equal to that of light, so the journey took the same $160$ thousand years, and the light was delayed in the star itself.
+? How many particles come out in the decay of a neutron?
+= 3
+> A proton, an electron and an antineutrino: $1 + 1 + 1 = 3$.
+
+# particles/3 Types of interactions
+< atomic/particles/1
+All forces in nature come down to four interactions. The strong one holds nuclei together. The electromagnetic one makes atoms, light, friction and elasticity. The weak one turns some particles into others, for example in beta decay. The gravitational one rules planets and stars.
+$ 1 : 10^{-2} : 10^{-6} : 10^{-38} | approximate strength: strong, electromagnetic, weak, gravitational
+The strong and the weak ones act only at distances smaller than a nucleus. The other two act at any distance.
+Interactions are passed on by carrier particles: the photon for the electromagnetic, gluons for the strong, the heavy $W$ and $Z$ bosons for the weak.
+* Four instead of a thousand
+Friction, elasticity, a blow, a magnet, glue, lightning are all one electromagnetic interaction. For hundreds of years physicists brought different forces together, and only four were left.
+* A ball between boats
+Two people in boats throw each other a heavy ball and drift apart. The ball has passed on a push. Particles also exchange carriers, only this picture no longer suits attraction.
+* Why some forces are long and others short
+To give birth to a heavy carrier, energy is borrowed for a very short time. It will not go far. A photon has no mass, and its path is endless.
+* Why the weak one is needed
+Without it a proton could not become a neutron, and the hydrogen in the Sun would not begin to burn. It is weak, so the Sun has been shining for billions of years and did not explode at once.
+* Unification
+Maxwell showed that electricity and magnetism are one. In the 1960s Glashow, Weinberg and Salam united them with the weak one too. At high energies the difference between them vanishes.
+* Higgs field
+Why are $W$ and $Z$ heavy and the photon not? In theory all space is filled with a field, and particles that cling to it get mass. The Higgs boson is a splash of this field.
+* What we do not know
+Gravity is not in this picture, it has no quantum theory. And 95 % of the Universe is dark matter and dark energy, and nobody knows what they are made of.
+! Gravity is the weakest but the main one in space: it only attracts, while the electric charges of large bodies are almost balanced.
+@ 549 | 43
+& Carriers
+| \gamma | photon: electromagnetic interaction
+| g | gluons: strong
+| W^+, \; W^-, \; Z^0 | weak
+| G | graviton: predicted but not found
+& Range
+| r \sim 10^{-15}\ \text{m} | strong
+| r \sim 10^{-18}\ \text{m} | weak
+| r = \infty | electromagnetic and gravitational
+& Force and mass of the carrier
+| r \approx \frac{\hbar}{m c} | the heavier the carrier, the shorter the range
+| m_W \approx 80\ \text{GeV}/c^2 | 86 times heavier than a proton
+& Who feels what
+| q, \; g | strong: quarks and gluons
+| q, \; l, \; \nu | weak: all quarks and leptons
+| Q \ne 0 | electromagnetic: everything that has a charge
+~ Why do we not notice the weak and strong interactions?
+: They end at the size of a nucleus. Two atoms are already too far from each other.
+: But thanks to the strong one matter has mass, and thanks to the weak one the Sun shines.
+~ How does a small magnet beat the whole Earth?
+: It holds a paper clip, though the planet pulls it down. So much stronger are electromagnetic forces than gravity.
+: The Earth wins only because its mass is huge and all of it pulls one way.
+? How many times weaker is the electromagnetic interaction than the strong one if their strengths are as $10^{-2}$ to 1?
+= 100
+> $\frac{1}{10^{-2}} = 100$
+? How many of the four interactions act at any distance?
+= 2
+> The electromagnetic and the gravitational one, 2 in all.
+? Light reached us from a star in 4 years. After how many years would we feel that it had suddenly shifted? Gravity travels at the speed of light.
+= 4 years
+> The change of the field comes in the same time as light: 4 years.
+? Which interaction is responsible for the force of friction?
++ Electromagnetic
+- Gravitational
+- Weak
+> Friction and elasticity result from the attraction and repulsion of charged particles in atoms.
+? How many times stronger is the strong interaction than the gravitational one if their strengths are as 1 to $10^{-38}$? Give the exponent of ten in the answer.
+= 38
+> $\frac{1}{10^{-38}} = 10^{38}$, the exponent is 38.
+? The mass of the $W$ boson is 80.4 GeV, that of a proton 0.938 GeV. How many times heavier is the boson? Round to a whole number.
+= 86
+> $\frac{80.4}{0.938} = 86$
+
+# particles/4 Quarks and leptons
+< atomic/particles/1
+A proton and a neutron consist of quarks. There are six kinds of quarks in all, but ordinary matter is built of two: up $u$ and down $d$.
+$ q_u = +\frac{2}{3} e, \qquad q_d = -\frac{1}{3} e | charges of the quarks
+$ p = u u d, \qquad n = u d d | composition of the proton and the neutron
+A single quark cannot be obtained. The farther you pull it, the more energy is needed, and instead of a free quark a new pair is born.
+An electron contains no quarks. It is a lepton, and there are six of these too: the electron, the muon, the tau particle and three neutrinos. Leptons do not feel the strong interaction.
+* A zoo of particles
+By the 1960s more than a hundred particles had been found, and there was no order in them. Fermi joked that anyone able to remember all the names could have become a botanist.
+* Three bricks
+In 1964 Murray Gell-Mann and George Zweig noticed that everything is made up of three parts with fractional charges. Gell-Mann took the word “quark” from a novel by Joyce.
+* How they were seen
+A proton was bombarded with fast electrons. Some bounced off at large angles, like Rutherford’s alpha particles. So there are hard grains inside.
+* Why they cannot be pulled out
+An ordinary force weakens with distance, but this one does not. It is as if a rubber band held the quarks. Pull harder, and it breaks, but a new quark and antiquark appear at its ends.
+* Where the mass of a proton comes from
+The $u$ and $d$ quarks are light, together they weigh only about one per cent of a proton. The other 99 % is the energy of their motion and of the gluon field. Almost all your mass is made of this energy.
+* Three generations
+Quarks go in pairs: $u$ and $d$, $c$ and $s$, $t$ and $b$. So do leptons: the electron, the muon, the tau, each with its own neutrino. The matter around us is made of the first generation. Why nature needs two more is not known.
+* The heaviest one
+The $t$ quark was found last, in 1995. It weighs as much as an atom of gold and lives so short a time that it cannot join with others.
+! Only quarks inside particles have a fractional charge. Any free particle has a whole charge.
+@ 547, 548 | 43
+& Charges of the quarks
+| q_u = q_c = q_t = +\frac{2}{3} e | up type
+| q_d = q_s = q_b = -\frac{1}{3} e | down type
+& Composition
+| p = u u d | proton
+| n = u d d | neutron
+| \pi^+ = u \overline{d} | meson: a quark and an antiquark
+& Decay of the neutron
+| n \to p + e^- + \overline{\nu}_e | a free neutron lives about 15 minutes
+& Leptons
+| e^-, \; \mu^-, \; \tau^- | charge $-1$
+| \nu_e, \; \nu_\mu, \; \nu_\tau | charge 0
+& Mass
+| m_\mu \approx 207 m_e | muon
+| m_\tau \approx 3477 m_e | tau particle
+~ Will a muon reach the ground?
+: It is born at a height of 15 km and lives 2.2 μs on average. Without the theory of relativity it would go about 660 m.
+: But at a speed of $0.9995c$ its time runs 30 times slower. So about one muon flies through your palm every second.
+~ Are quarks themselves elementary?
+: So far yes: down to sizes of $10^{-19}\ \text{m}$ no structure has been found either in quarks or in the electron.
+: But the same was once said of the atom and of the proton. A stronger microscope, that is an accelerator, will give the answer.
+? Find the charge of a particle made of quarks $u$, $d$ and $d$ in units of $e$.
+= 0
+> $q = \frac{2}{3} - \frac{1}{3} - \frac{1}{3} = 0$. This is a neutron.
+? Find the charge of a particle made of three $u$ quarks in units of $e$.
+= 2
+> $q = 3 \cdot \frac{2}{3} = 2$
+? A pi meson consists of a $u$ quark and an antiquark $d$ with the charge $+\frac{1}{3} e$. Find its charge in units of $e$.
+= 1
+> $q = \frac{2}{3} + \frac{1}{3} = 1$
+? Which of the particles does not consist of quarks?
++ Electron
+- Proton
+- Neutron
+> An electron is a lepton, no inner structure has been found in it.
+? Find the charge of a particle made of quarks $d$, $d$ and $d$ in units of $e$. Do not forget the sign.
+= -1
+> $q = -\frac{1}{3} \cdot 3 = -1$
+? The rest energy of a muon is 105.7 MeV, that of an electron 0.511 MeV. How many times heavier is the muon? Round to a whole number.
+= 207
+> $\frac{105.7}{0.511} = 207$
+
+# particles/5 Accelerators
+< atomic/particles/1
+To study particles, people accelerate them almost to the speed of light and make them collide. The energy of the blow turns into new particles. The greater it is, the heavier the particles that can be made.
+An electric field accelerates, and a magnetic one bends the particles and keeps them in the ring.
+$ E = q U | energy a particle gets in one pass through the voltage $U$
+$ p = q B R | momentum of a particle on a circle of radius $R$ in the field $B$
+The largest accelerator is the Large Hadron Collider near Geneva, its ring is 27 km long. The Higgs boson was found there in 2012.
+$ E = m c^2 | to give birth to a particle of mass $m$, at least this energy is needed
+* Why so much energy
+To see small things you need a short wave, and the wave of a particle is the shorter, the greater its momentum. Besides, new particles are born from the energy of the blow. An accelerator is both a microscope and a factory.
+* A straight road
+In a linear accelerator a particle flies through a row of tubes. While it is inside a tube, the polarity changes, and in every gap the field pushes it forward again. The longest one, at Stanford, is 3 km.
+* In a spiral
+In 1931 Ernest Lawrence rolled the road up into a spiral. A magnet bends the particle, and it passes the same gap again and again. The first cyclotron fitted in the palm of a hand.
+* Why it runs into a limit
+The time of a turn is the same while the speed is small. Nearer the speed of light the particle yields less easily, lags behind the field and falls out of step. The frequency had to be changed and the magnet strengthened on the move, and so the synchrotron appeared.
+* The large collider
+In the ring underground there are 1232 magnets of 15 metres each, kept at –271 °C, colder than space. Protons make 11 thousand turns a second, and their opposing beams collide a billion times a second.
+* Light on the bends
+A charge on a bend radiates and loses energy. A light electron loses trillions of times more than a proton. For physicists this is a nuisance, and for biologists the brightest X-rays, used to study proteins.
+* Not only science
+Of more than thirty thousand accelerators in the world almost all work in hospitals and factories. They irradiate tumours, make isotopes and change the properties of silicon for microchips.
+! A magnetic field does not speed particles up: its force is perpendicular to the velocity. Only an electric field adds energy.
+@ 536 | 43
+& Acceleration
+| E = q U N | $N$ passes through the voltage $U$
+| R = \frac{m v}{q B} | radius of the circle, the speed is much smaller than $c$
+| T = \frac{2 \pi m}{q B} | the period does not depend on the speed, a cyclotron works on this
+& Fast particles
+| E = \frac{m c^2}{\sqrt{1 - v^2/c^2}} | total energy
+| E^2 = (p c)^2 + (m c^2)^2 | energy and momentum
+| p \approx \frac{E}{c} | the speed is almost equal to $c$
+& Opposing beams and a target
+| E_{\text{av}} = 2 E | two equal opposing beams
+| E_{\text{av}} \approx \sqrt{2 E m c^2} | a blow on a particle of mass $m$ at rest
+& Microscope
+| \lambda \approx \frac{h c}{E} | what sizes can be made out
+~ Are the collisions in the collider dangerous?
+: The energy of one proton is 7 TeV, like that of a flying mosquito. It is just gathered in a point.
+: Cosmic rays with far greater energy have been striking the Earth for billions of years, and nothing has happened to it.
+~ Why is the ring made so large?
+: The radius is $R = \frac{p}{qB}$. Magnets stronger than 8–10 T are still very hard to make.
+: To raise the energy, all that is left is to increase the radius. So the next project is a ring about 90 km long.
+? A proton passes a voltage of 2 MV on every turn. How many turns are needed to gain 6 GeV?
+= 3000
+> The proton gets 2 MeV per turn, and 6000 MeV are needed.
+> $N = \frac{6000}{2} = 3000$
+? How many turns a second does a particle make round a ring 27 km long at almost the speed of light? Round to hundreds.
+= 11100
+> $N = \frac{300000}{27} = 11100$
+? Two opposing beams collide, the energy of the particles is 6500 GeV each. What energy is available for the birth of new particles? Give the answer in teraelectronvolts.
+= 13 TeV
+> $E = \frac{6500 + 6500}{1000} = 13\ \text{TeV}$
+? Why are particles made to collide in opposing beams?
++ All the energy goes into the birth of new particles
+- It is easier to see them this way
+- They do not radiate this way
+> If a target at rest is struck, most of the energy remains the forward motion of the fragments.
+? An electron passed a linear accelerator of 100 gaps of 30 kV each. Find its energy in MeV.
+= 3 MeV
+> $E = \frac{100 \cdot 30}{1000} = 3\ \text{MeV}$
+? The radius of the orbit of a proton is 0.5 m in a field of 1.67 T. Find its momentum in units of $10^{-19}$ kg·m/s. Round to hundredths.
+= 1.34
+> $p = 1.6 \cdot 10^{-19} \cdot 1.67 \cdot 0.5 = 1.34 \cdot 10^{-19}\ \text{kg} \cdot \text{m}/\text{s}$

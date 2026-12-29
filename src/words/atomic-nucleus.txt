@@ -1,0 +1,649 @@
+нейтрон
+нейтрон
+neutron
+Neutron
+
+водород
+водень
+hydrogen
+Wasserstoff
+
+гелий
+гелій
+helium
+Helium
+
+литий
+літій
+lithium
+Lithium
+
+бериллий
+берилій
+beryllium
+Beryllium
+
+бор
+бор
+boron
+Bor
+
+углерод
+вуглець
+carbon
+Kohlenstoff
+
+азот
+азот
+nitrogen
+Stickstoff
+
+кислород
+кисень
+oxygen
+Sauerstoff
+
+фтор
+фтор
+fluorine
+Fluor
+
+неон
+неон
+neon
+Neon
+
+натрий
+натрій
+sodium
+Natrium
+
+магний
+магній
+magnesium
+Magnesium
+
+алюминий
+алюміній
+aluminium
+Aluminium
+
+кремний
+кремній
+silicon
+Silizium
+
+фосфор
+фосфор
+phosphorus
+Phosphor
+
+сера
+сірка
+sulfur
+Schwefel
+
+хлор
+хлор
+chlorine
+Chlor
+
+аргон
+аргон
+argon
+Argon
+
+калий
+калій
+potassium
+Kalium
+
+кальций
+кальцій
+calcium
+Kalzium
+
+Водород
+Водень
+Hydrogen
+Wasserstoff
+
+Неон
+Неон
+Neon
+Neon
+
+Хлор
+Хлор
+Chlorine
+Chlor
+
+Уран
+Уран
+Uranium
+Uran
+
+дейтерий
+дейтерій
+deuterium
+Deuterium
+
+тритий
+тритій
+tritium
+Tritium
+
+гелий-4
+гелій-4
+helium-4
+Helium-4
+
+литий-6
+літій-6
+lithium-6
+Lithium-6
+
+литий-7
+літій-7
+lithium-7
+Lithium-7
+
+бериллий-9
+берилій-9
+beryllium-9
+Beryllium-9
+
+бор-11
+бор-11
+boron-11
+Bor-11
+
+углерод-12
+вуглець-12
+carbon-12
+Kohlenstoff-12
+
+азот-14
+азот-14
+nitrogen-14
+Stickstoff-14
+
+кислород-16
+кисень-16
+oxygen-16
+Sauerstoff-16
+
+неон-20
+неон-20
+neon-20
+Neon-20
+
+кремний-28
+кремній-28
+silicon-28
+Silizium-28
+
+кальций-40
+кальцій-40
+calcium-40
+Kalzium-40
+
+железо-56
+залізо-56
+iron-56
+Eisen-56
+
+криптон-84
+криптон-84
+krypton-84
+Krypton-84
+
+олово-120
+олово-120
+tin-120
+Zinn-120
+
+барий-138
+барій-138
+barium-138
+Barium-138
+
+вольфрам-184
+вольфрам-184
+tungsten-184
+Wolfram-184
+
+золото-197
+золото-197
+gold-197
+Gold-197
+
+свинец-208
+свинець-208
+lead-208
+Blei-208
+
+уран-235
+уран-235
+uranium-235
+Uran-235
+
+уран-238
+уран-238
+uranium-238
+Uran-238
+
+Ядро слеплено из протонов и нейтронов. Число протонов решает, что это за вещество: добавь один, и гелий станет литием. Нейтроны вещество не меняют, но держат ядро вместе. Собери ядро, которое не распадётся.
+Ядро зліплене з протонів і нейтронів. Число протонів вирішує, що це за речовина: додай один, і гелій стане літієм. Нейтрони речовину не змінюють, але тримають ядро разом. Збери ядро, яке не розпадеться.
+A nucleus is stuck together from protons and neutrons. The number of protons decides what substance it is: add one, and helium becomes lithium. Neutrons do not change the substance but hold the nucleus together. Build a nucleus that will not decay.
+Ein Kern ist aus Protonen und Neutronen zusammengeklebt. Die Zahl der Protonen entscheidet, welcher Stoff es ist: Füge eines hinzu, und Helium wird zu Lithium. Neutronen ändern den Stoff nicht, halten aber den Kern zusammen. Baue einen Kern, der nicht zerfällt.
+
+Почти вся масса твоего тела сидит в ядрах. Если атом увеличить до стадиона, ядро будет как горошина в центре.
+Майже вся маса твого тіла сидить у ядрах. Якщо атом збільшити до стадіону, ядро буде як горошина в центрі.
+Almost all the mass of your body sits in nuclei. If an atom were enlarged to a stadium, the nucleus would be like a pea at the centre.
+Fast die ganze Masse deines Körpers steckt in Kernen. Wäre ein Atom so groß wie ein Stadion, wäre der Kern wie eine Erbse in der Mitte.
+
+Углерод
+Вуглець
+Carbon
+Kohlenstoff
+
+Шесть и шесть: самый обычный углерод, основа жизни.
+Шість і шість: найзвичайніший вуглець, основа життя.
+Six and six: the most ordinary carbon, the basis of life.
+Sechs und sechs: ganz gewöhnlicher Kohlenstoff, Grundlage des Lebens.
+
+Лишние нейтроны
+Зайві нейтрони
+Extra neutrons
+Überzählige Neutronen
+
+Углерод-14. Нейтронов много, ядро неустойчиво. По нему узнают возраст находок.
+Вуглець-14. Нейтронів багато, ядро нестійке. За ним дізнаються вік знахідок.
+Carbon-14. There are many neutrons, the nucleus is unstable. It tells the age of finds.
+Kohlenstoff-14. Es sind viele Neutronen, der Kern ist instabil. Mit ihm bestimmt man das Alter von Funden.
+
+Мало нейтронов
+Мало нейтронів
+Too few neutrons
+Zu wenig Neutronen
+
+Протоны отталкиваются, а клея не хватает. Такой кислород распадётся за доли секунды.
+Протони відштовхуються, а клею бракує. Такий кисень розпадеться за частки секунди.
+The protons repel each other, and there is not enough glue. Such oxygen decays in fractions of a second.
+Die Protonen stoßen sich ab, und es fehlt an Klebstoff. Solcher Sauerstoff zerfällt in Sekundenbruchteilen.
+
+Протонов
+Протонів
+Protons
+Protonen
+
+Нейтронов
+Нейтронів
+Neutrons
+Neutronen
+
+пусто
+порожньо
+empty
+leer
+
+живёт вечно
+живе вічно
+lives for ever
+lebt ewig
+
+распадётся
+розпадеться
+will decay
+zerfällt
+
+устойчиво
+стійке
+stable
+stabil
+
+нет ядра
+немає ядра
+no nucleus
+kein Kern
+
+нейтроны сами не держатся
+нейтрони самі не тримаються
+neutrons do not hold by themselves
+Neutronen halten nicht von selbst
+
+лишний нейтрон станет протоном
+зайвий нейтрон стане протоном
+an extra neutron will become a proton
+ein überzähliges Neutron wird zum Proton
+
+не хватает нейтронов
+бракує нейтронів
+not enough neutrons
+es fehlen Neutronen
+
+между устойчивыми, распадётся
+між стійкими, розпадеться
+between stable ones, will decay
+zwischen stabilen, zerfällt
+
+Ядро
+Ядро
+Nucleus
+Kern
+
+Заряд ядра
+Заряд ядра
+Nuclear charge
+Kernladung
+
+Состояние
+Стан
+State
+Zustand
+
+У одного вещества бывают ядра разной массы: протонов поровну, а нейтронов нет. Химия их не различает, а магнит различает. Лёгкие ионы заворачивают круче, тяжёлые шире, и на пластинке появляются отдельные полоски.
+В однієї речовини бувають ядра різної маси: протонів порівну, а нейтронів ні. Хімія їх не розрізняє, а магніт розрізняє. Легкі йони завертають крутіше, важкі ширше, і на пластинці з’являються окремі смужки.
+One substance can have nuclei of different masses: as many protons but not as many neutrons. Chemistry does not tell them apart, but a magnet does. Light ions turn more sharply, heavy ones more widely, and separate stripes appear on the plate.
+Ein Stoff kann Kerne verschiedener Masse haben: gleich viele Protonen, aber nicht Neutronen. Die Chemie unterscheidet sie nicht, ein Magnet schon. Leichte Ionen biegen enger ab, schwere weiter, und auf der Platte erscheinen einzelne Streifen.
+
+Так нашли изотопы и до сих пор ищут допинг, яд и возраст древних костей. Так же когда-то отделяли уран-235.
+Так знайшли ізотопи і досі шукають допінг, отруту і вік давніх кісток. Так само колись відокремлювали уран-235.
+This is how isotopes were found, and how doping, poison and the age of ancient bones are still looked for. In the same way uranium-235 was once separated.
+So fand man Isotope und sucht bis heute Doping, Gift und das Alter alter Knochen. Genauso trennte man einst Uran-235 ab.
+
+Две полоски: неон-20 и неон-22. С них и началось открытие изотопов.
+Дві смужки: неон-20 і неон-22. З них і почалося відкриття ізотопів.
+Two stripes: neon-20 and neon-22. The discovery of isotopes began with them.
+Zwei Streifen: Neon-20 und Neon-22. Mit ihnen begann die Entdeckung der Isotope.
+
+Три четверти хлора весит 35, четверть 37. Поэтому в таблице стоит 35,5.
+Три чверті хлору важить 35, чверть 37. Тому в таблиці стоїть 35,5.
+Three quarters of chlorine weigh 35, a quarter 37. So the table says 35.5.
+Drei Viertel des Chlors wiegen 35, ein Viertel 37. Deshalb steht in der Tabelle 35,5.
+
+Массы 235 и 238 почти одинаковы, полоски едва разошлись. Вот почему уран так трудно обогащать.
+Маси 235 і 238 майже однакові, смужки ледь розійшлися. Ось чому уран так важко збагачувати.
+The masses 235 and 238 are almost the same, the stripes have hardly parted. This is why uranium is so hard to enrich.
+Die Massen 235 und 238 sind fast gleich, die Streifen liegen kaum auseinander. Darum ist Uran so schwer anzureichern.
+
+Вещество
+Речовина
+Substance
+Stoff
+
+Магнитное поле
+Магнітне поле
+Magnetic field
+Magnetfeld
+
+Тл
+Тл
+T
+T
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+кВ
+кВ
+kV
+kV
+
+Изотопы
+Ізотопи
+Isotopes
+Isotope
+
+Различаются
+Відрізняються
+They differ
+Sie unterscheiden sich
+
+только числом нейтронов
+тільки числом нейтронів
+only in the number of neutrons
+nur in der Zahl der Neutronen
+
+{0} в природе
+{0} у природі
+{0} in nature
+{0} in der Natur
+
+F_{яд} \gg F_{эл}, \qquad r < 2\ \text{фм}
+F_{яд} \gg F_{ел}, \qquad r < 2\ \text{фм}
+F_{n} \gg F_{e}, \qquad r < 2\ \text{fm}
+F_{K} \gg F_{el}, \qquad r < 2\ \text{fm}
+
+Два протона отталкиваются электрически. Но стоит сблизить их до пары фемтометров, и включается ядерная сила, в десятки раз сильнее. Она одинакова для протонов и нейтронов, но дальше трёх фемтометров её просто нет. Подвигай нуклоны.
+Два протони відштовхуються електрично. Але варто зблизити їх до пари фемтометрів, і вмикається ядерна сила, у десятки разів сильніша. Вона однакова для протонів і нейтронів, але далі трьох фемтометрів її просто немає. Посувай нуклони.
+Two protons repel each other electrically. But bring them within a couple of femtometres, and the nuclear force switches on, tens of times stronger. It is the same for protons and neutrons, but beyond three femtometres it simply does not exist. Move the nucleons.
+Zwei Protonen stoßen sich elektrisch ab. Bringt man sie aber auf ein paar Femtometer heran, schaltet sich die Kernkraft ein, dutzendfach stärker. Sie ist für Protonen und Neutronen gleich, aber jenseits von drei Femtometern gibt es sie einfach nicht. Verschiebe die Nukleonen.
+
+Из-за малого радиуса этой силы большие ядра непрочны: каждый нуклон держат только соседи, а отталкиваются все протоны сразу.
+Через малий радіус цієї сили великі ядра неміцні: кожен нуклон тримають тільки сусіди, а відштовхуються всі протони відразу.
+Because of the short range of this force large nuclei are not firm: each nucleon is held only by its neighbours, but all the protons repel at once.
+Wegen der kurzen Reichweite dieser Kraft sind große Kerne nicht fest: Jedes Nukleon halten nur die Nachbarn, abstoßen tun sich aber alle Protonen zugleich.
+
+Далеко
+Далеко
+Far
+Weit weg
+
+Ядерной силы уже нет, протоны только отталкиваются.
+Ядерної сили вже немає, протони тільки відштовхуються.
+The nuclear force is gone, the protons only repel each other.
+Die Kernkraft ist schon weg, die Protonen stoßen sich nur ab.
+
+Захват
+Захоплення
+Capture
+Einfang
+
+Притяжение в десятки раз сильнее отталкивания.
+Притягання в десятки разів сильніше за відштовхування.
+The attraction is tens of times stronger than the repulsion.
+Die Anziehung ist dutzendfach stärker als die Abstoßung.
+
+Слишком близко
+Надто близько
+Too close
+Zu nah
+
+Ещё ближе нуклоны не пускают: ядро нельзя сжать. Нейтрону и протону заряд не мешает.
+Ще ближче нуклони не пускають: ядро не можна стиснути. Нейтрону і протону заряд не заважає.
+Nucleons let nothing nearer: a nucleus cannot be squeezed. Charge does not hinder a neutron and a proton.
+Näher lassen Nukleonen nichts heran: Einen Kern kann man nicht zusammendrücken. Neutron und Proton stört keine Ladung.
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+фм
+фм
+fm
+fm
+
+Пара
+Пара
+Pair
+Paar
+
+Протон и протон
+Протон і протон
+Proton and proton
+Proton und Proton
+
+Протон и нейтрон
+Протон і нейтрон
+Proton and neutron
+Proton und Neutron
+
+Два нейтрона
+Два нейтрони
+Two neutrons
+Zwei Neutronen
+
+r, фм
+r, фм
+r, fm
+r, fm
+
+сила, Н
+сила, Н
+force, N
+Kraft, N
+
+ядерная
+ядерна
+nuclear
+Kernkraft
+
+электрическая
+електрична
+electric
+elektrische Leistung
+
+Ядерная сила
+Ядерна сила
+Nuclear force
+Kernkraft
+
+почти нет
+майже немає
+almost none
+fast null
+
+Н
+Н
+N
+N
+
+притягивает
+притягує
+attracts
+zieht an
+
+отталкивает
+відштовхує
+repels
+stößt ab
+
+Электрическая
+Електрична
+Electric
+Elektrische Kraft
+
+нет: нужны два заряда
+немає: потрібні два заряди
+none: two charges are needed
+keine: es braucht zwei Ladungen
+
+{0}, отталкивает
+{0}, відштовхує
+{0}, repels
+{0}, stößt ab
+
+Победила
+Перемогла
+The winner is
+Gewonnen hat die
+
+, она больше в ×{0}
+, вона більша в ×{0}
+, it is ×{0} greater
+, sie ist ×{0} größer
+
+ядерная{0}
+ядерна{0}
+nuclear{0}
+Kernkraft{0}
+
+E_{св} = \Delta m\,c^2
+E_{зв} = \Delta m\,c^2
+E_{b} = \Delta m\,c^2
+E_{B} = \Delta m\,c^2
+
+Взвесь ядро и те же нуклоны по отдельности. Ядро легче! Недостающая масса ушла энергией, когда они слиплись. Чем больше потеряно на один нуклон, тем крепче ядро. Крепче всех железо, на вершине кривой.
+Зваж ядро і ті самі нуклони окремо. Ядро легше! Маса, якої бракує, пішла енергією, коли вони злиплися. Чим більше втрачено на один нуклон, тим міцніше ядро. Найміцніше залізо, на вершині кривої.
+Weigh a nucleus and the same nucleons separately. The nucleus is lighter! The missing mass left as energy when they stuck together. The more is lost per nucleon, the firmer the nucleus. Iron is the firmest, at the top of the curve.
+Wiege einen Kern und dieselben Nukleonen einzeln. Der Kern ist leichter! Die fehlende Masse ging als Energie fort, als sie zusammenklebten. Je mehr pro Nukleon verloren ging, desto fester der Kern. Am festesten ist Eisen, auf dem Gipfel der Kurve.
+
+С обоих краёв можно скатиться к железу и получить энергию: лёгкие ядра сливают, тяжёлые делят.
+З обох країв можна скотитися до заліза й отримати енергію: легкі ядра зливають, важкі ділять.
+From both ends one can roll down to iron and get energy: light nuclei are fused, heavy ones are split.
+Von beiden Enden kann man zum Eisen rollen und Energie gewinnen: Leichte Kerne verschmilzt man, schwere spaltet man.
+
+Гелий
+Гелій
+Helium
+Helium
+
+Очень крепкое маленькое ядро: 7,07 МэВ на нуклон. Соседи по кривой намного слабее.
+Дуже міцне маленьке ядро: 7,07 МеВ на нуклон. Сусіди по кривій набагато слабші.
+A very firm small nucleus: 7.07 MeV per nucleon. Its neighbours on the curve are much weaker.
+Ein sehr fester kleiner Kern: 7,07 MeV pro Nukleon. Seine Nachbarn auf der Kurve sind viel schwächer.
+
+Железо
+Залізо
+Iron
+Eisen
+
+Самое крепкое: 8,79 МэВ. Из железа энергию не достать ни делением, ни слиянием.
+Найміцніше: 8,79 МеВ. Із заліза енергію не дістати ні поділом, ні злиттям.
+The firmest: 8.79 MeV. No energy can be got from iron either by fission or by fusion.
+Der festeste: 8,79 MeV. Aus Eisen gewinnt man weder durch Spaltung noch durch Verschmelzung Energie.
+
+Уже слабее, 7,59. Если его разделить, осколки окажутся крепче и отдадут разницу.
+Уже слабше, 7,59. Якщо його розділити, уламки виявляться міцнішими і віддадуть різницю.
+Weaker already, 7.59. If it is split, the fragments turn out firmer and give off the difference.
+Schon schwächer, 7,59. Spaltet man ihn, sind die Bruchstücke fester und geben den Unterschied ab.
+
+Нуклонов в ядре
+Нуклонів у ядрі
+Nucleons in the nucleus
+Nukleonen im Kern
+
+по отдельности
+окремо
+separately
+einzeln
+
+нуклонов в ядре
+нуклонів у ядрі
+nucleons in the nucleus
+Nukleonen im Kern
+
+МэВ на нуклон
+МеВ на нуклон
+MeV per nucleon
+MeV pro Nukleon
+
+На один нуклон
+На один нуклон
+Per nucleon
+Pro Nukleon
+
+МэВ
+МеВ
+MeV
+MeV
+
+Всё ядро
+Усе ядро
+Whole nucleus
+Ganzer Kern
+
+Пропало массы
+Зникло маси
+Mass lost
+Verlorene Masse
+
+{0} а. е. м., {1} %
+{0} а. о. м., {1} %
+{0} u, {1} %
+{0} u, {1} %

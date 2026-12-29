@@ -1,0 +1,2315 @@
+# kinematics/1 Weg und Verschiebung
+< Mechanische Bewegung ist die Änderung der Lage eines Körpers gegenüber anderen Körpern. Um sie zu beschreiben, wählt man einen Bezugskörper, ein Koordinatensystem und eine Uhr: zusammen ist das ein Bezugssystem.
+Die Bahn ist die Linie, auf der sich der Körper bewegt. Der Weg $s$ ist die Länge dieser Linie. Er wächst nur und ist nie negativ.
+Die Verschiebung $\vec{r}$ ist ein Vektor, der die Anfangslage des Körpers mit der Endlage verbindet. Es ist ihr egal, welchen Weg der Körper genommen hat.
+$ |\vec{r}| = \sqrt{\Delta x^2 + \Delta y^2} | $\Delta x$ und $\Delta y$ sind die Änderungen der Koordinaten, m
+Der Weg ist nur dann gleich dem Betrag der Verschiebung, wenn sich der Körper geradlinig bewegt und nicht umkehrt. In allen anderen Fällen ist der Weg länger.
+* Massenpunkt
+Wenn die Größe des Körpers in der Aufgabe unwichtig ist, ersetzt man ihn durch einen Punkt. Ein Zug zwischen zwei Städten ist ein Punkt, ein Zug auf einer 200 m langen Brücke nicht mehr.
+* Projektionen eines Vektors
+Ein Vektor lässt sich bequem durch zwei Zahlen ersetzen, seine Projektionen auf die Achsen. Die Projektion ist die Differenz der Koordinaten von Ende und Anfang und kann negativ sein.
+$ S_x = x - x_0, \qquad S_y = y - y_0 | Projektionen der Verschiebung, m
+Den Betrag eines Vektors findet man aus den Projektionen nach dem Satz des Pythagoras: Die Projektionen sind die Katheten, der Vektor selbst ist die Hypotenuse.
+* Relativität der Bewegung
+Bahn, Weg und Verschiebung hängen vom Bezugssystem ab. Für den Radfahrer bewegt sich ein Punkt der Felge auf einem Kreis, für einen Fußgänger auf der Straße auf einer Kurve aus Bögen, einer Zykloide.
+* Die Hauptaufgabe der Mechanik
+Die Mechanik beantwortet die Frage, wo der Körper zu einem beliebigen Zeitpunkt sein wird. Die Kinematik ist ihr erster Teil. Sie beschreibt die Bewegung und sucht nicht nach ihren Ursachen, damit befasst sich die Dynamik.
+Ein Bezugssystem besteht aus drei Teilen: Bezugskörper, Koordinatensystem und Uhr. Fehlt eines davon, lässt sich die Bewegung nicht beschreiben.
+* Die zwei einfachsten Bewegungen
+Bei der Translation bewegen sich alle Punkte des Körpers gleich: Jede Gerade im Körper bleibt parallel zu sich selbst. Dann genügt es, einen Punkt zu beschreiben.
+Bei der Rotation bewegen sich die Punkte auf Kreisen, und die Mittelpunkte dieser Kreise liegen auf einer Geraden, der Drehachse. Ein rollendes Rad macht beides zugleich.
+* Wie viele Zahlen man braucht
+Auf einer Geraden gibt eine Zahl die Lage an, auf einer Fläche sind es zwei, im Raum drei. Ein Feld des Schachbretts ist ein Beispiel für zwei Koordinaten: Buchstabe und Ziffer.
+* Rechnen mit Vektoren
+Vektoren addiert man nach der Dreiecksregel: Der Anfang des zweiten wird an das Ende des ersten gesetzt. Nach der Parallelogrammregel gehen beide Vektoren von einem Punkt aus, und die Summe ist die Diagonale.
+Einen Vektor zu subtrahieren heißt, den entgegengesetzten zu addieren. Beim Multiplizieren mit einer Zahl ändert sich die Länge, bei einer negativen Zahl auch die Richtung.
+$ \vec{c} = \vec{a} + \vec{b} \;\Rightarrow\; c_x = a_x + b_x | die Addition von Vektoren ersetzt man durch die Addition der Projektionen
+Ein Vektor wird auf eine Zahl mit Vorzeichen projiziert: entlang der Achse ist die Projektion positiv, gegen die Achse negativ, quer dazu null.
+! Nach einem vollen Kreis ist der Weg gleich dem Umfang, und die Verschiebung ist null.
+@ 30, 43, 68 | 1
+& Projektionen eines Vektors
+| S_x = x - x_0 | Koordinate des Endes minus Koordinate des Anfangs
+| a_x = a \cos \alpha | $\alpha$ ist der Winkel zwischen Vektor und Achse
+| \vec{a} \uparrow\uparrow Ox: \quad a_x = a | der Vektor zeigt in Richtung der Achse
+| \vec{a} \uparrow\downarrow Ox: \quad a_x = -a | der Vektor zeigt gegen die Achse
+& Addition und Subtraktion
+| c_x = a_x + b_x | wenn $\vec{c} = \vec{a} + \vec{b}$
+| d_x = a_x - b_x | wenn $\vec{d} = \vec{a} - \vec{b}$
+& Weg und Verschiebung
+| |\vec{S}| = \sqrt{S_x^2 + S_y^2} | Betrag der Verschiebung in der Ebene
+| |\vec{S}| \le s | Gleichheit nur auf einer Geraden ohne Umkehr
+~ Warum ist die Projektion der Summe gleich der Summe der Projektionen?
+: Setze den Vektor $\vec{b}$ an das Ende des Vektors $\vec{a}$. Das Ende des ersten und der Anfang des zweiten sind ein Punkt mit der Koordinate $x_1$.
+: Die Summe gehe von $x_0$ bis $x_2$. Dann gilt $x_2 - x_0 = (x_2 - x_1) + (x_1 - x_0)$.
+: In den Klammern stehen die Projektionen $b_x$ und $a_x$, also $c_x = a_x + b_x$. Für die Rechnung muss man die Vektoren nicht mehr zeichnen.
+~ Wann darf man einen Körper als Punkt betrachten?
+: Schau nicht auf die Größe des Körpers, sondern auf die Frage der Aufgabe. Die Erde ist ein Punkt, wenn man ihren Weg um die Sonne berechnet.
+: Dieselbe Erde ist kein Punkt, wenn man klärt, warum Tag und Nacht wechseln.
+? Ein Wanderer ging 3 km nach Osten und dann 4 km nach Norden. Finde den Betrag der Verschiebung und vergleiche ihn mit dem Weg.
+= 5 km
+> Der Weg ist die Summe der Teilstrecken: $s = 3 + 4 = 7\ \text{km}$.
+> Die Teilstrecken stehen senkrecht aufeinander, daher ist die Verschiebung die Hypotenuse eines Dreiecks.
+> $|\vec{r}| = \sqrt{3^2 + 4^2} = 5\ \text{km}$
+? Ein Ball fiel aus 3 m Höhe, prallte ab und wurde in 1 m Höhe gefangen. Finde den Weg des Balls.
+= 4 m
+> Nach unten legte der Ball 3 m zurück, nach oben noch 1 m.
+> $s = 3 + 1 = 4\ \text{m}$
+? Finde den Betrag der Verschiebung desselben Balls: Er fiel aus 3 m Höhe, prallte ab und wurde in 1 m Höhe gefangen.
+= 2 m
+> Wichtig sind nur Anfang und Ende: $|\vec{r}| = 3 - 1 = 2\ \text{m}$.
+? Ein Schwimmer schwamm in einem 50 m langen Becken hin und zurück. Wie groß ist seine Verschiebung?
++ 0 m
+- 50 m
+- 100 m
+> Der Schwimmer kehrte zum Startpunkt zurück, daher ist die Verschiebung null. Der Weg beträgt dabei 100 m.
+? Ein Körper bewegte sich vom Punkt mit den Koordinaten (2; 1) m zum Punkt (8; 9) m. Finde den Betrag der Verschiebung.
+= 10 m
+> Projektionen: $S_x = 8 - 2 = 6\ \text{m}$, $S_y = 9 - 1 = 8\ \text{m}$.
+> $S = \sqrt{6^2 + 8^2} = 10\ \text{m}$
+? Ein Punkt durchlief die Hälfte eines Kreises mit dem Radius 2 m. Um wie viele Meter ist der Weg länger als der Betrag der Verschiebung? Runde auf Hundertstel.
+= 2,28 m
+> Der Weg ist der halbe Umfang: $s = 3,14 \cdot 2 = 6,28\ \text{m}$. Die Verschiebung ist der Durchmesser: $2 \cdot 2 = 4\ \text{m}$.
+> $6,28 - 4 = 2,28\ \text{m}$
+
+# kinematics/2 Gleichförmige Bewegung
+Bei der gleichförmigen geradlinigen Bewegung legt ein Körper in beliebigen gleichen Zeiten gleiche Wege zurück. Die Geschwindigkeit ändert sich dabei weder im Betrag noch in der Richtung.
+$ v = \frac{s}{t} | $v$ ist die Geschwindigkeit, m/s; $s$ der Weg, m; $t$ die Zeit, s
+Die Koordinate des Körpers ändert sich linear, daher ist der Graph $x(t)$ eine Gerade. Je steiler sie ist, desto größer ist die Geschwindigkeit.
+$ x = x_0 + v_x t | $x_0$ ist die Anfangskoordinate, m; $v_x$ die Projektion der Geschwindigkeit, m/s
+Ist die Geschwindigkeit auf den Teilstrecken verschieden, bestimmt man die mittlere: Der gesamte Weg wird durch die gesamte Zeit geteilt.
+$ v_{\text{m}} = \frac{s_1 + s_2}{t_1 + t_2} | mittlere Bahngeschwindigkeit, m/s
+* Diagramme
+Der Graph der Geschwindigkeit ist eine waagerechte Gerade. Die Fläche darunter ist zahlenmäßig gleich der Verschiebung: Die Höhe des Rechtecks ist die Geschwindigkeit, die Grundseite die Zeit.
+Zeichnet man $x(t)$ zweier Körper in dasselbe Diagramm, zeigt der Schnittpunkt, wo und wann sie sich treffen.
+* Begegnung zweier Körper
+Im Moment der Begegnung sind die Koordinaten gleich: $x_1 = x_2$. Für Körper, die sich entgegenkommen, folgt daraus eine einfache Formel.
+$ t = \frac{L}{v_1 + v_2} | Zeit bis zur Begegnung; $L$ ist der anfängliche Abstand, m
+* Addition der Geschwindigkeiten
+Ein Boot wird von der Strömung getragen, und seine Geschwindigkeit gegenüber dem Ufer ist die Summe zweier Vektoren: der Geschwindigkeit des Bootes im Wasser und der des Wassers selbst.
+$ \vec{v} = \vec{v}_1 + \vec{v}_2 | $v_1$ ist die Geschwindigkeit im bewegten System, $v_2$ die Geschwindigkeit des Systems selbst
+Mit der Strömung werden die Geschwindigkeiten addiert, gegen sie subtrahiert, quer dazu sucht man die Hypotenuse.
+* Zwei mittlere Geschwindigkeiten
+Die mittlere Bahngeschwindigkeit ist der Weg geteilt durch die Zeit. Die mittlere Geschwindigkeit der Verschiebung ist ein Vektor: Verschiebung geteilt durch Zeit. Nach einer Stadionrunde ist die zweite null, die erste nicht.
+* Ein Modell, keine genaue Kopie
+Eine streng gleichförmige Bewegung gibt es in der Natur nicht: Auf Körper wirkt immer etwas ein. Der Physiker nimmt ein einfaches Modell und weiß, wo es passt. Einen Zug auf ebener Strecke beschreibt es gut, sein Bremsen nicht.
+Die Geschwindigkeit ist ein Vektor: Verschiebung geteilt durch Zeit. Betrag und Richtung sind konstant, daher ist die Bewegung zugleich gleichförmig und geradlinig.
+* Was Diagramme zeigen
+Fällt der Graph $x(t)$, bewegt sich der Körper gegen die Achse, eine waagerechte Linie bedeutet Ruhe. Der Graph $x(t)$ verrät mehr als der Graph der Geschwindigkeit: Man sieht Anfangslage und Geschwindigkeit.
+* Relativgeschwindigkeit
+Die Bewegung, die man von der Straße aus sieht, heißt absolut, die Bewegung gegenüber einem mitfahrenden Auto relativ. Um die zweite Geschwindigkeit zu finden, zieht man von der ersten die Geschwindigkeit des Autos ab.
+$ \vec{v}_{\text{rel}} = \vec{v} - \vec{v}_{\text{Bez}} | $v_{\text{Bez}}$ ist die Führungsgeschwindigkeit, also die Geschwindigkeit des bewegten Systems
+Ein Pkw fährt 90 km/h, ein Lkw in dieselbe Richtung 60 km/h. Vom Lkw aus scheint sich der Pkw mit 30 km/h zu entfernen. Bei Gegenverkehr nähern sich dieselben Fahrzeuge mit 150 km/h.
+Eine mittlere Geschwindigkeit gehört immer zu ihrer Teilstrecke. Von einer Strecke in der Stadt darf man nicht auf die ganze Route schließen.
+! Die mittlere Geschwindigkeit ist nicht das arithmetische Mittel der Geschwindigkeiten. Um km/h in m/s umzurechnen, teile die Zahl durch 3,6.
+@ 51, 63, 68 | 1
+& Gleichförmige Bewegung
+| v_x = \frac{x - x_0}{t} | Projektion der Geschwindigkeit; das Vorzeichen zeigt die Richtung
+| S_x = v_x t | Projektion der Verschiebung
+| x = x_0 + v_x t | Bewegungsgleichung
+& Mittlere Geschwindigkeit
+| v_{\text{m}} = \frac{s}{t} | auf der Bahn: gesamter Weg durch gesamte Zeit
+| \vec{v}_{\text{m}} = \frac{\vec{S}}{t} | als Vektor: Verschiebung durch Zeit
+| v_{\text{m}} = \frac{v_1 + v_2}{2} | zwei Teilstrecken mit gleicher Dauer
+| v_{\text{m}} = \frac{2 v_1 v_2}{v_1 + v_2} | zwei gleiche Weghälften
+& Relativität
+| \vec{v} = \vec{v}_{\text{rel}} + \vec{v}_{\text{Bez}} | Gesetz der Addition der Geschwindigkeiten
+| v_{\text{rel}} = v_1 + v_2 | die Körper bewegen sich aufeinander zu
+| v_{\text{rel}} = v_1 - v_2 | der erste Körper holt den zweiten ein
+~ Woher kommt die Formel für zwei Weghälften?
+: Die ganze Länge sei $2s$. Die Zeit für die erste Hälfte ist $\frac{s}{v_1}$, für die zweite $\frac{s}{v_2}$.
+: Gesamtzeit: $\frac{s}{v_1} + \frac{s}{v_2} = \frac{s (v_1 + v_2)}{v_1 v_2}$.
+: Wir teilen den Weg durch die Zeit, $s$ kürzt sich: $v_{\text{m}} = \frac{2 v_1 v_2}{v_1 + v_2}$. Das Mittel liegt immer näher an der kleineren Geschwindigkeit, denn auf der langsamen Strecke verbringt der Körper mehr Zeit.
+~ Warum ist die Fläche unter dem Geschwindigkeitsgraphen der Weg?
+: Die Höhe des Rechtecks ist die Geschwindigkeit, die Breite die Zeit. Ihr Produkt $vt$ ist der Weg.
+: Man sagt „zahlenmäßig gleich“, weil eine echte Fläche in Quadratmetern gemessen wird, hier aber einfach Meter herauskommen.
+? Ein Zug fährt mit 72 km/h. Welchen Weg legt er in 30 s zurück?
+= 600 m
+> Wir rechnen die Geschwindigkeit um: $v = \frac{72}{3,6} = 20\ \text{m}/\text{s}$.
+> $s = vt = 20 \cdot 30 = 600\ \text{m}$
+? Ein Radfahrer fuhr 1,5 km in 5 Minuten. Finde seine Geschwindigkeit.
+= 5 m/s
+> Wir rechnen alles in SI um: 1500 m und 300 s.
+> $v = \frac{s}{t} = \frac{1500}{300} = 5\ \text{m}/\text{s}$
+? Die ersten 60 km fuhr ein Auto mit 60 km/h, die nächsten 60 km mit 30 km/h. Finde die mittlere Geschwindigkeit.
+= 40 km/h
+> Zeit für die Teilstrecken: $t_1 = \frac{60}{60} = 1\ \text{h}$ und $t_2 = \frac{60}{30} = 2\ \text{h}$.
+> $v_{\text{m}} = \frac{60 + 60}{1 + 2} = 40\ \text{km}/\text{h}$
+? Die Koordinate eines Körpers ändert sich nach dem Gesetz $x = 10 - 2t$. Wohin und wie schnell bewegt er sich?
++ Gegen die Achse $x$, 2 m/s
+- In Richtung der Achse $x$, 2 m/s
+- Gegen die Achse $x$, 10 m/s
+> Die Zahl vor $t$ ist die Projektion der Geschwindigkeit: $v_x = -2\ \text{m}/\text{s}$. Das Minus zeigt, dass sich der Körper gegen die Achse bewegt.
+? Ein Boot fährt quer über den Fluss mit 4 m/s gegenüber dem Wasser. Die Strömung hat 3 m/s. Wie schnell bewegt sich das Boot gegenüber dem Ufer?
+= 5 m/s
+> Die Geschwindigkeiten stehen senkrecht aufeinander, daher addieren wir sie wie Katheten.
+> $v = \sqrt{4^2 + 3^2} = 5\ \text{m}/\text{s}$
+? Aus zwei Dörfern im Abstand von 36 km fahren sich Radfahrer mit 10 und 14 km/h entgegen. Nach wie vielen Stunden treffen sie sich?
+= 1,5 h
+> $t = \frac{L}{v_1 + v_2} = \frac{36}{10 + 14} = 1,5\ \text{h}$
+
+# kinematics/3 Gleichmäßig beschleunigte Bewegung
+Die Beschleunigung zeigt, um wie viel sich die Geschwindigkeit in jeder Sekunde ändert. Bei der gleichmäßig beschleunigten Bewegung ist sie konstant.
+$ a = \frac{v - v_0}{t} | $a$ ist die Beschleunigung, m/s²; $v_0$ und $v$ sind Anfangs- und Endgeschwindigkeit, m/s
+$ s = v_0 t + \frac{a t^2}{2} | Weg beim Beschleunigen ohne Umkehr, m
+Ist die Zeit unbekannt, hilft eine Formel, die Geschwindigkeiten und Weg verbindet.
+$ v^2 - v_0^2 = 2as | praktisch, wenn in der Aufgabe keine Zeit vorkommt
+Beim Bremsen zeigt die Beschleunigung gegen die Geschwindigkeit und wird mit Minus in die Formeln eingesetzt.
+* Momentangeschwindigkeit
+Die Geschwindigkeit in einem Augenblick ist die mittlere Geschwindigkeit auf einem sehr kleinen Stück um den Punkt. Je kürzer das Stück, desto genauer die Antwort. Genau sie zeigt der Tacho.
+* Woher die Wegformel kommt
+Der Geschwindigkeitsgraph bei konstanter Beschleunigung ist eine schräge Gerade, und die Verschiebung ist die Fläche darunter. Es ist ein Trapez mit den Seiten $v_0$ und $v$ und der Höhe $t$.
+$ s = \frac{v_0 + v}{2} t | Weg über die mittlere Geschwindigkeit, m
+Setze hier $v = v_0 + at$ ein, und du erhältst $v_0 t + \frac{at^2}{2}$. Drückt man stattdessen die Zeit $t = \frac{v - v_0}{a}$ aus, ergibt sich die Formel ohne Zeit.
+* Das Gesetz der ungeraden Zahlen
+Beim Start aus der Ruhe verhalten sich die Wege in der ersten, zweiten und dritten Sekunde wie 1 : 3 : 5. Der Grund ist das Quadrat der Zeit: Die gesamten Wege verhalten sich wie 1 : 4 : 9, und ihre Differenzen ergeben ungerade Zahlen.
+* Umkehrpunkt
+Zeigt die Beschleunigung gegen die Geschwindigkeit, hält der Körper an und fährt zurück. Dann zählt man den Weg in Teilen: vor dem Halt und danach.
+$ t = \frac{v_0}{a} | Zeit bis zum Halt, s
+* Auch die Beschleunigung ist ein Vektor
+In gleichen Zeiten ändert sich die Geschwindigkeit um denselben Vektor. Haben die Projektionen von Beschleunigung und Geschwindigkeit dasselbe Vorzeichen, wird der Körper schneller, sonst bremst er.
+$ \vec{a} = \frac{\vec{v} - \vec{v}_0}{\Delta t} | Beschleunigung ist die Änderung der Geschwindigkeit geteilt durch die Zeit
+Eine Beschleunigung von 2 m/s² bedeutet, dass die Geschwindigkeit jede Sekunde um 2 m/s wächst.
+* Diagramme
+Der Graph $v_x(t)$ ist eine Gerade: Je steiler sie ist, desto größer ist die Beschleunigung. Wo die Gerade die Zeitachse schneidet, hält der Körper an und kehrt um.
+Der Graph der Koordinate ist eine Parabel. Bei positiver Beschleunigung zeigen ihre Äste nach oben, bei negativer nach unten.
+* Wie man die Momentangeschwindigkeit einfängt
+Man nimmt ein Bahnstück und verkleinert es Schritt für Schritt. Die mittlere Geschwindigkeit ändert sich zuerst deutlich, dann kaum noch. Den Wert, dem sie zustrebt, nennt man Momentangeschwindigkeit.
+Jedes Messgerät hinkt etwas nach: Es braucht Zeit zum Messen. Ist diese Zeit kurz, darf man die Anzeige als momentan ansehen.
+* Welche Formel wählen
+Schau, welche Größe in der Aufgabe fehlt. Keine Zeit – nimm die Formel mit den Quadraten der Geschwindigkeiten. Keine Beschleunigung – nimm die mittlere Geschwindigkeit. Keine Endgeschwindigkeit – nimm die Formel mit $\frac{at^2}{2}$.
+! Der Weg aus der Ruhe wächst wie das Quadrat der Zeit: In der doppelten Zeit legt der Körper den vierfachen Weg zurück.
+@ 76, 89 | 2
+& Geschwindigkeit
+| v_x = v_{0x} + a_x t | Gesetz der Geschwindigkeitsänderung
+| v_{\text{m}} = \frac{v_0 + v}{2} | nur bei konstanter Beschleunigung
+& Verschiebung
+| S_x = v_{0x} t + \frac{a_x t^2}{2} | die Endgeschwindigkeit ist nicht gegeben
+| S_x = \frac{v_{0x} + v_x}{2} t | die Beschleunigung ist nicht gegeben
+| S_x = \frac{v_x^2 - v_{0x}^2}{2a_x} | die Zeit ist nicht gegeben
+| x = x_0 + v_{0x} t + \frac{a_x t^2}{2} | Bewegungsgleichung
+& Sonderfälle
+| s = \frac{v_0^2}{2a} | Bremsweg bis zum Halt
+| s_1 : s_2 : s_3 = 1 : 3 : 5 | Wege in gleichen Sekunden beim Start aus der Ruhe
+~ Wie bekommt man die Formel ohne Zeit?
+: Aus dem Geschwindigkeitsgesetz $t = \frac{v - v_0}{a}$. Das setzen wir in $s = \frac{v + v_0}{2} t$ ein.
+: Es ergibt sich $s = \frac{(v + v_0)(v - v_0)}{2a}$. Im Zähler steht eine Differenz von Quadraten: $s = \frac{v^2 - v_0^2}{2a}$.
+~ Warum ist der Bremsweg bei doppelter Geschwindigkeit viermal so lang?
+: Beim Halt ist $v = 0$, daher $s = \frac{v_0^2}{2a}$. Die Geschwindigkeit steht im Quadrat.
+: Aus 50 km/h und aus 100 km/h bremst ein Auto mit derselben Beschleunigung, aber im zweiten Fall braucht es viermal so viel Platz.
+? Ein Auto fährt aus dem Stand mit der Beschleunigung 2 m/s² an. Welchen Weg legt es in 5 s zurück?
+= 25 m
+> Das Auto startet aus der Ruhe, daher $v_0 = 0$.
+> $s = \frac{at^2}{2} = \frac{2 \cdot 5^2}{2} = 25\ \text{m}$
+? In 4 s stieg die Geschwindigkeit eines Motorrads von 5 auf 17 m/s. Finde die Beschleunigung.
+= 3 m/s²
+> $a = \frac{v - v_0}{t} = \frac{17 - 5}{4} = 3\ \text{m}/\text{s}^2$
+? Ein Auto fährt mit 20 m/s und bremst mit der Beschleunigung 5 m/s². Welchen Weg legt es bis zum Halt zurück?
+= 40 m
+> Die Zeit ist unbekannt, und die Endgeschwindigkeit ist null.
+> $s = \frac{v_0^2}{2a} = \frac{20^2}{2 \cdot 5} = 40\ \text{m}$
+? Auf das Wievielfache wächst der Bremsweg, wenn man die Geschwindigkeit verdoppelt?
++ Auf das 4-Fache
+- Auf das 2-Fache
+- Auf das 8-Fache
+> In der Formel $s = \frac{v_0^2}{2a}$ steht die Geschwindigkeit im Quadrat, daher wächst der Weg auf das $2^2 = 4$-Fache.
+? Die Koordinate eines Körpers ändert sich nach dem Gesetz $x = 5 + 3t + 2t^2$ (in SI). Finde die Beschleunigung.
+= 4 m/s²
+> Wir vergleichen mit $x = x_0 + v_0 t + \frac{at^2}{2}$: Vor $t^2$ steht die halbe Beschleunigung.
+> $a = 2 \cdot 2 = 4\ \text{m}/\text{s}^2$
+? Ein Körper bewegt sich mit der Anfangsgeschwindigkeit 10 m/s und der Beschleunigung 2 m/s² gegen die Geschwindigkeit. Welchen Weg legt er in 8 s zurück?
+= 34 m
+> Bis zum Halt $\frac{10}{2} = 5\ \text{s}$ und der Weg $\frac{10^2}{2 \cdot 2} = 25\ \text{m}$.
+> Zurück fährt der Körper noch 3 s: $\frac{2 \cdot 3^2}{2} = 9\ \text{m}$.
+> $s = 25 + 9 = 34\ \text{m}$
+
+# kinematics/4 Freier Fall
+Der freie Fall ist eine Bewegung nur unter der Schwerkraft. Ohne Luft fallen alle Körper mit derselben Beschleunigung $g \approx 9,8\ \text{m}/\text{s}^2$, egal wie schwer sie sind.
+$ v = gt | Geschwindigkeit eines Körpers, der ohne Stoß losgelassen wurde, m/s
+$ h = \frac{gt^2}{2} | Höhe, die ein Körper aus der Ruhe in der Zeit $t$ durchfällt, m
+Ein nach oben geworfener Körper wird mit derselben Beschleunigung $g$ langsamer. Im höchsten Punkt ist seine Geschwindigkeit für einen Augenblick null, die Beschleunigung aber bleibt.
+$ h_{max} = \frac{v_0^2}{2g} | größte Steighöhe, m
+* Warum alles gleich fällt
+Ein schwerer Körper wird stärker angezogen, lässt sich aber auch schwerer beschleunigen. Die Kraft ist um denselben Faktor größer wie die Masse, daher ist die Beschleunigung gleich.
+* Wurf nach oben
+Wir richten die Achse nach oben, dann geht die Beschleunigung mit Minuszeichen ein.
+$ y = y_0 + v_0 t - \frac{gt^2}{2} | Höhe zu einem beliebigen Zeitpunkt, m
+$ t = \frac{v_0}{g} | Steigzeit bis zum höchsten Punkt, s
+* Symmetrie des Flugs
+Aufstieg und Abstieg dauern gleich lang. In derselben Höhe sind die Geschwindigkeiten nach oben und unten gleich groß. Deshalb kehrt der Ball mit derselben Geschwindigkeit in die Hand zurück, mit der er geworfen wurde.
+* Streit mit Aristoteles
+Viele Jahrhunderte glaubte man, dass Schweres schneller fällt. Galilei widersprach mit einer Überlegung. Wir binden einen leichten Stein an einen schweren. Der leichte müsste den schweren bremsen, also fallen sie zusammen langsamer. Aber zusammen sind sie noch schwerer, müssten also schneller fallen. Der Widerspruch verschwindet nur, wenn alle Körper gleich fallen.
+Die Feder bleibt wegen der Luft hinter der Münze zurück. In einer luftleer gepumpten Röhre fallen sie zusammen.
+* Wo $g$ größer ist
+Am Pol beträgt die Beschleunigung 9,83 m/s², am Äquator 9,78 m/s². Dafür gibt es zwei Gründe: Die Erde dreht sich und ist leicht abgeplattet. Mit der Höhe nimmt $g$ ebenfalls ab. Auf dem Mond ist sie 6-mal kleiner als auf der Erde.
+* Wie man Aufgaben löst
+Wähle Achse und Ursprung, schreibe Anfangsgeschwindigkeit und Beschleunigung mit Vorzeichen auf. Beim Wurf nach oben findet man die Zeit bis zum höchsten Punkt aus der Bedingung $v = 0$ und die Zeit bis zum Boden aus der Bedingung $y = 0$.
+Die mittlere Geschwindigkeit eines Körpers, der zum Abwurfpunkt zurückkehrt, ist null, denn die Verschiebung ist null. Die mittlere Bahngeschwindigkeit ist dabei nicht null.
+! Im höchsten Punkt des Flugs ist die Beschleunigung nicht null: Sie ist weiterhin $g$ und zeigt nach unten.
+@ 96 | 2
+& Fall aus der Ruhe
+| v = gt | Geschwindigkeit nach der Zeit $t$
+| h = \frac{gt^2}{2} | durchfallene Höhe
+| t = \sqrt{\frac{2h}{g}} | Fallzeit aus der Höhe $h$
+| v = \sqrt{2gh} | Geschwindigkeit am Boden
+& Wurf nach oben
+| v_y = v_0 - gt | die Achse zeigt nach oben
+| y = y_0 + v_0 t - \frac{gt^2}{2} | Höhe über dem Ursprung
+| h_{max} = \frac{v_0^2}{2g} | größte Steighöhe
+| t_{\text{Flug}} = \frac{2v_0}{g} | der ganze Flug bis zur selben Höhe
+~ Ein Pfeil kam nach 6 s zurück. Wie findet man Geschwindigkeit und Höhe?
+: Der Aufstieg dauerte die halbe Zeit, 3 s. Im höchsten Punkt ist $0 = v_0 - gt$, daher $v_0 = 10 \cdot 3 = 30\ \text{m}/\text{s}$.
+: Höhe $h = \frac{v_0^2}{2g} = \frac{30^2}{2 \cdot 10} = 45\ \text{m}$.
+~ Warum ist die Beschleunigung im höchsten Punkt nicht null?
+: Die Beschleunigung zeigt, wie sich die Geschwindigkeit ändert, nicht wie groß sie ist. Kurz vor dem Gipfel zeigte die Geschwindigkeit nach oben, kurz danach zeigt sie nach unten.
+: Also ändert sie sich auch im Gipfel selbst. Würde die Beschleunigung dort verschwinden, bliebe der Körper in der Luft hängen.
+? Ein Stein fiel von einer Klippe und flog 3 s. Finde die Höhe der Klippe. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 45 m
+> Der Stein fiel aus der Ruhe.
+> $h = \frac{gt^2}{2} = \frac{10 \cdot 3^2}{2} = 45\ \text{m}$
+? Ein Ball wurde mit 20 m/s nach oben geworfen. Wie hoch steigt er? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 20 m
+> $h = \frac{v_0^2}{2g} = \frac{20^2}{2 \cdot 10} = 20\ \text{m}$
+? Ein Eiszapfen löste sich in 20 m Höhe vom Dach. Nach wie vielen Sekunden schlägt er auf? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 s
+> Wir drücken die Zeit aus der Höhenformel aus.
+> $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \cdot 20}{10}} = 2\ \text{s}$
+? Aus einer Röhre wurde die Luft gepumpt, dann ließ man darin eine Feder und ein Schrotkorn los. Was kommt zuerst unten an?
++ Beide kommen gleichzeitig an
+- Das Schrotkorn
+- Die Feder
+> Ohne Luft haben alle Körper dieselbe Beschleunigung, daher ist auch die Fallzeit gleich.
+? Von einem 25 m hohen Balkon wurde ein Stein mit 20 m/s nach oben geworfen. Nach wie vielen Sekunden trifft er auf den Boden? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 5 s
+> Am Boden ist $y = 0$: $25 + 20t - 5t^2 = 0$, also $t^2 - 4t - 5 = 0$.
+> Die positive Lösung passt: $t = \frac{4 + \sqrt{16 + 20}}{2} = 5\ \text{s}$.
+? Ein Stein fällt ohne Anfangsgeschwindigkeit. Welchen Weg legt er in der dritten Sekunde zurück? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 25 m
+> In 3 s: $\frac{10 \cdot 3^2}{2} = 45\ \text{m}$, in 2 s: $\frac{10 \cdot 2^2}{2} = 20\ \text{m}$.
+> In der dritten Sekunde: $45 - 20 = 25\ \text{m}$.
+
+# kinematics/5 Schiefer Wurf
+Ein geworfener Körper macht zwei Bewegungen zugleich. Waagerecht wirkt nichts auf ihn, und er fliegt gleichförmig. Senkrecht bewegt er sich mit der Beschleunigung $g$ nach unten. Die Bahn ist eine Parabel.
+$ x = v_0 \cos \alpha \cdot t | $\alpha$ ist der Wurfwinkel; $v_0$ die Anfangsgeschwindigkeit, m/s
+$ y = v_0 \sin \alpha \cdot t - \frac{gt^2}{2} | Höhe zum selben Zeitpunkt, m
+* Zeit, Höhe und Wurfweite
+Im höchsten Punkt ist die senkrechte Geschwindigkeit null. Daraus folgt die Steigzeit, und der ganze Flug dauert doppelt so lang.
+$ t = \frac{2 v_0 \sin \alpha}{g} | Flugzeit bis zur selben Höhe, s
+$ h = \frac{v_0^2 \sin^2 \alpha}{2g} | größte Höhe, m
+Die Wurfweite ist die waagerechte Geschwindigkeit mal Flugzeit.
+$ L = \frac{v_0^2 \sin 2\alpha}{g} | Wurfweite, m
+Der Sinus ist nie größer als eins, daher fliegt ein Körper unter 45° am weitesten. Die Winkel 30° und 60° ergeben dieselbe Weite.
+* Waagerechter Wurf
+Wird ein Körper waagerecht geworfen, ist die Fallzeit dieselbe wie bei einem einfach losgelassenen Körper. Die waagerechte Geschwindigkeit beeinflusst sie nicht.
+$ L = v_0 \sqrt{\frac{2h}{g}} | Weite beim Wurf aus der Höhe $h$, m
+* Geschwindigkeit im Flug
+Die Geschwindigkeit zeigt entlang der Tangente an die Parabel. Ihr waagerechter Teil ist konstant, der senkrechte ändert sich.
+$ v = \sqrt{v_x^2 + v_y^2} | Betrag der Geschwindigkeit, m/s
+* Prinzip der Unabhängigkeit der Bewegungen
+Senkrechte und waagerechte Bewegung stören einander nicht. Fährt man unter dem fliegenden Ball mit derselben waagerechten Geschwindigkeit, scheint er einfach auf einer Geraden zu steigen und zu fallen.
+Deshalb teilt man die Aufgabe in zwei einfache: Waagerecht ist die Bewegung gleichförmig, senkrecht gleichmäßig beschleunigt. Verbunden sind sie durch die gemeinsame Zeit.
+* Was wovon abhängt
+Die Flugzeit wächst mit der Abwurfgeschwindigkeit, Höhe und Weite wachsen wie deren Quadrat. Am höchsten geht es beim Wurf senkrecht nach oben, unter 90°.
+Die Luft verkürzt den Flug, und die Bahn ist keine Parabel mehr: Der Abstieg wird steiler als der Aufstieg. Eine Kugel stößt man unter etwas weniger als 45°, weil die Hand des Sportlers über dem Boden ist.
+* Bahngleichung
+Drückt man die Zeit aus der waagerechten Bewegung aus und setzt sie in die senkrechte ein, bleibt ein Zusammenhang zwischen $y$ und $x$. Er enthält $x^2$, und das ist eine Parabel.
+$ y = x \, \mathrm{tg}\,\alpha - \frac{g x^2}{2 v_0^2 \cos^2 \alpha} | Höhe über dem Abwurfpunkt im Abstand $x$, m
+! Im höchsten Punkt ist die Geschwindigkeit nicht null: Der ganze waagerechte Teil $v_0 \cos \alpha$ bleibt erhalten.
+@ 104 | 3
+& Projektionen der Geschwindigkeit
+| v_x = v_0 \cos \alpha | ändert sich während des ganzen Flugs nicht
+| v_y = v_0 \sin \alpha - gt | ist im höchsten Punkt null
+| \mathrm{tg}\,\beta = \frac{v_y}{v_x} | $\beta$ ist der Winkel der Geschwindigkeit zur Waagerechten
+& Flug bis zur selben Höhe
+| t = \frac{2v_0 \sin \alpha}{g} | Flugzeit
+| h = \frac{v_0^2 \sin^2 \alpha}{2g} | größte Höhe
+| L = \frac{v_0^2 \sin 2\alpha}{g} | Weite, am größten bei 45°
+& Waagerechter Wurf
+| t = \sqrt{\frac{2h}{g}} | die Fallzeit hängt nicht von der Abwurfgeschwindigkeit ab
+| L = v_0 t | Weite
+| v = \sqrt{v_0^2 + 2gh} | Geschwindigkeit am Boden
+~ Wie leitet man die Formel der Wurfweite her?
+: Die Höhe ist wieder null, wenn $v_0 \sin \alpha \cdot t = \frac{gt^2}{2}$. Daraus folgt $t = \frac{2v_0 \sin \alpha}{g}$.
+: In dieser Zeit legte der Körper waagerecht $L = v_0 \cos \alpha \cdot t = \frac{v_0^2 \cdot 2\sin \alpha \cos \alpha}{g}$ zurück.
+: Nach der Doppelwinkelformel ist $2\sin \alpha \cos \alpha = \sin 2\alpha$, und es ergibt sich $L = \frac{v_0^2 \sin 2\alpha}{g}$.
+~ Warum ergeben die Winkel 30° und 60° dieselbe Weite?
+: Für sie ist $2\alpha$ gleich 60° und 120°, und die Sinus dieser Winkel sind gleich.
+: Unter 60° fliegt der Körper länger, bewegt sich aber waagerecht langsamer. Beide Effekte gleichen sich genau aus.
+? Ein Ball wurde mit 20 m/s unter 30° zur Waagerechten geworfen. Wie lange ist er in der Luft? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 s
+> Senkrechte Geschwindigkeit am Anfang: $20 \cdot 0,5 = 10\ \text{m}/\text{s}$.
+> Der Aufstieg dauert $\frac{10}{10} = 1\ \text{s}$, der Abstieg ebenso lang.
+> $t = 2 \cdot 1 = 2\ \text{s}$
+? Eine Kugel rollte mit 3 m/s von einem 0,8 m hohen Tisch. In welchem Abstand vom Tisch fällt sie auf? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 1,2 m
+> Fallzeit: $t = \sqrt{\frac{2 \cdot 0,8}{10}} = 0,4\ \text{s}$.
+> $L = 3 \cdot 0,4 = 1,2\ \text{m}$
+? Finde die größte Wurfweite eines Balls, der mit 15 m/s geworfen wird. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 22,5 m
+> Am weitesten fliegt der Ball unter 45°, dann ist $\sin 2\alpha = 1$.
+> $L = \frac{15^2}{10} = 22,5\ \text{m}$
+? Zwischen zwei Schlägen war ein Volleyball 2 s in der Luft. Wie hoch stieg er über die Hände der Spieler? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 5 m
+> Nach unten flog der Ball die halbe Zeit, 1 s.
+> $h = \frac{10 \cdot 1^2}{2} = 5\ \text{m}$
+? Ein Stein wurde mit 6 m/s waagerecht geworfen. Wie groß ist seine Geschwindigkeit nach 0,8 s? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 10 m/s
+> Senkrechte Geschwindigkeit: $v_y = 10 \cdot 0,8 = 8\ \text{m}/\text{s}$.
+> $v = \sqrt{6^2 + 8^2} = 10\ \text{m}/\text{s}$
+? Aus derselben Höhe wurde gleichzeitig eine Kugel losgelassen und eine andere waagerecht geworfen. Welche kommt früher an?
++ Beide kommen gleichzeitig an
+- Die losgelassene
+- Die geworfene
+> Senkrecht bewegen sich beide Kugeln gleich, und die waagerechte Geschwindigkeit ändert die Fallzeit nicht.
+
+# kinematics/6 Kreisbewegung
+Bei der gleichförmigen Kreisbewegung ist der Betrag der Geschwindigkeit konstant, ihre Richtung ändert sich ständig. Die Geschwindigkeit zeigt entlang der Tangente.
+Die Periode $T$ ist die Zeit einer Umdrehung. Die Frequenz $\nu$ ist die Zahl der Umdrehungen pro Sekunde.
+$ \nu = \frac{1}{T} | $\nu$ ist die Frequenz, Hz; $T$ die Periode, s
+$ v = \frac{2 \pi R}{T} | Bahngeschwindigkeit, m/s; $R$ ist der Radius, m
+Da die Geschwindigkeit ihre Richtung ändert, gibt es auch eine Beschleunigung. Sie zeigt zum Kreismittelpunkt.
+$ a = \frac{v^2}{R} | Zentripetalbeschleunigung, m/s²
+* Winkelgeschwindigkeit
+In gleichen Zeiten dreht sich der Radius um gleiche Winkel. Der Winkel wird in Radiant gemessen: Eine volle Umdrehung ist $2\pi$.
+$ \omega = \frac{2\pi}{T} = 2\pi\nu | $\omega$ ist die Winkelgeschwindigkeit, rad/s
+$ v = \omega R | Zusammenhang von Bahn- und Winkelgeschwindigkeit
+* Woher die Beschleunigung kommt
+In kurzer Zeit ändert die Geschwindigkeit ihren Betrag kaum, aber sie dreht sich. Die Änderung zeigt ins Innere der Kurve, zum Mittelpunkt. Ihr Betrag ist $v$ mal Drehwinkel, daher ist die Beschleunigung $v\omega$, also $\frac{v^2}{R}$.
+$ a = \omega^2 R | dieselbe Beschleunigung über die Winkelgeschwindigkeit, m/s²
+* Ein Rad rollt
+Der Punkt des Rads, der die Straße berührt, ruht für einen Augenblick. Die Mitte bewegt sich mit der Geschwindigkeit des Autos, der oberste Punkt doppelt so schnell.
+* Jede Kurve ist eine Beschleunigung
+Die Geschwindigkeit ist ein Vektor. Auch wenn der Tacho dieselbe Zahl zeigt, ändert der Vektor in der Kurve seine Richtung, also gibt es eine Beschleunigung.
+Jede Kurve lässt sich in kleine Kreisbögen zerlegen. Den Radius eines solchen Bogens nennt man Krümmungsradius: In einer engen Kurve ist er klein und die Beschleunigung groß, in einer sanften ist es umgekehrt.
+* Radiant
+Einen Winkel misst man als Verhältnis von Bogen zu Radius. Ist der Bogen gleich dem Radius, beträgt der Winkel ein Radiant, etwa 57°. Das Grad haben Menschen gewählt, das Radiant folgt aus dem Kreis selbst.
+$ \varphi = \frac{l}{R}, \qquad 360° = 2\pi \text{rad} | $l$ ist die Bogenlänge, m
+* Drehung eines starren Körpers
+Die Punkte eines Rads haben verschiedene Geschwindigkeiten, und jede einzeln zu beschreiben ist unbequem. Der Drehwinkel aber ist gemeinsam, daher beschreibt man die Drehung durch die Winkelgeschwindigkeit.
+Am Rand ist die Beschleunigung am größten. Deshalb deckt man schnell drehende Schleifscheiben mit einer Haube ab: Eine gerissene Scheibe fliegt entlang der Tangente auseinander.
+! Die Winkelgeschwindigkeit ist für alle Punkte des Rads gleich, die Bahngeschwindigkeit ist umso größer, je weiter der Punkt von der Achse entfernt ist.
+@ 114 | 4
+& Drehung
+| \omega = \frac{\Delta \varphi}{\Delta t} | Winkelgeschwindigkeit, rad/s
+| T = \frac{t}{N} | Periode; $N$ ist die Zahl der Umdrehungen in der Zeit $t$
+| \nu = \frac{1}{T} | Frequenz, U/s
+| \omega = 2\pi \nu | Winkelgeschwindigkeit über die Frequenz
+& Bahngeschwindigkeit
+| v = \omega R | je weiter von der Achse, desto schneller
+| v = \frac{2\pi R}{T} | Umfang durch Periode
+& Zentripetalbeschleunigung
+| a = \frac{v^2}{R} | wenn die Bahngeschwindigkeit bekannt ist
+| a = \omega^2 R | wenn die Winkelgeschwindigkeit bekannt ist
+| a = \frac{4\pi^2 R}{T^2} | wenn die Periode bekannt ist
+~ Wächst die Beschleunigung mit dem Radius oder nimmt sie ab?
+: Beide Formeln sind richtig: $a = \frac{v^2}{R}$ und $a = \omega^2 R$. Die Antwort hängt davon ab, was gleich ist.
+: Die Punkte eines Rads haben dieselbe Winkelgeschwindigkeit, daher wird der äußere Punkt stärker beschleunigt.
+: Von zwei Autos mit gleicher Bahngeschwindigkeit wird das in der engeren Kurve stärker beschleunigt.
+~ Wie beweist man a = v²/R?
+: Wir drehen den Radius um einen kleinen Winkel. Die Geschwindigkeit dreht sich um denselben Winkel, denn sie steht senkrecht auf dem Radius.
+: Das Dreieck aus zwei Radien ist ähnlich zum Dreieck aus zwei Geschwindigkeiten: $\frac{\Delta v}{v} = \frac{\Delta l}{R}$, wobei $\Delta l = v \Delta t$.
+: Daraus folgt $\Delta v = \frac{v^2 \Delta t}{R}$. Wir teilen durch die Zeit und erhalten $a = \frac{v^2}{R}$.
+? Ein Auto fährt mit 10 m/s durch eine Kurve mit dem Radius 50 m. Finde die Zentripetalbeschleunigung.
+= 2 m/s²
+> $a = \frac{v^2}{R} = \frac{10^2}{50} = 2\ \text{m}/\text{s}^2$
+? Ein Rad macht 20 Umdrehungen in 5 s. Finde die Periode.
+= 0,25 s
+> Die Periode ist die Zeit einer Umdrehung: $T = \frac{5}{20} = 0,25\ \text{s}$.
+? Ein Karussell mit dem Radius 5 m dreht sich in 10 s einmal. Wie schnell bewegt sich sein Rand? Runde auf Hundertstel.
+= 3,14 m/s
+> $v = \frac{2 \pi R}{T} = \frac{2 \cdot 3,14 \cdot 5}{10} = 3,14\ \text{m}/\text{s}$
+? Die Geschwindigkeit eines Autos in der Kurve stieg auf das 3-Fache. Wie änderte sich die Zentripetalbeschleunigung?
++ Sie stieg auf das 9-Fache
+- Sie stieg auf das 3-Fache
+- Sie änderte sich nicht
+> Die Geschwindigkeit steht im Quadrat: $3^2 = 9$.
+? Eine Scheibe dreht sich mit der Winkelgeschwindigkeit 5 rad/s. Finde die Beschleunigung eines Punktes im Abstand 0,4 m von der Achse.
+= 10 m/s²
+> $a = \omega^2 R = 5^2 \cdot 0,4 = 10\ \text{m}/\text{s}^2$
+? Ein Auto fährt mit 15 m/s. Wie schnell bewegt sich der oberste Punkt seines Rads gegenüber der Straße?
+= 30 m/s
+> Der oberste Punkt bewegt sich mit dem Auto und dreht sich zusätzlich mit derselben Geschwindigkeit nach vorn: $15 + 15 = 30\ \text{m}/\text{s}$.
+
+# dynamics/1 Erstes newtonsches Gesetz
+< mechanics/kinematics/2
+Ein Körper ruht oder bewegt sich gleichförmig geradlinig, wenn keine anderen Körper auf ihn wirken oder ihre Wirkungen ausgeglichen sind.
+$ \sum \vec{F} = 0 \;\Rightarrow\; \vec{v} = const | die Summe aller Kräfte ist null, die Geschwindigkeit ändert sich nicht
+Die Eigenschaft eines Körpers, seine Geschwindigkeit beizubehalten, heißt Trägheit. Deshalb kippen Fahrgäste nach vorn, wenn der Bus scharf bremst.
+Bezugssysteme, in denen dieses Gesetz gilt, heißen Inertialsysteme. Für Schulaufgaben ist die Erde ein Inertialsystem.
+* Wie man das Gesetz fand
+Galilei ließ Kugeln über immer glattere Bretter rollen und bemerkte: Je kleiner die Reibung, desto weiter rollt die Kugel. Es hält sie also nicht die „Gewohnheit zu ruhen“ an, sondern die Reibungskraft.
+* Inertialsysteme
+Ein Bezugssystem, das sich gegenüber der Erde gleichförmig geradlinig bewegt, ist auch ein Inertialsystem. In einem bremsenden Bus aber rollt ein Ball auf dem Boden von selbst nach vorn: Das ist kein Inertialsystem.
+* Relativitätsprinzip
+In allen Inertialsystemen laufen mechanische Vorgänge gleich ab. In einem Zug ohne Fenster, der ruhig fährt, kann kein Versuch zeigen, ob er fährt oder steht.
+* Galileis Gedankenexperiment
+Eine Kugel rollt einen Hang hinab und steigt einen anderen fast bis zur selben Höhe hinauf. Machen wir den zweiten Hang flacher, rollt sie weiter. Legt man ihn waagerecht, findet die Kugel keinen Halt und rollt für immer.
+Eine solche Ebene ohne Reibung lässt sich nicht bauen, man führt den Versuch in Gedanken durch. Es war eines der ersten Gedankenexperimente der Wissenschaft.
+* Das Gesetz handelt von Bezugssystemen
+Die strenge Fassung: Es gibt Bezugssysteme, in denen ein Körper ruht oder sich gleichförmig geradlinig bewegt, wenn die Wirkungen anderer Körper ausgeglichen sind. Sie heißen Inertialsysteme.
+Die Erde dreht sich, daher ist sie nur näherungsweise ein Inertialsystem. Genauer ist ein System, das mit der Sonne und fernen Sternen verbunden ist.
+* Prüfe dich selbst
+Ein Buch liegt auf dem Tisch: Schwerkraft und Unterlage gleichen sich aus. Ein Fallschirmspringer sinkt mit konstanter Geschwindigkeit: Die Schwerkraft wird durch den Luftwiderstand ausgeglichen. Für das Gesetz ist das derselbe Fall.
+! Für eine Bewegung mit konstanter Geschwindigkeit braucht man keine Kraft. Eine Kraft braucht man, um die Geschwindigkeit zu ändern.
+@ 130 | 5
+& Was aus dem Gesetz folgt
+| \sum \vec{F} = 0 \;\Rightarrow\; \vec{a} = 0 | die Kräfte sind ausgeglichen, keine Beschleunigung
+| \vec{a} = 0 \;\Rightarrow\; \vec{v} = const | Ruhe oder gleichförmige geradlinige Bewegung
+| \sum F_x = 0, \quad \sum F_y = 0 | dasselbe in Projektionen auf die Achsen
+& Wechsel zwischen Systemen
+| \vec{v}' = \vec{v} - \vec{v}_{\text{Bez}} | die Geschwindigkeit im bewegten System ist anders
+| \vec{a}' = \vec{a} | die Beschleunigung ist gleich, wenn sich das System gleichförmig bewegt
+~ Warum sind die Gesetze in allen Inertialsystemen gleich?
+: Wir steigen in einen Wagen, der ruhig fährt. Alle Geschwindigkeiten verringern sich um denselben Wert, die Geschwindigkeit des Wagens.
+: Die Änderung der Geschwindigkeit hängt davon nicht ab, also bleiben die Beschleunigungen gleich. Kräfte und Massen bleiben ebenfalls gleich.
+: Also sieht auch die Formel $\vec{F} = m\vec{a}$ gleich aus. Deshalb gießt man in einem ruhig fliegenden Flugzeug Tee genauso ein wie zu Hause.
+~ Warum wird ein Fahrgast beim Bremsen nach vorn „geworfen“?
+: Es gibt keine Kraft, die nach vorn stößt. Der Bus wird langsamer, und der Körper behält durch die Trägheit seine Geschwindigkeit.
+: Für den Fahrgast sieht das wie ein Stoß aus, weil ein bremsender Bus kein Inertialsystem ist.
+? Ein Fallschirmspringer sinkt mit konstanter Geschwindigkeit. Die Schwerkraft beträgt 800 N. Finde den Luftwiderstand.
+= 800 N
+> Die Geschwindigkeit ist konstant, also sind die Kräfte ausgeglichen.
+> Die Widerstandskraft zeigt nach oben und ist gleich der Schwerkraft: $F = 800\ \text{N}$.
+? Ein Boot wird gleichförmig mit 150 N gezogen. Wie groß ist der Wasserwiderstand?
+= 150 N
+> Bei gleichförmiger Bewegung sind die Kräfte ausgeglichen, daher beträgt der Widerstand ebenfalls 150 N.
+? Auf einen Körper wirken nach rechts 30 N, nach links 18 N und noch eine Kraft. Der Körper ruht. Wie groß ist diese Kraft?
+= 12 N
+> Die Summe der Kräfte muss null sein: $F = 30 - 18 = 12\ \text{N}$. Die Kraft zeigt nach links.
+? Ein Bus bog scharf nach rechts ab. Wohin neigen sich die Fahrgäste?
++ Nach links
+- Nach rechts
+- Sie bleiben am Platz
+> Durch die Trägheit bewegen sich die Fahrgäste geradeaus weiter, der Bus aber fährt nach rechts. Gegenüber dem Bus neigen sie sich nach links.
+? Auf einen Körper wirken drei Kräfte: 6 N nach Osten, 8 N nach Norden und eine dritte. Der Körper bewegt sich gleichförmig. Finde die dritte Kraft.
+= 10 N
+> Die dritte Kraft gleicht die Summe der ersten beiden aus, und diese stehen senkrecht aufeinander.
+> $F = \sqrt{6^2 + 8^2} = 10\ \text{N}$
+? In einem gleichförmig fahrenden Wagen warf ein Fahrgast eine Münze genau nach oben. Wohin fällt sie?
++ Zurück in die Hand
+- Hinter den Fahrgast
+- Vor den Fahrgast
+> Die Münze hat dieselbe waagerechte Geschwindigkeit wie der Wagen. In einem Inertialsystem läuft alles so ab wie in Ruhe.
+
+# dynamics/2 Zweites newtonsches Gesetz
+Die Beschleunigung eines Körpers ist direkt proportional zur Summe aller Kräfte und umgekehrt proportional zur Masse. Sie zeigt in dieselbe Richtung wie die Summe der Kräfte.
+$ \vec{a} = \frac{\vec{F}}{m} | $F$ ist die resultierende Kraft, N; $m$ die Masse, kg
+Die Masse ist ein Maß der Trägheit: Je größer sie ist, desto schwerer lässt sich die Geschwindigkeit ändern. Ein Newton ist die Kraft, die einem Körper von 1 kg die Beschleunigung 1 m/s² gibt.
+So löst man Aufgaben: Zeichne alle Kräfte, wähle eine Achse entlang der Beschleunigung, addiere die Projektionen der Kräfte und setze sie gleich $ma$.
+* Wie man Kräfte addiert
+Die Resultierende ist eine Kraft, die dem Körper dieselbe Beschleunigung gibt wie alle Kräfte zusammen. Kräfte addiert man als Vektoren, in Aufgaben über die Projektionen auf die Achsen.
+$ ma_x = F_{1x} + F_{2x} + ... | das zweite Gesetz in Projektionen
+* Kreisbewegung
+Damit sich ein Körper im Kreis bewegt, muss die Resultierende zum Mittelpunkt zeigen. Eine besondere „Zentripetalkraft“ gibt es nicht: Diese Rolle spielt die Reibung der Räder, die Fadenspannung oder die Anziehung.
+$ F = \frac{mv^2}{R} | Resultierende bei gleichförmiger Kreisbewegung, N
+* Verbundene Körper
+Zwei Gewichte an einem Faden über einer leichten Rolle bewegen sich mit derselben Beschleunigung, und die Fadenspannung ist auf beiden Seiten gleich. Man schreibt die Gleichung für jeden Körper einzeln und addiert sie dann: Die Spannung fällt weg.
+$ a = \frac{(m_1 - m_2) g}{m_1 + m_2} | Beschleunigung zweier Gewichte an einer Rolle, m/s²
+* Wie man Masse ohne Waage misst
+Zwei Körper wechselwirken, und jeder erhält eine Beschleunigung. Sooft man den Versuch wiederholt, verhalten sich die Beschleunigungen umgekehrt wie die Massen. Nimm einen Körper als Normal, dann findest du die Masse des anderen. So kann man auch in der Schwerelosigkeit wiegen.
+$ m = m_{\text{N}} \frac{a_{\text{N}}}{a} | $m_{\text{N}}$ ist die Masse des Normals, kg
+* Versuch mit Wagen
+Dieselbe gespannte Feder hängt man an einen, zwei und drei Wagen. Die Beschleunigung wird zwei- und dreimal kleiner, das Produkt aus Masse und Beschleunigung bleibt gleich. Dieses Produkt nannte man Kraft.
+* Lösungsweg
+Schreibe die Daten auf und zeichne alle Kräfte. Schreibe für jeden Körper das zweite Gesetz in Vektoren, wähle Achsen und gehe zu Projektionen über. Ergänze die Verknüpfungen: Ein undehnbarer Faden gibt gleiche Beschleunigungen, eine leichte Rolle gleiche Spannungen. Löse das System und prüfe die Einheiten.
+* Wettervorhersage
+Man teilt die Atmosphäre in Gedanken in Millionen Zellen und berechnet für jede die Beschleunigung nach dem zweiten Gesetz. Es sind so viele Zellen, dass Supercomputer rechnen.
+! In die Formel gehört die Summe aller Kräfte, nicht eine davon. Vergiss Reibung und Widerstand nicht.
+@ 130, 149 | 5, 9 и 10
+& Grundlagen
+| \vec{F} = \vec{F}_1 + \vec{F}_2 + ... | die Resultierende ist die Vektorsumme der Kräfte
+| a_x = \frac{F_{1x} + F_{2x} + ...}{m} | das zweite Gesetz in Projektionen
+| 1\ \text{N} = 1\ \text{kg} \cdot \text{m}/\text{s}^2 | Einheit der Kraft
+& Häufige Fälle
+| a = \frac{F - F_{\text{R}}}{m} | ein Körper wird waagerecht mit Reibung gezogen
+| T = m(g + a) | eine Last am Seil wird beschleunigt gehoben
+| T = m(g - a) | eine Last wird beschleunigt gesenkt
+& Zwei Gewichte an einer Rolle
+| a = g \frac{m_1 - m_2}{m_1 + m_2} | gemeinsame Beschleunigung
+| T = \frac{2 m_1 m_2}{m_1 + m_2} g | Fadenspannung
+~ Löse die Rollenaufgabe: Gewichte 0,3 kg und 0,2 kg
+: Für das schwere Gewicht $m_1 g - T = m_1 a$, für das leichte $T - m_2 g = m_2 a$.
+: Wir addieren: $(m_1 - m_2) g = (m_1 + m_2) a$, daraus $a = 10 \cdot \frac{0,3 - 0,2}{0,3 + 0,2} = 2\ \text{m}/\text{s}^2$.
+: Die Spannung ist $T = m_1 (g - a) = 0,3 \cdot (10 - 2) = 2,4\ \text{N}$. Das ist mehr als die Gewichtskraft des leichten (2 N) und weniger als die des schweren (3 N), so muss es sein.
+~ Warum darf man Kräfte nicht wie Zahlen addieren?
+: Eine Kraft hat eine Richtung. Zwei Kräfte von je 10 N ergeben nur dann 20 N, wenn sie in dieselbe Richtung zeigen.
+: Stehen sie senkrecht, ist die Summe $\sqrt{10^2 + 10^2} \approx 14\ \text{N}$, sind sie entgegengesetzt, ist sie null.
+? Auf einen Wagen von 4 kg wirken eine Zugkraft von 20 N und eine Reibungskraft von 8 N. Finde die Beschleunigung.
+= 3 m/s²
+> Resultierende: $F = 20 - 8 = 12\ \text{N}$.
+> $a = \frac{F}{m} = \frac{12}{4} = 3\ \text{m}/\text{s}^2$
+? Welche Kraft gibt einem Körper von 5 kg die Beschleunigung 0,4 m/s²?
+= 2 N
+> $F = ma = 5 \cdot 0,4 = 2\ \text{N}$
+? Ein Auto von 1000 kg beschleunigte aus dem Stand in 10 s auf 20 m/s. Finde die resultierende Kraft.
+= 2000 N
+> Beschleunigung: $a = \frac{20}{10} = 2\ \text{m}/\text{s}^2$.
+> $F = ma = 1000 \cdot 2 = 2000\ \text{N}$
+? Die Kraft wurde verdoppelt und die Masse halbiert. Wie ändert sich die Beschleunigung?
++ Sie steigt auf das 4-Fache
+- Sie ändert sich nicht
+- Sie steigt auf das 2-Fache
+> $a = \frac{F}{m}$: Doppelte Kraft und halbe Masse ergeben das $2 \cdot 2 = 4$-Fache.
+? Über einer leichten Rolle hängt ein Faden mit Gewichten von 3 kg und 2 kg. Mit welcher Beschleunigung bewegen sie sich? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 m/s²
+> $a = \frac{(m_1 - m_2)g}{m_1 + m_2} = \frac{(3 - 2) \cdot 10}{3 + 2} = 2\ \text{m}/\text{s}^2$
+? Ein Auto von 1200 kg fährt mit 10 m/s durch eine Kurve mit dem Radius 60 m. Welche Reibungskraft hält es auf der Straße?
+= 2000 N
+> Zum Kurvenmittelpunkt zeigt nur die Reibung der Räder.
+> $F = \frac{mv^2}{R} = \frac{1200 \cdot 10^2}{60} = 2000\ \text{N}$
+
+# dynamics/3 Drittes newtonsches Gesetz
+Zwei Körper wirken aufeinander mit Kräften, die gleich groß und entgegengesetzt gerichtet sind.
+$ \vec{F}_{12} = -\vec{F}_{21} | die Kräfte liegen auf einer Geraden und sind von derselben Art
+Diese Kräfte greifen an verschiedenen Körpern an, daher gleichen sie einander nicht aus. Der Mensch stößt den Boden nach hinten, und der Boden stößt ihn nach vorn: So gehen wir. Ebenso fliegt eine Rakete: Sie stößt Gas aus, und das Gas schiebt sie an.
+Gleiche Kräfte geben verschiedenen Körpern verschiedene Beschleunigungen: Je größer die Masse, desto kleiner die Beschleunigung.
+$ \frac{a_1}{a_2} = \frac{m_2}{m_1} | bei einer Wechselwirkung sind die Beschleunigungen umgekehrt proportional zu den Massen
+* Woher es folgt
+Stoßen zwei Körper zusammen, verhalten sich ihre Beschleunigungen immer umgekehrt wie die Massen, egal welche Körper es sind. Also sind die Produkte $ma$, das heißt die Kräfte, gleich groß.
+* Körper in Berührung
+Der erste Klotz drückt auf den zweiten, und der zweite drückt mit derselben Kraft auf den ersten. Um diese Kraft zu finden, schreibt man das zweite Gesetz für einen Klotz allein.
+$ N_{12} = N_{21} | Kräfte, mit denen die Klötze aufeinander drücken, N
+* Drei Merkmale eines Paars
+Die Kräfte eines Paars sind von derselben Art, greifen an verschiedenen Körpern an, entstehen und verschwinden zusammen. Prüfe diese Merkmale, wenn du zweifelst, ob es ein Paar ist.
+* Kraft ist immer Wechselwirkung
+Eine Wirkung ohne Gegenwirkung gibt es nicht. Kann man nennen, was auf einen Körper wirkt, kennt man sofort die zweite Kraft des Paars: Der Körper wirkt zurück.
+Die Erde zieht einen Apfel an, und der Apfel zieht die Erde mit derselben Kraft an. Aber die Masse der Erde ist riesig, und ihre Beschleunigung ist nicht zu bemerken.
+* Wer zieht wen
+Beim Tauziehen ziehen beide Mannschaften mit derselben Kraft am Seil. Es gewinnt nicht, wer stärker am Seil zieht, sondern wer sich fester gegen den Boden stemmt: Die Reibung der Sohlen entscheidet.
+* Pferd und Wagen
+Das Pferd zieht den Wagen nach vorn, der Wagen zieht das Pferd mit derselben Kraft nach hinten. Sie fahren, weil auf das Pferd auch der Boden wirkt. Um die Bewegung zu verstehen, schau nur auf die Kräfte an einem Körper.
+! Schwerkraft und Normalkraft sind kein Paar nach dem dritten Gesetz: Beide greifen am selben Körper an.
+@ 130 | 5 и 10
+& Paar der Wechselwirkungskräfte
+| \vec{F}_{12} = -\vec{F}_{21} | gleich groß, entgegengesetzt gerichtet
+| m_1 a_1 = m_2 a_2 | die Beträge der Produkte sind gleich
+| a_2 = a_1 \frac{m_1}{m_2} | der leichte Körper wird stärker beschleunigt
+& Klötze werden mit der Kraft F geschoben
+| a = \frac{F}{m_1 + m_2} | gemeinsame Beschleunigung auf glattem Tisch
+| N_{12} = \frac{m_2 F}{m_1 + m_2} | Druckkraft auf den zweiten Klotz
+~ Warum darf man die Kräfte eines Paars nicht zu null addieren?
+: Formal ist $\vec{F}_{12} + \vec{F}_{21} = 0$. Aber diese Kräfte greifen an verschiedenen Körpern an.
+: Eine Resultierende sucht man nur für Kräfte an einem Körper. Deshalb gleichen sich die Kräfte eines Paars nicht aus, sondern jede beschleunigt ihren Körper.
+~ Wie findet man die Kraft zwischen den Klötzen?
+: Die Kraft $F$ beschleunigt beide Klötze: $a = \frac{F}{m_1 + m_2}$.
+: Den zweiten Klotz schiebt nur der erste, daher $N_{12} = m_2 a = \frac{m_2 F}{m_1 + m_2}$. Sie ist kleiner als $F$, denn ein Teil der Kraft beschleunigt den ersten Klotz.
+? Ein Junge von 40 kg und ein Mann von 80 kg auf Schlittschuhen stießen sich voneinander ab. Der Junge erhielt die Beschleunigung 2 m/s². Welche Beschleunigung hat der Mann?
+= 1 m/s²
+> Die Kräfte sind gleich: $F = 40 \cdot 2 = 80\ \text{N}$.
+> $a_2 = \frac{F}{m_2} = \frac{80}{80} = 1\ \text{m}/\text{s}^2$
+? Ein Apfel wird mit 2 N zur Erde gezogen. Mit welcher Kraft wird die Erde zum Apfel gezogen?
+= 2 N
+> Nach dem dritten Gesetz sind die Kräfte gleich: 2 N.
+? Zwei Personen ziehen ein Seil in verschiedene Richtungen, jede mit 300 N. Was zeigt ein Kraftmesser im Seil?
+= 300 N
+> Der Kraftmesser zeigt die Seilspannung, also 300 N. Die zweite Person wirkt wie eine Wand, an der das Seil befestigt ist.
+? Ein Lkw stieß mit einem Pkw zusammen. Auf welches Fahrzeug wirkte die größere Kraft?
++ Die Kräfte sind gleich
+- Auf den Pkw
+- Auf den Lkw
+> Die Wechselwirkungskräfte sind gleich. Der Pkw leidet stärker, weil seine Masse kleiner und seine Beschleunigung größer ist.
+? Klötze von 2 kg und 3 kg stehen dicht aneinander auf einem glatten Tisch. Der erste wird mit 10 N geschoben. Mit welcher Kraft drückt er auf den zweiten?
+= 6 N
+> Gemeinsame Beschleunigung: $a = \frac{10}{2 + 3} = 2\ \text{m}/\text{s}^2$.
+> Auf den zweiten Klotz wirkt nur der erste: $N = 3 \cdot 2 = 6\ \text{N}$.
+? Ein Buch liegt auf dem Tisch. Welche Kraft bildet ein Paar mit der Kraft, mit der die Erde das Buch anzieht?
++ Die Kraft, mit der das Buch die Erde anzieht
+- Die Kraft, mit der der Tisch auf das Buch drückt
+- Die Kraft, mit der das Buch auf den Tisch drückt
+> Ein Paar ist immer von derselben Art. Der Anziehung entspricht eine Anziehung, die am anderen Körper angreift, an der Erde.
+
+# dynamics/4 Elastische Kraft
+Eine elastische Kraft entsteht bei der Verformung eines Körpers und will ihm die alte Form zurückgeben. Sie zeigt gegen die Auslenkung.
+$ F = k \, \Delta l | hookesches Gesetz: $k$ ist die Federkonstante, N/m; $\Delta l$ die Verlängerung, m
+Das hookesche Gesetz gilt, solange die Verformung elastisch ist: Nimmt man die Last weg, hat der Körper wieder seine alte Länge.
+Auch die Normalkraft und die Fadenspannung sind elastische Kräfte. Das Gewicht eines Körpers ist die Kraft, mit der er auf die Unterlage drückt oder die Aufhängung dehnt.
+$ P = m(g + a) | Gewicht in einem Aufzug, der nach oben beschleunigt, N
+* Steifigkeit und Material
+Die Steifigkeit hängt nicht nur vom Material ab, sondern auch von den Maßen: Ein dicker kurzer Stab lässt sich schwerer dehnen als ein dünner langer.
+$ k = \frac{ES}{l_0} | $E$ ist der Elastizitätsmodul, Pa; $S$ der Querschnitt, m²; $l_0$ die Länge, m
+Zwei gleiche Federn nebeneinander sind doppelt so steif wie eine, hintereinander doppelt so weich.
+$ k = k_1 + k_2, \qquad \frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2} | Parallel- und Reihenschaltung von Federn
+* Gewicht und Schwerelosigkeit
+Das Gewicht greift an der Unterlage oder Aufhängung an, nicht am Körper. Beschleunigt ein Aufzug nach unten, ist das Gewicht kleiner als $mg$. Fällt er frei, verschwindet das Gewicht: Das ist Schwerelosigkeit.
+$ P = m(g - a) | Gewicht bei Beschleunigung nach unten, N
+* Lastvielfaches
+Das Lastvielfache zeigt, wievielmal das Gewicht größer als die Schwerkraft ist. Ein Pilot spürt es am tiefsten Punkt des Loopings wegen der Beschleunigung zum Mittelpunkt.
+$ n = \frac{P}{mg} = 1 + \frac{a}{g} | Lastvielfaches bei Beschleunigung nach oben
+* Woher die Elastizität kommt
+Die Teilchen eines Festkörpers halten bestimmte Abstände ein. Nähert man sie, stoßen sie sich ab, zieht man sie auseinander, ziehen sie sich an. Aus sehr vielen solchen kleinen Kräften entsteht die elastische Kraft.
+* Elastisch und plastisch
+Nach einer elastischen Verformung nimmt der Körper seine Form ganz wieder an, nach einer plastischen behält er die neue. Eine Stahlfeder ist elastisch, Knete ist plastisch. Derselbe Draht ist bei schwachem Biegen elastisch und bleibt bei starkem gebogen.
+Eine Verformung ist klein, wenn die Verlängerung viel kleiner als die Länge selbst ist. Robert Hooke untersuchte Drähte und fand: In diesen Grenzen wächst die Kraft proportional zur Verlängerung. Darauf beruht der Kraftmesser.
+* Gewicht am Pol und am Äquator
+Am Pol ruht der Körper, und das Gewicht ist $mg$. Am Äquator bewegt er sich mit der Erde im Kreis, ein Teil der Anziehung sorgt für die Beschleunigung zum Mittelpunkt, und das Gewicht ist etwas kleiner.
+$ P = m(g - \omega^2 R) | Gewicht am Äquator; die Korrektur beträgt etwa 0,034 m/s²
+* Schwerelosigkeit ganz nah
+Schwerelosigkeit tritt ein, wenn nur die Schwerkraft wirkt: im Sprung, im fallenden Aufzug, in der Umlaufbahn. Astronauten üben in einem Flugzeug, das auf einer Parabel fliegt: Eine halbe Minute schwebt darin alles.
+Ohne Schaden hält ein Mensch kurz etwa das Zehnfache aus. In einem Passagierflugzeug wird selten mehr als 2 erreicht.
+! In die Formel gehört die Verlängerung, nicht die ganze Länge der Feder. Rechne Zentimeter in Meter um.
+@ 156, 174 | 7
+& Hookesches Gesetz
+| F_x = -kx | Minus: Die Kraft zeigt gegen die Auslenkung
+| k = \frac{F}{\Delta l} | Federkonstante, N/m
+| \Delta l = \frac{mg}{k} | Verlängerung einer Feder mit Last
+& Verbindung von Federn
+| k = k_1 + k_2 | nebeneinander, parallel
+| k = \frac{k_1 k_2}{k_1 + k_2} | hintereinander, in Reihe
+& Gewicht
+| P = mg | Ruhe oder gleichförmige Bewegung
+| P = m(g + a) | Beschleunigung nach oben: größeres Gewicht
+| P = m(g - a) | Beschleunigung nach unten
+| P = 0 | freier Fall: Schwerelosigkeit
+~ Warum sind Federn in Reihe weicher?
+: Jede Feder wird von derselben Kraft $F$ gedehnt, daher addieren sich die Verlängerungen: $\Delta l = \frac{F}{k_1} + \frac{F}{k_2}$.
+: Wir teilen durch $F$ und erhalten $\frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2}$. Die gesamte Federkonstante ist kleiner als jede einzelne.
+~ Wodurch unterscheidet sich das Gewicht von der Schwerkraft?
+: Die Schwerkraft greift am Körper an, sie kommt von der Erde. Das Gewicht greift an der Unterlage an, es kommt vom Körper selbst.
+: Sie sind nur gleich, wenn die Unterlage nicht beschleunigt. In der Schwerelosigkeit bleibt die Schwerkraft, das Gewicht verschwindet.
+? Eine Feder mit der Federkonstante 200 N/m wurde um 5 cm gedehnt. Finde die elastische Kraft.
+= 10 N
+> Verlängerung in Metern: 0,05 m.
+> $F = k \Delta l = 200 \cdot 0,05 = 10\ \text{N}$
+? Unter einer Last von 4 N verlängerte sich eine Feder um 2 cm. Finde ihre Federkonstante.
+= 200 N/m
+> $k = \frac{F}{\Delta l} = \frac{4}{0,02} = 200\ \text{N}/\text{m}$
+? Ein Mensch von 60 kg steht in einem Aufzug, der mit 2 m/s² nach oben beschleunigt. Finde das Gewicht des Menschen. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 720 N
+> $P = m(g + a) = 60 \cdot (10 + 2) = 720\ \text{N}$
+? Eine Feder wurde in der Mitte durchgeschnitten. Wie groß ist die Federkonstante jeder Hälfte?
++ Doppelt so groß
+- Halb so groß
+- Gleich groß
+> Unter derselben Kraft verlängert sich die halbe Feder halb so viel, daher ist ihre Federkonstante doppelt so groß.
+? Zwei Federn mit 300 und 600 N/m wurden hintereinander verbunden. Finde die gesamte Federkonstante.
+= 200 N/m
+> $\frac{1}{k} = \frac{1}{300} + \frac{1}{600} = \frac{1}{200}$
+> $k = \frac{300 \cdot 600}{300 + 600} = 200\ \text{N}/\text{m}$
+? Ein Flugzeug durchfliegt den tiefsten Punkt eines Loopings mit dem Radius 400 m mit 100 m/s. Welches Lastvielfache erfährt der Pilot? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 3,5
+> Beschleunigung zum Mittelpunkt: $a = \frac{100^2}{400} = 25\ \text{m}/\text{s}^2$.
+> $n = 1 + \frac{25}{10} = 3,5$
+
+# dynamics/5 Reibungskraft
+Reibung entsteht dort, wo sich Körper berühren, und hindert sie daran, übereinander zu gleiten. Sie wirkt entlang der Oberfläche.
+$ F_{\text{R}} = \mu N | $\mu$ ist die Reibungszahl; $N$ die Normalkraft, N
+Solange sich der Körper nicht bewegt, wirkt die Haftreibung. Sie ist gleich der Kraft, die den Körper verschieben will, kann aber den größten Wert $\mu N$ nicht überschreiten.
+Auf waagerechter Fläche ohne andere senkrechte Kräfte ist $N = mg$. Die Auflagefläche beeinflusst die Reibung kaum.
+* Wie Reibung entsteht
+Selbst glatte Flächen sind unter dem Mikroskop uneben. Die Höcker verhaken sich, und an den Berührungspunkten ziehen sich die Moleküle an. Je stärker die Körper angepresst sind, desto mehr solche Punkte gibt es.
+* Schiefe Ebene
+Die Schwerkraft zerlegt man in zwei Teile: entlang der Ebene $mg \sin \alpha$ und quer dazu $mg \cos \alpha$. Der zweite Teil presst den Körper an.
+$ F_{\text{R}} = \mu m g \cos \alpha | Reibung auf der schiefen Ebene, N
+$ a = g (\sin \alpha - \mu \cos \alpha) | Beschleunigung beim Hinabgleiten, m/s²
+Ist $\mu \ge \mathrm{tg}\,\alpha$, rutscht der Körper nicht von selbst.
+* Rollreibung und viskose Reibung
+Rollreibung ist viel kleiner als Gleitreibung, deshalb erfand man Räder und Lager. In Flüssigkeiten und Gasen gibt es keine Haftreibung, und der Widerstand wächst mit der Geschwindigkeit: bei kleiner wie $v$, bei großer wie $v^2$.
+$ F_\text{W} = k v^2 | Luftwiderstand bei großer Geschwindigkeit, N
+* Haften und Gleiten
+Um einen Schrank in Bewegung zu setzen, braucht man etwas mehr Kraft als zum Weiterschieben. Die Flächen haben sich „verhakt“. Daher das Ruckeln: das Knarren von Tür und Diele, der Klang der Geigensaite unter dem Bogen.
+* Versuch mit einem Klotz
+Man zieht einen Klotz mit dem Kraftmesser und legt Gewichte darauf. Die Reibungskraft wächst um denselben Faktor wie die Anpresskraft. Ihr Verhältnis ist die Reibungszahl. Das Gesetz trägt die Namen von Amontons und Coulomb.
+* Nützlich und schädlich
+Ohne Reibung kann man weder gehen noch bremsen noch Schuhe binden. Deshalb streut man im Winter die Straßen und gibt Reifen ein Profil. In Maschinen verringert man die Reibung mit Schmierstoff: Trockene Reibung wird durch flüssige ersetzt.
+Ein Kugellager ersetzt Gleiten durch Rollen. Ein Käfigring hält die Kugeln in gleichen Abständen.
+* In Wasser und Luft
+In einer Flüssigkeit gibt es keine Haftreibung: Selbst eine schwache Kraft bewegt einen schweren Kahn langsam. Auf dem Meeresgrund kann man gehen, aber kaum laufen, weil der Widerstand mit der Geschwindigkeit schnell wächst.
+! Die Kraft $N$ ist nicht immer gleich $mg$: Auf der schiefen Ebene oder wenn der Körper angepresst wird, ist sie anders.
+@ 202 | 8
+& Trockene Reibung
+| F_{\text{H}} = F | solange der Körper ruht, ist die Reibung gleich der schiebenden Kraft
+| F_{max} = \mu N | größte Haftreibung
+| F_{\text{R}} = \mu N | Gleitreibung
+& Normalkraft
+| N = mg | waagerechte Unterlage, keine anderen senkrechten Kräfte
+| N = mg \cos \alpha | schiefe Ebene
+| N = mg - F \sin \alpha | Zug nach oben unter dem Winkel $\alpha$ zur Waagerechten
+| N = mg + F \sin \alpha | Schub nach unten unter dem Winkel $\alpha$
+& Bewegung mit Reibung
+| a = \mu g | Bremsen in der Ebene mit blockierten Rädern
+| s = \frac{v_0^2}{2 \mu g} | Bremsweg
+~ Warum hängt der Bremsweg nicht von der Masse des Autos ab?
+: Es bremst die Reibungskraft $\mu mg$, daher ist die Beschleunigung $a = \frac{\mu m g}{m} = \mu g$. Die Masse kürzt sich.
+: Der Weg $s = \frac{v_0^2}{2 \mu g}$ hängt von Geschwindigkeit und Straße ab. Auf Eis ist $\mu$ mehrmals kleiner, und der Weg ist entsprechend länger.
+~ Wie misst man die Reibungszahl ohne Kraftmesser?
+: Lege einen Klotz auf ein Brett und hebe langsam dessen Ende an. In dem Moment, in dem er losrutscht, ist $mg \sin \alpha = \mu mg \cos \alpha$.
+: Daraus folgt $\mu = \mathrm{tg}\,\alpha$: Ein Lineal genügt, um Höhe und Grundlinie der Neigung zu messen.
+? Eine Kiste von 20 kg wird über den Boden gezogen, die Reibungszahl ist 0,3. Finde die Reibungskraft. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 60 N
+> Normalkraft: $N = mg = 20 \cdot 10 = 200\ \text{N}$.
+> $F_{\text{R}} = \mu N = 0,3 \cdot 200 = 60\ \text{N}$
+? Ein Klotz von 2 kg bewegt sich gleichförmig unter einer Kraft von 5 N. Finde die Reibungszahl. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 0,25
+> Die Bewegung ist gleichförmig, daher ist die Reibung gleich dem Zug: 5 N.
+> $\mu = \frac{F}{mg} = \frac{5}{2 \cdot 10} = 0,25$
+? Ein Auto bremst mit blockierten Rädern, die Reibungszahl ist 0,5. Finde den Betrag der Beschleunigung. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 5 m/s²
+> Es bremst nur die Reibung: $ma = \mu mg$, die Masse kürzt sich.
+> $a = \mu g = 0,5 \cdot 10 = 5\ \text{m}/\text{s}^2$
+? Ein Schrank wird mit 100 N geschoben, bewegt sich aber nicht. Wie groß ist die Reibungskraft?
++ 100 N
+- 0 N
+- Mehr als 100 N
+> Der Schrank ruht, also sind die Kräfte ausgeglichen. Die Haftreibung ist gleich der angelegten Kraft.
+? Auf welche Geschwindigkeit kann ein Auto in 8 s aus dem Stand beschleunigen, wenn die Reibungszahl zwischen Reifen und Straße 0,25 ist? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 20 m/s
+> Das Auto wird von der Reibung beschleunigt: $a = \mu g = 0,25 \cdot 10 = 2,5\ \text{m}/\text{s}^2$.
+> $v = at = 2,5 \cdot 8 = 20\ \text{m}/\text{s}$
+? Ein Magnet von 0,3 kg haftet an einer senkrechten Wand. Er bewegt sich gleichförmig nach unten, wenn man ihn mit 1 N schiebt. Mit welcher Kraft muss man ihn nach oben schieben, damit er sich gleichförmig bewegt? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 7 N
+> Bei der Bewegung nach unten zeigt die Reibung nach oben: $F_{\text{R}} = 0,3 \cdot 10 + 1 = 4\ \text{N}$.
+> Bei der Bewegung nach oben überwindet die Kraft Schwerkraft und Reibung: $F = 0,3 \cdot 10 + 4 = 7\ \text{N}$.
+
+# dynamics/6 Gravitation
+Alle Körper ziehen einander an. Die Kraft ist umso größer, je größer die Massen sind, und nimmt mit dem Abstand schnell ab.
+$ F = G \frac{m_1 m_2}{r^2} | $G = 6,67 \cdot 10^{-11}\ \text{N}\cdot \text{m}^2/\text{kg}^2$; $r$ ist der Abstand der Mittelpunkte, m
+Die Schwerkraft ist die Anziehung eines Körpers durch den Planeten. An der Oberfläche ist sie $mg$, daher hängt die Beschleunigung $g$ nur von Masse und Radius des Planeten ab.
+$ g = G \frac{M}{R^2} | $M$ ist die Masse des Planeten, kg; $R$ sein Radius, m
+Ein Satellit fällt nicht herunter, weil er ständig an der Erde „vorbeifällt“. Die dafür nötige Geschwindigkeit an der Erdoberfläche ist die erste kosmische Geschwindigkeit.
+$ v_1 = \sqrt{gR} | für die Erde etwa 7,9 km/s
+* Wie Newton zu dem Gesetz kam
+Der Mond ist 60-mal weiter vom Erdmittelpunkt entfernt als ein Apfel am Zweig, und seine Beschleunigung ist 3600-mal kleiner, also $60^2$. Die Anziehung nimmt demnach wie das Quadrat des Abstands ab.
+* Gravitationskonstante
+Die Zahl $G$ ist die Kraft, mit der sich zwei Körper von je 1 kg im Abstand von 1 m anziehen. Sie ist winzig, deshalb bemerken wir die Anziehung des Sitznachbarn nicht.
+* Satelliten
+Die Anziehung gibt dem Satelliten eine Beschleunigung zum Mittelpunkt: $G\frac{Mm}{r^2} = \frac{mv^2}{r}$. Die Masse des Satelliten kürzt sich, und die Geschwindigkeit hängt nur von der Bahn ab.
+$ v = \sqrt{\frac{GM}{r}} | Geschwindigkeit auf einer Kreisbahn mit dem Radius $r$, m/s
+Um einen Planeten ganz zu verlassen, braucht man die zweite kosmische Geschwindigkeit. Für die Erde sind das 11,2 km/s.
+$ v_2 = v_1 \sqrt{2} | zweite kosmische Geschwindigkeit
+Ein Satellit auf der geostationären Bahn umläuft die Erde in einem Tag und steht über einem Punkt der Erde. So funktioniert Satellitenfernsehen.
+* Keplersche Gesetze
+Planeten bewegen sich auf Ellipsen, und die Sonne steht in einem der Brennpunkte. Näher an der Sonne bewegt sich ein Planet schneller. Je weiter die Bahn, desto länger das Jahr.
+$ \frac{T_1^2}{T_2^2} = \frac{a_1^3}{a_2^3} | $T$ sind die Umlaufzeiten; $a$ die großen Halbachsen der Bahnen
+* Der Apfel und der Mond
+Die Geschichte vom Apfel, der Newton auf den Kopf fiel, ist hübsch erfunden. Der echte Schlüssel war der Mond: Newton verglich seine Beschleunigung mit der fallender Körper. Zuerst wich die Rechnung um 20 % von den Beobachtungen ab, und die Veröffentlichung verzögerte sich um Jahre. Das Gesetz erschien 1687.
+$ a_\text{M} = \frac{4\pi^2 r}{T^2} \approx 0,0027\ \text{m}/\text{s}^2 | Beschleunigung des Mondes; $r = 384000\ \text{km}$, $T = 27,3$ Tage
+* Versuch von Cavendish
+1798 maß Henry Cavendish die Anziehung von Bleikugeln. Ein leichter Balken hing an einem dünnen Faden und drehte sich etwas, wenn man große Kugeln danebenstellte. So fand man $G$ und damit die Masse der Erde, deshalb nannte man den Versuch das Wiegen der Erde.
+* Wann die Formel genau ist
+In einfacher Form gilt das Gesetz für Massenpunkte und Kugeln. Himmelskörper sind fast kugelförmig, daher ist es in der Astronomie sehr genau.
+* Welche Bahn entsteht
+Ein Körper wird über einem Planeten waagerecht immer schneller geworfen. Bei der ersten kosmischen Geschwindigkeit entsteht ein Kreis, etwas schneller eine Ellipse, bei der zweiten eine Parabel, und der Körper fliegt für immer davon.
+* Von Ptolemäus zu Kepler
+Im alten Weltbild stand die Erde in der Mitte, und die Planeten liefen auf kleinen Kreisen über große. Kopernikus stellte die Sonne in die Mitte. Kepler leitete aus den Tabellen von Tycho Brahe drei Gesetze der Planetenbewegung ab, und Newton bewies sie mit seiner Mechanik.
+! Man nimmt den Abstand zwischen den Mittelpunkten der Körper. In der Höhe $h$ über der Erde ist das $R + h$, nicht $h$.
+@ 164, 188 | 6
+& Kraft und Beschleunigung
+| F = G \frac{m_1 m_2}{r^2} | $r$ ist der Abstand der Mittelpunkte
+| g = G \frac{M}{R^2} | an der Oberfläche des Planeten
+| g_h = g \left(\frac{R}{R + h}\right)^2 | in der Höhe $h$
+| M = \frac{g R^2}{G} | Masse des Planeten aus der Beschleunigung an der Oberfläche
+& Satelliten
+| v = \sqrt{\frac{GM}{R + h}} | Geschwindigkeit auf einer Kreisbahn
+| v_1 = \sqrt{gR} | erste kosmische Geschwindigkeit
+| v_2 = \sqrt{2gR} | zweite kosmische Geschwindigkeit
+| T = 2\pi \sqrt{\frac{(R + h)^3}{GM}} | Umlaufzeit
+& Keplersche Gesetze
+| \frac{T_1^2}{T_2^2} = \frac{a_1^3}{a_2^3} | Umlaufzeiten und große Halbachsen der Bahnen
+~ Wie hoch steht ein geostationärer Satellit?
+: Seine Umlaufzeit ist ein Tag, 86400 s. Die Anziehung liefert die Zentripetalbeschleunigung: $\frac{GM}{r^2} = \frac{4\pi^2 r}{T^2}$.
+: Daraus folgt $r = \sqrt[3]{\frac{GMT^2}{4\pi^2}} \approx 42200\ \text{km}$ vom Erdmittelpunkt.
+: Wir ziehen den Erdradius 6400 km ab und erhalten eine Höhe von etwa 36000 km.
+~ Warum sind Astronauten schwerelos, wenn die Erde sie anzieht?
+: In der Höhe der Station ist $g$ nur ein Zehntel kleiner als auf der Erde, die Anziehung ist nicht verschwunden.
+: Aber Station und Menschen fallen zusammen mit derselben Beschleunigung. Der Boden drückt nicht auf die Füße, und das ist Schwerelosigkeit.
+? Der Radius eines Planeten ist 4000 km, die Fallbeschleunigung dort 4 m/s². Finde die erste kosmische Geschwindigkeit in km/s.
+= 4 km/s
+> Radius in Metern: $4 \cdot 10^6$ m.
+> $v_1 = \sqrt{gR} = \sqrt{4 \cdot 4 \cdot 10^6} = 4000\ \text{m}/\text{s}$, also 4 km/s.
+? Wievielmal schwächer wird die Anziehung zweier Körper, wenn ihr Abstand auf das 3-Fache wächst?
+= 9
+> Die Kraft ist umgekehrt proportional zum Quadrat des Abstands: $3^2 = 9$.
+? Ein Körper wird auf eine Höhe gehoben, die gleich dem Erdradius ist. Wie groß ist dort die Fallbeschleunigung? An der Oberfläche ist sie 10 m/s².
+= 2,5 m/s²
+> Der Abstand zum Mittelpunkt hat sich verdoppelt, daher ist die Beschleunigung 4-mal kleiner.
+> $g = \frac{10}{2^2} = 2,5\ \text{m}/\text{s}^2$
+? Warum sind Astronauten in der Umlaufbahn schwerelos?
++ Sie fallen zusammen mit der Station frei
+- Die Erde zieht sie dort nicht an
+- In der Umlaufbahn gibt es keine Luft
+> In der Höhe der Station ist die Anziehung fast so groß wie auf der Erde. Aber Station und Menschen fallen mit derselben Beschleunigung und drücken nicht aufeinander.
+? Der Bahnradius eines Satelliten ist 4-mal so groß wie der eines anderen. Wievielmal länger ist seine Umlaufzeit?
+= 8
+> Nach dem dritten keplerschen Gesetz $\frac{T_1^2}{T_2^2} = 4^3$.
+> $\frac{T_1}{T_2} = \sqrt{4^3} = 8$
+? Die erste kosmische Geschwindigkeit an der Erdoberfläche ist 7,9 km/s. Finde die Geschwindigkeit eines Satelliten in einer Höhe gleich dem Erdradius. Gib die Antwort in km/s an, runde auf Zehntel.
+= 5,6 km/s
+> Der Bahnradius ist doppelt so groß wie der Erdradius, daher ist die Geschwindigkeit um den Faktor $\sqrt{2}$ kleiner.
+> $v = \frac{7,9}{\sqrt{2}} = 5,6\ \text{km}/\text{s}$
+
+# conservation/1 Impuls
+< mechanics/dynamics/2
+Der Impuls eines Körpers ist das Produkt aus Masse und Geschwindigkeit. Er ist ein Vektor in Richtung der Geschwindigkeit.
+$ \vec{p} = m \vec{v} | $p$ ist der Impuls, kg·m/s
+Um den Impuls zu ändern, braucht man Kraft und Zeit. Deshalb rettet der Airbag: Er verlängert den Stoß und verringert die Kraft.
+$ F \Delta t = \Delta p | der Kraftstoß ist gleich der Impulsänderung des Körpers
+Gibt es keine äußeren Kräfte oder sind sie ausgeglichen, bleibt der Gesamtimpuls der Körper erhalten.
+$ m_1 \vec{v}_1 + m_2 \vec{v}_2 = m_1 \vec{u}_1 + m_2 \vec{u}_2 | links die Geschwindigkeiten vor der Wechselwirkung, rechts danach
+* Woher der Erhaltungssatz kommt
+Zwei Körper stoßen einander mit gleichen Kräften während derselben Zeit. Also ändern sich ihre Impulse um denselben Betrag in entgegengesetzte Richtungen, und die Summe bleibt gleich.
+* Wann der Impuls erhalten bleibt
+Ein System heißt abgeschlossen, wenn seine Körper nur miteinander wechselwirken. Gibt es äußere Kräfte, aber keine entlang einer Achse, bleibt die Projektion des Impulses auf diese Achse erhalten. So löst man Aufgaben über eine Kanone auf Schienen.
+* Rückstoßantrieb
+Eine Rakete stößt Gas nach hinten aus und erhält denselben Impuls nach vorn. Sie braucht keine Stütze, deshalb fliegt sie auch im leeren Raum. Je schneller das Gas ausströmt, desto besser die Beschleunigung.
+$ v = \frac{m_\text{G} v_\text{G}}{m} | Geschwindigkeit einer Rakete der Masse $m$ nach dem plötzlichen Ausstoß von Gas der Masse $m_\text{G}$
+* Das zweite Gesetz nach Newtons Art
+Wir setzen in $F = ma$ die Beschleunigung als Geschwindigkeitsänderung pro Zeit ein. Es ergibt sich: Kraft mal Zeit ist gleich der Impulsänderung. Das Produkt $F\Delta t$ nennt man Kraftstoß.
+Diese Form ist bei Stößen praktisch: Die Kraft ändert sich dort sehr schnell, Anfangs- und Endgeschwindigkeit aber sind leicht zu messen.
+* Warum er erhalten bleibt
+1918 bewies Emmy Noether: Der Impuls bleibt erhalten, weil der Raum homogen ist. Ein Versuch, der an einen anderen Ort verlegt wird, läuft genauso ab.
+* Rückstoß
+Ein Mädchen auf einem Skateboard wirft einen Ball nach vorn und rollt selbst zurück. Vor dem Wurf war der Gesamtimpuls null, also sind danach die Impulse von Ball und Mädchen gleich groß und entgegengesetzt. Aus demselben Grund schlägt ein Gewehr gegen die Schulter, und ein Feuerwehrschlauch ist schwer zu halten.
+* Raketenstufen
+Das Gas strömt mit mehr als 2 km/s aus der Düse. Man braucht viel Treibstoff, und leere Tanks stören. Deshalb baut man Raketen aus Stufen: Eine ausgebrannte Stufe wird abgeworfen, und danach wird eine kleinere Masse beschleunigt. Die Idee der Flüge mit Rückstoßantrieb entwickelte Konstantin Ziolkowski.
+! Impulse addiert man mit Rücksicht auf die Richtung: Ein entgegenkommender Körper hat eine negative Impulsprojektion.
+@ 309 | 12
+& Impuls und Kraft
+| \vec{p} = m\vec{v} | Impuls eines Körpers, kg·m/s
+| \vec{F} \Delta t = \Delta \vec{p} | das zweite Gesetz in Impulsform
+| F = \frac{m(v - v_0)}{\Delta t} | mittlere Kraft eines Stoßes
+& Erhaltungssatz
+| \sum \vec{p}_{\text{vor}} = \sum \vec{p}_{\text{nach}} | für ein abgeschlossenes System
+| m_1 v_1 = m_2 v_2 | die Körper fliegen aus der Ruhe auseinander
+| v_2 = -\frac{m_1 v_1}{m_2} | Rückstoßgeschwindigkeit
+~ Wie findet man die Kraft, mit der ein Ball an die Wand schlägt?
+: Ein Ball von 0,4 kg fliegt mit 10 m/s und prallt mit derselben Geschwindigkeit ab. Die Achse zeigt von der Wand weg: $p_0 = -4$, $p = 4\ \text{kg} \cdot \text{m}/\text{s}$.
+: Die Impulsänderung ist $4 - (-4) = 8\ \text{kg} \cdot \text{m}/\text{s}$, doppelt so groß, als wenn der Ball kleben bliebe.
+: Dauerte der Stoß 0,02 s, ist die mittlere Kraft $\frac{8}{0,02} = 400\ \text{N}$.
+~ Wovon stößt sich eine Rakete im leeren Raum ab?
+: Von ihrem eigenen Gas. Das Triebwerk stößt das Gas nach hinten, das Gas schiebt die Rakete nach vorn.
+: Luft ist dafür nicht nötig, sie stört nur beim Beschleunigen.
+? Ein Waggon von 20 t fährt mit 3 m/s und kuppelt an einen ruhenden Waggon von 10 t. Finde ihre gemeinsame Geschwindigkeit.
+= 2 m/s
+> Der Impuls bleibt erhalten: $m_1 v_1 = (m_1 + m_2) u$.
+> $u = \frac{20 \cdot 3}{20 + 10} = 2\ \text{m}/\text{s}$
+? Finde den Impuls eines Balls von 0,4 kg, der mit 15 m/s fliegt.
+= 6 kg·m/s
+> $p = mv = 0,4 \cdot 15 = 6\ \text{kg} \cdot \text{m}/\text{s}$
+? Ein Ball von 0,5 kg traf mit 8 m/s auf eine Wand und prallte mit derselben Geschwindigkeit zurück. Der Stoß dauerte 0,02 s. Finde die Stoßkraft.
+= 400 N
+> Die Geschwindigkeit wechselte das Vorzeichen, daher änderte sich der Impuls um $\Delta p = 0,5 \cdot (8 + 8) = 8\ \text{kg} \cdot \text{m}/\text{s}$.
+> $F = \frac{\Delta p}{\Delta t} = \frac{8}{0,02} = 400\ \text{N}$
+? Ein Angler geht im Boot zum Ufer hin. Wohin bewegt sich das Boot? Vernachlässige die Reibung am Wasser.
++ Vom Ufer weg
+- Zum Ufer hin
+- Es bleibt stehen
+> Am Anfang war der Gesamtimpuls null. Der Angler erhielt einen Impuls zum Ufer, daher erhielt das Boot denselben Impuls vom Ufer weg.
+? Aus einem ruhenden Boot von 150 kg sprang ein Junge von 50 kg mit der waagerechten Geschwindigkeit 3 m/s. Wie schnell bewegte sich das Boot?
+= 1 m/s
+> Der Gesamtimpuls war null, daher sind die Impulse von Boot und Junge gleich groß.
+> $v = \frac{50 \cdot 3}{150} = 1\ \text{m}/\text{s}$
+? Auf eine Lore von 800 kg, die mit 0,5 m/s fährt, schüttete man von oben 200 kg Schotter. Wie groß ist nun die Geschwindigkeit?
+= 0,4 m/s
+> Der Schotter fiel senkrecht, daher änderte sich der waagerechte Impuls nicht.
+> $v = \frac{800 \cdot 0,5}{800 + 200} = 0,4\ \text{m}/\text{s}$
+
+# conservation/2 Arbeit und Leistung
+Eine Kraft verrichtet Arbeit, wenn sich der Körper unter ihrer Wirkung bewegt. Steht der Körper still, ist die Arbeit null, wie stark man auch drückt.
+$ A = F s \cos \alpha | $A$ ist die Arbeit, J; $\alpha$ der Winkel zwischen Kraft und Verschiebung
+Eine Kraft in Bewegungsrichtung verrichtet positive Arbeit, gegen die Bewegung negative, quer zur Bewegung keine.
+Die Leistung zeigt, wie schnell Arbeit verrichtet wird.
+$ N = \frac{A}{t} = Fv | $N$ ist die Leistung, W; $v$ die Geschwindigkeit, m/s
+Ein Teil der Arbeit geht immer verloren, zum Beispiel durch Reibung. Welcher Anteil nützlich war, zeigt der Wirkungsgrad.
+$ \eta = \frac{A_{\text{nutz}}}{A_{\text{zu}}} \cdot 100\% | der Wirkungsgrad ist immer kleiner als 100 %
+* Arbeit im Diagramm
+Ändert sich die Kraft, findet man die Arbeit als Fläche unter dem Kraft-Weg-Graphen. Bei einer Feder ist das ein Dreieck, daher die Hälfte in der Formel.
+$ A = \frac{k x^2}{2} | Arbeit beim Dehnen einer Feder, J
+* Arbeit der Reibung
+Die Reibung wirkt immer gegen die Bewegung, daher ist ihre Arbeit negativ. Sie hängt von der Weglänge ab: je länger, desto größer die Verluste.
+$ A = -\mu N s | Arbeit der Gleitreibung, J
+* Warum ein Auto bergauf langsamer fährt
+Die Motorleistung ist begrenzt, und sie ist gleich $Fv$. Um mehr Kraft zu bekommen, schaltet der Fahrer in einen niedrigeren Gang und verliert Geschwindigkeit.
+* Was Arbeit in der Physik bedeutet
+Eine schwere Tasche zu halten ist anstrengend, aber es wird keine mechanische Arbeit verrichtet: Die Tasche bewegt sich nicht. Arbeit verrichtet nur der Teil der Kraft, der in Bewegungsrichtung zeigt.
+Arbeit und Energie misst man in Joule. Ein Joule ist eine Kraft von 1 N auf einem Weg von 1 m, etwa eine Tafel Schokolade um einen Meter heben.
+* Veränderliche Kraft
+Man teilt den Weg in kleine Stücke, auf jedem ist die Kraft fast konstant. Die Arbeiten auf den Stücken werden addiert. Im Diagramm ist das die Summe schmaler Rechtecke, also die Fläche.
+* Leistung und Geschwindigkeit
+Fährt ein Auto gleichförmig, ist die Zugkraft gleich dem Widerstand. Der Luftwiderstand wächst mit dem Quadrat der Geschwindigkeit, die nötige Leistung mit der dritten Potenz. Um doppelt so schnell zu fahren, braucht man einen 8-mal stärkeren Motor.
+$ N = \beta v^3 | Leistung beim Widerstand $F = \beta v^2$
+Die Motorleistung misst man auch in Pferdestärken: 1 PS sind etwa 736 W.
+* Wohin die Energie geht
+Der Wirkungsgrad erreicht nie 100 %. Ein Elektromotor wandelt 80–95 % der Energie in Arbeit um, ein Automotor etwa ein Drittel, der Rest wird zu Wärme.
+! Die Schwerkraft verrichtet keine Arbeit, wenn man einen Körper waagerecht trägt: Sie steht senkrecht zur Verschiebung.
+@ 322, 360 | 13
+& Arbeit
+| A = Fs \cos \alpha | konstante Kraft
+| A = mg(h_1 - h_2) | Schwerkraft; hängt nicht von der Form des Wegs ab
+| A = \frac{k x_1^2}{2} - \frac{k x_2^2}{2} | elastische Kraft
+| A = -F_{\text{R}} s | Reibung; $s$ ist der gesamte Weg
+& Leistung
+| N = \frac{A}{t} | mittlere Leistung
+| N = Fv \cos \alpha | Momentanleistung
+& Wirkungsgrad
+| \eta = \frac{A_{\text{nutz}}}{A_{\text{zu}}} \cdot 100\% | Anteil der nützlichen Arbeit
+| A_{\text{zu}} = \frac{A_{\text{nutz}}}{\eta} | der Wirkungsgrad wird als Anteil eingesetzt, nicht in Prozent
+~ Warum ist die Leistung gleich Fv?
+: Die Arbeit in kurzer Zeit ist $\Delta A = F \Delta s$. Wir teilen durch die Zeit: $N = F \frac{\Delta s}{\Delta t} = Fv$.
+: Bei gleicher Leistung ist eine große Kraft nur bei kleiner Geschwindigkeit möglich. Deshalb fährt ein Auto bergauf langsam.
+~ Wann ist die Arbeit negativ?
+: Ist der Winkel zwischen Kraft und Bewegung größer als 90°, ist der Kosinus negativ. Eine solche Kraft bremst den Körper und entzieht ihm Energie.
+: Die Arbeit der Schwerkraft ist beim Wurf nach oben negativ, beim Fallen positiv. Für den ganzen Flug hinauf und hinab ist sie null.
+? Ein Schlitten wird mit 50 N gezogen, das Seil bildet mit dem Boden einen Winkel von 60°. Finde die Arbeit auf 20 m Weg.
+= 500 J
+> $\cos 60^\circ = 0,5$
+> $A = F s \cos \alpha = 50 \cdot 20 \cdot 0,5 = 500\ \text{J}$
+? Ein Kran hob eine Last von 500 kg in 30 s um 12 m. Finde die Leistung. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2000 W
+> Arbeit: $A = mgh = 500 \cdot 10 \cdot 12 = 60000\ \text{J}$.
+> $N = \frac{A}{t} = \frac{60000}{30} = 2000\ \text{W}$
+? Ein Motor verrichtete 800 J Arbeit, davon 600 J nützliche. Finde den Wirkungsgrad.
+= 75 %
+> $\eta = \frac{600}{800} \cdot 100 = 75 \%$
+? Ein Satellit fliegt auf einer Kreisbahn. Welche Arbeit verrichtet die Anziehungskraft?
++ Keine
+- Positive
+- Negative
+> Die Kraft zeigt zum Mittelpunkt, die Geschwindigkeit entlang der Tangente. Der Winkel zwischen ihnen ist 90°, daher ist die Arbeit null.
+? Um eine Feder um 2 cm zu dehnen, verrichtete man 3 J Arbeit. Welche Arbeit ist nötig, um sie aus dem ungespannten Zustand um 6 cm zu dehnen?
+= 27 J
+> Die Arbeit wächst mit dem Quadrat der Dehnung, und diese ist 3-mal so groß.
+> $A = 3 \cdot 3^2 = 27\ \text{J}$
+? Ein Auto fährt gleichförmig mit 25 m/s, die Widerstandskraft ist 800 N. Welche Leistung bringt der Motor? Gib die Antwort in Kilowatt an.
+= 20 kW
+> Bei gleichförmiger Bewegung ist die Zugkraft gleich dem Widerstand.
+> $N = Fv = 800 \cdot 25 = 20000\ \text{W}$
+> In Kilowatt: $\frac{20000}{1000} = 20\ \text{kW}$.
+
+# conservation/3 Kinetische Energie
+Kinetische Energie ist die Energie der Bewegung. Sie hängt von der Masse und vom Quadrat der Geschwindigkeit ab.
+$ E_\text{kin} = \frac{mv^2}{2} | $E_\text{kin}$ ist die kinetische Energie, J
+Die Arbeit aller Kräfte an einem Körper ist gleich der Änderung seiner kinetischen Energie.
+$ A = \frac{mv_2^2}{2} - \frac{mv_1^2}{2} | Satz von der kinetischen Energie
+Praktisch, wenn Kräfte und Weg bekannt sind und die Zeit nicht gebraucht wird. So findet man zum Beispiel den Bremsweg.
+* Woher die Formel kommt
+Eine konstante Kraft beschleunige einen Körper aus der Ruhe. Ihre Arbeit ist $A = Fs = ma \cdot \frac{v^2}{2a}$. Die Beschleunigung kürzt sich, und es bleibt $\frac{mv^2}{2}$: So viel Energie hat der Körper gespeichert.
+* Energie und Impuls
+Ein schneller leichter und ein langsamer schwerer Körper können gleiche Impulse haben, aber nicht gleiche Energien.
+$ E_\text{kin} = \frac{p^2}{2m} | Energie über den Impuls $p$
+* Energie ist relativ
+Die Geschwindigkeit hängt vom Bezugssystem ab, also auch die kinetische Energie. Für den Fahrgast ruht der Koffer auf der Ablage, für einen Menschen am Bahnsteig rast er mit dem Waggon vorbei.
+* Wie man den Satz herleitet
+Man multipliziert das zweite Gesetz mit der Verschiebung. Links entsteht die Arbeit aller Kräfte, rechts die Differenz der Werte $\frac{mv^2}{2}$. Deshalb gilt der Satz überall, wo Newtons zweites Gesetz gilt, auch wenn das System nicht abgeschlossen ist.
+Reibung, Zug, Schwerkraft: In die Summe gehen alle Kräfte mit ihren Vorzeichen ein. Ist ihre gesamte Arbeit null, ist die Endgeschwindigkeit gleich der Anfangsgeschwindigkeit.
+* Arbeit und Kurve
+Eine Kraft senkrecht zur Geschwindigkeit verrichtet keine Arbeit. Deshalb ändert sich bei gleichförmiger Kreisbewegung die Energie nicht, obwohl es eine Beschleunigung gibt.
+* Was stärker wirkt
+Doppelte Masse heißt doppelte Energie. Doppelte Geschwindigkeit heißt vierfache Energie. Deshalb ist eine leichte Kugel aus dem Gewehr gefährlicher als ein schwerer, aber langsamer Ball.
+! Die Geschwindigkeit steht im Quadrat, daher hat ein Auto bei 120 km/h 4-mal so viel Energie wie bei 60 km/h.
+@ 322 | 14
+& Energie
+| E_\text{kin} = \frac{mv^2}{2} | kinetische Energie, J
+| E_\text{kin} = \frac{p^2}{2m} | über den Impuls
+| v = \sqrt{\frac{2E_\text{kin}}{m}} | Geschwindigkeit aus bekannter Energie
+& Satz
+| \sum A = E_{\text{kin}2} - E_{\text{kin}1} | Arbeit aller Kräfte
+| F_{\text{R}} s = \frac{mv_0^2}{2} | Bremsen bis zum Halt
+| F = \frac{mv^2}{2s} | mittlere Kraft beim Beschleunigen aus der Ruhe auf dem Weg $s$
+~ Ein Geschoss durchschlug ein Brett. Wie findet man die Widerstandskraft?
+: Die Masse sei 10 g, die Geschwindigkeit vor dem Brett 400 m/s, danach 200 m/s, die Dicke des Bretts 5 cm.
+: Die Energie nahm um $\frac{0,01 \cdot 400^2}{2} - \frac{0,01 \cdot 200^2}{2} = 600\ \text{J}$ ab. So viel Arbeit verrichtete die Widerstandskraft.
+: Die Kraft ist $F = \frac{600}{0,05} = 12000\ \text{N}$. Die Bewegungsgesetze im Brett brauchten wir nicht.
+~ Kann kinetische Energie negativ sein?
+: Nein: Die Masse ist positiv, und das Quadrat der Geschwindigkeit ist nie kleiner als null. Der kleinste Wert ist null, bei einem ruhenden Körper.
+: Negativ kann die Änderung der Energie sein, wenn der Körper bremst.
+? Ein Auto von 1000 kg fährt mit 20 m/s. Die Bremskraft ist 5000 N. Finde den Bremsweg.
+= 40 m
+> Kinetische Energie: $E = \frac{1000 \cdot 20^2}{2} = 200000\ \text{J}$.
+> Sie geht ganz in die Bremsarbeit: $s = \frac{E}{F} = \frac{200000}{5000} = 40\ \text{m}$.
+? Finde die kinetische Energie eines Balls von 0,4 kg, der mit 10 m/s fliegt.
+= 20 J
+> $E = \frac{mv^2}{2} = \frac{0,4 \cdot 10^2}{2} = 20\ \text{J}$
+? Welche Arbeit ist nötig, um einen Körper von 2 kg von 3 auf 5 m/s zu beschleunigen?
+= 16 J
+> $A = \frac{2 \cdot 5^2}{2} - \frac{2 \cdot 3^2}{2} = 25 - 9 = 16\ \text{J}$
+? Die Masse eines Lkw ist 4-mal so groß wie die eines Autos, und er fährt halb so schnell. Wer hat mehr kinetische Energie?
++ Die Energien sind gleich
+- Der Lkw
+- Das Auto
+> Die Masse ist viermal größer, das Quadrat der Geschwindigkeit viermal kleiner. Das Produkt hat sich nicht geändert.
+? Der Impuls eines Körpers ist 12 kg·m/s, seine Masse 3 kg. Finde die kinetische Energie.
+= 24 J
+> $E = \frac{p^2}{2m} = \frac{12^2}{2 \cdot 3} = 24\ \text{J}$
+? Ein Geschoss von 10 g fliegt mit 400 m/s und bleibt in 8 cm Tiefe in einem Brett stecken. Finde die Widerstandskraft des Bretts in Kilonewton.
+= 10 kN
+> Energie des Geschosses: $E = \frac{0,01 \cdot 400^2}{2} = 800\ \text{J}$.
+> $F = \frac{E}{s} = \frac{800}{0,08} = 10000\ \text{N}$, also $\frac{10000}{1000} = 10\ \text{kN}$.
+
+# conservation/4 Potentielle Energie
+Potentielle Energie ist die Energie der gegenseitigen Lage von Körpern oder von Teilen eines Körpers. Eine gehobene Last und eine gespannte Feder können Arbeit verrichten.
+$ E_\text{pot} = mgh | $h$ ist die Höhe über dem gewählten Nullniveau, m
+$ E_\text{pot} = \frac{k x^2}{2} | Energie einer Feder; $x$ ist ihre Dehnung oder Stauchung, m
+Das Nullniveau der Höhe wählt man selbst, meist den Fußboden oder die Erde. Wichtig ist nur die Änderung der Energie, und die hängt von dieser Wahl nicht ab.
+Die Arbeit der Schwerkraft hängt nur vom Höhenunterschied ab, nicht von der Form des Wegs.
+* Konservative Kräfte
+Die Arbeit der Schwerkraft und der elastischen Kraft hängt nicht vom Weg ab, und auf einem geschlossenen Weg ist sie null. Nur für solche Kräfte führt man potentielle Energie ein. Für die Reibung geht das nicht.
+$ A = E_{\text{pot}1} - E_{\text{pot}2} | die Arbeit einer solchen Kraft ist gleich der Abnahme der potentiellen Energie
+* Vorzeichen der Energie
+Unter dem Nullniveau ist die Energie $mgh$ negativ. Daran ist nichts Seltsames: Um einen Körper aus einer Grube auf das Nullniveau zu heben, muss man Arbeit verrichten.
+* Ein Körper strebt nach unten
+Sich selbst überlassen bewegt sich ein Körper dorthin, wo die potentielle Energie kleiner ist: Ein Stein rollt in die Grube, eine Feder entspannt sich.
+* Warum die Form des Wegs unwichtig ist
+Wir zerlegen einen beliebigen Weg in kurze schräge Stücke. Auf jedem ist die Arbeit der Schwerkraft $mg$ mal Höhenunterschied. Nach dem Addieren bleibt nur der gesamte Höhenunterschied.
+Kehrt man zum Ausgangspunkt zurück, ist der Höhenunterschied null und die Arbeit null. Kräfte mit dieser Eigenschaft heißen konservativ.
+* Energie einer Feder
+Die Federkraft wächst mit der Verlängerung von null bis $kx$. Im Mittel ist sie halb so groß wie am Ende, daher der Faktor $\frac{1}{2}$ in der Energieformel.
+Die Formel gilt für Dehnung und Stauchung gleichermaßen, solange das hookesche Gesetz gilt.
+* Ein Kraftwerk als Akku
+Nachts, wenn es viel Strom gibt, pumpt man Wasser in das obere Becken. Tagsüber fließt es durch Turbinen hinab und gibt die Energie zurück. So arbeitet eine riesige Wassermasse wie eine Batterie.
+! Die Energie einer Feder wächst mit dem Quadrat der Stauchung: doppelt so stark gestaucht heißt viermal so viel gespeichert.
+@ 335, 343 | 14
+& Lageenergie
+| E_\text{pot} = mgh | die Höhe zählt man vom gewählten Nullpunkt
+| E_\text{pot} = \frac{kx^2}{2} | verformte Feder
+| E_\text{pot} = -G\frac{Mm}{r} | weit vom Planeten; null ist im Unendlichen
+& Arbeit konservativer Kräfte
+| A = -\Delta E_\text{pot} | Abnahme der potentiellen Energie
+| A = mg(h_1 - h_2) | Schwerkraft
+| A = \frac{kx_1^2}{2} - \frac{kx_2^2}{2} | elastische Kraft
+~ Warum darf man das Nullniveau beliebig wählen?
+: Wir verschieben den Nullpunkt um die Höhe $H$ nach oben. In jedem Punkt nimmt die Energie um dieselbe Zahl $mgH$ ab.
+: Die Energiedifferenz zweier Punkte ändert sich nicht, und nur sie kommt in den Gesetzen vor.
+~ Hat die Reibungskraft eine potentielle Energie?
+: Wir ziehen eine Kiste im Kreis und bringen sie an ihren Platz zurück. Die Arbeit der Reibung ist nicht null, sie ist auf dem ganzen Weg negativ.
+: Also hängt die Arbeit vom Weg ab, und für die Reibung kann man keine Lageenergie einführen.
+? Eine Feder mit 400 N/m wurde um 10 cm gestaucht. Welche Energie hat sie gespeichert?
+= 2 J
+> $E = \frac{kx^2}{2} = \frac{400 \cdot 0,1^2}{2} = 2\ \text{J}$
+? Ein Buch von 0,5 kg wurde vom Boden auf ein 2 m hohes Regal gehoben. Um wie viel wuchs seine potentielle Energie? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 10 J
+> $E = mgh = 0,5 \cdot 10 \cdot 2 = 10\ \text{J}$
+? In welcher Höhe ist die Energie eines Körpers von 3 kg gleich 60 J? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 m
+> $h = \frac{E}{mg} = \frac{60}{3 \cdot 10} = 2\ \text{m}$
+? Eine Kiste wurde ein Stockwerk hinaufgebracht: einmal über die Treppe, einmal senkrecht am Seil. Wann ist die Arbeit gegen die Schwerkraft größer?
++ Sie ist gleich
+- Über die Treppe
+- Am Seil
+> Die Arbeit gegen die Schwerkraft hängt nur von der Hubhöhe ab.
+? Welche Arbeit ist nötig, um einen liegenden Pfosten von 100 kg und 4 m Länge aufzurichten? Vernachlässige die Dicke, nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2000 J
+> Der Schwerpunkt hebt sich vom Boden um die halbe Länge, also um 2 m.
+> $A = mgh = 100 \cdot 10 \cdot 2 = 2000\ \text{J}$
+? Eine Feder mit 100 N/m, die schon um 10 cm gedehnt ist, wurde auf 20 cm gedehnt. Welche Arbeit wurde verrichtet?
+= 1,5 J
+> Die Arbeit ist gleich der Änderung der Federenergie.
+> $A = \frac{100 \cdot 0,2^2}{2} - \frac{100 \cdot 0,1^2}{2} = 1,5\ \text{J}$
+
+# conservation/5 Energieerhaltungssatz
+Wirken nur Schwerkraft und elastische Kraft, ändert sich die gesamte mechanische Energie der Körper nicht. Sie geht nur von einer Form in eine andere über.
+$ E_{\text{kin}1} + E_{\text{pot}1} = E_{\text{kin}2} + E_{\text{pot}2} | die Summe der Energien am Anfang ist gleich der Summe am Ende
+Gibt es Reibung, wird ein Teil der mechanischen Energie zu Wärme. Sie verschwindet nicht, sie geht nur in innere Energie über.
+$ E_1 = E_2 + Q | $Q$ ist die frei gewordene Wärme, J
+Beim Fall aus der Höhe $h$ wird die ganze potentielle Energie zu kinetischer. Daraus folgt die Geschwindigkeit am Boden.
+$ v = \sqrt{2gh} | hängt nicht von der Masse des Körpers ab
+* Woher es folgt
+Die Arbeit der Schwerkraft vergrößert die kinetische Energie und verringert die potentielle um genau denselben Betrag. Deshalb ändert sich die Summe nicht.
+* Pendel und Hang
+Im äußersten Punkt hat ein Pendel nur potentielle Energie, unten nur kinetische. Wie sich ein glatter Hang auch biegt, die Geschwindigkeit unten hängt nur vom Höhenunterschied ab.
+* Looping
+Damit sich der Körper im höchsten Punkt eines Loopings mit dem Radius $R$ nicht löst, braucht er dort mindestens die Geschwindigkeit $\sqrt{gR}$. Nach dem Energieerhaltungssatz muss sie unten noch größer sein.
+$ v = \sqrt{5gR} | kleinste Geschwindigkeit unten für eine volle Umdrehung einer Kugel am Faden, m/s
+* Perpetuum mobile
+Energie kommt nicht aus dem Nichts. Jede Maschine verbraucht einen Teil für Reibung, daher bleibt sie ohne Zufuhr stehen.
+* Wann er gilt
+Zwei Bedingungen sind nötig: Das System ist abgeschlossen, und in ihm verrichten nur konservative Kräfte Arbeit, Schwerkraft und elastische Kraft. Dann ist die Summe aus kinetischer und potentieller Energie konstant.
+Der Vorteil: Man muss weder Kräfte noch Bahn noch Zeit kennen. Vergleiche nur Anfang und Ende.
+* Wenn es Reibung gibt
+Reibung zerstreut Energie, solche Kräfte heißen dissipativ. Die mechanische Energie nimmt genau um die Reibungsarbeit ab.
+$ E_2 - E_1 = A_{\text{R}} | $A_{\text{R}}$ ist negativ
+* Die Zeit ist homogen
+Noether verband auch dieses Gesetz mit einer Eigenschaft der Welt: Energie bleibt erhalten, weil sich die Naturgesetze mit der Zeit nicht ändern. Ein Versuch liefert morgen dasselbe Ergebnis wie heute.
+* Komet und Achterbahn
+Nahe der Sonne fliegt ein Komet schneller: Die potentielle Energie nimmt ab, die kinetische zu. Ein Wagen der Achterbahn macht dasselbe, daher muss jeder nächste Gipfel niedriger als der erste sein.
+! Prüfe vor dem Lösen, ob es Reibung oder einen unelastischen Stoß gibt. Wenn ja, bleibt die mechanische Energie nicht erhalten.
+@ 351, 360 | 14
+& Ohne Reibung
+| E_\text{kin} + E_\text{pot} = const | gesamte mechanische Energie
+| \frac{mv_1^2}{2} + mgh_1 = \frac{mv_2^2}{2} + mgh_2 | Bewegung unter der Schwerkraft
+| \frac{mv^2}{2} = \frac{kx^2}{2} | eine Feder beschleunigt einen Körper
+| v = \sqrt{2gh} | Abfahrt aus der Ruhe aus der Höhe $h$
+& Mit Reibung
+| E_1 - E_2 = F_{\text{R}} s | Energieverlust auf dem Weg $s$
+| Q = E_1 - E_2 | frei gewordene Wärme
+& Senkrechter Looping
+| v_{\text{oben}} = \sqrt{gR} | kleinste Geschwindigkeit im höchsten Punkt
+| v_{\text{unten}} = \sqrt{5gR} | kleinste Geschwindigkeit unten
+| h = 2,5 R | aus dieser Höhe muss man für einen vollen Looping starten
+~ Woher kommt die Höhe 2,5R?
+: Oben gibt die Schwerkraft allein die Beschleunigung zum Mittelpunkt: $mg = \frac{mv^2}{R}$, daher $v^2 = gR$.
+: Die Energie auf dem Hang ist gleich der Energie oben im Looping: $mgh = mg \cdot 2R + \frac{mgR}{2}$.
+: Wir teilen durch $mg$: $h = 2R + 0,5R = 2,5R$.
+~ Was ist besser: Energiesatz oder newtonsche Gesetze?
+: Suchst du eine Geschwindigkeit und kennst Höhen oder die Stauchung einer Feder, nimm die Energie: eine Gleichung statt eines Systems.
+: Wird nach Zeit, Beschleunigung oder Kraft gefragt, geht es nicht ohne die newtonschen Gesetze.
+? Ein Schlitten fuhr ohne Reibung einen 5 m hohen Hang hinab. Finde die Geschwindigkeit unten. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 10 m/s
+> Oben gibt es nur potentielle Energie, unten nur kinetische: $mgh = \frac{mv^2}{2}$.
+> $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 5} = 10\ \text{m}/\text{s}$
+? Ein Stein von 1 kg fällt aus 20 m Höhe. Wie groß ist seine kinetische Energie in 5 m Höhe? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 150 J
+> Die kinetische Energie ist gleich der verlorenen potentiellen.
+> $E = mg(h_1 - h_2) = 1 \cdot 10 \cdot (20 - 5) = 150\ \text{J}$
+? Ein Körper von 2 kg glitt einen 4 m hohen Hang hinab und hat unten 6 m/s. Wie viel Wärme entstand durch Reibung? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 44 J
+> Am Anfang $E_1 = mgh = 2 \cdot 10 \cdot 4 = 80\ \text{J}$, am Ende $E_2 = \frac{2 \cdot 6^2}{2} = 36\ \text{J}$.
+> $Q = E_1 - E_2 = 80 - 36 = 44\ \text{J}$
+? Aus gleicher Höhe fährt man ohne Reibung zwei Hänge hinab: einen steilen und einen flachen. Wo ist die Geschwindigkeit unten größer?
++ Sie ist gleich
+- Am steilen
+- Am flachen
+> Die Geschwindigkeit unten hängt nur von der Höhe ab: $v = \sqrt{2gh}$. Am steilen Hang ist der Körper nur früher unten.
+? Eine Kugel hängt an einem 0,5 m langen Faden. Welche kleinste Geschwindigkeit muss man ihr geben, damit sie eine volle Umdrehung macht? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 5 m/s
+> $v = \sqrt{5gR} = \sqrt{5 \cdot 10 \cdot 0,5} = 5\ \text{m}/\text{s}$
+? Eine Feder mit 200 N/m ist um 10 cm gestaucht. Sie schießt eine Kugel von 0,02 kg ab. Finde die Geschwindigkeit der Kugel.
+= 10 m/s
+> Die ganze Energie der Feder wird kinetisch: $\frac{kx^2}{2} = \frac{mv^2}{2}$.
+> $v = \sqrt{\frac{200 \cdot 0,1^2}{0,02}} = 10\ \text{m}/\text{s}$
+
+# conservation/6 Stöße
+Bei einem Stoß wirken die Körper sehr stark, aber kurz aufeinander. Der Impuls des Systems bleibt bei jedem Stoß erhalten, die mechanische Energie nur beim elastischen.
+$ m_1 v_1 + m_2 v_2 = (m_1 + m_2) u | unelastischer Stoß: Danach bewegen sich die Körper zusammen mit der Geschwindigkeit $u$
+* Unelastischer Stoß
+Die Körper kleben oder haken zusammen. Ein Teil der kinetischen Energie geht in Verformung und Erwärmung. Man findet ihn als Differenz der Energien vor und nach dem Stoß.
+$ Q = E_1 - E_2 | frei gewordene Wärme, J
+* Elastischer Stoß
+Die Körper nehmen ihre Form ganz wieder an, daher bleiben Impuls und kinetische Energie erhalten. So stoßen Billardkugeln und Gasmoleküle zusammen.
+$ u_1 = \frac{m_1 - m_2}{m_1 + m_2} v, \;\; u_2 = \frac{2m_1}{m_1 + m_2} v | Geschwindigkeiten nach einem zentralen Stoß; der zweite Körper ruhte
+Sind die Massen gleich, bleibt der erste Körper stehen, und der zweite übernimmt die ganze Geschwindigkeit. Ist der zweite Körper riesig wie eine Wand, prallt der erste mit seiner alten Geschwindigkeit zurück.
+* Ballistisches Pendel
+Ein Geschoss bleibt in einem Sandsack stecken, und der Sack schwingt aus. Man löst in zwei Schritten: zuerst den Stoß mit dem Impulserhaltungssatz, dann das Steigen mit dem Energieerhaltungssatz. Zusammenfassen darf man die Schritte nicht: Beim Stoß geht Energie verloren.
+* Warum man beim Stoß die Reibung vergessen darf
+Ein Stoß dauert Tausendstelsekunden. Die Kräfte zwischen den Körpern sind riesig, der Kraftstoß von Reibung und Schwerkraft in dieser Zeit ist winzig. Deshalb bleibt der Impuls des Systems erhalten, auch wenn es nicht ganz abgeschlossen ist.
+* Wie viel Energie verloren geht
+Beim unelastischen Stoß auf einen ruhenden Körper wird ein Teil der Energie zu Wärme. Der Anteil hängt nur von den Massen ab: Ein Hammer auf einem schweren Amboss verliert fast alles, auf einem leichten Nagel wenig.
+$ \frac{Q}{E_1} = \frac{m_2}{m_1 + m_2} | Anteil der Energie, der zu Wärme wurde; $m_2$ ruhte am Anfang
+* Schräger Stoß
+Die Projektionen des Impulses bleiben entlang jeder Achse einzeln erhalten. Ruhte eine von zwei gleichen Kugeln, fliegen sie nach einem schiefen elastischen Stoß im rechten Winkel auseinander. Billardspieler nutzen das.
+! Den Impuls addiert man als Vektor. Fliegen die Körper im rechten Winkel, findet man den Gesamtimpuls mit dem Satz des Pythagoras.
+@ 309, 351 | 12 и 14
+& Unelastischer Stoß
+| u = \frac{m_1 v_1 + m_2 v_2}{m_1 + m_2} | gemeinsame Geschwindigkeit; die entgegengesetzte nimmt man mit Minus
+| Q = \frac{m_1 m_2 (v_1 - v_2)^2}{2(m_1 + m_2)} | frei gewordene Wärme
+& Elastischer Stoß, der zweite Körper ruhte
+| u_1 = \frac{m_1 - m_2}{m_1 + m_2} v | Geschwindigkeit des ersten Körpers
+| u_2 = \frac{2m_1}{m_1 + m_2} v | Geschwindigkeit des zweiten Körpers
+& Sonderfälle
+| m_1 = m_2: \quad u_1 = 0, \; u_2 = v | die Körper tauschen ihre Geschwindigkeiten
+| m_1 \ll m_2: \quad u_1 \approx -v | ein leichter Ball prallt von der Wand ab
+| v = \frac{m + M}{m} \sqrt{2gh} | Geschwindigkeit des Geschosses aus der Steighöhe des Pendels
+~ Wie erhält man die Geschwindigkeit des Geschosses beim ballistischen Pendel?
+: Stoß: $mv = (m + M) u$. Steigen: $\frac{u^2}{2} = gh$, daraus $u = \sqrt{2gh}$.
+: Zusammen: $v = \frac{m + M}{m} \sqrt{2gh}$. Waage und Lineal genügen, um die Geschwindigkeit eines Geschosses zu messen.
+~ Warum fliegen Kugeln gleicher Masse im rechten Winkel auseinander?
+: Impuls: $\vec{v} = \vec{u}_1 + \vec{u}_2$. Energie: $v^2 = u_1^2 + u_2^2$.
+: Die zweite Gleichung ist der Satz des Pythagoras für das Dreieck dieser Geschwindigkeiten, also ist der Winkel zwischen $\vec{u}_1$ und $\vec{u}_2$ ein rechter.
+? Eine Knetkugel von 2 kg fliegt mit 6 m/s und klebt an einer ruhenden Kugel von 1 kg fest. Wie viel Wärme entsteht?
+= 12 J
+> Gemeinsame Geschwindigkeit: $u = \frac{2 \cdot 6}{2 + 1} = 4\ \text{m}/\text{s}$.
+> Energie vor dem Stoß $\frac{2 \cdot 6^2}{2} = 36\ \text{J}$, danach $\frac{3 \cdot 4^2}{2} = 24\ \text{J}$.
+> $Q = 36 - 24 = 12\ \text{J}$
+? Eine Kugel von 3 kg stieß elastisch auf eine ruhende Kugel von 1 kg. Die erste hatte 4 m/s. Mit welcher Geschwindigkeit flog die zweite davon?
+= 6 m/s
+> $u_2 = \frac{2m_1 v}{m_1 + m_2} = \frac{2 \cdot 3 \cdot 4}{3 + 1} = 6\ \text{m}/\text{s}$
+? Körper von 1 kg und 2 kg flogen im rechten Winkel mit 6 und 4 m/s und klebten zusammen. Finde ihre gemeinsame Geschwindigkeit. Runde auf Hundertstel.
+= 3,33 m/s
+> Impulse: $1 \cdot 6 = 6\ \text{kg} \cdot \text{m}/\text{s}$ und $2 \cdot 4 = 8\ \text{kg} \cdot \text{m}/\text{s}$.
+> Gesamtimpuls: $\sqrt{6^2 + 8^2} = 10\ \text{kg} \cdot \text{m}/\text{s}$.
+> $u = \frac{10}{1 + 2} = 3,33\ \text{m}/\text{s}$
+? Ein Geschoss von 10 g fliegt mit 300 m/s und bleibt in einem Klotz von 2,99 kg stecken, der an einem Faden hängt. Wie hoch steigt er? Nimm $g = 10\ \text{m}/\text{s}^2$, gib die Antwort in Zentimetern an.
+= 5 cm
+> Geschwindigkeit nach dem Stoß: $u = \frac{0,01 \cdot 300}{0,01 + 2,99} = 1\ \text{m}/\text{s}$.
+> Höhe: $h = \frac{1^2}{2 \cdot 10} = 0,05\ \text{m}$, also $0,05 \cdot 100 = 5\ \text{cm}$.
+? Ein Waggon fährt mit 3 m/s und kuppelt an einen gleichen ruhenden. Welcher Anteil der Energie in Prozent wird zu Wärme?
+= 50 %
+> Die Geschwindigkeit hat sich halbiert, die Masse verdoppelt, daher blieb die Hälfte der Energie.
+> Verloren: $100 - 50 = 50 \%$.
+? Eine Stahlkugel traf eine genau gleiche ruhende Kugel zentral. Der Stoß ist elastisch. Was passiert?
++ Die erste bleibt stehen, die zweite fliegt mit ihrer Geschwindigkeit weiter
+- Beide fliegen mit halber Geschwindigkeit vorwärts
+- Die erste prallt zurück
+> Bei gleichen Massen ist $u_1 = 0$ und $u_2 = v$. Das sieht man beim Billard und am Kugelstoßpendel.
+
+# statics/1 Drehmoment
+< mechanics/dynamics/1
+Das Drehmoment zeigt, wie stark eine Kraft einen Körper um eine Achse dreht. Eine Tür öffnet man leicht am Griff und schwer nahe den Angeln.
+$ M = F d | $M$ ist das Drehmoment, N·m; $d$ der Kraftarm, m
+Der Kraftarm ist der kürzeste Abstand von der Achse zur Wirkungslinie der Kraft. Er ist ein Lot, nicht einfach der Abstand zum Angriffspunkt.
+Drehmomente im und gegen den Uhrzeigersinn nimmt man mit verschiedenen Vorzeichen.
+* Wie man den Kraftarm findet
+Verlängere die Wirkungslinie der Kraft und fälle von der Achse das Lot darauf. Die Länge des Lots ist der Kraftarm. Die Kraft darf man entlang ihrer Linie verschieben: Das Drehmoment ändert sich nicht.
+$ M = F r \sin \alpha | $r$ ist der Abstand von der Achse zum Angriffspunkt; $\alpha$ der Winkel zwischen Kraft und Hebel
+* Kräftepaar
+Zwei gleiche entgegengesetzte Kräfte auf verschiedenen Geraden drehen nur. So dreht man ein Lenkrad mit zwei Händen.
+$ M = F d | Drehmoment des Paars; $d$ ist der Abstand der Wirkungslinien, m
+* Nicht nur die Kraft dreht
+Dieselbe Kraft kann ein schweres Tor drehen oder gar nicht bewegen. Alles entscheidet der Kraftarm. Deshalb steckt man auf einen kurzen Schlüssel ein Rohr: Die Kraft bleibt gleich, das Drehmoment wird größer.
+* Regel der Kräfte und Regel der Drehmomente
+Sitzt ein Körper auf einer festen Achse, kann er sich nicht fortbewegen: Die Achse erzeugt die nötige Kraft selbst. Man muss nur auf die Drehung achten, also auf die Drehmomente.
+$ M_1 + M_2 + ... + M_N = 0 | Momentenregel: Der Körper auf der Achse dreht sich nicht
+* Einheit
+Das Drehmoment misst man in Newtonmetern. Der Dimension nach ist das ein Joule, man nennt es aber nicht so: Arbeit und Drehmoment sind verschiedene Dinge.
+! Geht die Wirkungslinie durch die Achse, ist der Kraftarm null, und die Kraft dreht den Körper nicht.
+@ 215 | 11
+& Drehmoment einer Kraft
+| M = Fd | $d$ ist der Kraftarm, das Lot von der Achse auf die Wirkungslinie
+| M = Fr \sin \alpha | $r$ ist der Abstand von der Achse zum Angriffspunkt
+| M = 0 | die Wirkungslinie geht durch die Achse
+& Gleichgewicht auf einer Achse
+| \sum M = 0 | Summe der Drehmomente mit Vorzeichen
+| F_1 d_1 = F_2 d_2 | zwei Kräfte drehen in verschiedene Richtungen
+| F_2 = F_1 \frac{d_1}{d_2} | Kraft am zweiten Arm
+~ Warum ist der Kraftarm gerade das Lot?
+: Wir zerlegen die Kraft in zwei Teile: entlang des Hebels und quer dazu. Der Teil entlang des Hebels drückt nur auf die Achse und dreht nichts.
+: Es dreht der Querteil $F \sin \alpha$ im Abstand $r$. Aber $r \sin \alpha$ ist gerade das Lot von der Achse auf die Wirkungslinie.
+~ Warum sitzt der Türgriff weit von den Angeln?
+: Um eine Tür zu drehen, braucht man ein bestimmtes Drehmoment. Ist der Arm dreimal so lang, genügt ein Drittel der Kraft.
+: Versuche, eine Tür nahe den Angeln aufzudrücken: Der Unterschied ist sofort spürbar.
+? Eine Mutter wird mit einem 25 cm langen Schlüssel und 40 N senkrecht zum Schlüssel angezogen. Finde das Drehmoment.
+= 10 N·m
+> $M = Fd = 40 \cdot 0,25 = 10\ \text{N} \cdot \text{m}$
+? Das Drehmoment ist 12 N·m, der Kraftarm 0,3 m. Finde die Kraft.
+= 40 N
+> $F = \frac{M}{d} = \frac{12}{0,3} = 40\ \text{N}$
+? Am Ende eines 1 m langen Hebels greift eine Kraft von 20 N unter 30° zu ihm an. Finde das Drehmoment.
+= 10 N·m
+> Der Kraftarm ist das Lot: $d = l \sin 30^\circ = 1 \cdot 0,5 = 0,5\ \text{m}$.
+> $M = Fd = 20 \cdot 0,5 = 10\ \text{N} \cdot \text{m}$
+? Wie löst man eine feste Mutter leichter?
++ Einen längeren Schlüssel nehmen
+- Einen kürzeren Schlüssel nehmen
+- Den Schlüssel näher an der Mutter halten
+> Ein langer Schlüssel hat einen größeren Kraftarm, daher ergibt dieselbe Kraft ein größeres Drehmoment.
+? Ein Lenkrad mit 40 cm Durchmesser wird mit zwei Händen gedreht, jede übt 15 N entlang der Tangente aus. Finde das Drehmoment des Paars.
+= 6 N·m
+> Der Abstand der Wirkungslinien ist gleich dem Durchmesser.
+> $M = 15 \cdot 0,4 = 6\ \text{N} \cdot \text{m}$
+? Eine Kraft wirkt so, dass ihre Linie durch die Drehachse geht. Wie groß ist das Drehmoment?
++ Null
+- Kraft mal Hebellänge
+- Gleich der Kraft selbst
+> Der Abstand von der Achse zur Wirkungslinie ist null, also sind Kraftarm und Drehmoment null.
+
+# statics/2 Gleichgewichtsbedingungen
+Damit sich ein Körper nicht fortbewegt, muss die Summe aller Kräfte null sein. Damit er sich nicht dreht, muss die Summe der Drehmomente null sein.
+$ \sum \vec{F} = 0, \qquad \sum M = 0 | beide Bedingungen müssen zugleich gelten
+Für einen Hebel wird die zweite Bedingung zur Regel: Um wie viel der Arm länger ist, um so viel kleiner ist die nötige Kraft.
+$ F_1 d_1 = F_2 d_2 | Hebelgesetz
+Die Achse für die Drehmomente darf man beliebig wählen. Praktisch ist ein Punkt, an dem eine unbekannte Kraft angreift: Ihr Drehmoment ist sofort null.
+* Lösungsschritte
+Zeichne alle Kräfte ein, auch das Gewicht des Körpers in seinem Mittelpunkt. Wähle die Achse dort, wo die meisten unbekannten Kräfte angreifen. Setze die Drehmomente im und gegen den Uhrzeigersinn gleich.
+* Balken auf zwei Stützen
+Jede Stütze trägt einen umso größeren Teil der Last, je näher die Last bei ihr ist. Zusammen tragen sie das ganze Gewicht.
+$ N_1 + N_2 = P | die Stützkräfte sind zusammen gleich dem Gewicht des Balkens mit Last
+* Last an zwei Seilen
+Verlaufen die Seile schräg, zerlegt man die Seilkräfte entlang der Achsen. Je näher die Seile der Waagerechten sind, desto stärker sind sie gespannt, daher spannt man Leitungen nie ganz gerade.
+$ 2 T \sin \alpha = mg | $T$ ist die Spannung zweier gleicher Seile; $\alpha$ der Winkel jedes Seils zur Waagerechten
+* Was Gleichgewicht ist
+Gleichgewicht ist ein Zustand, der beliebig lange dauern kann, bis etwas von außen eingreift. Ein Gebäude, eine Brücke und ein Buch im Regal sind im Gleichgewicht, obwohl beträchtliche Kräfte auf sie wirken.
+* Warum es zwei Bedingungen sind
+Lass an den Enden eines Lineals zwei gleiche entgegengesetzte Kräfte wirken. Die Summe der Kräfte ist null, aber das Lineal dreht sich. Eine Bedingung für die Kräfte genügt also nicht.
+* Leiter an der Wand
+Auf die Leiter wirken Schwerkraft, Stützkraft des Bodens, Reibung am Boden und Stützkraft der Wand. Praktisch ist eine Achse am Boden: Zwei Kräfte haben dann sofort kein Drehmoment. Ist die Reibung klein, rutscht die Leiter weg, und je flacher sie steht, desto wahrscheinlicher ist das.
+! Vergiss das Gewicht des Hebels nicht. Ist er nicht leicht, greift seine Schwerkraft in der Mitte an.
+@ 215 | 11
+& Bedingungen
+| \sum F_x = 0, \quad \sum F_y = 0 | der Körper bewegt sich nicht fort
+| \sum M = 0 | der Körper dreht sich nicht
+& Balken der Länge L auf zwei Stützen
+| N_1 + N_2 = mg + P | die Summe der Stützkräfte trägt das ganze Gewicht
+| N_2 = \frac{mg}{2} + \frac{Pa}{L} | $a$ ist der Abstand der Last von der ersten Stütze
+| N_1 = \frac{mg}{2} + \frac{P(L - a)}{L} | Kraft der ersten Stütze
+& Aufhängung
+| T = \frac{mg}{2 \sin \alpha} | zwei gleiche Seile unter dem Winkel $\alpha$ zur Waagerechten
+| \mathrm{tg}\,\alpha = \frac{F}{mg} | Auslenkung eines Fadens durch die waagerechte Kraft $F$
+~ Wie erhält man die Stützkraft eines Balkens?
+: Wir legen die Achse in die erste Stütze. Das Gewicht des Balkens $mg$ greift in der Mitte an, sein Kraftarm ist $\frac{L}{2}$, der Kraftarm der Last $a$.
+: Drehmomente: $N_2 L = mg \frac{L}{2} + Pa$. Wir teilen durch $L$: $N_2 = \frac{mg}{2} + \frac{Pa}{L}$.
+: Die Kraft $N_1$ kommt in der Gleichung nicht vor, weil ihr Kraftarm null ist.
+~ Warum kann man ein Seil nicht ganz gerade spannen?
+: Nach der Formel $T = \frac{mg}{2 \sin \alpha}$ geht der Sinus bei kleinem Winkel gegen null, und die Spannung wächst unbegrenzt.
+: Jedes Seil reißt, bevor es gerade wird. Deshalb hängen Leitungen und Wäscheleinen immer durch.
+? An einem leichten Hebel hängt links, 0,2 m von der Achse, eine Last mit dem Gewicht 60 N. Welche Kraft muss rechts im Abstand 0,6 m wirken?
+= 20 N
+> $F_2 = \frac{F_1 d_1}{d_2} = \frac{60 \cdot 0,2}{0,6} = 20\ \text{N}$
+? Auf einer Wippe sitzen Kinder: 30 kg im Abstand 2 m von der Achse und 40 kg auf der anderen Seite. In welchem Abstand sitzt das zweite?
+= 1,5 m
+> Die Drehmomente sind gleich, $g$ kürzt sich.
+> $d_2 = \frac{30 \cdot 2}{40} = 1,5\ \text{m}$
+? Zwei Leute tragen an einer leichten 2 m langen Stange eine Last von 400 N. Sie hängt 0,5 m vom ersten entfernt. Welche Last trägt der zweite?
+= 100 N
+> Wir legen die Achse zum ersten Träger: $F_2 \cdot 2 = 400 \cdot 0,5$.
+> $F_2 = \frac{400 \cdot 0,5}{2} = 100\ \text{N}$
+? Auf einen Körper wirken zwei gleiche entgegengesetzte Kräfte in verschiedenen Punkten, nicht auf einer Geraden. Was geschieht mit dem Körper?
++ Er beginnt sich zu drehen
+- Er bleibt in Ruhe
+- Er beginnt sich geradeaus zu bewegen
+> Die Summe der Kräfte ist null, die der Drehmomente nicht. Solche Kräfte heißen Kräftepaar, sie drehen nur.
+? Ein Balken von 20 kg und 4 m Länge liegt mit den Enden auf Stützen. 1 m vom linken Ende steht eine Last von 40 kg. Finde die Kraft auf die linke Stütze. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 400 N
+> Wir legen die Achse in die rechte Stütze: $N \cdot 4 = 200 \cdot 2 + 400 \cdot 3$.
+> $N = \frac{200 \cdot 2 + 400 \cdot 3}{4} = 400\ \text{N}$
+? Eine Lampe von 6 kg hängt an zwei gleichen Seilen, jedes unter 30° zur Waagerechten. Finde die Seilspannung. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 60 N
+> $T = \frac{mg}{2 \sin 30^\circ}$, und $\sin 30^\circ = 0,5$.
+> $T = \frac{6 \cdot 10}{2 \cdot 0,5} = 60\ \text{N}$
+
+# statics/3 Schwerpunkt
+Der Schwerpunkt ist der Punkt, in dem die ganze Schwerkraft eines Körpers angreift. Stützt man den Körper in diesem Punkt, ist er im Gleichgewicht.
+Bei einer homogenen Kugel, einem Würfel oder Stab liegt der Schwerpunkt in der Mitte, beim Dreieck im Schnittpunkt der Seitenhalbierenden.
+$ x_\text{S} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2} | Koordinate des gemeinsamen Schwerpunkts zweier Körper
+Ein Körper steht stabil, solange die Senkrechte aus dem Schwerpunkt durch die Standfläche geht. Je tiefer der Schwerpunkt und je breiter die Standfläche, desto schwerer kippt man den Körper um.
+* Wie man ihn im Versuch findet
+Hänge eine flache Figur am Rand auf und zeichne eine Senkrechte vom Aufhängepunkt. Wiederhole das für einen anderen Punkt. Die Linien schneiden sich im Schwerpunkt.
+* Körper mit Ausschnitt
+Das ausgeschnittene Stück behandelt man als Körper mit negativer Masse: Sein Drehmoment wird abgezogen.
+$ x = \frac{m_1 x_1 - m_2 x_2}{m_1 - m_2} | $m_1$, $x_1$ gehören zum ganzen Körper; $m_2$, $x_2$ zum ausgeschnittenen Teil
+* Massenmittelpunkt
+Der Massenmittelpunkt bewegt sich so, als wäre in ihm die ganze Masse vereint und als griffen dort alle äußeren Kräfte an. Ohne äußere Kräfte ruht er, auch wenn sich Teile des Körpers bewegen. Deshalb weicht ein Boot zurück, wenn man darin nach vorn geht.
+* Wozu man ihn braucht
+Auf jedes Teilchen eines Körpers wirkt eine eigene Schwerkraft. Milliarden Kräfte zu addieren ist unbequem, daher ersetzt man sie durch eine im Schwerpunkt. Für Drehung und Gleichgewicht ist das Ergebnis dasselbe.
+* Beim Menschen
+Steht ein Mensch gerade, liegt sein Schwerpunkt etwa in Hüfthöhe. Mit einem Rucksack verschiebt er sich nach hinten, und wir beugen uns vor. Ein Hochspringer biegt den Rücken so über die Latte, dass sein Schwerpunkt darunter hindurchgeht.
+* Stehaufmännchen
+In den Boden eines Stehaufmännchens legt man ein Gewicht. Beim Neigen steigt der Schwerpunkt, und die Schwerkraft bringt das Spielzeug zurück.
+! Der Schwerpunkt kann außerhalb des Körpers liegen, wie bei einem Ring oder Bagel.
+@ 215 | 11
+& Koordinate des Schwerpunkts
+| x_\text{S} = \frac{m_1 x_1 + m_2 x_2 + ...}{m_1 + m_2 + ...} | mehrere Körper auf einer Geraden
+| x_\text{S} = \frac{m_1 x_1 - m_2 x_2}{m_1 - m_2} | Körper mit Ausschnitt; $m_2$ ist der ausgeschnittene Teil
+| l_1 = \frac{m_2 L}{m_1 + m_2} | Abstand vom ersten Körper zum Schwerpunkt zweier Körper
+& Homogene Figuren
+| x_\text{S} = \frac{L}{2} | Stab der Länge $L$
+| y_\text{S} = \frac{h}{3} | Dreieck: Höhe des Schwerpunkts über der Grundseite
+& Bewegung des Massenmittelpunkts
+| \vec{v}_\text{S} = \frac{m_1 \vec{v}_1 + m_2 \vec{v}_2}{m_1 + m_2} | ändert sich ohne äußere Kräfte nicht
+| s = \frac{m l}{m + M} | Verschiebung eines Boots der Masse $M$, wenn ein Mensch darin $l$ geht
+~ Wie weit verschiebt sich das Boot?
+: Mensch und Boot ruhen am Anfang, waagerechte äußere Kräfte gibt es nicht. Also bleibt der Massenmittelpunkt an seinem Platz.
+: Das Boot wich um $s$ zurück, der Mensch ging relativ zum Ufer $l - s$. Die Gleichung $m(l - s) = Ms$ ergibt $s = \frac{ml}{m + M}$.
+: Für $m = 60\ \text{kg}$, $M = 180\ \text{kg}$, $l = 4\ \text{m}$ erhält man $s = \frac{60 \cdot 4}{240} = 1\ \text{m}$.
+~ Warum liegt der Schwerpunkt eines Dreiecks auf der Seitenhalbierenden?
+: Wir schneiden das Dreieck in schmale Streifen parallel zu einer Seite. Der Schwerpunkt jedes Streifens ist seine Mitte, und alle Mitten liegen auf der Seitenhalbierenden.
+: Für jede der drei Seiten gilt dieselbe Überlegung, daher ist der Schwerpunkt der Schnittpunkt der Seitenhalbierenden.
+? An den Enden eines leichten 1 m langen Stabs sind Kugeln von 1 kg und 3 kg befestigt. Wie weit von der ersten Kugel liegt der Schwerpunkt?
+= 0,75 m
+> Den Nullpunkt legen wir in die erste Kugel.
+> $x = \frac{1 \cdot 0 + 3 \cdot 1}{1 + 3} = 0,75\ \text{m}$
+? Zwei Lasten, 2 kg und 6 kg, liegen an den Enden eines leichten 4 m langen Bretts. Wie weit von der schweren Last muss die Stütze stehen?
+= 1 m
+> Von der schweren Last: $x = \frac{6 \cdot 0 + 2 \cdot 4}{6 + 2} = 1\ \text{m}$.
+? Ein homogener 80 cm langer Stab wurde auf einem Finger ins Gleichgewicht gebracht. Wie weit vom Ende liegt der Finger?
+= 40 cm
+> Beim homogenen Stab liegt der Schwerpunkt in der Mitte: $\frac{80}{2} = 40\ \text{cm}$.
+? Warum baut man Rennwagen niedrig und breit?
++ Sie kippen schwerer um
+- Sie werden leichter
+- Die Schwerkraft wird kleiner
+> Je tiefer der Schwerpunkt und je breiter die Standfläche, desto stärker muss sich ein Auto neigen, damit die Senkrechte über die Räder hinausgeht.
+? Auf einem leichten Stab sitzen alle 10 cm Kugeln von 1, 2, 3 und 4 g. Wie weit von der ersten Kugel liegt der Schwerpunkt?
+= 20 cm
+> $x = \frac{1 \cdot 0 + 2 \cdot 10 + 3 \cdot 20 + 4 \cdot 30}{1 + 2 + 3 + 4} = 20\ \text{cm}$
+? In einem ruhenden Boot von 3 m Länge und 200 kg ging ein Angler von 50 kg vom Heck zum Bug. Wie weit verschob sich das Boot? Wasserwiderstand gibt es nicht.
+= 0,6 m
+> Der gemeinsame Massenmittelpunkt blieb an seinem Platz: $50 \cdot (3 - x) = 200x$.
+> $x = \frac{50 \cdot 3}{200 + 50} = 0,6\ \text{m}$
+
+# statics/4 Arten des Gleichgewichts
+Gleichgewicht kann stabil, labil oder indifferent sein. Um die Art zu erkennen, verschiebt man den Körper in Gedanken ein wenig und schaut, wohin ihn die Kräfte ziehen.
+$ E_\text{pot} = min | im stabilen Gleichgewicht ist die potentielle Energie am kleinsten
+* Drei Arten
+Eine Kugel in einer Mulde kehrt zurück: Das Gleichgewicht ist stabil. Eine Kugel auf einer Kuppe rollt hinab: labil. Eine Kugel auf einem ebenen Tisch bleibt, wo man sie hinlegt: indifferent.
+Für einen aufgehängten Körper gilt: Liegt die Achse über dem Schwerpunkt, ist das Gleichgewicht stabil, liegt sie darunter, labil, geht sie durch ihn, indifferent.
+* Körper auf einer Unterlage
+Ein Körper steht, solange die Senkrechte aus dem Schwerpunkt durch die Standfläche geht. Zur Standfläche gehören nicht nur die Berührungsstellen, sondern die ganze Figur dazwischen: beim Stuhl das Viereck zwischen den Beinen.
+$ \mathrm{tg}\,\alpha = \frac{a}{2h} | größter Neigungswinkel; $a$ ist die Breite der Standfläche, $h$ die Höhe des Schwerpunkts
+* Warum der Turm von Pisa nicht fällt
+Er ist geneigt, aber die Senkrechte aus dem Schwerpunkt trifft noch die Grundfläche. Ein Seiltänzer nimmt eine lange biegsame Stange: Ihre Enden senken den gemeinsamen Schwerpunkt.
+* Warum die Kräfte den Körper zurückbringen
+Eine Kugel in der Mulde steigt beim Auslenken. Schwerkraft und Stützkraft liegen nicht mehr auf einer Geraden, ihre Summe zeigt zum Boden der Mulde. Auf einer Kuppe führt dieselbe Summe die Kugel immer weiter weg.
+* Die Sprache der Energie
+Dem stabilen Gleichgewicht entspricht der tiefste Punkt des Energiegraphen, dem labilen der höchste, dem indifferenten ein waagerechtes Stück. Schiebt man den Körper ein wenig hinauf, rollt er zurück.
+* In der Technik
+Einen Kran hält ein Gegengewicht, Rennwagen baut man niedrig und breit, und beim Bus kommt das Gepäck nach unten. Es geht immer um dasselbe: Die Senkrechte aus dem Schwerpunkt muss in der Standfläche bleiben.
+! Ein tiefer Schwerpunkt macht den Körper stabiler, garantiert aber kein Gleichgewicht. Entscheidend ist, ob die Senkrechte in die Standfläche fällt.
+@ 215 | 11
+& Merkmal nach der Energie
+| E_\text{pot} = min | stabil
+| E_\text{pot} = max | labil
+| E_\text{pot} = const | indifferent
+& Kippen
+| \mathrm{tg}\,\alpha = \frac{a}{2h} | Grenzneigung; $h$ ist die Höhe des Schwerpunkts
+| F = \frac{mga}{2H} | Kraft in der Höhe $H$, die eine Kiste der Breite $a$ zu kippen beginnt
+| \mu > \frac{a}{2H} | die Kiste kippt, bevor sie rutscht
+~ Kippt die Kiste oder rutscht sie?
+: Wir schieben in der Höhe $H$. Zum Rutschen braucht man die Kraft $\mu mg$. Zum Kippen um die hintere Kante braucht man das Drehmoment $FH = mg\frac{a}{2}$.
+: Es passiert das, wofür die kleinere Kraft reicht. Ist $\mu > \frac{a}{2H}$, kippt die Kiste.
+: Deshalb schiebt man einen hohen Schrank ganz unten am Boden.
+~ Warum nimmt ein Seiltänzer eine Stange?
+: Die Enden der langen Stange hängen herab und senken den gemeinsamen Schwerpunkt. Außerdem dreht sich eine schwere Stange langsam.
+: Der Mensch kann seine Lage korrigieren, bevor die Senkrechte das Seil verlässt.
+? Eine 60 cm breite Kiste hat ihren Schwerpunkt in 30 cm Höhe. Um welchen Winkel kann man sie neigen, bevor sie kippt?
+= 45 °
+> $\mathrm{tg}\,\alpha = \frac{60}{2 \cdot 30} = 1$
+> Der Tangens ist bei 45° gleich eins.
+? Ein Zylinder mit dem Radius 5 cm steht auf einer schiefen Ebene mit $\mathrm{tg}\,\alpha = 0,5$. Wie hoch darf er höchstens sein, damit er nicht kippt?
+= 20 cm
+> Im Grenzfall $\mathrm{tg}\,\alpha = \frac{2R}{H}$: Der Schwerpunkt liegt auf halber Höhe.
+> $H = \frac{2 \cdot 5}{0,5} = 20\ \text{cm}$
+? Ein homogener Würfel wird auf eine Kante gestellt. Um wie viel steigt sein Schwerpunkt, wenn die Kante 10 cm lang ist? Gib die Antwort in Zentimetern an, runde auf Hundertstel.
+= 2,07 cm
+> Der Schwerpunkt lag in 5 cm Höhe, auf der Kante liegt er in der halben Diagonale: $\frac{10 \cdot \sqrt{2}}{2} = 7,07\ \text{cm}$.
+> $7,07 - 5 = 2,07\ \text{cm}$
+? Eine Last von 4 kg liegt in 1 m Höhe, eine Last von 1 kg in 2 m Höhe. In welcher Höhe liegt ihr gemeinsamer Schwerpunkt?
+= 1,2 m
+> $h = \frac{4 \cdot 1 + 1 \cdot 2}{4 + 1} = 1,2\ \text{m}$
+? Ein Lineal hängt an einem Nagel in der Wand nahe seinem oberen Rand. Welches Gleichgewicht ist das?
++ Stabiles
+- Labiles
+- Indifferentes
+> Die Achse liegt über dem Schwerpunkt. Beim Auslenken steigt der Schwerpunkt, und die Schwerkraft bringt das Lineal zurück.
+? Welcher Doppeldeckerbus kippt leichter um?
++ Mit Fahrgästen im Oberdeck
+- Mit Fahrgästen im Unterdeck
+- Ein leerer genauso wie ein voller
+> Menschen oben heben den gemeinsamen Schwerpunkt, und der Kippwinkel wird kleiner.
+
+# statics/5 Einfache Maschinen
+Einfache Maschinen sind Hebel, Rolle, Winde, schiefe Ebene, Keil und Schraube. Mit ihnen ändert man Betrag oder Richtung einer Kraft.
+Eine feste Rolle ändert nur die Richtung der Kraft. Eine lose Rolle verdoppelt die Kraft.
+$ F = \frac{P}{2} | Kraft bei einer losen Rolle ohne Reibung und Rollengewicht, N
+Keine Maschine spart Arbeit. Was man an Kraft gewinnt, verliert man an Weg. Das ist die goldene Regel der Mechanik.
+$ F_1 s_1 = F_2 s_2 | die Arbeiten sind gleich, wenn es keine Reibung gibt
+$ F = \frac{mgh}{l} | Kraft auf einer glatten schiefen Ebene der Länge $l$ und Höhe $h$
+* Hebel und Rollen
+Eine feste Rolle ist ein Hebel mit gleichen Armen. Eine lose Rolle stützt sich auf ein Seil und dreht sich um diese Stelle: Der Kraftarm ist doppelt so lang wie der Lastarm, daher braucht man nur die halbe Kraft.
+* Flaschenzug
+Aus mehreren losen und festen Rollen baut man einen Flaschenzug. Die Last hängt an mehreren Abschnitten eines Seils, und jeder trägt seinen Anteil.
+$ F = \frac{P}{n} | $n$ ist die Zahl der Seilabschnitte, an denen die Last hängt
+* Wirkungsgrad der schiefen Ebene
+Nützlich ist das Heben der Last, überflüssig die Reibung an der Ebene. Je steiler die Ebene, desto kleiner der Anteil der Reibung.
+$ \eta = \frac{\sin \alpha}{\sin \alpha + \mu \cos \alpha} | Wirkungsgrad einer schiefen Ebene mit dem Winkel $\alpha$
+* Archimedes und das Schiff
+Hebel benutzte man lange vor Archimedes, aber er fand ihre Gesetze. Der Legende nach bewegte er allein mit Rollen und Hebeln ein beladenes Schiff.
+* Zweiseitige und einseitige Hebel
+Greifen die Kräfte auf verschiedenen Seiten der Stütze an, ist der Hebel zweiseitig: Schere, Wippe, Brechstange. Greifen sie auf einer Seite an, ist er einseitig: Schubkarre, Nussknacker.
+Auch der Arm ist ein Hebel, aber er verliert an Kraft. Der Muskel setzt nahe am Ellbogen an, dafür bewegt sich die Hand schnell und weit.
+* Wozu man eine feste Rolle braucht
+Sie spart keine Kraft, aber nach unten ziehen ist bequemer als nach oben heben: Das eigene Gewicht hilft. Eine lose Rolle spart Kraft, aber man muss nach oben ziehen. Deshalb verbindet man beide.
+* Keil und Schraube
+Ein Keil besteht aus zwei schiefen Ebenen: Eine Axt spaltet Holz mit einer Kraft, die größer als der Schlag ist. Eine Schraube ist eine um einen Stab gewickelte schiefe Ebene. Bei einer Umdrehung hebt ein Wagenheber die Last nur um die Gewindesteigung, dafür mit riesiger Kraft.
+! Eine echte Maschine braucht mehr Kraft als in diesen Formeln: Reibung und Eigengewicht stören.
+@ 228, 360 | 13
+& Hebel und Rolle
+| \frac{F_1}{F_2} = \frac{l_2}{l_1} | die Kräfte sind umgekehrt proportional zu den Armen
+| F = P | feste Rolle
+| F = \frac{P}{2} | lose Rolle
+| F = \frac{P + P_{\text{Rolle}}}{2} | mit dem Gewicht der Rolle
+& Schiefe Ebene und Winde
+| F = P\frac{h}{l} | ohne Reibung
+| F = mg(\sin \alpha + \mu \cos \alpha) | Heben mit Reibung
+| F = P\frac{r}{R} | Winde: $r$ ist der Radius der Welle, $R$ die Länge der Kurbel
+& Goldene Regel
+| \frac{F_1}{F_2} = \frac{s_2}{s_1} | Gewinn an Kraft ist Verlust an Weg
+| \eta = \frac{Ph}{Fl} | Wirkungsgrad der schiefen Ebene
+~ Warum ist Gewinn an Kraft ein Verlust an Weg?
+: Der Hebel drehte sich um einen kleinen Winkel. Seine Enden legten Bögen proportional zu den Armen zurück: $\frac{s_1}{s_2} = \frac{l_1}{l_2}$.
+: Die Kräfte stehen im umgekehrten Verhältnis, daher $F_1 s_1 = F_2 s_2$: Die Arbeit ist auf beiden Seiten gleich. Sonst käme Energie aus dem Nichts.
+~ Warum ergibt eine lose Rolle genau zwei?
+: Die Last hängt an zwei Seilabschnitten, und jeder hält das halbe Gewicht. Wir ziehen nur an einem.
+: Um die Last einen Meter zu heben, muss man beide Abschnitte verkürzen, also zwei Meter Seil ziehen.
+? Eine Last mit dem Gewicht 600 N wird mit einer losen Rolle um 2 m gehoben. Mit welcher Kraft muss man am Seil ziehen?
+= 300 N
+> Das Seil muss man doppelt so weit ziehen: $s = 2 \cdot 2 = 4\ \text{m}$.
+> Dafür ist die Kraft halb so groß: $F = \frac{600}{2} = 300\ \text{N}$.
+? Auf einem glatten 4 m langen Brett rollt man ein Fass mit dem Gewicht 800 N auf 1 m Höhe. Welche Kraft ist nötig?
+= 200 N
+> $F = \frac{Ph}{l} = \frac{800 \cdot 1}{4} = 200\ \text{N}$
+? Auf einem 5 m langen Brett hob man eine Last von 500 N mit einer Kraft von 125 N um 1 m. Finde den Wirkungsgrad.
+= 80 %
+> Nützliche Arbeit $500 \cdot 1 = 500\ \text{J}$, aufgewendete $125 \cdot 5 = 625\ \text{J}$.
+> $\eta = \frac{500}{625} \cdot 100 = 80 \%$
+? Was bringt eine feste Rolle?
++ Eine bequeme Richtung der Kraft
+- Doppelte Kraft
+- Gewinn an Arbeit
+> Bei einer festen Rolle sind die Kraftarme gleich, daher ändert sich die Kraft nicht. Aber nach unten zieht man bequemer als nach oben.
+? Eine Last mit dem Gewicht 1200 N hängt an vier Seilabschnitten eines Flaschenzugs. Mit welcher Kraft zieht man am Seil, wenn es keine Reibung gibt?
+= 300 N
+> $F = \frac{1200}{4} = 300\ \text{N}$
+? Mit einer losen Rolle hebt man eine Last von 400 N mit einer Kraft von 250 N. Finde den Wirkungsgrad.
+= 80 %
+> Für jeden Meter Hub zieht man 2 m Seil.
+> $\eta = \frac{400 \cdot 1}{250 \cdot 2} \cdot 100 = 80 \%$
+
+# fluids/1 Druck
+< mechanics/dynamics/4
+Der Druck zeigt, welche Kraft auf eine Flächeneinheit wirkt. Ein scharfes Messer schneidet leichter, weil dieselbe Kraft auf eine kleinere Fläche wirkt.
+$ p = \frac{F}{S} | $p$ ist der Druck, Pa; $S$ die Fläche, m²
+Eine Flüssigkeit drückt durch ihr Gewicht auf Boden und Wände. Dieser Druck hängt nur von Tiefe und Dichte ab.
+$ p = \rho g h | $\rho$ ist die Dichte, kg/m³; $h$ die Tiefe, m
+Die Dichte von Wasser ist 1000 kg/m³, daher kommen je 10 m Tiefe etwa 100 kPa hinzu.
+* Druck im Alltag
+Um den Druck zu verringern, vergrößert man die Fläche: Raupenketten, breite Reifen, Ski. Um ihn zu erhöhen, verkleinert man sie: Nadeln, Klingen, Pfennigabsätze.
+* Woher $\rho g h$ kommt
+Denk dir in der Flüssigkeit eine Säule der Höhe $h$ mit dem Querschnitt $S$. Ihr Gewicht $\rho g h S$ drückt auf die Fläche $S$. Die Fläche kürzt sich, daher sind Form und Größe des Gefäßes unwichtig.
+* Kraft auf eine Wand
+Auf den Boden drückt eine Flüssigkeit gleichmäßig, auf eine Wand umso stärker, je tiefer. Deshalb nimmt man den mittleren Druck, also die Hälfte des größten. Staumauern baut man unten dicker.
+$ F = \frac{\rho g h}{2} S | Kraft auf eine senkrechte rechteckige Wand, N
+* Reißzwecke und Finger
+Eine Reißzwecke drückt man von beiden Seiten mit gleicher Kraft. Aber unter der Spitze ist die Fläche tausendmal kleiner, daher ist der Druck dort riesig: Das Holz gibt nach, und der Finger bleibt heil.
+* Was ein Pascal ist
+Ein Blatt Papier auf dem Tisch drückt mit etwa 1 Pa. Das ist sehr wenig, daher nimmt man Kilopascal und Megapascal. Ein Mensch drückt auf den Boden mit etwa 15 kPa, eine spitze Nadel mit Hunderten Megapascal.
+* Warum ein Gas drückt
+Gasmoleküle fliegen ungeordnet und stoßen an die Wände. Milliarden Stöße ergeben eine konstante Kraft. Drückt man das Gas zusammen, werden die Stöße häufiger, erwärmt man es, häufiger und stärker. In beiden Fällen steigt der Druck.
+* Tiefe misst man senkrecht
+Die Tiefe zählt man von der freien Oberfläche senkrecht nach unten. In einem schrägen Rohr ist mehr Wasser, aber auf gleicher Höhe ist der Druck derselbe wie im geraden.
+! Die Form des Gefäßes ist unwichtig: In einem engen und einem weiten Rohr ist der Druck in gleicher Tiefe gleich.
+@ 240, 249, 260 | 15
+& Druck eines festen Körpers
+| p = \frac{F}{S} | die Kraft steht senkrecht auf der Fläche
+| p = \frac{mg}{S} | Körper auf waagerechter Unterlage
+| p = \rho g h | Säule oder Wand mit konstantem Querschnitt
+& Druck einer Flüssigkeit
+| p = \rho g h | $h$ ist die senkrechte Tiefe
+| F_{\text{Boden}} = \rho g h S | Kraft auf einen waagerechten Boden
+| F_{\text{W}} = \frac{\rho g h}{2} S | Kraft auf eine senkrechte Wand
+& Einheiten
+| 1\ \text{Pa} = 1\ \text{N}/\text{m}^2 | Grundeinheit
+| 1\ \text{MPa} = 10^6\ \text{Pa} | in der Technik
+~ Warum kann die Kraft auf den Boden größer als das Gewicht der Flüssigkeit sein?
+: Die Kraft auf den Boden ist $\rho g h S$ und hängt nur von der Tiefe und der Bodenfläche ab.
+: Verengt sich ein Gefäß nach oben, ist wenig Wasser darin, aber der Druck am Boden ist wie in einem weiten Zylinder. Die fehlende Kraft liefern die schrägen Wände: Sie drücken das Wasser nach unten.
+~ Ein Klotz wurde auf eine andere Seite gestellt. Was hat sich geändert?
+: Das Gewicht ist gleich, die Auflagefläche anders. Ist die Seite halb so groß, ist der Druck doppelt so groß.
+: Deshalb sinkt ein Ziegel auf der Kante tiefer in den Schnee als ein flach liegender.
+? Finde den Wasserdruck in 5 m Tiefe. Nimm $g = 10\ \text{m}/\text{s}^2$, gib die Antwort in Kilopascal an.
+= 50 kPa
+> $p = \rho g h = 1000 \cdot 10 \cdot 5 = 50000\ \text{Pa}$
+> Das sind 50 kPa.
+? Ein Mensch von 60 kg steht auf Skiern mit der Gesamtfläche 0,3 m². Finde den Druck auf den Schnee. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2000 Pa
+> $p = \frac{mg}{S} = \frac{60 \cdot 10}{0,3} = 2000\ \text{Pa}$
+? In welcher Tiefe ist der Wasserdruck (ohne Luftdruck) 300 kPa? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 30 m
+> $h = \frac{p}{\rho g} = \frac{300000}{1000 \cdot 10} = 30\ \text{m}$
+? Ein Ziegel lag zuerst flach, dann stand er auf der Stirnseite. Wann ist der Druck auf den Tisch größer?
++ Auf der Stirnseite
+- Flach liegend
+- Gleich
+> Das Gewicht ist gleich, die Auflagefläche auf der Stirnseite aber kleiner, daher ist der Druck größer.
+? Ein Aquarium ist 0,4 m hoch mit Wasser gefüllt. Die Wand ist 0,5 m lang. Mit welcher Kraft drückt das Wasser auf diese Wand? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 400 N
+> Mittlerer Druck: $\frac{1000 \cdot 10 \cdot 0,4}{2} = 2000\ \text{Pa}$.
+> $F = 2000 \cdot 0,4 \cdot 0,5 = 400\ \text{N}$
+? In ein enges und ein weites Gefäß goss man Wasser gleich hoch. Wo ist der Druck am Boden größer?
++ Gleich
+- Im weiten
+- Im engen
+> Der Druck hängt nur von der Höhe der Säule und der Dichte ab. Die Druckkraft ist im weiten Gefäß allerdings größer.
+
+# fluids/2 Pascalsches Gesetz
+Flüssigkeiten und Gase übertragen einen Druck, der auf sie ausgeübt wird, gleichmäßig nach allen Seiten. Drückt man auf einen Kolben, steigt der Druck sofort in jedem Punkt.
+Nach diesem Gesetz arbeitet die hydraulische Presse: Der Druck unter dem kleinen und dem großen Kolben ist gleich.
+$ \frac{F_1}{S_1} = \frac{F_2}{S_2} | $F$ sind die Kräfte, N; $S$ die Kolbenflächen, m²
+Um wie viel die Fläche des großen Kolbens größer ist, um so viel verstärkt die Presse die Kraft. So arbeiten Autobremsen und Wagenheber.
+* Warum nach allen Seiten
+Die Teilchen einer Flüssigkeit sind beweglich und geben einen Stoß in alle Richtungen weiter. Ein fester Körper überträgt den Druck nur dorthin, wohin man drückt.
+* Gesamtdruck
+Auf die offene Oberfläche einer Flüssigkeit drückt die Atmosphäre. Nach dem pascalschen Gesetz wird dieser Druck in jede Tiefe übertragen und addiert sich zum Druck der Flüssigkeit selbst.
+$ p = p_0 + \rho g h | Gesamtdruck in der Tiefe $h$, Pa
+* Wirkungsgrad der Presse
+In einer echten Presse geht ein Teil der Arbeit in die Reibung der Kolben, daher ist die Kraft etwas kleiner als berechnet.
+$ F_2 = \eta F_1 \frac{S_2}{S_1} | Kraft des großen Kolbens mit Wirkungsgrad, N
+* Versuch mit einer Kugel
+Eine Kugel mit kleinen Löchern füllt man mit Wasser und drückt auf den Kolben. Die Strahlen spritzen nach allen Seiten gleich, obwohl die Kraft in eine Richtung zeigt. Dasselbe macht Rauch, wenn man die Kugel mit Gas füllt.
+* Widerspricht ihm die Tiefe
+Das Gesetz spricht vom äußeren Druck: Er wird unverändert übertragen. Der Druck durch das eigene Gewicht der Flüssigkeit kommt extra hinzu und wächst mit der Tiefe.
+* Wie Bremsen arbeiten
+Das Pedal drückt auf einen kleinen Kolben, die Flüssigkeit überträgt den Druck zu den Rädern, wo die Kolben größer sind. Gerät Luft in die Leitung, „fällt“ das Pedal durch: Das Gas wird zusammengedrückt, und der Druck steigt nicht.
+Die Pumpe des Wagenhebers arbeitet viele Male. Bei jedem Hub steigt der große Kolben um Bruchteile eines Millimeters.
+! Eine Presse spart keine Arbeit: Der große Kolben steigt entsprechend weniger.
+@ 249 | 15
+& Hydraulische Presse
+| p_1 = p_2 | der Druck unter den Kolben ist gleich
+| F_2 = F_1 \frac{S_2}{S_1} | Kraftgewinn
+| F_2 = F_1 \frac{d_2^2}{d_1^2} | über die Durchmesser der Kolben
+| h_2 = h_1 \frac{S_1}{S_2} | Verlust an Weg
+& Gesamtdruck
+| p = p_0 + \rho g h | Atmosphäre und Flüssigkeit
+| p = p_0 + \frac{F}{S} + \rho g h | wenn zusätzlich auf den Kolben gedrückt wird
+~ Warum verletzt die Presse den Energieerhaltungssatz nicht?
+: Eine Flüssigkeit lässt sich nicht zusammendrücken: So viel, wie unter dem kleinen Kolben wegging, kam unter den großen. $S_1 h_1 = S_2 h_2$.
+: Wir multiplizieren mit dem Druck: $F_1 h_1 = F_2 h_2$. Die Arbeiten sind gleich, gewonnen ist nur die Größe der Kraft.
+~ Warum übertragen Gase und Flüssigkeiten den Druck, ein fester Körper aber nicht?
+: Die Teilchen einer Flüssigkeit tauschen frei ihre Plätze. An einer Stelle zusammengedrückt, schiebt sie die Nachbarn nach allen Seiten weg.
+: Im festen Körper sitzen die Teilchen an ihren Plätzen und geben einen Stoß nur nach vorn weiter. Deshalb drückt ein Nagel dorthin, wohin man ihn schlägt.
+? Die Fläche des kleinen Kolbens ist 5 cm², die des großen 200 cm². Auf den kleinen drückt man mit 100 N. Welche Kraft entwickelt der große?
+= 4000 N
+> $F_2 = F_1 \frac{S_2}{S_1} = 100 \cdot \frac{200}{5} = 4000\ \text{N}$
+? Die Kolbenflächen unterscheiden sich um das 50-Fache. Welche Kraft am kleinen Kolben hebt eine Last von 10000 N?
+= 200 N
+> $F_1 = \frac{10000}{50} = 200\ \text{N}$
+? Der kleine Kolben sank um 20 cm. Die Fläche des großen ist 10-mal so groß. Um wie viel stieg er?
+= 2 cm
+> Das Volumen der verdrängten Flüssigkeit ist gleich: $h_2 = \frac{20}{10} = 2\ \text{cm}$.
+? Eine hohle Kugel mit Löchern wurde mit Wasser gefüllt, dann drückte man auf den Kolben. Wohin spritzt das Wasser?
++ Aus allen Löchern gleich
+- Nur nach vorn, wohin der Kolben drückt
+- Nur nach unten
+> Nach dem pascalschen Gesetz überträgt Wasser den Druck des Kolbens gleichmäßig nach allen Seiten.
+? Der Durchmesser des großen Kolbens einer Presse ist 6-mal so groß wie der des kleinen. Auf das Wievielfache verstärkt die Presse die Kraft?
+= 36
+> Die Fläche wächst mit dem Quadrat des Durchmessers: $6^2 = 36$.
+? Auf den kleinen Kolben mit 4 cm² drückt man mit 200 N. Die Fläche des großen ist 100 cm², der Wirkungsgrad der Presse 80 %. Welche Kraft entwickelt er?
+= 4000 N
+> $F_2 = 0,8 \cdot 200 \cdot \frac{100}{4} = 4000\ \text{N}$
+
+# fluids/3 Verbundene Gefäße
+In verbundenen Gefäßen steht eine einheitliche Flüssigkeit überall gleich hoch, egal welche Form die Gefäße haben. Der Grund: Der Druck in gleicher Tiefe muss gleich sein.
+Gießt man zwei Flüssigkeiten ein, die sich nicht mischen, sind die Pegel verschieden. Höher steht die mit der kleineren Dichte.
+$ \rho_1 h_1 = \rho_2 h_2 | die Höhen zählt man ab der Grenze zwischen den Flüssigkeiten
+So funktionieren Teekanne, Wasserturm und Flussschleusen.
+* Warum die Pegel gleich sind
+Stell dir unten eine dünne Trennwand vor. Sie bewegt sich nicht, wenn der Druck links und rechts gleich ist, und in einer Flüssigkeit heißt das gleiche Höhe.
+* Schleusen
+Ein Schiff hebt man in Stufen. Die Kammer wird mit dem oberen Abschnitt verbunden, das Wasser gleicht sich aus, die Tore öffnen sich, und das Schiff fährt weiter. Pumpen braucht man nicht: Das Wasser fließt von selbst.
+* Druckmesser
+Ein gebogenes Rohr mit Flüssigkeit misst den Druck eines Gases. Der Pegelunterschied zeigt, wie stark er vom Luftdruck abweicht.
+$ p - p_0 = \rho g h | $h$ ist der Pegelunterschied im Druckmesser, m
+* Die Schlauchwaage
+Ein durchsichtiger Schlauch mit Wasser zeigt an beiden Enden dieselbe Höhe, auch in verschiedenen Zimmern. So steckt man ein Fundament ab. In der Wasserwaage gilt dasselbe Gesetz: Die Blase steigt zum höchsten Punkt.
+* Wasserleitung
+Eine Pumpe füllt den Behälter auf dem Turm. Das Wasser will in den Häusern bis zur Höhe des Behälters steigen, daher fließt es von selbst aus dem Hahn. Je höher der Turm über dem Hahn, desto größer der Druck.
+$ p = \rho g (h_{\text{Turm}} - h_{\text{Hahn}}) | Überdruck des Wassers im Hahn, Pa
+* Der Panamakanal
+Der Kanal verbindet zwei Ozeane über einen See, der 26 m über dem Meer liegt. Schiffe werden durch Schleusen gehoben und gesenkt. Das Wasser dafür liefert der See selbst.
+! Die Höhen der Säulen zählt man ab der Ebene, in der sich die Flüssigkeiten berühren, nicht ab dem Boden.
+@ 260 | 15
+& Gleichgewicht
+| h_1 = h_2 | eine Flüssigkeit, gleicher Druck über beiden Oberflächen
+| \rho_1 h_1 = \rho_2 h_2 | zwei Flüssigkeiten; Höhen über der Grenze
+| \rho_2 = \rho_1 \frac{h_1}{h_2} | Dichte einer unbekannten Flüssigkeit
+& Druckmesser
+| p = p_0 + \rho g h | das Gas drückt stärker als die Atmosphäre
+| p = p_0 - \rho g h | das Gas drückt schwächer als die Atmosphäre
+& Eine zweite Flüssigkeit kam dazu
+| \Delta h = h_2 \left(1 - \frac{\rho_2}{\rho_1}\right) | Pegelunterschied; $\rho_2 < \rho_1$
+~ Woher kommt die Formel für zwei Flüssigkeiten?
+: Wir ziehen eine Waagerechte durch die Grenze. Darunter ist in beiden Schenkeln dieselbe Flüssigkeit, daher sind die Drücke in dieser Höhe gleich.
+: Links drückt die Säule mit $\rho_1 g h_1$, rechts mit $\rho_2 g h_2$. Wir kürzen $g$: $\rho_1 h_1 = \rho_2 h_2$.
+~ Warum gilt das Gesetz in dünnen Röhren nicht?
+: In Kapillaren mischt sich die Oberflächenspannung ein: Wasser steigt über den gemeinsamen Pegel, Quecksilber sinkt darunter.
+: In Röhren, die breiter als einige Millimeter sind, merkt man davon nichts.
+? In einen Schenkel eines Rohrs mit Wasser goss man eine 20 cm hohe Schicht Petroleum. Wie hoch über der Grenze steht das Wasser im anderen Schenkel? Die Dichte von Petroleum ist 800 kg/m³.
+= 16 cm
+> Die Drücke in Höhe der Grenze sind gleich.
+> $h = \frac{\rho_\text{K} h_\text{K}}{\rho_\text{W}} = \frac{800 \cdot 20}{1000} = 16\ \text{cm}$
+? Eine 10 cm hohe Ölsäule steht mit einer Wassersäule von 9 cm im Gleichgewicht. Finde die Dichte des Öls.
+= 900 kg/m³
+> $\rho_\text{Ö} = \frac{1000 \cdot 9}{10} = 900\ \text{kg}/\text{m}^3$
+? Eine Wassersäule von 27,2 cm steht mit einer Quecksilbersäule im Gleichgewicht. Wie hoch ist diese? Die Dichte von Quecksilber ist 13600 kg/m³.
+= 2 cm
+> $h = \frac{1000 \cdot 27,2}{13600} = 2\ \text{cm}$
+? Ein Schenkel eines Rohrs mit Wasser ist doppelt so breit wie der andere. Wo steht das Wasser höher?
++ Die Pegel sind gleich
+- Im engen
+- Im weiten
+> Der Druck hängt von der Tiefe ab, nicht von der Breite. Eine Ausnahme sind sehr dünne Röhren, Kapillaren.
+? In einem Wasser-Druckmesser unterscheiden sich die Pegel um 30 cm. Um wie viele Pascal ist der Gasdruck größer als der Luftdruck? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 3000 Pa
+> $\Delta p = 1000 \cdot 10 \cdot 0,3 = 3000\ \text{Pa}$
+? In gleichen Schenkeln eines Rohrs steht Wasser. Links goss man 20 cm Petroleum mit der Dichte 800 kg/m³ hinzu. Um wie viel stieg das Wasser rechts?
+= 8 cm
+> Das Petroleum steht mit einer Wassersäule $\frac{800 \cdot 20}{1000} = 16\ \text{cm}$ im Gleichgewicht.
+> Links sank das Wasser um so viel, wie es rechts stieg: $\frac{16}{2} = 8\ \text{cm}$.
+
+# fluids/4 Luftdruck
+Luft hat Gewicht und drückt auf alles auf der Erde. In Meereshöhe beträgt dieser Druck etwa 100 kPa oder 760 mm Quecksilbersäule.
+$ p_0 \approx 101325\ \text{Pa} = 760\ \text{mm~Hg} | normaler Luftdruck
+Gemessen hat ihn Torricelli: Die Luft hält in einem Rohr eine 76 cm hohe Quecksilbersäule. Wir spüren diesen Druck nicht, weil von innen derselbe Druck wirkt.
+Mit der Höhe sinkt der Druck: in Bodennähe um etwa 1 mm Hg je 12 m. Der Gesamtdruck unter Wasser besteht aus Luftdruck und Wasserdruck.
+$ p = p_0 + \rho g h | Druck in der Tiefe $h$, Pa
+* Versuch von Torricelli
+Ein Rohr mit Quecksilber wurde in eine Schale umgedreht. Das Quecksilber sank und blieb bei 760 mm stehen: Seine Säule drückt so wie die ganze Luft über der Schale. Über dem Quecksilber blieb leerer Raum.
+$ p = \rho g h | Druck einer Quecksilbersäule; $\rho = 13600\ \text{kg}/\text{m}^3$
+* Magdeburger Halbkugeln
+Aus zwei zusammengelegten Halbkugeln pumpte man die Luft heraus, und zwei Pferdegespanne konnten sie nicht trennen. Es hielt nicht das Vakuum, sondern die Luft außen.
+* Geräte
+Ein Barometer misst den Luftdruck. Im Aneroidbarometer tut das eine gewellte Dose ohne Luft: Steigt der Druck, wird sie zusammengedrückt und bewegt den Zeiger.
+* Wie man beweist, dass Luft Gewicht hat
+Wiege einen geschlossenen Kolben, pumpe die Luft heraus und wiege ihn wieder: Er ist leichter. Ein Liter Luft wiegt etwas mehr als ein Gramm. In einem normalen Zimmer sind es 60–80 kg.
+* Warum gerade Quecksilber
+Quecksilber ist 13,6-mal so dicht wie Wasser, und die Säule wurde handlich: 76 cm. Mit Wasser bräuchte man ein Rohr von über zehn Metern, auch solche Barometer wurden gebaut.
+* Der Magdeburger Versuch
+1654 zeigte Otto von Guericke dem Publikum die Kraft der Luft. Die Halbkugeln mit etwa 36 cm Durchmesser wurden mit etwa 10 kN zusammengepresst, dem Gewicht einer Last von einer Tonne.
+* Höhe und Druck
+Die Formel $\rho g h$ passt nicht für die ganze Atmosphäre: Luft ist zusammendrückbar und oben dünner. Aber auf den ersten Hunderten von Metern sinkt der Druck fast gleichmäßig. Ein Höhenmesser ist ein Barometer mit einer Skala in Metern.
+In 5,5 km Höhe ist der Druck schon halb so groß. Wasser siedet dort bei 80 °C, und Bergsteigern fehlt Sauerstoff.
+! Eine Pumpe „zieht“ das Wasser nicht. Die Atmosphäre schiebt es hoch, daher hebt eine solche Pumpe Wasser höchstens 10 m.
+@ 270 | 15
+& Einheiten
+| 1\ \text{mm~Hg} = 133,3\ \text{Pa} | eine 1 mm hohe Quecksilbersäule
+| 760\ \text{mm~Hg} = 101,3\ \text{kPa} | Normaldruck
+& Messung
+| p_0 = \rho_{\text{Hg}} g h | $\rho_{\text{Hg}} = 13600\ \text{kg}/\text{m}^3$
+| h_{\text{W}} = \frac{p_0}{\rho g} \approx 10,3\ \text{m} | Höhe der Wassersäule
+| \Delta h \approx 12\ \text{m} \cdot \Delta p | Aufstieg in Bodennähe; $\Delta p$ in mm Hg
+& Kraft
+| F = p_0 S | auf die Fläche $S$, wenn auf der anderen Seite nichts ist
+| F = (p_0 - p) \frac{\pi d^2}{4} | Halbkugeln mit dem Durchmesser $d$; $p$ ist der Druck innen
+~ Wie berechnet man die Kraft, die die Halbkugeln zusammenpresst?
+: Man braucht nicht die ganze Kugelfläche, sondern die Kreisfläche des Querschnitts: Die seitlichen Kräfte heben sich auf.
+: $S = \frac{3,14 \cdot 0,355^2}{4} \approx 0,099\ \text{m}^2$. Wir multiplizieren mit 100 kPa: $F \approx 9900\ \text{N}$.
+~ Warum können wir durch einen Strohhalm trinken?
+: Wir entfernen einen Teil der Luft aus dem Mund, der Druck dort sinkt. Die Atmosphäre drückt auf das Getränk im Glas und schiebt es hoch.
+: Auf dem Mond funktioniert ein Strohhalm nicht: Außen gibt es keinen Druck.
+? Finde den Gesamtdruck in 20 m Tiefe, wenn der Luftdruck 100 kPa ist. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 300 kPa
+> Wasserdruck: $\rho g h = 1000 \cdot 10 \cdot 20 = 200000\ \text{Pa}$, also 200 kPa.
+> $p = 100 + 200 = 300\ \text{kPa}$
+? Am Fuß eines Bergs ist der Druck 760 mm Hg, auf dem Gipfel 720 mm Hg. Schätze die Höhe des Bergs mit 12 m je 1 mm.
+= 480 m
+> $h = (760 - 720) \cdot 12 = 480\ \text{m}$
+? Mit welcher Kraft drückt die Atmosphäre auf einen Tisch mit 0,5 m² Fläche? Der Druck ist 100 kPa, gib die Antwort in Kilonewton an.
+= 50 kN
+> $F = pS = 100 \cdot 0,5 = 50\ \text{kN}$. Der Tisch bricht nicht, weil die Luft von unten genauso drückt.
+? Warum hält ein Saugnapf am Glas?
++ Der Luftdruck presst ihn an
+- Das Glas zieht ihn an
+- In ihm ist der Druck größer
+> Als man den Saugnapf andrückte, ging die Luft darunter hinaus. Außen blieb der Druck groß, und er presst ihn an.
+? Wie hoch ist eine Wassersäule, die dem Luftdruck von 100 kPa das Gleichgewicht hält? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 10 m
+> $h = \frac{p}{\rho g} = \frac{100000}{1000 \cdot 10} = 10\ \text{m}$
+? Wievielmal größer ist der Druck in einem See in 30 m Tiefe als an der Oberfläche? Der Luftdruck ist 100 kPa, $g = 10\ \text{m}/\text{s}^2$.
+= 4
+> In der Tiefe: $100 + 300 = 400\ \text{kPa}$.
+> $\frac{400}{100} = 4$
+
+# fluids/5 Auftriebskraft
+Auf einen Körper in einer Flüssigkeit oder einem Gas wirkt eine Auftriebskraft. Sie ist gleich dem Gewicht der verdrängten Flüssigkeit.
+$ F_A = \rho g V | $\rho$ ist die Dichte der Flüssigkeit, kg/m³; $V$ das Volumen des eingetauchten Teils, m³
+Die Kraft entsteht, weil unten die Tiefe und der Druck größer sind als oben.
+Ein Körper sinkt, wenn seine Dichte größer als die der Flüssigkeit ist, und steigt, wenn sie kleiner ist. Ein schwimmender Körper verdrängt genau so viel Wasser, wie er wiegt.
+$ \frac{V_{\text{ein}}}{V} = \frac{\rho_\text{K}}{\rho_\text{Fl}} | Anteil eines schwimmenden Körpers unter Wasser
+* Woher die Formel kommt
+Auf die obere Fläche des Quaders drückt die Säule $h_1$, auf die untere $h_2$. Die Differenz der Kräfte ist $\rho g (h_2 - h_1) S$, und $(h_2 - h_1)S$ ist das Volumen des Quaders. Die seitlichen Kräfte heben sich auf.
+* Wiegen im Wasser
+Der Unterschied der Anzeigen des Kraftmessers in Luft und in Wasser ist die Auftriebskraft. So findet man Volumen und Dichte eines Körpers beliebiger Form. Der Legende nach prüfte Archimedes so eine Krone.
+$ F_A = P_0 - P | $P_0$ ist das Gewicht in Luft, $P$ das Gewicht in der Flüssigkeit, N
+* Schiffe und Ballons
+Das Gewicht des Wassers, das ein voll beladenes Schiff verdrängt, ist seine Verdrängung. Ein Ballon steigt, weil das Gas darin leichter als Luft ist.
+$ F = (\rho_{\text{Luft}} - \rho_{\text{Gas}}) g V | Tragkraft eines Ballons ohne Hülle, N
+* Die Legende von der Krone
+Der König vermutete Silber in seiner goldenen Krone. Archimedes bemerkte, dass ein eingetauchter Körper so viel Wasser verdrängt, wie er selbst Volumen hat. Silber ist leichter als Gold, daher nimmt eine Krone mit Beimischung mehr Platz ein als ein Barren gleicher Masse.
+* Schwimmen nach Augenmaß
+Eis ist etwas leichter als Wasser, deshalb verbergen sich neun Zehntel eines Eisbergs unter Wasser. Mit einem solchen Brocken stieß 1912 die Titanic zusammen. Styropor bleibt fast ganz oben, Holz taucht mehr als zur Hälfte ein.
+* Warum ein Stahlschiff schwimmt
+Stahl sinkt, aber der Rumpf ist hohl. Die mittlere Dichte des Schiffs mit der Luft darin ist kleiner als die von Wasser. Die Linie an der Bordwand, bis zu der man es beladen darf, heißt Wasserlinie, die Tiefe des untersten Punkts Tiefgang.
+Ein Aräometer misst die Dichte: In einer dichten Flüssigkeit schwimmt es höher, in einer leichten taucht es tiefer ein.
+* Ballons
+Die Brüder Montgolfier ließen einen Ballon mit heißer Luft steigen. Wasserstoff ist das leichteste Gas, brennt aber: So ging 1937 das Luftschiff Hindenburg verloren. Heute nimmt man Helium oder wieder heiße Luft.
+! In die Formel gehört die Dichte der Flüssigkeit, nicht die des Körpers, und nur das eingetauchte Volumen.
+@ 284, 292 | 15
+& Gesetz
+| F_\text{A} = \rho_\text{Fl} g V_{\text{ein}} | Gewicht der verdrängten Flüssigkeit
+| F_\text{A} = P_{\text{Luft}} - P_{\text{Fl}} | aus den Anzeigen des Kraftmessers
+| P = (\rho_\text{K} - \rho_\text{Fl}) g V | Gewicht eines ganz eingetauchten Körpers
+& Schwimmen
+| \rho_\text{K} < \rho_\text{Fl} | steigt auf
+| \rho_\text{K} = \rho_\text{Fl} | schwebt in jeder Tiefe
+| \rho_\text{K} > \rho_\text{Fl} | sinkt
+| \frac{V_{\text{ein}}}{V} = \frac{\rho_\text{K}}{\rho_\text{Fl}} | Anteil des Volumens unter Wasser
+& Lasten
+| m_{\text{Last}} = (\rho_\text{Fl} - \rho_\text{K}) V | Last, die ein Floß mit dem Volumen $V$ trägt
+| m_{\text{Last}} = (\rho_{\text{Luft}} - \rho_{\text{Gas}}) V - m_{\text{Hülle}} | Last eines Ballons
+& Dichte aus zwei Wägungen
+| \rho_\text{K} = \rho_\text{Fl} \frac{P_{\text{Luft}}}{P_{\text{Luft}} - P_{\text{Fl}}} | der Körper ist ganz eingetaucht
+~ Wie findet man die Dichte eines Steins?
+: Das Gewicht in Luft ist $P_1 = \rho_\text{K} g V$. Der Unterschied der Gewichte in Luft und in Wasser: $P_1 - P_2 = \rho_\text{Fl} g V$.
+: Wir teilen eins durch das andere: $\frac{\rho_\text{K}}{\rho_\text{Fl}} = \frac{P_1}{P_1 - P_2}$. Das Volumen muss man nicht messen.
+~ Ändert sich der Wasserstand im Glas, wenn das Eis schmilzt?
+: Schwimmendes Eis verdrängt Wasser, das genauso viel wiegt wie das Eis. Nach dem Schmelzen wird es zu genau dieser Menge Wasser.
+: Der Pegel bleibt gleich. Eis auf dem Festland dagegen lässt den Meeresspiegel steigen.
+? Ein Stein mit dem Volumen 0,002 m³ und der Masse 5 kg liegt im Wasser. Welche Kraft braucht man, um ihn unter Wasser anzuheben? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 30 N
+> Auftriebskraft: $F_A = 1000 \cdot 10 \cdot 0,002 = 20\ \text{N}$.
+> $F = mg - F_A = 5 \cdot 10 - 20 = 30\ \text{N}$
+? Finde die Auftriebskraft auf einen Körper mit 0,5 m³ in Wasser. Gib die Antwort in Kilonewton an, nimm $g = 10\ \text{m}/\text{s}^2$.
+= 5 kN
+> $F_A = 1000 \cdot 10 \cdot 0,5 = 5000\ \text{N}$, also 5 kN.
+? Welcher Teil einer Eisscholle ist unter Wasser? Die Dichte von Eis ist 900 kg/m³, von Wasser 1000 kg/m³. Gib die Antwort in Prozent an.
+= 90 %
+> $\frac{900}{1000} \cdot 100 = 90 \%$
+? Ein Stahlnagel sinkt, ein Stahlschiff schwimmt. Warum?
++ Die mittlere Dichte des Schiffs mit Luft ist kleiner als die von Wasser
+- Das Schiff ist leichter als der Nagel
+- Der Stahl des Schiffs ist leichter als der des Nagels
+> Der Rumpf eines Schiffs ist innen leer. Zusammen mit der Luft ist seine mittlere Dichte kleiner als die Dichte von Wasser.
+? Ein Stück Metall wiegt in Luft 10 N und in Wasser 8 N. Finde seine Dichte. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 5000 kg/m³
+> Die Auftriebskraft $10 - 8 = 2\ \text{N}$ ist das Gewicht des verdrängten Wassers. Das Metall ist $\frac{10}{2} = 5$-mal so schwer wie dieses Wasser.
+> $\rho = 5 \cdot 1000 = 5000\ \text{kg}/\text{m}^3$
+? Ein Ballon mit 400 m³ ist mit einem Gas der Dichte 0,2 kg/m³ gefüllt. Die Dichte der Luft ist 1,3 kg/m³. Welche Masse einschließlich Hülle kann er heben?
+= 440 kg
+> $m = (1,3 - 0,2) \cdot 400 = 440\ \text{kg}$
+
+# fluids/6 Bernoulli-Gesetz
+Fließt eine Flüssigkeit durch ein Rohr, hängt ihr Druck von der Geschwindigkeit ab. Wo die Strömung schneller ist, ist der Druck kleiner. Das ist das Gesetz von Bernoulli, der Energieerhaltungssatz für Flüssigkeiten.
+$ p + \rho g h + \frac{\rho v^2}{2} = const | für eine ideale Flüssigkeit in stationärer Strömung
+* Kontinuitätsgleichung
+Eine Flüssigkeit lässt sich nicht zusammendrücken und sammelt sich nirgends an. Durch jeden Rohrquerschnitt fließt pro Sekunde dasselbe Volumen, daher fließt sie an einer engen Stelle schneller.
+$ S_1 v_1 = S_2 v_2 | $S$ ist der Querschnitt, m²; $v$ die Geschwindigkeit, m/s
+* Warum der Druck sinkt
+An einer engen Stelle wird die Flüssigkeit schneller. Beschleunigen kann sie nur ein Druckunterschied: Hinten ist der Druck größer, vorn an der engen Stelle kleiner.
+$ p_1 - p_2 = \frac{\rho (v_2^2 - v_1^2)}{2} | waagerechtes Rohr, Pa
+* Wo das wirkt
+Zerstäuber: Ein Luftstrahl senkt den Druck über dem Röhrchen, und die Flüssigkeit steigt. Tragfläche: Über ihr strömt die Luft schneller, der Druck ist kleiner, und Auftrieb entsteht. Genauso reißt der Wind ein Dach ab, durch den Druck von innen.
+$ v = \sqrt{2gh} | Geschwindigkeit eines Strahls aus einer Öffnung in der Tiefe $h$, m/s
+* Laminar und turbulent
+Bei ruhiger, laminarer Strömung gleiten die Schichten übereinander und mischen sich nicht. Bei turbulenter entstehen Wirbel. Schnelles Wasser in einem engen Rohr wird turbulent und beginnt zu rauschen.
+Die Formeln dieser Lektion gelten für eine ideale Flüssigkeit: ohne innere Reibung, nicht zusammendrückbar, in stationärer Strömung.
+* Durchfluss
+Der Durchfluss ist das Volumen, das pro Sekunde durch einen Querschnitt fließt. Damit vergleicht man Flüsse: An der Mündung des Dnipro sind es im Mittel etwa 1670 m³/s.
+$ Q = \frac{V}{t} = Sv | $Q$ ist der Durchfluss, m³/s
+Hauptleitungen baut man weit, Wohnungsleitungen eng: Der Durchfluss im Haus ist viel kleiner.
+* Energiesatz für eine Flüssigkeit
+Wir betrachten eine Portion Flüssigkeit. Der Druck hinten schiebt sie, der Druck vorn hindert sie, auch die Schwerkraft verrichtet Arbeit. Die Summe dieser Arbeiten ändert die kinetische Energie der Portion. Teilt man alles durch das Volumen, erhält man die Bernoulli-Gleichung.
+* Weitere Beispiele
+Zwei Boote, die nebeneinander fahren, ziehen sich an: In der engen Rinne zwischen ihnen ist das Wasser schneller und der Druck kleiner. Ein angeschnittener Ball fliegt im Bogen: Auf einer Seite strömt die Luft schneller vorbei.
+! Im weiten Teil eines Rohrs ist die Geschwindigkeit kleiner und der Druck größer. Oft denkt man umgekehrt, als wäre die Flüssigkeit an der engen Stelle stärker „gepresst“.
+@ 371 | 15
+& Strömung
+| Q = Sv | Durchfluss, m³/s
+| S_1 v_1 = S_2 v_2 | Kontinuitätsgleichung
+| \frac{v_2}{v_1} = \frac{d_1^2}{d_2^2} | über die Durchmesser des Rohrs
+& Bernoulli-Gleichung
+| p + \rho g h + \frac{\rho v^2}{2} = const | entlang der Strömung
+| p_1 - p_2 = \frac{\rho (v_2^2 - v_1^2)}{2} | waagerechtes Rohr
+& Folgerungen
+| v = \sqrt{2gh} | Strahl aus einer Öffnung in der Tiefe $h$
+| F = \frac{\rho (v_2^2 - v_1^2)}{2} S | Auftrieb einer Tragfläche mit der Fläche $S$
+~ Warum fließt der Strahl mit der Geschwindigkeit des freien Falls aus?
+: Wir vergleichen die Wasseroberfläche und die Öffnung. An beiden herrscht Luftdruck, an der Oberfläche ist die Geschwindigkeit fast null.
+: Von der Gleichung bleibt $\rho g h = \frac{\rho v^2}{2}$, daraus $v = \sqrt{2gh}$. Das Wasser ist gleichsam aus der Höhe $h$ gefallen.
+~ Warum ist der Druck an der engen Stelle kleiner?
+: Die Flüssigkeit bewegt sich dort schneller, also wurde sie vor der engen Stelle beschleunigt. Das tut eine Kraft, die nach vorn zeigt.
+: Eine solche Kraft gibt es nur, wenn der Druck hinten größer ist als vorn.
+? Ein Rohr verengt sich: Der Querschnitt geht von 20 cm² auf 5 cm² zurück. Im weiten Teil fließt das Wasser mit 1 m/s. Um wie viele Pascal ist der Druck im engen Teil kleiner?
+= 7500 Pa
+> Geschwindigkeit im engen Teil: $v_2 = \frac{20 \cdot 1}{5} = 4\ \text{m}/\text{s}$.
+> $\Delta p = \frac{1000 \cdot (4^2 - 1^2)}{2} = 7500\ \text{Pa}$
+? Der Radius eines Rohrs sank auf ein Drittel. Wievielmal größer wurde die Geschwindigkeit des Wassers?
+= 9
+> Der Querschnitt wurde $3^2 = 9$-mal kleiner, die Geschwindigkeit ebenso oft größer.
+? Durch ein Rohr mit dem Querschnitt 0,01 m² fließt Wasser mit 2 m/s. Wie viele Liter fließen in 5 s hindurch?
+= 100 l
+> Volumen: $V = Svt = 0,01 \cdot 2 \cdot 5 = 0,1\ \text{m}^3$.
+> In Litern: $0,1 \cdot 1000 = 100\ \text{l}$.
+? Mit welcher Geschwindigkeit schießt der Strahl aus einer Öffnung im Tank, 1,8 m unter dem Wasserspiegel? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 6 m/s
+> $v = \sqrt{2 \cdot 10 \cdot 1,8} = 6\ \text{m}/\text{s}$
+? Zwei Rohre mit den Querschnitten 3 und 5 cm² münden in eines mit 10 cm². Die Geschwindigkeiten sind 2 und 4 m/s. Finde die Geschwindigkeit im gemeinsamen Rohr.
+= 2,6 m/s
+> So viel Wasser hineinfließt, so viel fließt auch hinaus.
+> $v = \frac{3 \cdot 2 + 5 \cdot 4}{10} = 2,6\ \text{m}/\text{s}$
+? Man blies zwischen zwei hängende Blätter Papier. Was tun sie?
++ Sie nähern sich
+- Sie gehen auseinander
+- Sie bleiben am Platz
+> Zwischen den Blättern bewegt sich die Luft schnell, und der Druck ist dort kleiner. Außen ist er unverändert und presst die Blätter zusammen.
+
+# relativity/1 Einsteins Postulate
+< mechanics/dynamics/1
+Hol ein Boot ein, und es steht fast still neben dir. Mit einem Lichtstrahl geht das nicht: Wie schnell du auch fliegst, er läuft dir mit denselben 300 Tausend Kilometern pro Sekunde davon. Darauf beruht die ganze Relativitätstheorie.
+$ c = 3 \cdot 10^8\ \text{m}/\text{s} | Lichtgeschwindigkeit im Vakuum, für alle Beobachter gleich
+Erstes Postulat: Alle Naturvorgänge laufen in allen Inertialsystemen gleich ab. Zweites: Die Lichtgeschwindigkeit im Vakuum ist in allen diesen Systemen gleich, sie hängt weder von der Bewegung der Quelle noch von der des Empfängers ab.
+$ \gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}} | Faktor, der zeigt, wie stark die Effekte der Theorie sind
+* Was Galilei sagte
+Schließ die Fenster in einem gleichmäßig fahrenden Zug, und kein Versuch mit Ball oder Pendel zeigt dir, ob du fährst. Galilei bemerkte das für die Mechanik. Einstein weitete die Regel auf alles aus: auf Licht, Magnete und Atome.
+* Streit der Mechanik mit der Elektrodynamik
+Die Maxwell-Gleichungen liefern die Lichtgeschwindigkeit und fragen nicht, relativ wozu. Bei Newton hängt die Geschwindigkeit aber immer vom Beobachter ab. Eines davon musste man ändern, und Einstein änderte 1905 die Vorstellungen von Zeit und Abstand.
+* Die Suche nach dem Äther
+Man dachte, Licht laufe durch ein unsichtbares Medium, den Äther, wie Schall durch Luft. Die Erde fliegt mit 30 km/s um die Sonne, also müsste ihr ein „Ätherwind“ entgegenwehen, und das Licht bräuchte längs und quer dazu verschieden lange.
+* Das Michelson-Morley-Experiment
+Man teilte einen Strahl in zwei, schickte sie im rechten Winkel zueinander los und führte sie wieder zusammen. Hätte sich einer verspätet, wären die Interferenzstreifen verschoben. Eine Verschiebung fand man weder 1881 noch 1887 noch 2009, als die Genauigkeit schon fantastisch war. Es gibt keinen Äther.
+* Ein Boot statt Licht
+Warum erwartete man einen Unterschied? Ein Boot fährt im Wasser 1 m/s, die Strömung ist 0,5 m/s. Hundert Meter quer über den Fluss und zurück schafft es in 231 s, hundert Meter längs und zurück in 267 s. Licht kommt aus beiden Richtungen immer gleichzeitig an.
+* Höchstgeschwindigkeit
+Aus den Postulaten folgt: Kein Körper und kein Signal überholt das Licht im Vakuum. Ein Lichtfleck auf dem Mond kann schneller laufen, aber er trägt nichts von Punkt zu Punkt.
+* Wann man die Theorie vergessen darf
+Bei einem Düsenflugzeug weicht $\gamma$ um ein Billionstel oder noch weniger von eins ab. Deshalb gelten im Alltag Newtons Formeln. Die neue Theorie hat sie nicht abgeschafft, sondern gezeigt, wo sie nicht mehr taugen.
+! Die Postulate sprechen von Inertialsystemen, also von Bewegung ohne Beschleunigung. Um Beschleunigung und Gravitation kümmert sich eine andere Theorie, die allgemeine.
+@ 287, 295 | 40
+& Postulate
+| c = const | die Lichtgeschwindigkeit im Vakuum ist für alle gleich
+| c = 299 792 458\ \text{m}/\text{s} | genauer Wert, in Aufgaben nimmt man $3 \cdot 10^8$
+| v < c | Geschwindigkeit jedes Körpers mit Masse
+& Lorentzfaktor
+| \gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}} | immer mindestens 1
+| \gamma \approx 1 + \frac{v^2}{2 c^2} | kleine Geschwindigkeiten
+| v = c \sqrt{1 - \frac{1}{\gamma^2}} | Geschwindigkeit aus bekanntem Faktor
+& Nützliche Werte
+| v = 0,6c: \quad \gamma = 1,25 | die Wurzel ist 0,8
+| v = 0,8c: \quad \gamma \approx 1,67 | die Wurzel ist 0,6
+| v = 0,87c: \quad \gamma \approx 2 | Effekte genau vom Faktor zwei
+& Versuch mit dem Boot
+| t_1 = \frac{2 l}{\sqrt{v^2 - u^2}} | quer zur Strömung; $u$ ist die Strömungsgeschwindigkeit
+| t_2 = \frac{l}{v + u} + \frac{l}{v - u} | längs der Strömung und zurück
+~ Der Scheinwerfer einer fliegenden Rakete: Wie schnell ist sein Licht?
+: Eine Rakete fliegt mit der Geschwindigkeit $\frac{c}{2}$ auf dich zu und schaltet den Scheinwerfer ein. Nach Newton erwartest du Licht mit der Geschwindigkeit $1,5c$.
+: Das Gerät zeigt genau $c$. Etwas anderes ändert sich: Die Frequenz wird höher, das Licht bläulicher. Seine Geschwindigkeit ist dieselbe.
+~ Warum merkt man die Effekte der Theorie nicht im Zug?
+: Ein Zug fährt 30 m/s, das ist ein Zehnmillionstel der Lichtgeschwindigkeit. Das Quadrat dieser Zahl ist $10^{-14}$, und $\gamma$ weicht um die Hälfte davon von eins ab.
+: Damit eine Uhr im Zug eine Sekunde nachgeht, müsste man etwa sechs Millionen Jahre fahren.
+? Eine Rakete fliegt mit der Geschwindigkeit $0,8c$. Wievielmal größer als eins ist für sie der Faktor $\gamma$? Runde auf Hundertstel.
+= 1,67
+> $\sqrt{1 - 0,8^2} = \sqrt{0,36} = 0,6$
+> $\gamma = \frac{1}{0,6} = 1,67$
+? Einem Lichtstrahl fliegt eine Rakete mit 100 Tausend km/s entgegen. Welche Geschwindigkeit des Strahls misst die Besatzung? Gib die Antwort in Tausend km/s an.
+= 300 Tsd. km/s
+> Nach dem zweiten Postulat ist die Lichtgeschwindigkeit im Vakuum für alle gleich: $300$ Tausend km/s.
+? Bei welcher Geschwindigkeit ist der Faktor $\gamma$ gleich 1,25? Gib die Antwort als Bruchteil der Lichtgeschwindigkeit an.
+= 0,6
+> $\frac{1}{1,25} = 0,8$, daher $\frac{v^2}{c^2} = 1 - 0,8^2 = 0,36$.
+> $\sqrt{0,36} = 0,6$
+? Was zeigte das Michelson-Morley-Experiment?
++ Die Lichtgeschwindigkeit ist in allen Richtungen gleich
+- Die Erde bewegt sich nicht
+- Das Licht überholt den Äther
+> Die Interferenzstreifen verschoben sich nicht, obwohl man das Gerät drehte und ein halbes Jahr wartete.
+? Ein Boot fährt relativ zum Wasser 5 m/s, die Strömung ist 3 m/s. In wie vielen Sekunden überquert es einen 200 m breiten Fluss genau quer und kehrt zurück?
+= 100 s
+> Geschwindigkeit relativ zum Ufer: $\sqrt{5^2 - 3^2} = 4\ \text{m}/\text{s}$.
+> $t = \frac{2 \cdot 200}{4} = 100\ \text{s}$
+? Dasselbe Boot fuhr 200 m mit der Strömung von 3 m/s und kehrte zurück. Seine Geschwindigkeit relativ zum Wasser ist 5 m/s. Wie viele Sekunden dauerte die Fahrt?
+= 125 s
+> $t = \frac{200}{5 + 3} + \frac{200}{5 - 3} = 25 + 100 = 125\ \text{s}$
+> Längs des Flusses dauert es länger als quer. Genau diesen Unterschied suchte man beim Licht und fand ihn nicht.
+
+# relativity/2 Relativität der Gleichzeitigkeit
+< mechanics/relativity/1
+Zwei Ereignisse sind gleichzeitig, wenn neben jedem eine Uhr steht, die Uhren synchronisiert sind und dasselbe zeigen. Darüber gibt es scheinbar nichts zu streiten. Aber Beobachter, die sich relativ zueinander bewegen, kommen zu verschiedenen Antworten.
+Der Grund ist einfach: Die Lichtgeschwindigkeit ist für alle gleich, die Wege des Lichts aber sind verschieden.
+$ \Delta t = \frac{\gamma v l_0}{c^2} | die Ereignisse sind in der Rakete gleichzeitig und $l_0$ voneinander entfernt; $\Delta t$ ist der Zeitabstand für die Erde
+Keiner der Beobachter irrt sich. Gleichzeitigkeit ist keine Eigenschaft der Ereignisse selbst, sondern eine Beziehung zwischen Ereignissen und Bezugssystem.
+* Wie man entfernte Uhren synchronisiert
+Stell eine Lampe genau in die Mitte zwischen die Uhren. Der Blitz erreicht beide in gleicher Zeit, und in diesem Moment springen beide auf null. Nun sind die Uhren synchron, aber nur in dem System, in dem sie ruhen.
+* Versuch in der Rakete
+Die Lampe steht in der Mitte der Rakete, die Uhren sind am Bug und am Heck. Für die Besatzung legt das Licht gleiche Wege zurück und erreicht die Uhren gleichzeitig.
+* Derselbe Versuch von der Erde aus
+Für einen Beobachter auf der Erde fliegt das Licht in beide Richtungen mit derselben Geschwindigkeit $c$. Aber das Heck kommt dem Strahl entgegen, und der Bug läuft ihm davon. Am Heck kommt das Licht früher an, und die Uhr dort startet zuerst.
+* Was sich geändert hat
+Bei Newton wären die Lichtgeschwindigkeiten am Bug und am Heck verschieden, und alles würde wieder passen. Das zweite Postulat verbietet das. Man muss zugeben: Das „Jetzt“ am anderen Ende der Rakete ist für jeden ein anderes.
+* Warum wir das nicht bemerken
+Ein 300 m langer Zug fährt 30 m/s. Die Abweichung zwischen seinen Enden beträgt $10^{-13}$ Sekunden. Damit daraus eine Sekunde wird, braucht man kosmische Abstände oder Geschwindigkeiten.
+* Ursache und Wirkung
+Kann man sehen, wie Glas vor dem Schlag zerbricht? Nein. Die Reihenfolge ändert sich nur bei Ereignissen, zwischen denen nicht einmal das Licht Zeit hätte. Solche Ereignisse können einander nicht beeinflussen.
+* Ereignisse an einem Ort
+Geschehen zwei Blitze im selben Punkt im selben Moment, sind sie für alle gleichzeitig. Streit gibt es nur bei Ereignissen, die ein Abstand trennt.
+! Es liegt nicht daran, dass das Licht von einem Ereignis länger zum Auge braucht. Diese Verzögerung haben die Beobachter schon abgezogen, und ihre Gleichzeitigkeit ist trotzdem verschieden.
+@ 297 | 40
+& Signal in der Rakete für die Besatzung
+| t_0 = \frac{l_0}{2 c} | Licht von der Mitte zu einem Ende; $l_0$ ist die Länge der Rakete
+& Dasselbe Signal für die Erde
+| t_\text{H} = \frac{l}{2 (c + v)} | zum Heck: Es fliegt entgegen; $l$ ist die Länge für die Erde
+| t_\text{B} = \frac{l}{2 (c - v)} | zum Bug: Er läuft davon
+| t_\text{B} > t_\text{H} | das Heck erhält das Licht früher
+& Zeitunterschied
+| \Delta t = \frac{\gamma v l_0}{c^2} | für zwei Ereignisse, die in der Rakete gleichzeitig sind
+| l_0 = 0: \quad \Delta t = 0 | Ereignisse in einem Punkt sind für alle gleichzeitig
+& Kausalität
+| \Delta s > c \, \Delta t | das Licht käme zu spät: Die Reihenfolge kann verschieden sein
+| \Delta s \le c \, \Delta t | die Reihenfolge ist für alle gleich
+~ Zwei Blitze schlugen an den Enden eines Bahnsteigs ein. Wer hat recht?
+: Ein Aufseher steht mitten auf dem Bahnsteig und sieht beide Blitze zugleich. Von dort aus sind die Einschläge gleichzeitig.
+: Ein Fahrgast fährt vorbei und meint, der Blitz vorn in Fahrtrichtung habe früher eingeschlagen. Beide haben richtig gemessen, jeder in seinem Bezugssystem.
+~ Warum kann man sich nicht auf eine gemeinsame Zeit einigen?
+: Um Uhren abzugleichen, braucht man ein Signal. Das schnellste ist Licht, und seine Geschwindigkeit ist für alle gleich. Daraus folgt sofort: Der Abgleich in einem System taugt nicht für ein anderes.
+: Navigationssatelliten nutzen deshalb Korrekturen: Ihre Uhren gleicht man in einem gewählten System ab, das mit der Erde verbunden ist.
+? Eine Rakete ist für ihre Besatzung 600 m lang. Wie viele Mikrosekunden braucht das Licht von der Lampe in der Mitte zum Bug nach der Uhr der Besatzung?
+= 1 μs
+> $t = \frac{300}{3 \cdot 10^8} = 10^{-6}\ \text{s}$, also 1 µs.
+? Für die Erde fliegt eine 480 m lange Rakete mit der Geschwindigkeit $0,6c$. Wie viele Mikrosekunden braucht das Licht von der Mitte zum Heck?
+= 0,5 μs
+> Das Heck fliegt entgegen, sie nähern sich mit $1,6 \cdot 3 \cdot 10^8 = 4,8 \cdot 10^8\ \text{m}/\text{s}$.
+> $t = \frac{240}{4,8 \cdot 10^8} = 0,5 \cdot 10^{-6}\ \text{s}$
+? Dieselbe Rakete: 480 m, $0,6c$. In wie vielen Mikrosekunden holt das Licht den Bug ein?
+= 2 μs
+> Der Bug läuft davon, das Licht nähert sich ihm mit der Geschwindigkeit $0,4 \cdot 3 \cdot 10^8 = 1,2 \cdot 10^8\ \text{m}/\text{s}$.
+> $t = \frac{240}{1,2 \cdot 10^8} = 2 \cdot 10^{-6}\ \text{s}$
+? Welche Ereignisse sind für alle Beobachter gleichzeitig?
++ Die im selben Punkt im selben Moment geschehen
+- Alle, wenn die Uhren genau sind
+- Die in derselben Rakete geschehen
+> Zwischen solchen Ereignissen gibt es keinen Abstand, und das Licht muss nichts durchlaufen.
+? In einer Rakete blitzten die Lampen am Bug und am Heck gleichzeitig auf, zwischen ihnen sind 300 m. Die Geschwindigkeit der Rakete ist $0,6c$. Wie groß ist der Zeitabstand der Blitze für die Erde? Gib die Antwort in Mikrosekunden an.
+= 0,75 μs
+> $\gamma = 1,25$, und $\frac{l_0}{c} = \frac{300}{3 \cdot 10^8} = 10^{-6}\ \text{s}$.
+> $\Delta t = 1,25 \cdot 0,6 \cdot 1 = 0,75\ \text{μs}$
+? Zwei Ereignisse trennen 900 m und 2 µs. Kann das erste die Ursache des zweiten sein?
++ Nein, das Licht käme zu spät
+- Ja, wenn sie in einem Bezugssystem liegen
+- Ja, immer
+> In 2 µs legt das Licht $3 \cdot 10^8 \cdot 2 \cdot 10^{-6} = 600\ \text{m}$ zurück, nötig sind aber 900 m.
+
+# relativity/3 Zeitdilatation
+< mechanics/relativity/1
+Eine Uhr, die sich relativ zu dir bewegt, geht langsamer als deine. Und nicht nur Uhren: das Herz, chemische Reaktionen, der Zerfall von Teilchen, einfach alles.
+$ \tau = \frac{\tau_0}{\sqrt{1 - \frac{v^2}{c^2}}} | $\tau_0$ ist die Eigenzeit nach einer Uhr, die mit dem Ereignis fliegt; $\tau$ die Zeit nach unserer Uhr
+Die Eigenzeit ist immer die kürzeste. Für den Astronauten selbst verlangsamt sich nichts, seine Minute ist eine gewöhnliche Minute.
+* Lichtuhr
+Stell dir eine Uhr aus zwei Spiegeln vor, zwischen denen ein Blitz hin und her läuft. Ein Lauf hin und zurück ist ein „Tick“. In der Rakete läuft das Licht gerade hinauf und hinab.
+$ \tau_0 = \frac{2 D}{c} | ein Tick für die Besatzung; $D$ ist der Abstand der Spiegel
+* Warum der Tick länger wird
+An der Erde fliegen die Spiegel seitwärts vorbei, und für uns läuft das Licht schräg. Der Weg ist länger, die Geschwindigkeit dieselbe. Also vergeht mehr Zeit. Der Satz des Pythagoras für diesen schrägen Weg liefert sofort die Formel der Zeitdehnung.
+* Warum jede Uhr nachgeht
+Ginge die Lichtuhr nach, eine mechanische aber nicht, würde die Besatzung den Unterschied bemerken und wissen, dass sie fliegt. Das verbietet das erste Postulat. Deshalb verlangsamt sich alles zusammen mit ihr.
+* Myonen
+Kosmische Strahlen erzeugen oben in der Atmosphäre Myonen. Sie leben 2,2 µs und müssten etwa 600 m weit fliegen. Messgeräte fangen sie aber am Boden, nach Dutzenden Kilometern. Für uns ist ihre Zeit gedehnt, und sie schaffen es.
+* Zwillingsparadoxon
+Ein Bruder flog zu einem Stern, der andere blieb. Der Zurückgekehrte ist jünger. Aber flog für ihn nicht der Bruder mit der Erde davon? Nein: Um zurückzukehren, wendete und beschleunigte die Rakete, ihr System war kein Inertialsystem. Die Lage der Brüder ist nicht gleich.
+* Uhren in Flugzeugen
+Im Oktober 1971 flogen Hafele und Keating mit Atomuhren um die Erde und verglichen sie mit Laboruhren. Der Unterschied betrug Dutzende und Hunderte Milliardstel Sekunden, wie die Theorie samt Gravitationskorrektur vorhersagte.
+* Navigationssatelliten
+Wegen der Geschwindigkeit geht die Uhr eines Satelliten 7 µs pro Tag nach, wegen der schwachen Anziehung in der Höhe aber 45 µs vor. Ohne diese Korrektur irrt sich ein Navigationsgerät an einem Tag um rund zehn Kilometer.
+! Verwechsle die Zeiten nicht: $\tau_0$ misst eine einzige Uhr, bei der beide Ereignisse geschahen. Sie ist kleiner, $\tau$ ist größer.
+@ 301 | 40
+& Zeit
+| \tau = \frac{\tau_0}{\sqrt{1 - \frac{v^2}{c^2}}} = \gamma \tau_0 | nach unserer Uhr
+| \tau_0 = \tau \sqrt{1 - \frac{v^2}{c^2}} | nach der Uhr in der Rakete
+| \Delta t = \tau - \tau_0 | Nachgehen einer bewegten Uhr
+| \Delta t \approx \tau \frac{v^2}{2 c^2} | Nachgehen bei kleiner Geschwindigkeit
+& Lichtuhr
+| \tau_0 = \frac{2 D}{c} | Tick im eigenen System
+| \left( \frac{c \tau}{2} \right)^2 = D^2 + \left( \frac{v \tau}{2} \right)^2 | schräger Lichtweg nach dem Satz des Pythagoras
+& Ein fliegendes Teilchen
+| s = v \gamma \tau_0 | Weg bis zum Zerfall; $\tau_0$ ist seine eigene Lebensdauer
+| \gamma = \frac{s}{v \tau_0} | der nötige Faktor
+~ Wie viel jünger wird ein Astronaut auf einer Raumstation?
+: Die Station fliegt 7,7 km/s, und $\frac{v^2}{2 c^2} \approx 3,3 \cdot 10^{-10}$. In einem halben Jahr, $1,6 \cdot 10^7\ \text{s}$, kommen etwa 5 Millisekunden zusammen.
+: Die Gravitation ist in der Höhe etwas schwächer und treibt die Uhr leicht an, insgesamt bleibt der Astronaut aber um einige Millisekunden jünger.
+~ Kann man in einem Leben einen fernen Stern erreichen?
+: Zum Stern sind es 100 Lichtjahre, die Geschwindigkeit ist $0,99c$. Auf der Erde vergehen 101 Jahre, in der Rakete $\sqrt{1 - 0,99^2} \approx 0,141$ davon: etwa 14 Jahre.
+: Die Gesetze der Physik sind nicht dagegen. Es fehlt an Energie: Für diese Beschleunigung bräuchte man mehr, als die ganze Menschheit in einem Jahr erzeugt.
+? In einer Rakete mit der Geschwindigkeit $0,6c$ vergingen 8 Stunden. Wie viele Stunden vergingen auf der Erde?
+= 10 h
+> $\sqrt{1 - 0,6^2} = 0,8$
+> $\tau = \frac{8}{0,8} = 10\ \text{h}$
+? Ein Astronaut flog mit der Geschwindigkeit $0,8c$, auf der Erde vergingen 20 Jahre. Wie viele Jahre vergingen für ihn?
+= 12 Jahre
+> $\sqrt{1 - 0,8^2} = 0,6$
+> $\tau_0 = 20 \cdot 0,6 = 12$ Jahre.
+? Ein Teilchen lebt in seinem Bezugssystem 2 µs, für das Labor 4 µs. Finde den Faktor $\gamma$.
+= 2
+> $\gamma = \frac{4}{2} = 2$. Die Geschwindigkeit des Teilchens ist etwa $0,87c$.
+? Was bemerkt ein Astronaut in einer schnellen Rakete auf seiner Uhr?
++ Nichts Ungewöhnliches
+- Die Uhr geht langsamer
+- Der Puls ist langsamer geworden
+> Im eigenen Bezugssystem läuft alles wie immer. Die Verlangsamung sieht ein anderer Beobachter.
+? Die Lebensdauer eines Teilchens ist 2 µs, die Geschwindigkeit $0,6c$. Welchen Weg in Metern fliegt es im Labor bis zum Zerfall?
+= 450 m
+> $\tau = \frac{2}{0,8} = 2,5\ \text{μs}$
+> $s = 0,6 \cdot 3 \cdot 10^8 \cdot 2,5 \cdot 10^{-6} = 450\ \text{m}$
+? Zu einem Stern sind es 12 Lichtjahre, die Rakete fliegt mit der Geschwindigkeit $0,8c$. Wie viele Jahre dauert der Hinflug für die Besatzung?
+= 9 Jahre
+> Auf der Erde vergehen $\frac{12}{0,8} = 15$ Jahre.
+> In der Rakete: $15 \cdot 0,6 = 9$ Jahre.
+
+# relativity/4 Längenkontraktion
+< mechanics/relativity/3
+Ein vorbeifliegender Gegenstand ist kürzer als im Stand. Er zieht sich nur in Bewegungsrichtung zusammen, Höhe und Breite ändern sich nicht.
+$ l = l_0 \sqrt{1 - \frac{v^2}{c^2}} | $l_0$ ist die Eigenlänge, dort, wo der Körper ruht; $l$ die Länge für den, an dem er vorbeifliegt
+Das ist keine optische Täuschung. Die Länge eines bewegten Körpers messen heißt, beide Enden in einem Moment zu markieren. Aber „ein Moment“ ist für Beobachter verschieden, daher auch die Länge.
+* Wie man eine fliegende Rakete misst
+Man muss auf einem ruhenden Lineal gleichzeitig Marken am Bug und am Heck setzen. Für die Besatzung wurden sie nicht gleichzeitig gesetzt: der Bug früher, das Heck später, als es schon weitergerückt war. Das ist das ganze Geheimnis der „Verkürzung“.
+* Warum sich die Breite nicht ändert
+Stell dir zwei gleiche Rohre vor, die aufeinander zufliegen. Würde Bewegung quer zusammendrücken, müsste jedes in das andere hineinpassen. Das geht nicht, also sind die Quermaße für alle gleich.
+* Auch der Weg verkürzt sich
+Für die Besatzung ruht die Rakete, und das All fliegt vorbei. Daher ist der Abstand zum Stern für sie kürzer. Mit $0,99c$ zu einem 100 Lichtjahre entfernten Stern zu fliegen heißt für die Besatzung nur 14 zurückzulegen.
+* Zwei Seiten einer Erscheinung
+Ein Myon erreicht den Boden. Wir sagen: Seine Zeit wurde gedehnt. Das Myon würde sagen: Die Atmosphäre wurde flach. Die Zahlen sind gleich, weil beide Regeln aus denselben Postulaten folgen.
+* Gegenseitigkeit
+Zwei gleiche Raumschiffe fliegen aneinander vorbei. Jede Besatzung misst, dass das andere kürzer ist. Das ist kein Widerspruch: Sie verstehen unter „die Enden gleichzeitig markieren“ Verschiedenes.
+* Was das Auge sieht
+Gemessene Länge und Bild auf einem Foto sind verschiedene Dinge. Das Licht von fernen Teilen des Körpers braucht länger, daher bleibt eine schnelle Kugel auf dem Foto rund, und ein Würfel wirkt gedreht.
+* Wo das wirkt
+In einem Beschleuniger fliegen schwere Kerne so schnell, dass sie für das Labor zu dünnen Scheiben werden. Bei $\gamma = 100$ wird eine Kugel zu einem Pfannkuchen, hundertmal dünner als breit. Physiker berücksichtigen das in jeder Rechnung.
+! Nur das Maß entlang der Geschwindigkeit verkürzt sich. Fliegt ein Stab quer, ändert sich seine Länge nicht.
+@ 306 | 40
+& Länge
+| l = l_0 \sqrt{1 - \frac{v^2}{c^2}} = \frac{l_0}{\gamma} | entlang der Bewegung
+| h = h_0 | quer zur Bewegung bleiben die Maße gleich
+| \Delta l = l_0 - l | um wie viel kürzer
+| \Delta l \approx l_0 \frac{v^2}{2 c^2} | bei kleiner Geschwindigkeit
+& Volumen und Dichte
+| V = \frac{V_0}{\gamma} | eines von drei Maßen ist verkürzt
+& Der Weg für die Besatzung
+| s = \frac{s_0}{\gamma} | $s_0$ ist der von der Erde gemessene Abstand
+| \tau_0 = \frac{s}{v} = \frac{s_0}{\gamma v} | Reisezeit nach der Uhr der Rakete
+& Geschwindigkeit aus bekannter Verkürzung
+| v = c \sqrt{1 - \frac{l^2}{l_0^2}} | $l$ und $l_0$ in gleichen Einheiten
+~ Passt eine lange Stange in eine kurze Scheune?
+: Die Stange ist 10 m, die Scheune 8 m lang. Ein Läufer trägt die Stange mit der Geschwindigkeit $0,6c$. Für den Besitzer der Scheune verkürzte sie sich auf $10 \cdot 0,8 = 8\ \text{m}$ und war einen Moment ganz drinnen.
+: Für den Läufer ist die Scheune noch kürzer, 6,4 m, und die Stange passte nicht hinein. Beide haben recht: „Beide Enden gleichzeitig drinnen“ stimmt nur in einem Bezugssystem.
+~ Wie viel kürzer wird ein Flugzeug im Flug?
+: Ein 70 m langes Flugzeug fliegt 250 m/s. $\frac{v^2}{2 c^2} \approx 3,5 \cdot 10^{-13}$, und die Verkürzung ist $\approx 2,4 \cdot 10^{-11}\ \text{m}$.
+: Das ist weniger als die Größe eines Atoms. Kein Wunder, dass es vor dem zwanzigsten Jahrhundert niemand bemerkte.
+? Eine 100 m lange Rakete fliegt mit der Geschwindigkeit $0,8c$. Wie lang ist sie für einen Beobachter auf der Erde?
+= 60 m
+> $\sqrt{1 - 0,8^2} = 0,6$
+> $l = 100 \cdot 0,6 = 60\ \text{m}$
+? Ein 2 m langer Stab fliegt entlang seiner Achse mit der Geschwindigkeit $0,6c$. Finde seine Länge für einen ruhenden Beobachter.
+= 1,6 m
+> $l = 2 \cdot 0,8 = 1,6\ \text{m}$
+? Eine quadratische Platte mit 10 cm Seitenlänge fliegt entlang einer Seite mit der Geschwindigkeit $0,8c$. Finde ihre Fläche für den Beobachter in Quadratzentimetern.
+= 60 cm²
+> Entlang der Bewegung: $10 \cdot 0,6 = 6\ \text{cm}$, quer bleiben 10 cm.
+> $S = 6 \cdot 10 = 60\ \text{cm}^2$
+? Was geschieht mit der Höhe einer Rakete, die waagerecht fast mit Lichtgeschwindigkeit fliegt?
++ Sie ändert sich nicht
+- Sie wird kleiner
+- Sie wird größer
+> Nur die Maße entlang der Bewegung verkürzen sich.
+? Die Länge eines fliegenden Stabs ist für den Beobachter 1,25-mal kleiner als die Eigenlänge. Finde die Geschwindigkeit als Bruchteil der Lichtgeschwindigkeit.
+= 0,6
+> $\frac{l}{l_0} = \frac{1}{1,25} = 0,8$
+> $\sqrt{1 - 0,8^2} = 0,6$
+? Ein Stern ist nach Messungen von der Erde 10 Lichtjahre entfernt. Eine Rakete fliegt mit der Geschwindigkeit $0,8c$ zu ihm. Wie groß ist dieser Abstand für die Besatzung in Lichtjahren?
+= 6
+> Der Weg verkürzt sich entlang der Bewegung: $10 \cdot 0,6 = 6$ Lichtjahre.
+
+# relativity/5 Addition der Geschwindigkeiten
+< mechanics/relativity/1
+Gehst du durch einen Waggon, addiert man deine Geschwindigkeit zu der des Zugs. Rasen Zug und Fahrgast aber fast wie Licht, ergäbe die einfache Summe mehr als $c$. Die Natur addiert Geschwindigkeiten raffinierter.
+$ v = \frac{v_1 + v_2}{1 + \frac{v_1 v_2}{c^2}} | $v_1$ ist die Geschwindigkeit des Körpers im bewegten System; $v_2$ die Geschwindigkeit dieses Systems
+Wie viel man auch addiert, mehr als die Lichtgeschwindigkeit wird es nicht. Und sind die Geschwindigkeiten klein, ist der Nenner fast eins, und man erhält die gewöhnliche Summe.
+* Probe mit Licht
+Setze für $v_1$ die Lichtgeschwindigkeit ein. Es ergibt sich $\frac{c + v_2}{1 + \frac{v_2}{c}} = c$. Die Formel kennt das zweite Postulat von selbst.
+* Zwei Hälften sind kein Ganzes
+Eine Rakete fliegt mit $0,5c$ und schießt eine Sonde mit $0,5c$ nach vorn ab. Die Summe wäre $c$, in Wirklichkeit ist es $\frac{1}{1 + 0,25} = 0,8$ der Lichtgeschwindigkeit.
+* Woher die Korrektur kommt
+Weg und Zeit in der Rakete misst man mit ihrem Lineal und ihrer Uhr. Für die Erde ist dieses Lineal kürzer, und die Uhr geht langsamer. Der Nenner fasst beide Korrekturen zusammen.
+* Entgegen und hinterher
+Die Geschwindigkeiten nimmt man mit Vorzeichen entlang der gemeinsamen Geraden. Fliegen sie aufeinander zu, addiere mit Plus. Holt ein Körper den anderen ein, geht die Geschwindigkeit des zweiten mit Minus ein, und auch im Nenner steht ein Minus.
+* Annäherungsgeschwindigkeit
+Zwei Protonen fliegen mit je $0,9c$ aufeinander zu. Für das Labor schrumpft der Abstand mit der Geschwindigkeit $1,8c$, und das verletzt kein Gesetz: Kein Körper hat das Licht überholt. Die Geschwindigkeit eines Protons relativ zum anderen ist aber $0,994c$.
+* Ein Geschoss aus dem Auto
+Ein Auto fährt 50 m/s, ein Geschoss fliegt mit 500 m/s nach vorn hinaus. Nach der neuen Formel sind es nicht 550 m/s, sondern anderthalb Zehnmilliardstel Meter pro Sekunde weniger. Ingenieure müssen daran nicht denken.
+* Versuch mit strömendem Wasser
+1851 maß Fizeau die Lichtgeschwindigkeit in fließendem Wasser. Sie wuchs, aber deutlich weniger als um die Strömungsgeschwindigkeit. Ein halbes Jahrhundert erklärte man das mit der Mitführung des Äthers, Einsteins Formel gibt sofort die richtige Antwort.
+! Die Formel gilt, wenn beide Geschwindigkeiten entlang einer Geraden zeigen. Für Bewegung quer dazu sieht sie anders aus.
+@ 310 | 40
+& Entlang einer Geraden
+| v = \frac{v_1 + v_2}{1 + \frac{v_1 v_2}{c^2}} | in eine Richtung
+| v = \frac{v_1 - v_2}{1 - \frac{v_1 v_2}{c^2}} | eines holt das andere ein
+| v \approx v_1 + v_2 | beide Geschwindigkeiten viel kleiner als $c$
+& Grenzfälle
+| v_1 = c: \quad v = c | Licht bleibt Licht
+| v_1 < c, \; v_2 < c: \quad v < c | die Grenze ist nicht zu überschreiten
+& Geschwindigkeiten als Bruchteile von $c$
+| \beta = \frac{v}{c} | so rechnet man bequemer
+| \beta = \frac{\beta_1 + \beta_2}{1 + \beta_1 \beta_2} | dieselbe Formel
+& Licht in einem bewegten Medium
+| u \approx \frac{c}{n} + v \left( 1 - \frac{1}{n^2} \right) | $v$ ist die Geschwindigkeit des Wassers, $n$ seine Brechzahl
+~ Kann man die Lichtgeschwindigkeit erreichen, indem man nach und nach etwas addiert?
+: Wir addieren zu $0,9c$ noch $0,9c$: $\frac{1,8}{1 + 0,81} \approx 0,994$. Noch einmal so viel: $\frac{0,994 + 0,9}{1 + 0,994 \cdot 0,9} \approx 0,9997$.
+: Jede Zugabe frisst den größten Teil des Rests, aber der Rest wird nie null.
+~ Warum kann die Entfernungsgeschwindigkeit größer als die Lichtgeschwindigkeit sein?
+: Zwei Lichtblitze fliegen in verschiedene Richtungen. Für das Labor wächst ihr Abstand mit der Geschwindigkeit $2c$.
+: Aber kein Beobachter misst für irgendetwas eine Geschwindigkeit über $c$ relativ zu sich selbst. Die Änderung eines fremden Abstands ist keine Geschwindigkeit eines Körpers.
+? Eine Rakete fliegt mit der Geschwindigkeit $0,5c$ und schießt eine Sonde mit $0,5c$ relativ zu sich nach vorn ab. Finde die Geschwindigkeit der Sonde für die Erde als Bruchteil von $c$.
+= 0,8
+> $\frac{0,5 + 0,5}{1 + 0,5 \cdot 0,5} = \frac{1}{1,25} = 0,8$
+? Ein Raumschiff mit der Geschwindigkeit $0,7c$ schaltet den Scheinwerfer nach vorn ein. Wie schnell ist sein Licht für die Erde? Gib die Antwort als Bruchteil von $c$ an.
+= 1
+> $\frac{1 + 0,7}{1 + 0,7} = 1$. Licht läuft immer mit Lichtgeschwindigkeit.
+? Zwei Raketen fliegen mit den Geschwindigkeiten $0,6c$ relativ zur Erde aufeinander zu. Wie groß ist die Geschwindigkeit der einen relativ zur anderen als Bruchteil von $c$? Runde auf Hundertstel.
+= 0,88
+> $\frac{0,6 + 0,6}{1 + 0,36} = \frac{1,2}{1,36} = 0,88$
+? Wann darf man Geschwindigkeiten einfach wie Zahlen addieren?
++ Wenn sie viel kleiner als die Lichtgeschwindigkeit sind
+- Wenn sie gleich sind
+- Wenn sich die Körper aufeinander zu bewegen
+> Dann ist das Produkt der Geschwindigkeiten verschwindend klein gegen $c^2$.
+? Eine Rakete fliegt mit $0,8c$, eine andere holt sie mit $0,9c$ ein. Mit welcher Geschwindigkeit nähert sich die zweite der ersten nach Messung der ersten Besatzung? Gib die Antwort als Bruchteil von $c$ an, runde auf Hundertstel.
+= 0,36
+> $\frac{0,9 - 0,8}{1 - 0,9 \cdot 0,8} = \frac{0,1}{0,28} = 0,36$
+? Man addiert die Geschwindigkeiten 200 und 200 Tausend km/s. Wie viel ergibt das in Tausend km/s? Runde auf Ganze.
+= 277 Tsd. km/s
+> Als Bruchteile: $\frac{200}{300} = \frac{2}{3}$, das Produkt ist $\frac{4}{9}$.
+> $v = \frac{400}{1 + 4/9} = 277$ Tausend km/s.
+
+# relativity/6 Masse und Energie
+< mechanics/conservation/5
+Jeder Körper, auch ein ruhender, speichert riesige Energie. Sie heißt Ruheenergie und ist proportional zur Masse. Das ist die bekannteste Formel der Physik.
+$ E_0 = m c^2 | Ruheenergie, J; $m$ ist die Masse, kg
+$ E = \frac{m c^2}{\sqrt{1 - \frac{v^2}{c^2}}} | Gesamtenergie eines bewegten Körpers
+Kinetische Energie ist das, was durch die Bewegung hinzukommt. Bei kleinen Geschwindigkeiten wird sie zum bekannten $\frac{m v^2}{2}$.
+$ E_\text{kin} = E - m c^2 = m c^2 (\gamma - 1) | kinetische Energie
+* Wie viel Energie in einem Gramm steckt
+Ein Gramm eines beliebigen Stoffs sind $9 \cdot 10^{13}\ \text{J}$. So viel Wärme geben etwa 20 Tausend Tonnen Sprengstoff. Ganz freisetzen lässt sie sich nur, wenn man Materie mit Antimaterie zusammenbringt.
+* Die Masse ändert sich mit der Energie
+Erhitze einen Wasserkocher, lade einen Akku, spanne eine Feder, und die Masse wächst ein wenig. Ein Kilogramm Wasser gewinnt beim Erhitzen bis zum Sieden $4 \cdot 10^{-12}\ \text{kg}$. Keine Waage zeigt das an.
+* Wo der Unterschied auffällt
+Die Masse eines Atomkerns ist fast ein Prozent kleiner als die Summe der Massen seiner Teilchen. Der fehlende Teil ging mit der Energie weg, als der Kern entstand. Deshalb ist Kernenergie millionenfach größer als chemische.
+* Warum man das Licht nicht einholt
+Schiebst du einen Körper mit konstanter Kraft, wächst sein Impuls gleichmäßig. Die Geschwindigkeit nimmt aber immer langsamer zu: Nahe der Grenze $v = c$ bringt selbst riesige Arbeit nur einen winzigen Zuwachs. Der letzte Schritt bräuchte unendlich viel Energie.
+$ p = \frac{m v}{\sqrt{1 - \frac{v^2}{c^2}}} | Impuls bei beliebiger Geschwindigkeit
+* Zweites newtonsches Gesetz
+Die Form $F = ma$ gilt nicht mehr. Dafür stimmt eine andere, die Newton selbst schrieb: Die Kraft ist die Änderungsrate des Impulses, $F = \frac{\Delta p}{\Delta t}$.
+* Wächst die Masse mit der Geschwindigkeit
+In alten Lehrbüchern hieß $\gamma m$ relativistische Masse und $m$ Ruhemasse. Heute sagen Physiker es einfacher: Ein Körper hat eine Masse, die nicht von der Geschwindigkeit abhängt, es ändern sich Energie und Impuls. Die Ergebnisse der Aufgaben sind gleich.
+* Teilchen ohne Masse
+Ein Photon hat die Masse null, aber Energie und Impuls. Ein solches Teilchen kann sich nur mit Lichtgeschwindigkeit bewegen, weder langsamer noch schneller.
+$ E = p c | für ein Teilchen ohne Masse
+* Prüfung an jedem Tag
+In einem Beschleuniger macht ein Proton Millionen Umläufe und erhält eine Energie, die tausendfach größer als seine Ruheenergie ist. Die Geschwindigkeit wächst dabei kaum: 0,99999999 von $c$. Die Magnete sind nach Einsteins Formeln eingestellt, sonst träfe der Strahl die Wand.
+! Masse „verwandelt“ sich nicht von selbst in Energie. Die Gesamtenergie bleibt immer erhalten, nur ihre Form ändert sich.
+@ 314, 319, 324 | 40
+& Energie
+| E_0 = m c^2 | Ruheenergie
+| E = \gamma m c^2 | gesamte
+| E_\text{kin} = (\gamma - 1) m c^2 | kinetische
+| E_\text{kin} \approx \frac{m v^2}{2} | Geschwindigkeit viel kleiner als $c$
+& Impuls
+| p = \gamma m v | bei beliebiger Geschwindigkeit
+| E^2 = (p c)^2 + (m c^2)^2 | Zusammenhang von Energie und Impuls
+| E = p c | Teilchen ohne Masse
+| \frac{v}{c} = \frac{p c}{E} | Geschwindigkeit aus Energie und Impuls
+& Änderung der Masse
+| \Delta m = \frac{\Delta E}{c^2} | der Körper nahm Energie auf oder gab sie ab
+| \Delta m = \frac{P t}{c^2} | eine Quelle mit der Leistung $P$ leuchtet die Zeit $t$
+& Ruheenergien
+| m_e c^2 = 0,511\ \text{MeV} | Elektron
+| m_p c^2 = 938\ \text{MeV} | Proton
+| 1\ \text{u} \to 931,5\ \text{MeV} | atomare Masseneinheit
+~ Wie viel Masse verliert die Sonne pro Sekunde?
+: Die Leistung der Sonne ist $3,8 \cdot 10^{26}\ \text{W}$. Pro Sekunde verliert sie $\frac{3,8 \cdot 10^{26}}{9 \cdot 10^{16}} \approx 4,2 \cdot 10^9\ \text{kg}$, mehr als vier Millionen Tonnen.
+: Das klingt schlimm, aber in ihrem ganzen Leben hat sie weniger als ein Tausendstel ihrer Masse abgestrahlt.
+~ Wann darf man nicht mehr $\frac{mv^2}{2}$ schreiben?
+: Bei $v = 0,1c$ ist der Fehler kleiner als ein Prozent. Bei $0,5c$ ist die wahre Energie um etwa 24 % größer, bei $0,9c$ mehr als dreimal so groß.
+: Eine praktische Regel: Vergleiche die kinetische Energie mit $mc^2$. Macht sie mehr als ein Prozent aus, nimm Einsteins Formeln.
+? Finde die Ruheenergie eines Körpers von 2 g in Einheiten von $10^{14}$ J.
+= 1,8
+> $E_0 = 0,002 \cdot 9 \cdot 10^{16} = 1,8 \cdot 10^{14}\ \text{J}$
+? Ein Körper erhielt $1,8 \cdot 10^{14}$ J Energie. Um wie viel Gramm wuchs seine Masse?
+= 2 g
+> $\Delta m = \frac{1,8 \cdot 10^{14}}{9 \cdot 10^{16}} = 0,002\ \text{kg}$, also 2 g.
+? Ein Teilchen fliegt mit der Geschwindigkeit $0,6c$. Wievielmal größer als die Ruheenergie ist seine Gesamtenergie?
+= 1,25
+> $\frac{E}{E_0} = \gamma = \frac{1}{0,8} = 1,25$
+? Warum kann man einen Körper nicht auf Lichtgeschwindigkeit beschleunigen?
++ Man bräuchte unendlich viel Energie
+- Der Widerstand des Alls hindert daran
+- Es fehlt an festen Materialien
+> Bei Annäherung an $c$ wächst der Faktor $\gamma$ unbegrenzt und mit ihm die nötige Energie.
+? Die Ruheenergie eines Elektrons ist 0,511 MeV. Finde seine kinetische Energie bei der Geschwindigkeit $0,8c$ in MeV. Runde auf Hundertstel.
+= 0,34 MeV
+> $\gamma = \frac{1}{0,6} = 1,667$
+> $E_\text{kin} = 0,511 \cdot (1,667 - 1) = 0,34\ \text{MeV}$
+? Die Gesamtenergie eines Teilchens ist 5 GeV, der Impuls so, dass $pc = 4$ GeV. Finde seine Ruheenergie in GeV.
+= 3 GeV
+> $m c^2 = \sqrt{5^2 - 4^2} = 3\ \text{GeV}$

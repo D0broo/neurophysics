@@ -1,0 +1,158 @@
+/* The common laboratory: cards with pictures of all the experiments. */
+.lab {
+  grid-template: auto auto minmax(0, 1fr) / minmax(0, 1fr);
+  gap: 0.8em;
+}
+
+.lab > header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 24em) auto;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6em 1.6em;
+}
+
+.lab .query {
+  box-sizing: border-box;
+  height: 2.7em;
+}
+
+.lab .query :is(input, button) {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  color: #fff;
+  background: none;
+  font: inherit;
+  outline: none;
+}
+
+.lab .query input {
+  flex: 1;
+}
+
+.lab .query button {
+  cursor: pointer;
+}
+
+.lab .query button:is(:hover, :focus-visible) {
+  color: var(--hue);
+}
+
+.lab > header output {
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+}
+
+.lab nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em;
+}
+
+.lab nav button {
+  padding-inline: 0.65em;
+  font-size: 0.93em;
+}
+
+.shelves {
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  padding: 0.3em 0.6em 1em 0.3em;
+  scrollbar-color: var(--hue) #0000;
+  scrollbar-width: thin;
+}
+
+.shelves section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 26em;
+}
+
+.shelves h2 {
+  padding: 0.9em 0.3em 0.6em;
+  color: color-mix(in srgb, var(--hue) 70%, #fff);
+}
+
+.shelves section:first-child h2 {
+  padding-top: 0.2em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.5em, 1fr));
+  gap: 1em;
+  padding: 0 0.3em 0.3em;
+}
+
+.cards button {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  color: inherit;
+  background: color-mix(in srgb, var(--hue) 20%, #04100acc);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--hue) 35%, #0000);
+  font: inherit;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+  transition: translate 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.cards button:is(:hover, :focus-visible) {
+  outline: none;
+  background: color-mix(in srgb, var(--hue) 36%, #04100acc);
+  box-shadow: 0 0 0 3px var(--hue), 0 0.5em 1.6em color-mix(in srgb, var(--hue) 35%, #0000);
+  translate: 0 -0.2em;
+}
+
+.cards img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #020805;
+}
+
+.cards span {
+  padding: 0.65em 1em 0.8em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+@media (max-width: 860px), (max-aspect-ratio: 1) {
+  .page.lab {
+    grid-template: auto auto minmax(0, 1fr) / minmax(0, 1fr);
+    align-content: stretch;
+    overflow: hidden;
+  }
+
+  .lab > header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .lab .query {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .lab nav {
+    flex-wrap: nowrap;
+    overflow: auto hidden;
+    scrollbar-width: none;
+  }
+
+  .lab nav button {
+    flex: none;
+  }
+
+  .cards {
+    grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr));
+    gap: 0.7em;
+  }
+
+  .cards span {
+    padding-inline: 0.7em;
+    font-size: 0.82em;
+  }
+}

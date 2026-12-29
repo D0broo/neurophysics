@@ -1,0 +1,1856 @@
+# electrostatics/1 Electric charge
+< Any substance consists of atoms. In the centre of an atom there is a positive nucleus with negative electrons around it. Usually the charges are equal, and the atom as a whole is neutral.
+There are two kinds of electric charge: positive and negative. Like charges repel, unlike charges attract.
+Any charge consists of a whole number of elementary charges. A free particle never has a charge smaller than that of an electron.
+$ q = N e | $q$ is the charge, C; $e = 1.6 \cdot 10^{-19}\ \text{C}$; $N$ is a whole number
+When bodies are rubbed together, electrons pass from one to the other. The charges are not created but only separated. In a closed system the total charge is conserved.
+$ q_1 + q_2 = const | law of conservation of charge
+* Three ways to charge a body
+By friction: electrons pass from one body to another. By touch: the charge is shared between the bodies. By influence: a charged body is brought near a conductor, and the free electrons in it shift.
+* Conductors and dielectrics
+Conductors such as metals, salt water and the human body have free charges. In dielectrics such as glass, rubber and dry air the charges are bound and can shift only a little.
+* Electroscope
+A rod with two light leaves. When a charged body touches it, the leaves receive the same charge and move apart. The greater the charge, the greater the angle.
+* Millikan’s experiment
+Tiny drops of oil were held in the air by an electric field. Their charges were found from the balance of gravity and the electric force. All of them turned out to be multiples of one number, the charge of the electron.
+$ mg = qE | equilibrium of a charged drop in a field
+* Where the word comes from
+Thales of Miletus described about 2500 years ago how rubbed amber attracts bits of fluff. Amber is “electron” in Greek. All the words of this section come from it.
+* What an atom consists of
+In 1911 Rutherford directed alpha particles at a thin gold foil. Almost all passed through, and a few bounced back. So the positive charge is gathered in a tiny nucleus, and around it is almost empty space.
+The nucleus holds protons and neutrons. The number of protons defines the element. Atoms of one element with different numbers of neutrons are called isotopes.
+$ q_\text{nuc} = Z e, \qquad N = A - Z | charge of the nucleus and number of neutrons; $Z$ is the number of the element, $A$ is the mass number
+* Why an uncharged bit of paper is attracted
+Near a stick the charges in the paper shift: the opposite sign is nearer, the same sign farther. The near one is attracted more than the far one is repelled, and the paper flies to the stick.
+* Charging through a finger
+A charged stick is brought near the ball of an electrometer, and the ball is touched with a finger. Part of the charges goes into the ground. The finger is taken away, then the stick: the ball is charged with the sign opposite to the stick, although the stick did not touch it.
+! A body gets a positive charge not because it received protons but because it lost electrons.
+@ 7, 23, 40 | 23
+& Charge
+| q = Ne | the charge of any body is a multiple of the elementary one
+| N = \frac{q}{e} | how many electrons are extra or missing
+| q_1 + q_2 + ... = const | closed system
+| q = \frac{q_1 + q_2}{2} | equal balls touched and separated
+& Atom
+| q_\text{nuc} = Ze | charge of the nucleus
+| A = Z + N | protons and neutrons together
+& Equilibrium in a field
+| mg = qE | a charged drop hangs
+| N = \frac{mg}{eE} | number of extra electrons on it
+~ How many electrons passed to the stick?
+: Let the charge of the stick be –16 nC, that is $1.6 \cdot 10^{-8}\ \text{C}$.
+: $N = \frac{1.6 \cdot 10^{-8}}{1.6 \cdot 10^{-19}} = 10^{11}$. A hundred billion electrons, but their total mass is only $9 \cdot 10^{-20}\ \text{kg}$, it cannot be noticed.
+~ Why is it easier to study static electricity in winter?
+: In winter the air in a house is dry and conducts badly. The charge stays on a sweater and hair for a long time.
+: In humid air there is a thin film of water on things, and the charge quickly flows away.
+? Two equal balls with charges of 6 nC and –2 nC touched and separated. What charge did each get?
+= 2 nC
+> The total charge is conserved and divided equally.
+> $q = \frac{6 - 2}{2} = 2\ \text{nC}$
+? A body lost $5 \cdot 10^{10}$ electrons. Find its charge in nanocoulombs.
+= 8 nC
+> $q = Ne = 5 \cdot 10^{10} \cdot 1.6 \cdot 10^{-19} = 8 \cdot 10^{-9}\ \text{C}$, that is 8 nC.
+? How many extra electrons does a drop with a charge of $-4.8 \cdot 10^{-19}$ C have?
+= 3
+> $N = \frac{4.8 \cdot 10^{-19}}{1.6 \cdot 10^{-19}} = 3$
+? After combing hair a comb attracts bits of paper. What happened to it?
++ Electrons passed to it from the hair
+- It lost protons
+- New charges appeared in it
+> In friction electrons pass from one body to another. The comb and the hair receive equal charges of different signs.
+? A drop with a mass of $3.2 \cdot 10^{-15}$ kg hangs in a field of $10^5$ V/m. How many extra electrons are on it? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2
+> Charge: $q = \frac{3.2 \cdot 10^{-15} \cdot 10}{10^5} = 3.2 \cdot 10^{-19}\ \text{C}$.
+> $N = \frac{3.2 \cdot 10^{-19}}{1.6 \cdot 10^{-19}} = 2$
+? A charged stick was brought near an uncharged electroscope without touching it. The leaves moved apart. Why?
++ The charges in the electroscope separated
+- The charge passed through the air
+- The leaves became magnetised
+> This is influence: the electrons shifted, and the leaves got an excess of charge of one sign. Take the stick away and the leaves will fall.
+
+# electrostatics/2 Coulomb’s law
+Two point charges at rest act on each other with a force that grows with the charges and falls quickly with the distance.
+$ F = k \frac{|q_1| |q_2|}{r^2} | $k = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$; $r$ is the distance, m
+The force is directed along the straight line that joins the charges. The formula is like the law of gravitation, but electric forces are far stronger and can be forces of repulsion.
+In a substance the force is $\varepsilon$ times smaller than in a vacuum. The number $\varepsilon$ is called the dielectric constant. For water it is 81.
+* How the law was discovered
+Coulomb twisted a thin thread on which a rod with a charged ball hung. He learned the force from the angle of twist. To divide a charge exactly in half, he touched the ball with an identical uncharged one.
+* When the formula is true
+The charges must be point ones, that is much smaller than the distance between them, or evenly charged balls. For balls the distance is taken between the centres.
+* Adding forces
+If there are several charges, the force from each is found separately, as if there were no others, and then the forces are added as vectors.
+$ \vec{F} = \vec{F}_1 + \vec{F}_2 + ... | principle of superposition
+* Connection with the electric constant
+The coefficient $k$ is also written in another way. This is more convenient in formulas for capacitors.
+$ k = \frac{1}{4 \pi \varepsilon_0} | $\varepsilon_0 = 8.85 \cdot 10^{-12}\ \text{F}/\text{m}$
+* A military engineer
+Charles Coulomb built fortresses and studied friction and the twisting of threads. He invented his balance with a twisted wire for other problems. It was this balance that made it possible to measure tiny forces between charges in 1785.
+* How the square of the distance was seen
+The balls repelled each other, and the thread twisted by 36°. To bring them twice as close, the thread had to be twisted to 144°. The angle grew four times, so the force did too.
+* A huge unit
+Two charges of one coulomb a metre apart would push each other with a force of 9 billion newtons. So experiments deal with nano- and microcoulombs. The coulomb is convenient for current: this much passes in a second at 1 A.
+* Why salt dissolves in water
+In water the force between ions is 81 times weaker than in a vacuum. Thermal motion is enough to pull them apart. So salt dissolves, but in oil it does not.
+! The distance is squared: if the charges are moved twice as far apart, the force falls four times.
+@ 54 | 23
+& Force
+| F = k\frac{|q_1||q_2|}{r^2} | in a vacuum and in air
+| F = k\frac{|q_1||q_2|}{\varepsilon r^2} | in a substance
+| F = \frac{|q_1||q_2|}{4\pi \varepsilon_0 r^2} | through the electric constant
+& Comparison
+| \frac{F_2}{F_1} = \left(\frac{r_1}{r_2}\right)^2 | the distance was changed, the charges were not
+| r = \sqrt{\frac{k|q_1||q_2|}{F}} | distance from a known force
+& Addition
+| F = F_1 \pm F_2 | charges on one straight line
+| F = \sqrt{F_1^2 + F_2^2} | forces at a right angle
+& A ball on a thread
+| \tan \alpha = \frac{F}{mg} | $\alpha$ is the angle of the thread with the vertical
+~ How many times is the electric force stronger than gravitation?
+: Take a proton and an electron. Both forces fall as the square of the distance, so it cancels in the ratio.
+: $\frac{F_\text{e}}{F_\text{g}} = \frac{k e^2}{G m_p m_e} \approx 2 \cdot 10^{39}$. Gravitation is noticeable only because large bodies are neutral, while mass always adds up.
+~ Where should a third charge be placed for it to be in equilibrium?
+: Between two like charges the forces are directed towards each other. The condition: $\frac{q_1}{x^2} = \frac{q_2}{(r - x)^2}$.
+: Take the root: $\frac{r - x}{x} = \sqrt{\frac{q_2}{q_1}}$. At $q_2 = 4q_1$ we get $x = \frac{r}{3}$, closer to the smaller charge.
+? Charges of 2 µC and 3 µC are 30 cm apart. Find the force.
+= 0.6 N
+> $F = 9 \cdot 10^9 \cdot \frac{2 \cdot 10^{-6} \cdot 3 \cdot 10^{-6}}{0.3^2} = 0.6\ \text{N}$
+? Two charges of 1 µC repel each other with a force of 0.9 N. Find the distance between them in centimetres.
+= 10 cm
+> $r = \sqrt{\frac{9 \cdot 10^9 \cdot 10^{-12}}{0.9}} = 0.1\ \text{m}$
+> This is $0.1 \cdot 100 = 10\ \text{cm}$.
+? One charge was increased 2 times, the other 3 times, and the distance 2 times. How many times did the force grow?
+= 1.5
+> $\frac{2 \cdot 3}{2^2} = 1.5$
+? Charges were moved from air into water without changing the distance. What happened to the force?
++ It fell 81 times
+- It did not change
+- It grew 81 times
+> Water molecules turn and weaken the action of the charges. The dielectric constant of water is 81.
+? Two equal balls with charges of 1 and –5 nC touched and returned to their places. How many times did the force fall?
+= 1.25
+> After touching each has $\frac{1 - 5}{2} = -2\ \text{nC}$.
+> Products of the charges: it was $1 \cdot 5 = 5$, it became $2 \cdot 2 = 4$. The ratio is $\frac{5}{4} = 1.25$.
+? Three charges of 1 µC stand on a straight line every 10 cm. What force acts on the outer one? Round the answer to hundredths.
+= 1.13 N
+> From the near one: $\frac{9 \cdot 10^9 \cdot 10^{-12}}{0.1^2} = 0.9\ \text{N}$, from the far one: $\frac{9 \cdot 10^9 \cdot 10^{-12}}{0.2^2} = 0.225\ \text{N}$.
+> $F = 0.9 + 0.225 = 1.13\ \text{N}$
+
+# electrostatics/3 Electric field
+A charge creates an electric field around itself, and the field acts on other charges. The force with which the field acts on a unit positive charge is called the field strength.
+$ \vec{E} = \frac{\vec{F}}{q} | $E$ is the field strength, N/C or V/m
+$ E = k \frac{|q|}{r^2} | field of a point charge
+Field lines begin on positive charges and end on negative ones. Where the lines are denser, the field is stronger.
+If there are several charges, their fields add up as vectors. Inside a conductor in equilibrium there is no field, so the metal body of a car protects from lightning.
+* Why a field is needed
+Charges do not act on each other directly through empty space. One creates a field, and the field acts on the other. If a charge is moved, the change of the field reaches its neighbour not at once but at the speed of light.
+* Field of a plate and of a capacitor
+The field of a large charged plate is uniform: the lines are parallel, and the strength does not depend on the distance. Between two oppositely charged plates the fields add up, outside they cancel each other.
+$ E = \frac{q}{\varepsilon_0 S} | field between plates with the charge $q$ and the area $S$ in air
+* A conductor in a field
+Free electrons shift until their own field cancels the outer one. Zero is left inside, and all the charge is on the surface. It gathers most densely on points, so lightning rods are made sharp.
+* A dielectric in a field
+The charges of the molecules only turn or shift a little, this is polarisation. It weakens the field inside, but not to zero.
+$ E = \frac{E_0}{\varepsilon} | field inside a uniform dielectric, V/m
+* Faraday’s envelope
+In 1832 Faraday wrote down a guess: electric action does not pass through space at once. He sealed the letter and gave it away for safe keeping. It was opened only in 1936, when all this had long been proved.
+* Test charge
+To measure a field, a small positive charge is brought to a point, and the force is divided by its value. The charge cancels, and what remains describes the field itself. It must be small so as not to shift other charges.
+* Faraday cage
+There is no field inside a metal net, whatever lightning strikes outside. So devices are hidden in metal cases. For the same reason the signal disappears in a lift.
+* A point and lightning
+Near a point the field is so strong that the air begins to conduct. A lightning rod takes the lightning on itself and leads the charge into the ground. Franklin put up the first such rods in 1752–1760.
+In 1753 Richmann was killed: the device for studying thunderstorms in his house was not earthed.
+* Why the constant of water is 81
+A water molecule is itself like a dipole: one end is positive, the other negative. In a field the molecules turn. A microwave oven also works on these turns. In ice the molecules are fixed, so it heats ice much worse than water.
+! On a negative charge the force acts against the direction of the field.
+@ 23, 68, 85 | 23
+& Field strength
+| E = \frac{F}{q} | definition
+| F = qE | force acting on a charge
+| E = k\frac{|q|}{\varepsilon r^2} | a point charge or a ball outside
+& Plates
+| \sigma = \frac{q}{S} | surface charge density
+| E = \frac{\sigma}{2\varepsilon_0} | one large plate
+| E = \frac{\sigma}{\varepsilon \varepsilon_0} | between two plates
+& Adding fields
+| \vec{E} = \vec{E}_1 + \vec{E}_2 | principle of superposition
+| E = \sqrt{E_1^2 + E_2^2} | fields at a right angle
+& Motion in a field
+| a = \frac{qE}{m} | acceleration of a charge
+~ Where between the charges q and 4q is the field zero?
+: For like charges the fields between them are directed towards each other: $\frac{kq}{x^2} = \frac{4kq}{(r - x)^2}$.
+: Hence $r - x = 2x$ and $x = \frac{r}{3}$ from the smaller charge.
+: If the signs differ, the point lies outside, beyond the smaller charge.
+~ Why do field lines not cross?
+: The tangent to a line shows the direction of the force on a positive charge.
+: At a crossing point there would be two directions, but there is only one force at each point.
+~ What field breaks down air?
+: About $3 \cdot 10^6\ \text{V}/\text{m}$, that is 30 kV per centimetre. The voltage can be estimated from the length of a spark: 5 mm is 15 kV.
+? A force of 6 µN acts on a charge of 2 nC. Find the field strength.
+= 3000 N/C
+> $E = \frac{F}{q} = \frac{6 \cdot 10^{-6}}{2 \cdot 10^{-9}} = 3000\ \text{N}/\text{C}$
+? Find the field strength of a charge of 4 nC at a distance of 6 m.
+= 1 N/C
+> $E = 9 \cdot 10^9 \cdot \frac{4 \cdot 10^{-9}}{6^2} = 1\ \text{N}/\text{C}$
+? Two charges create fields of 3 kN/C and 4 kN/C at a point, directed at a right angle. Find the total field in kN/C.
+= 5 kN/C
+> The vectors are perpendicular: $E = \sqrt{3^2 + 4^2} = 5\ \text{kN}/\text{C}$.
+? Two equal positive charges are fixed. What is the field exactly in the middle between them?
++ Zero
+- Twice the field of one charge
+- The field of one charge
+> The fields are equal in magnitude and directed towards each other, so they cancel.
+? Charges of 1 and 4 nC are 30 cm apart. At what distance in centimetres from the first is the field zero?
+= 10 cm
+> Between the charges the fields are directed towards each other. From $\frac{1}{x^2} = \frac{4}{(30 - x)^2}$ we get $30 - x = 2x$.
+> $x = \frac{30}{1 + 2} = 10\ \text{cm}$
+? A speck of dust with a mass of $2 \cdot 10^{-9}$ kg hangs in a field of 10 kV/m. Find its charge in picocoulombs. Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 pC
+> $q = \frac{mg}{E} = \frac{2 \cdot 10^{-9} \cdot 10}{10^4} = 2 \cdot 10^{-12}\ \text{C}$
+> $\frac{2 \cdot 10^{-12}}{10^{-12}} = 2\ \text{pC}$
+
+# electrostatics/4 Potential and voltage
+A field can move a charge and do work. The work does not depend on the shape of the path, only the start and end points matter.
+The potential of a point is the energy of a unit charge at it. The potential difference of two points is called voltage.
+$ U = \varphi_1 - \varphi_2 = \frac{A}{q} | $U$ is the voltage, V; $A$ is the work of the field, J
+$ E = \frac{U}{d} | uniform field; $d$ is the distance along the field line, m
+The field is always directed to where the potential is lower. At all points of a conductor in equilibrium the potential is the same.
+* Potential energy of a charge
+The field is like that of gravity: the “higher” a positive charge stands, the greater its energy. Zero is usually chosen infinitely far away or on the Earth.
+$ W = q \varphi | energy of a charge at a point with the potential $\varphi$, J
+* Potential of a point charge
+It falls as the first power of the distance and has the sign of the charge. Potentials are added as ordinary numbers, not as vectors, so they are easier to calculate than field strengths.
+$ \varphi = k \frac{q}{r} | potential at the distance $r$, V
+* Equipotential surfaces
+These are surfaces where the potential is the same. A charge moves along them without work of the field, and field lines cross them at a right angle. For a point charge they are spheres.
+* Electronvolt
+It is convenient to measure the energy of particles in electronvolts: this is what an electron gains in passing 1 V.
+$ 1\ \text{eV} = 1.6 \cdot 10^{-19}\ \text{J} | unit of energy of particles
+* Why the work does not depend on the path
+In a uniform field the force is the same everywhere. Any curved path can be divided into short segments. Shifts across the field give no work, and shifts along it add up to one distance $d$.
+$ A = qEd | work of the field; $d$ is the displacement along the field lines
+* A perpetual motion machine of charges
+If the work along one path were greater than along another, a charge going round in a circle would give energy from nothing. So the work along a closed path is zero.
+* A bird on a wire
+Both feet touch the wire almost at one point, and the voltage between them is negligible. Danger arises when a body connects points with different potentials, for example a wire and the ground.
+That is why the cases of devices are earthed: then their potential is the same as that of the floor.
+* A map of heights
+Equipotential lines are like contour lines on a map. Where they are closer, the slope is steeper, that is the field is stronger.
+! One volt is one joule per coulomb. There is a voltage only between two points.
+@ 102, 121 | 24
+& Work
+| A = qU | through the voltage
+| A = q(\varphi_1 - \varphi_2) | through the potentials
+| A = qEd | in a uniform field
+| A = W_1 - W_2 | decrease of potential energy
+& Potential
+| \varphi = \frac{W}{q} | definition
+| \varphi = k\frac{q}{r} | point charge
+| \varphi = \varphi_1 + \varphi_2 | added with their signs
+| W = k\frac{q_1 q_2}{r} | energy of two charges
+& Field and voltage
+| E = \frac{\varphi_1 - \varphi_2}{d} | uniform field
+& Speeding up a particle
+| \frac{mv^2}{2} = qU | the initial speed is zero
+| v = \sqrt{\frac{2qU}{m}} | speed after acceleration
+~ To what speed will an electron accelerate in passing 100 V?
+: $v = \sqrt{\frac{2eU}{m}} = \sqrt{\frac{2 \cdot 1.6 \cdot 10^{-19} \cdot 100}{9.1 \cdot 10^{-31}}}$.
+: Under the root there is $3.5 \cdot 10^{13}$, so $v \approx 5.9 \cdot 10^6\ \text{m}/\text{s}$. This is 2 % of the speed of light.
+~ Can the field be zero while the potential is not?
+: Yes. In the middle between two equal positive charges the fields cancel, and the potentials add up: $\varphi = \frac{2kq}{r}$.
+: The opposite happens too: for the charges $+q$ and $-q$ the potential in the middle is zero, but the field is not.
+? A field moved a charge of 3 µC between points with a voltage of 200 V. Find the work in millijoules.
+= 0.6 mJ
+> $A = qU = 3 \cdot 10^{-6} \cdot 200 = 0.0006\ \text{J}$
+> In millijoules: $0.0006 \cdot 1000 = 0.6\ \text{mJ}$.
+? The plates are 2 cm apart, the voltage is 100 V. Find the field strength.
+= 5000 V/m
+> $E = \frac{U}{d} = \frac{100}{0.02} = 5000\ \text{V}/\text{m}$
+? A spark breaks through air at 3 MV/m. What voltage is needed for a spark 1 mm long? Give the answer in kilovolts.
+= 3 kV
+> $U = Ed = 3 \cdot 10^6 \cdot 0.001 = 3000\ \text{V}$, that is 3 kV.
+? A bird sits on one wire of a high-voltage line. Why does it not get a shock?
++ There is almost no voltage between its feet
+- Birds have no electrons
+- The wire is covered with insulation
+> Both feet touch points with almost the same potential, so there is practically no current through the bird.
+? Find the potential of the field of a charge of 5 nC at a distance of 30 cm.
+= 150 V
+> $\varphi = \frac{9 \cdot 10^9 \cdot 5 \cdot 10^{-9}}{0.3} = 150\ \text{V}$
+? Metal balls with radii of 2 and 6 cm and a total charge of 8 nC were joined by a wire. What charge in nanocoulombs will be on the large one?
+= 6 nC
+> The potentials of the balls are equal, so the charges are in the ratio of the radii: 1 to 3.
+> $q = \frac{8 \cdot 6}{2 + 6} = 6\ \text{nC}$
+
+# electrostatics/5 Capacitors
+A capacitor is two conducting plates separated by a thin layer of insulator. Equal charges of different signs gather on the plates.
+$ C = \frac{q}{U} | $C$ is the capacitance, F; $q$ is the charge of one plate, C
+$ C = \frac{\varepsilon \varepsilon_0 S}{d} | $S$ is the area of the plates, m²; $d$ is the distance between them, m; $\varepsilon_0 = 8.85 \cdot 10^{-12}\ \text{F}/\text{m}$
+A charged capacitor stores energy and can give it away almost at once. This is how a camera flash works.
+$ W = \frac{C U^2}{2} | energy of a capacitor, J
+In a parallel connection the capacitances add up, in a series one their reciprocals add up.
+* Where the capacitance formula comes from
+The field between the plates is $E = \frac{q}{\varepsilon \varepsilon_0 S}$, and the voltage is $U = Ed$. Divide the charge by the voltage: the charge cancels. So the capacitance depends only on the size and the dielectric.
+* Three forms of the energy
+Choose the one with the quantities you know: at a constant voltage the first formula is convenient, at a constant charge the last one.
+$ W = \frac{qU}{2} = \frac{q^2}{2C} | the same energy through the charge, J
+The half appears because during charging the voltage grows from zero and on average is half the final one.
+* Where the energy is
+It is stored in the field itself. The stronger the field, the more energy there is in each cubic metre.
+$ w = \frac{\varepsilon \varepsilon_0 E^2}{2} | energy density of the field, J/m³
+* What capacitors there are
+Paper, ceramic, electrolytic, variable ones. In sensors and touch screens a finger changes the capacitance, and the device notices it.
+* Leyden jar
+In 1745 in Leiden people tried to charge water in a glass flask. An assistant took the flask in one hand, touched the wire and got a strong shock. The hand and the water became two plates, and the glass an insulator. This is how the first capacitor was found.
+* Capacitance of one body
+A separate ball has its own capacitance too, but it is small. A ball the size of the Earth has only about 700 µF. A second plate nearby attracts the charge of the first, and much more of it fits at the same voltage.
+$ C = 4\pi \varepsilon_0 R | capacitance of a ball of radius $R$
+* Force between the plates
+The plates attract each other. Each is in the field of the other only, and this is half of the total field. To move them apart, work must be done, and it goes into the energy of the field.
+$ F = \frac{qE}{2} = \frac{q^2}{2\varepsilon \varepsilon_0 S} | force of attraction of the plates, N
+* How a large capacitance is made
+Two long strips of foil with a thin film between them are rolled up. In an electrolytic capacitor the insulator is a layer of oxide thousands of times thinner than a hair. It must not be connected the wrong way round: the film will be destroyed.
+! If a capacitor is connected to a battery, the voltage is constant. If it is disconnected, the charge is constant.
+@ 121, 156 | 25
+& Capacitance
+| C = \frac{q}{U} | definition
+| C = \frac{\varepsilon \varepsilon_0 S}{d} | parallel-plate capacitor
+| C = 4\pi \varepsilon_0 R | ball
+& Field inside
+| E = \frac{U}{d} | through the voltage
+| E = \frac{q}{\varepsilon \varepsilon_0 S} | through the charge
+| U_{max} = E_{\text{br}} d | greatest voltage; $E_{\text{br}}$ is the field that breaks down the insulator
+& Energy
+| W = \frac{CU^2}{2} | the capacitance and voltage are known
+| W = \frac{q^2}{2C} | the charge and capacitance are known
+| W = \frac{qU}{2} | the charge and voltage are known
+~ What happens if the plates are moved twice as far apart?
+: Disconnected capacitor: the charge is the same, the capacitance is halved, the voltage and energy are doubled. We added the energy by moving the plates.
+: Connected to a battery: the voltage is the same, the capacitance, charge and energy are halved. Part of the charge returned to the battery.
+~ Why is 1 farad a lot?
+: Take an air gap of 1 mm. The area needed is $S = \frac{Cd}{\varepsilon_0} = \frac{1 \cdot 0.001}{8.85 \cdot 10^{-12}} \approx 1.1 \cdot 10^8\ \text{m}^2$.
+: This is a square with a side of more than 10 km. So micro-, nano- and picofarads are used.
+? A capacitor of 100 µF was charged to 300 V. Find its energy.
+= 4.5 J
+> $W = \frac{CU^2}{2} = \frac{100 \cdot 10^{-6} \cdot 300^2}{2} = 4.5\ \text{J}$
+? A capacitor of 20 µF was connected to a voltage of 50 V. Find the charge in millicoulombs.
+= 1 mC
+> $q = CU = 20 \cdot 10^{-6} \cdot 50 = 0.001\ \text{C}$, that is 1 mC.
+? Two capacitors, 3 µF and 6 µF, were connected in series. Find the total capacitance.
+= 2 μF
+> $C = \frac{3 \cdot 6}{3 + 6} = 2\ \text{μF}$
+? A charged capacitor was disconnected from the battery and its plates were moved apart. What happened to the voltage?
++ It grew
+- It fell
+- Did not change
+> The charge stayed the same, and the capacitance fell. $U = \frac{q}{C}$, so the voltage grew.
+? A capacitor was disconnected from the battery and filled with a dielectric with $\varepsilon = 4$. How many times did its energy fall?
+= 4
+> The charge is the same, the capacitance grew 4 times, and $W = \frac{q^2}{2C}$.
+> $\frac{4}{1} = 4$
+? A capacitor of 100 µF is charged with a current of 10 µA. In how many seconds will the voltage become 6 V?
+= 60 s
+> Charge needed: $q = 100 \cdot 10^{-6} \cdot 6 = 6 \cdot 10^{-4}\ \text{C}$.
+> $t = \frac{6 \cdot 10^{-4}}{10 \cdot 10^{-6}} = 60\ \text{s}$
+
+# electrostatics/6 Connecting capacitors
+If the needed capacitance is not available, capacitors are joined into a bank. A parallel connection increases the capacitance, a series one the allowed voltage.
+$ C = C_1 + C_2 | parallel connection
+$ \frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2}, \qquad C = \frac{C_1 C_2}{C_1 + C_2} | series connection
+* Parallel connection
+The voltage on all is the same, and the charges add up. It is the same as one capacitor with a larger plate area.
+$ U = U_1 = U_2, \qquad q = q_1 + q_2 | in a parallel connection
+* Series connection
+The charge is the same on all: on the middle plates it only separates, nothing comes there from outside. The voltages add up, and the voltage is greater where the capacitance is smaller.
+$ q = q_1 = q_2, \qquad U = U_1 + U_2 | in a series connection
+* A complex circuit
+Go step by step: find a simple group, replace it with one capacitor, redraw the circuit and repeat. Points joined by a wire have one potential, they can be merged into one.
+* Joining charged capacitors
+The total charge is conserved, and the voltages become equal. Part of the energy is lost: it goes into heat and a spark.
+* Why this is needed
+A shop does not have every capacitance, and each capacitor withstands its own voltage. By joining them in different ways, almost any capacitance and any working voltage can be obtained.
+* Where the series formula comes from
+The voltages add up: $U = \frac{q}{C_1} + \frac{q}{C_2}$. All have one charge, it is taken out and cancelled. The reciprocals of the capacitances remain.
+* A plate in a capacitor
+If a metal plate is put into the gap, it divides it into two capacitors in series. The thickness of the metal is simply subtracted from the gap. A dielectric that takes up part of the area works like a parallel capacitor.
+! The rules are the reverse of those for resistors: in a parallel connection the capacitances add up, not their reciprocals.
+@ 144 | 25
+& In parallel
+| C = C_1 + C_2 + ... | the capacitance grows
+| C = nC_1 | $n$ equal ones
+| q_1 = C_1 U | charge of each
+| \frac{q_1}{q_2} = \frac{C_1}{C_2} | greater capacitance, greater charge
+& In series
+| \frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2} + ... | the capacitance is less than the smallest
+| C = \frac{C_1}{n} | $n$ equal ones
+| \frac{U_1}{U_2} = \frac{C_2}{C_1} | smaller capacitance, greater voltage
+& Charged ones were joined
+| U = \frac{C_1 U_1 + C_2 U_2}{C_1 + C_2} | by plates of the same sign
+| U = \frac{|C_1 U_1 - C_2 U_2|}{C_1 + C_2} | by plates of opposite signs
+~ How to get 100 µF for 50 V from capacitors of 100 µF for 25 V?
+: Two in series hold 50 V but give only 50 µF.
+: Take two such pairs and connect them in parallel: $50 + 50 = 100\ \text{μF}$. Four capacitors are needed.
+~ Where does the energy go when capacitors are joined?
+: A charged capacitor $C$ with the voltage $U$ was joined with an identical empty one. The voltage became $\frac{U}{2}$.
+: It was $\frac{CU^2}{2}$, it became $2 \cdot \frac{C}{2} \cdot \frac{U^2}{4} = \frac{CU^2}{4}$. Exactly half went into the heat of the wires and a spark, whatever the resistance.
+? 4 µF was connected in parallel to a capacitor of 2 µF, and 3 µF in series with them. Find the total capacitance in microfarads.
+= 2 μF
+> Parallel group: $2 + 4 = 6\ \text{μF}$.
+> In series with the third: $C = \frac{6 \cdot 3}{6 + 3} = 2\ \text{μF}$.
+? Five capacitors of 10 µF were connected in series. Find the total capacitance.
+= 2 μF
+> $C = \frac{10}{5} = 2\ \text{μF}$
+? Capacitors of 3 and 6 µF are connected in series to 90 V. Find the voltage on the first.
+= 60 V
+> Total capacitance $\frac{3 \cdot 6}{3 + 6} = 2\ \text{μF}$, charge of each $2 \cdot 90 = 180\ \text{μC}$.
+> $U_1 = \frac{180}{3} = 60\ \text{V}$
+? Two capacitors are marked “1 µF, 6 V” and “2 µF, 6 V”. They were connected in series. What is the greatest voltage that can be applied?
+= 9 V
+> The charge is the same, and the smaller one reaches its limit first: $q = 1 \cdot 6 = 6\ \text{μC}$.
+> The second will have $\frac{6}{2} = 3\ \text{V}$, $6 + 3 = 9\ \text{V}$ in total.
+? A capacitor of 4 µF was charged to 100 V and joined in parallel with an empty capacitor of 1 µF. What did the voltage become?
+= 80 V
+> The charge is conserved: $4 \cdot 100 = 400\ \text{μC}$, and the capacitance is now $4 + 1 = 5\ \text{μF}$.
+> $U = \frac{400}{5} = 80\ \text{V}$
+? Why are capacitors connected in series?
++ So that the bank withstands a greater voltage
+- To increase the capacitance
+- To increase the charge of each
+> The voltage is shared between the capacitors, but the total capacitance becomes smaller.
+
+# current/1 Electric current
+< electrodynamics/electrostatics/4
+Electric current is directed motion of charges. For it to flow, free charges and a field that moves them are needed. The direction of current is taken as the motion of positive charges.
+$ I = \frac{q}{t} | $I$ is the current, A; $q$ is the charge that passed, C; $t$ is the time, s
+In a metal electrons move, so in fact they go against the direction of the current. Their average speed is a fraction of a millimetre per second. But the field appears in the whole circuit almost at once, and a lamp lights up instantly.
+$ I = e n v S | $n$ is the concentration of electrons, m⁻³; $v$ is their average speed, m/s; $S$ is the cross-section, m²
+Current is measured with an ammeter. It is connected in series with the device.
+* What a current needs
+Free charges and a field inside the conductor. The field is kept up by a source: in it outside forces, chemical, magnetic or light, separate charges to different poles.
+* Effects of current
+A current heats a conductor, creates a magnetic field, breaks down solutions and makes a gas glow. The magnetic effect is always there, and the thermal one disappears only in superconductors.
+* Where $I = envS$ comes from
+In the time $t$ all the electrons from a column $vt$ long pass through the cross-section. It holds $n \cdot Svt$ electrons, each carries the charge $e$. Divide the charge by the time.
+$ j = \frac{I}{S} | current density, A/m²
+* Charge on a graph
+If the current changes, the charge that passed is the area under the graph $I(t)$.
+* A frog and a battery
+In the 1780s Galvani noticed that a frog’s leg twitches when touched with two different metals. He decided that electricity lives in the muscle. Volta understood that the metals were the reason and in 1800 built the first battery from copper and zinc discs.
+* Three conditions of a current
+Free charges, a potential difference and a closed circuit are needed. The electric field itself drives the charge from plus to minus. Only an outside force inside the source can bring it back, as a pump lifts water.
+* What sources there are
+A galvanic cell works on a chemical reaction and serves once. An accumulator can be charged again. A thermocouple gives a current from a temperature difference, a solar cell from light, a generator from rotation.
+* A new definition of the ampere
+Earlier the ampere was found from the force between two wires. Since 2019 it has been defined through the charge of the electron: 1 A is about $6.24 \cdot 10^{18}$ electrons per second.
+* Circuit diagrams
+A circuit is drawn with symbols. In a battery the long line is plus, the short one is minus. Wires are drawn as straight lines at right angles. An engineer in any country can build a device from such a diagram.
+! Current is not used up in a lamp: as many charges come out as went in. Energy is used up.
+@ 163, 182 | 26
+& Electric current
+| I = \frac{q}{t} | definition
+| I = envS | through the speed of the electrons
+| j = \frac{I}{S} = env | current density
+& Charge
+| q = It | constant current
+| N = \frac{It}{e} | number of electrons
+| q = \frac{I_1 + I_2}{2} t | the current changes evenly
+& Electrons in a wire
+| n = \frac{\rho N_A}{M} | concentration if an atom gives one electron
+| v = \frac{I}{enS} | drift speed
+~ How fast do electrons crawl in a wire?
+: In copper $n \approx 8.5 \cdot 10^{28}\ \text{m}^{-3}$. The current is 1 A, the cross-section is $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+: $v = \frac{1}{1.6 \cdot 10^{-19} \cdot 8.5 \cdot 10^{28} \cdot 10^{-6}} \approx 7 \cdot 10^{-5}\ \text{m}/\text{s}$. An electron will cover a metre in almost four hours.
+~ Why then does a lamp light up at once?
+: The field spreads along the wire almost at the speed of light and shifts all the electrons together.
+: In the same way water flows from a full hose as soon as the tap is opened: there is no need to wait for it to come from the tap.
+? A charge of 60 C passed through a lamp in 2 minutes. Find the current.
+= 0.5 A
+> Time: $2 \cdot 60 = 120\ \text{s}$.
+> $I = \frac{q}{t} = \frac{60}{120} = 0.5\ \text{A}$
+? What charge will pass through a wire in 10 s at a current of 3 A?
+= 30 C
+> $q = It = 3 \cdot 10 = 30\ \text{C}$
+? An accumulator gives a current of 2 A for 5 hours. Find its charge in ampere-hours.
+= 10 A·h
+> $q = 2 \cdot 5 = 10\ \text{A} \cdot \text{h}$
+? Two lamps are connected in series. Before which of them is the current greater?
++ The current is the same everywhere
+- Before the first
+- Before the second
+> In a series circuit charges do not gather anywhere, so the current is the same everywhere.
+? A current grew evenly from zero to 4 A in 10 s. What charge passed?
+= 20 C
+> Area of the triangle: $q = \frac{4 \cdot 10}{2} = 20\ \text{C}$.
+? The current in a wire is 1.6 A. How many electrons pass through the cross-section in a second? Give the answer in units of $10^{19}$.
+= 1
+> $N = \frac{It}{e} = \frac{1.6 \cdot 1}{1.6 \cdot 10^{-19}} = 10^{19}$
+> $\frac{10^{19}}{10^{19}} = 1$
+
+# current/2 Ohm’s law for a conductor
+Current is directly proportional to the voltage and inversely proportional to the resistance.
+$ I = \frac{U}{R} | $U$ is the voltage, V; $R$ is the resistance, Ω
+The resistance of a wire depends on its material and size. A long and thin wire resists more.
+$ R = \rho \frac{l}{S} | $\rho$ is the resistivity; $l$ is the length; $S$ is the cross-section area
+If $\rho$ is given in Ω·mm²/m, the length is taken in metres and the cross-section in square millimetres. For copper $\rho = 0.017$, so wires are made of it.
+* Current–voltage characteristic
+This is the name for the graph of current against voltage. For a metal at constant temperature it is a straight line: the steeper it is, the smaller the resistance. For a lamp the line bends because the filament heats up.
+* Conductance
+The reciprocal of resistance is called conductance. In a parallel connection it is the conductances that add up.
+$ G = \frac{1}{R} | $G$ is the conductance, S (siemens)
+* Rheostat
+A slider changes the length of the wire the current goes through, and the resistance with it. Volume and brightness are controlled in this way.
+* Mass and length of a wire
+Often the mass is given and not the cross-section. Then the cross-section is expressed through the volume and density of the metal.
+$ R = \frac{\rho \, d \, l^2}{m} | $d$ is the density of the metal, $\rho$ is the resistivity, $l$ is the length, $m$ is the mass
+* The simplest connection
+In 1826 Georg Ohm changed the voltage and wrote down the current. The points fell on a straight line. The law seems obvious, but Ohm worked long for exact measurements and was not recognised at once.
+* Why length and cross-section
+A wire of double length is two equal pieces one after another: each takes its own voltage, and the same current needs twice as much. Two wires side by side give two paths, and the current doubles.
+* Resistivity
+Silver conducts best, then copper, gold and aluminium. Nichrome has 60 times the resistance of copper, so heater coils are made of it. For insulators it is $10^{20}$ times greater and more.
+! Resistance does not depend on the current and voltage. The formula $R = \frac{U}{I}$ only helps to find it.
+@ 188 | 26
+& Law
+| I = \frac{U}{R} | current
+| U = IR | voltage on a section
+| R = \frac{U}{I} | measuring resistance
+| I = GU | through the conductance
+& Wire
+| R = \rho\frac{l}{S} | through the size
+| R = \frac{4\rho l}{\pi d^2} | round wire of diameter $d$
+| \sigma = \frac{1}{\rho} | conductivity
+& Comparison
+| \frac{R_2}{R_1} = \left(\frac{d_1}{d_2}\right)^2 | equal length, different diameter
+| \frac{R_2}{R_1} = n^2 | the wire was stretched $n$ times
+& Field in a wire
+| E = \rho j | field strength through the current density
+~ Why does the resistance grow four times when a wire is stretched to double length?
+: The volume of the metal does not change. The length doubled, so the cross-section halved.
+: $R = \rho\frac{2l}{S/2} = 4\rho\frac{l}{S}$.
+~ How long a coil is needed for a 1 kW hotplate?
+: At 220 V the resistance is $R = \frac{U^2}{P} = \frac{48400}{1000} \approx 48\ \text{Ω}$.
+: Nichrome: $\rho = 1.1\ \text{Ω} \cdot \text{mm}^2/\text{m}$, cross-section $0.2\ \text{mm}^2$. Length $l = \frac{RS}{\rho} = \frac{48 \cdot 0.2}{1.1} \approx 8.8\ \text{m}$. That is why it is wound into a coil.
+? Find the resistance of a copper wire 100 m long with a cross-section of 1.7 mm². The resistivity is 0.017 Ω·mm²/m.
+= 1 Ω
+> $R = \rho \frac{l}{S} = 0.017 \cdot \frac{100}{1.7} = 1\ \text{Ω}$
+? The voltage is 220 V, the resistance of a kettle is 22 Ω. Find the current.
+= 10 A
+> $I = \frac{U}{R} = \frac{220}{22} = 10\ \text{A}$
+? At a voltage of 6 V the current through a resistor is 0.3 A. What will the current be at 10 V?
+= 0.5 A
+> $R = \frac{6}{0.3} = 20\ \text{Ω}$
+> $I = \frac{10}{20} = 0.5\ \text{A}$
+? A wire was stretched so that it became twice as long. The volume of the metal is the same. What about the resistance?
++ It grew 4 times
+- It grew 2 times
+- Did not change
+> The length doubled and the cross-section halved, so the resistance grew 4 times.
+? A wire with a resistance of 36 Ω was folded in three and twisted into one. What did the resistance become?
+= 4 Ω
+> The length became three times smaller, the cross-section three times greater: $\frac{36}{3^2} = 4\ \text{Ω}$.
+? Two wires have one length and one metal, the diameter of the second is twice as large. How many times smaller is its resistance?
+= 4
+> The cross-section grows as the square of the diameter: $2^2 = 4$.
+
+# current/3 Connecting conductors
+In a series connection the current is the same everywhere, and the voltages add up.
+$ R = R_1 + R_2 | series connection
+In a parallel connection the voltage on the branches is the same, and the currents add up. The total resistance is less than the smallest of them.
+$ \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}, \qquad R = \frac{R_1 R_2}{R_1 + R_2} | parallel connection
+Appliances in a flat are connected in parallel: each gets the full voltage and works independently of the others.
+A complex circuit is simplified step by step: a simple group is found, replaced with one resistance, and this is repeated.
+* Where the formulas come from
+In a series connection $U = U_1 + U_2$. Substitute $U = IR$ and cancel the common current, and the resistances add up. In a parallel one $I = I_1 + I_2$. Substitute $I = \frac{U}{R}$ and cancel the common voltage, and the reciprocals add up.
+* How current and voltage are shared
+In a series circuit the greater voltage is on the greater resistance. In a parallel one the greater current goes through the smaller resistance.
+$ \frac{U_1}{U_2} = \frac{R_1}{R_2}, \qquad \frac{I_1}{I_2} = \frac{R_2}{R_1} | the first is in series, the second in parallel
+* Equal resistors
+For $n$ equal resistors the calculation is quite simple.
+$ R = n R_1, \qquad R = \frac{R_1}{n} | in series and in parallel
+* A shorted section
+If the ends of a resistor are joined by a wire without resistance, the current goes through the wire. Such a resistor can be removed from the diagram.
+* Conservation laws inside
+In a series circuit charge does not gather anywhere, so there is one current. Energy is conserved too, so the voltages add up. At a node of a parallel circuit as many charges leave as arrive.
+* String of lights
+In old strings of lights the bulbs were connected in series: one burned out and all went off. But each got a small voltage. In a house this will not do: the TV would work only together with the kettle.
+* Kirchhoff’s rules
+Some circuits cannot be reduced to simple groups. Equations are written for them: the sum of the currents at a node is zero, and the sum of the voltages along a closed loop equals the sum of the EMFs. Then the system is solved.
+$ I_1 = I_2 + I_3 | node: as much flows out as flows in
+* Bridge
+If in a circuit of four resistors there is no voltage between the midpoints of the branches, the link between them is not needed. It can be removed, no current goes through it.
+$ \frac{R_1}{R_2} = \frac{R_3}{R_4} | condition of balance of a bridge
+! The formula with a product and a sum is only for two resistors. For three and more add the reciprocals.
+@ 203 | 26
+& In series
+| I = I_1 = I_2 | current
+| U = U_1 + U_2 | voltage
+| R = R_1 + R_2 + ... | resistance
+| U_1 = U\frac{R_1}{R_1 + R_2} | voltage divider
+& In parallel
+| U = U_1 = U_2 | voltage
+| I = I_1 + I_2 | current
+| \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + ... | resistance
+| I_1 = I\frac{R_2}{R_1 + R_2} | current divider
+& Equal ones
+| R = nR_1 | in series
+| R = \frac{R_1}{n} | in parallel
+~ What is the resistance of four resistors of 30, 60, 120 and 240 Ω connected in parallel?
+: Divide them into pairs. First: $\frac{30 \cdot 60}{90} = 20\ \text{Ω}$. Second: $\frac{120 \cdot 240}{360} = 80\ \text{Ω}$.
+: Together: $\frac{20 \cdot 80}{100} = 16\ \text{Ω}$. Less than the smallest, as it should be.
+~ Why does a parallel connection reduce the resistance?
+: Each new resistor is one more road for the current. At the same voltage the total current grows.
+: The current is greater, the voltage is the same, so the total resistance is smaller.
+? Resistors of 6 and 3 Ω are connected in parallel, and a resistor of 4 Ω in series with them. Find the total resistance.
+= 6 Ω
+> Parallel part: $R_{12} = \frac{6 \cdot 3}{6 + 3} = 2\ \text{Ω}$.
+> $R = 2 + 4 = 6\ \text{Ω}$
+? Lamps of 10 and 20 Ω are connected in series to 60 V. Find the current.
+= 2 A
+> $I = \frac{60}{10 + 20} = 2\ \text{A}$
+? Four equal resistors of 20 Ω were connected in parallel. Find the total resistance.
+= 5 Ω
+> $R = \frac{20}{4} = 5\ \text{Ω}$
+? In a string of lights the lamps are connected in series, and one burned out. What will happen to the others?
++ They will go out
+- They will shine brighter
+- Nothing will change
+> The circuit is broken, and the current has stopped in all the lamps.
+? A pair of parallel resistors of 12 and 4 Ω is connected in series with a resistor of 7 Ω. The voltage of the circuit is 20 V. Find the current through the 7 Ω resistor.
+= 2 A
+> Pair: $\frac{12 \cdot 4}{12 + 4} = 3\ \text{Ω}$. Whole circuit: $7 + 3 = 10\ \text{Ω}$.
+> $I = \frac{20}{10} = 2\ \text{A}$
+? A current of 2 A goes through parallel resistors of 12 and 4 Ω together. What current goes through the 4 Ω resistor?
+= 1.5 A
+> Voltage of the pair: $2 \cdot 3 = 6\ \text{V}$.
+> $I = \frac{6}{4} = 1.5\ \text{A}$
+
+# current/4 Measuring current and voltage
+An ammeter is put into a break in the circuit, in series, and a voltmeter in parallel with a section. An instrument must not change what it measures, so an ammeter has a very small resistance and a voltmeter a very large one.
+$ I_A = I, \qquad U_V = U | ideal instruments do not change the currents and voltages in the circuit
+* Shunt
+For an ammeter to measure a greater current, a small resistance called a shunt is put in parallel with it. Most of the current goes through it.
+$ R_\text{sh} = \frac{R_A}{n - 1} | $n$ shows how many times the range is extended; $R_A$ is the resistance of the ammeter
+* Where the shunt formula comes from
+The current $I$ can be let through the instrument, and $nI$ is needed in total. So $(n - 1)I$ will go through the shunt. The voltages are equal: $I R_A = (n - 1) I R_\text{sh}$. The current cancels.
+* Series resistance
+For a voltmeter to withstand a greater voltage, a large resistance is connected in series with it: the extra voltage drops on it.
+$ R_\text{m} = R_V (n - 1) | $R_V$ is the resistance of the voltmeter
+* Scale division and error
+The value of a division is found like this: the difference of two neighbouring numbers is divided by the number of gaps between them. An instrument cannot show more exactly than half a division.
+$ C = \frac{x_1 - x_2}{N} | value of a division; $N$ is the number of divisions between the numbers
+* The heart of an instrument is a galvanometer
+A galvanometer feels a very weak current. The pointer goes to the end of the scale at what is called the full-scale current. One such instrument is turned into both a voltmeter and an ammeter, only one resistor is needed.
+* A voltmeter from a galvanometer
+A large resistor is placed in series with it. At the greatest voltage exactly the full-scale current must pass through the instrument. The resistor is found from this.
+$ R_\text{m} = \frac{U_{max}}{I_0} - r | series resistor; $I_0$ is the full-scale current, $r$ is the resistance of the galvanometer
+* An ammeter from a galvanometer
+Almost all the current is sent round it, through a shunt. The voltages on the shunt and the instrument are equal.
+$ R_\text{sh} = \frac{I_0 r}{I_{max} - I_0} | shunt for measuring currents up to $I_{max}$
+* Multimeter
+A switch connects different resistors, and one instrument measures current, voltage and resistance in different ranges. A digital one has a chip instead of a pointer, but the shunts and series resistors remain. Always start from the coarsest range.
+! An ammeter must not be connected straight to a source: because of its small resistance a huge current will go through it, and it will burn out.
+@ 214 | 26
+& Voltmeter
+| R_\text{m} = r(n - 1) | extend the range $n$ times
+| R_V = R_\text{m} + r | total resistance of the voltmeter
+| I_V = \frac{U}{R_V} | current it takes from the circuit
+& Ammeter
+| R_\text{sh} = \frac{r}{n - 1} | extend the range $n$ times
+| R_A = \frac{r}{n} | resistance of the instrument with a shunt
+& Resistance with two instruments
+| R = \frac{U}{I} | the instruments are ideal
+| R = \frac{U}{I} - R_A | the ammeter’s own voltage is also measured by the voltmeter
+| R = \frac{U}{I - \frac{U}{R_V}} | the ammeter also measures the current of the voltmeter
+~ How to make a 10 V voltmeter from a 1 mA galvanometer?
+: The total resistance must be $\frac{10}{0.001} = 10000\ \text{Ω}$.
+: If the galvanometer has 100 Ω, the series resistor is $10000 - 100 = 9900\ \text{Ω}$.
+~ Why does a voltmeter show less than there was without it?
+: It is itself a conductor connected in parallel. The total resistance of the section fell a little, so the section gets a smaller share of the voltage.
+: The greater the resistance of the voltmeter compared with the section, the smaller the error.
+? An ammeter with a range of 0.5 A and a resistance of 0.19 Ω must measure currents up to 10 A. What shunt is needed?
+= 0.01 Ω
+> The range is extended $\frac{10}{0.5} = 20$ times.
+> $R_\text{sh} = \frac{0.19}{20 - 1} = 0.01\ \text{Ω}$
+? A voltmeter with a resistance of 2 kΩ is made for 10 V. What series resistance in kilohms is needed to measure up to 100 V?
+= 18 kΩ
+> $n = \frac{100}{10} = 10$
+> $R_\text{m} = 2 \cdot (10 - 1) = 18\ \text{kΩ}$
+? There are 5 divisions between the numbers 2 and 3 on the scale of an ammeter. Find the value of a division in amperes.
+= 0.2 A
+> $C = \frac{3 - 2}{5} = 0.2\ \text{A}$
+? A voltmeter shows 6 V, an ammeter shows 0.3 A. Find the resistance of the resistor.
+= 20 Ω
+> $R = \frac{6}{0.3} = 20\ \text{Ω}$
+? A shunt is 9 times smaller than the resistance of an ammeter. How many times was the range extended?
+= 10
+> The current through the shunt is 9 times greater than through the instrument: $9 + 1 = 10$.
+? A student connected an ammeter in parallel with a lamp by mistake. What will happen?
++ The lamp will go out, and the instrument may burn out
+- The lamp will shine brighter
+- The instrument will show the voltage
+> An ammeter has almost no resistance. It shorts the lamp, and all the current goes through the instrument.
+
+# current/5 Work and power of current
+A current does work: it heats, gives light, turns a motor. Power shows how much energy an appliance takes in a second.
+$ P = UI = I^2 R = \frac{U^2}{R} | $P$ is the power, W
+$ A = UIt = Pt | work of a current, J
+In a conductor all the work turns into heat. This is Joule’s law. That is why a thin wire glows at a large current.
+$ Q = I^2 R t | heat released, J
+The meter in a flat counts kilowatt-hours: 1 kWh equals 3.6 MJ.
+* Which formula to take
+If appliances are in series, the current is common and $P = I^2 R$ is convenient. If in parallel, the voltage is common and $P = \frac{U^2}{R}$ is convenient.
+* Two lamps
+A lamp is marked with its power at its working voltage. The more powerful the lamp, the smaller its resistance. So in a series connection the weaker one shines brighter.
+$ R = \frac{U^2}{P} | resistance of an appliance from its label, Ω
+* Motor
+In a motor not all the energy goes into heat: part becomes mechanical work. For it $UI$ is greater than $I^2 R$, and Ohm’s law in its simple form does not apply.
+$ UI = I^2 R + P_{\text{mech}} | power of a motor, W
+* Power lines
+Losses in wires grow as the square of the current. If the voltage is raised 10 times, the same power is carried by a current ten times smaller, and the losses fall 100 times.
+* Two independent discoveries
+Joule put a wire into water and measured how much it warmed up. Lenz did the same independently. Both found that the heat grows as the square of the current and in direct proportion to the resistance and time.
+* Why a conductor heats up
+The field speeds up electrons, they run into the ions of the lattice and give them energy. The ions swing more, and this is a growth of temperature.
+* The lamp is hot, the wire is cold
+The current in them is the same, but the resistance of the filament is hundreds of times greater than that of the wires. So almost all the heat is released in it. A bad contact in a socket is dangerous for the same reason: its resistance is large, and it glows.
+* Fuse
+A thin wire melts before the wiring overheats. A circuit breaker does the same but can be switched on again. A fuse must not be replaced with a thick wire: then the house will burn, not the fuse.
+! In a series connection the greater resistance heats up more, in a parallel one the smaller.
+@ 223, 248 | 28
+& Power
+| P = UI | always
+| P = I^2 R | sections in series
+| P = \frac{U^2}{R} | sections in parallel
+& Energy
+| A = UIt | work of a current
+| Q = I^2 Rt | heat
+| 1\ \text{kW} \cdot \text{h} = 3.6 \cdot 10^6\ \text{J} | unit of the meter
+& Heater
+| \eta Pt = cm\Delta T | boiling water
+| t = t_1 + t_2 | two coils in series: the times add up
+| t = \frac{t_1 t_2}{t_1 + t_2} | two coils in parallel
+& Transfer of energy
+| P_{\text{loss}} = \frac{P^2 r}{U^2} | losses in wires with the resistance $r$
+~ Why are power lines at such a high voltage?
+: To transfer the power $P$, the current $I = \frac{P}{U}$ is needed. The losses are $I^2 r = \frac{P^2 r}{U^2}$.
+: A wire can be made 2–3 times thicker, beyond that it is too heavy. But the voltage is raised from 10 to 500 kV, 50 times, and the losses fall 2500 times.
+~ How much will a forgotten lamp cost?
+: 60 W in a month: $0.06 \cdot 24 \cdot 30 = 43\ \text{kW} \cdot \text{h}$. An LED lamp of the same brightness takes 8 W, seven times less.
+? A kettle of 2 kW worked for 6 minutes. How many kilowatt-hours did it use?
+= 0.2 kW·h
+> Time in hours: $\frac{6}{60} = 0.1\ \text{h}$.
+> $A = Pt = 2 \cdot 0.1 = 0.2\ \text{kW} \cdot \text{h}$
+? Find the power of a lamp if at a voltage of 220 V the current through it is 0.5 A.
+= 110 W
+> $P = UI = 220 \cdot 0.5 = 110\ \text{W}$
+? How much heat will a resistor of 10 Ω release at a current of 2 A in 30 s?
+= 1200 J
+> $Q = I^2 R t = 2^2 \cdot 10 \cdot 30 = 1200\ \text{J}$
+? Why are power lines made high-voltage?
++ At the same power the current and losses are smaller
+- The current moves faster
+- The resistance of the wires falls
+> $P = UI$: the greater the voltage, the smaller the current. The losses $I^2 R$ then fall sharply.
+? Lamps “220 V, 60 W” and “220 V, 120 W” were connected in series. How many times greater is the power of the first?
+= 2
+> The current is common, so the powers are in the ratio of the resistances, and these are inverse to the powers on the labels.
+> $\frac{120}{60} = 2$
+? A motor with a winding of 2 Ω works from 24 V at a current of 3 A. What power goes into mechanical work?
+= 54 W
+> It takes from the supply: $24 \cdot 3 = 72\ \text{W}$. It heats the winding: $3^2 \cdot 2 = 18\ \text{W}$.
+> $72 - 18 = 54\ \text{W}$
+
+# current/6 Ohm’s law for a full circuit
+A battery keeps up a current: inside it outside forces separate the charges. Their work per unit of charge is called the electromotive force, EMF.
+$ I = \frac{\mathcal{E}}{R + r} | $\mathcal{E}$ is the EMF, V; $r$ is the internal resistance of the source, Ω
+Part of the EMF is lost inside the source, so the voltage on the outer circuit is smaller.
+$ U = \mathcal{E} - I r | voltage at the terminals of a source, V
+If the poles of a battery are joined by a wire without resistance, there is a short circuit. The current is limited only by the internal resistance and can be dangerously large.
+* Where the law comes from
+The work of the outside forces in the time $t$ is $\mathcal{E}It$, and all of it goes into heating the outer and inner parts: $I^2Rt + I^2rt$. Cancel $It$.
+$ \mathcal{E} = \frac{A_{\text{ext}}}{q} | EMF, V; $A_{\text{ext}}$ is the work of the outside forces, J
+* How to measure the EMF and $r$
+Two experiments with different outer resistances are needed. Two equations $U = \mathcal{E} - Ir$ give both unknowns.
+* A battery of cells
+Cells in series add up their EMFs, but their internal resistances too. In parallel the EMF stays the same, and the internal resistance falls.
+$ I = \frac{n \mathcal{E}}{R + n r} | $n$ equal cells in series
+* When the power is greatest
+The outer circuit gets the most power if its resistance equals the internal one. But the efficiency is then only 50 %, so radio devices are matched in this way, not power stations.
+$ P_{max} = \frac{\mathcal{E}^2}{4r}, \qquad \eta = \frac{R}{R + r} | greatest useful power and efficiency of a source
+* How a battery works
+Zinc dissolves in an acid or paste, its ions leave, and the electrons stay on the plate, this is the minus. A carbon rod serves as the plus. The chemical reaction drives charges against the field while there is enough zinc.
+* Two extreme cases
+Open circuit: nothing is connected, there is no current, the voltage equals the EMF. Short circuit: the outer resistance is zero, the voltage is zero, the current is the greatest.
+$ I_{\text{sc}} = \frac{\mathcal{E}}{r} | short-circuit current
+The internal resistance of a car battery is thousandths of an ohm, the short-circuit current is over 2000 A. A spanner that falls on the terminals will weld to them and glow.
+* Load line
+The graph of voltage against current is a segment. It begins with the EMF on the vertical axis and ends with the short-circuit current on the horizontal one. The slope shows the internal resistance.
+* Why a “flat” battery still shows 1.5 V
+With a voltmeter there is almost no current, and the full EMF is seen. But the internal resistance of an old battery has grown. Connect a lamp, and almost all the voltage is lost inside. It must be tested under a load.
+! A voltmeter will show almost the exact EMF only when nothing else is connected to the source.
+@ 163, 234, 248 | 27 и 28
+& Current and voltage
+| I = \frac{\mathcal{E}}{R + r} | current
+| U = \mathcal{E} - Ir | voltage at the terminals
+| U = \mathcal{E}\frac{R}{R + r} | the same through the resistances
+| I_{\text{sc}} = \frac{\mathcal{E}}{r} | short circuit
+& Two experiments
+| r = \frac{U_1 - U_2}{I_2 - I_1} | internal resistance
+| \mathcal{E} = U_1 + I_1 r | EMF
+& Power
+| P_{\text{tot}} = \mathcal{E}I | total power of the source
+| P = I^2 R = \frac{\mathcal{E}^2 R}{(R + r)^2} | useful
+| P_{max} = \frac{\mathcal{E}^2}{4r} | at $R = r$
+& Battery
+| I = \frac{n\mathcal{E}}{R + nr} | $n$ in series
+| I = \frac{\mathcal{E}}{R + \frac{r}{n}} | $n$ in parallel
+~ Why is the useful power greatest at R = r?
+: Write $P = \frac{\mathcal{E}^2}{\frac{(R + r)^2}{R}}$. The denominator is $R + 2r + \frac{r^2}{R}$.
+: The sum $R + \frac{r^2}{R}$ is smallest when its terms are equal, that is $R = r$. Then the denominator is $4r$.
+~ When are cells connected in parallel?
+: If $R$ is much greater than $r$, a series connection is better: the current grows almost $n$ times.
+: If $R$ is much smaller than $r$, a series connection gives nothing: both the EMF and the resistance grew $n$ times. Then the cells are connected in parallel, and the current grows $n$ times.
+? A battery with an EMF of 12 V and an internal resistance of 1 Ω feeds a lamp of 5 Ω. Find the voltage on the lamp.
+= 10 V
+> Current: $I = \frac{12}{5 + 1} = 2\ \text{A}$.
+> $U = IR = 2 \cdot 5 = 10\ \text{V}$
+? The EMF of a battery is 4.5 V, the internal resistance is 0.5 Ω, the outer one is 4 Ω. Find the current.
+= 1 A
+> $I = \frac{4.5}{4 + 0.5} = 1\ \text{A}$
+? The EMF of a car battery is 12 V, the internal resistance is 0.05 Ω. Find the short-circuit current.
+= 240 A
+> $I = \frac{12}{0.05} = 240\ \text{A}$
+? Why do the headlights get dimmer when a car engine is started?
++ A large current increases the losses inside the battery
+- The EMF of the battery disappears
+- The starter takes the current from the headlights for ever
+> The starter takes a huge current. The losses $Ir$ grow, and the voltage at the terminals falls.
+? At a current of 1 A the voltage of a battery is 5 V, at 3 A it is 3 V. Find the internal resistance.
+= 1 Ω
+> The voltage fell by $5 - 3 = 2\ \text{V}$ when the current grew by $3 - 1 = 2\ \text{A}$.
+> $r = \frac{2}{2} = 1\ \text{Ω}$
+? Three cells with an EMF of 1.5 V and an internal resistance of 0.2 Ω were connected in series. The outer resistance is 3 Ω. Find the current.
+= 1.25 A
+> $I = \frac{3 \cdot 1.5}{3 + 3 \cdot 0.2} = 1.25\ \text{A}$
+
+# media/1 Current in metals
+< electrodynamics/current/2
+In a metal the outer electrons of the atoms are free and move through the whole piece. They are called an electron gas. When there is a field, the electrons slowly shift against it.
+Resistance arises because electrons collide with the vibrating ions of the lattice. The hotter the metal, the stronger the vibrations and the greater the resistance.
+$ R = R_0 (1 + \alpha t) | $R_0$ is the resistance at 0 °C; $\alpha$ is the temperature coefficient, 1/°C; $t$ is the temperature, °C
+In some metals the resistance disappears completely at a very low temperature. This is superconductivity. In such a ring a current can flow for years without a battery.
+* What carries the current
+A current was passed for years through a contact of copper and aluminium, and the metals did not mix. So the ions stay in place. And a coil stopped suddenly gave a push of current: the electrons went on moving by inertia.
+* Why Ohm’s law is true
+The field speeds up an electron, a collision with an ion stops it. The stronger the field, the greater the average speed, so the current is proportional to the voltage.
+* Resistivity and temperature
+It grows by the same linear law as resistance. A resistance thermometer works on this: a platinum wire measures from –260 to 1000 °C.
+$ \rho = \rho_0 (1 + \alpha t) | $\rho_0$ is the resistivity at 0 °C
+* Superconductors
+They are used in strong magnets for scanners and accelerators. The difficulty is that the metal must be kept almost at absolute zero, although for some ceramics liquid nitrogen is enough.
+* Riecke’s experiment
+In 1901 Riecke stacked three cylinders: copper, aluminium, copper. For a year a current went through them, millions of coulombs passed. The metals did not change or get into each other. So it is not atoms that carry the charge.
+* Tolman and Stewart’s experiment
+A coil with a long wire was spun and suddenly stopped. The electrons flew on by inertia, like passengers in a braking tram. A galvanometer showed a push of current, and the ratio of charge to mass was found from it, exactly that of the electron.
+* Two speeds
+Electrons rush about at random at about 100 km/s but on average go nowhere. The field adds a tiny common drift, a fraction of a millimetre per second. It is called drift, and it is the current.
+* How superconductivity was discovered
+In 1911 Kamerlingh Onnes cooled mercury with liquid helium. At 4.1 K the resistance did not decrease but disappeared in a jump. Lead is superconducting below 7.2 K, niobium at about 9 K.
+A superconductor pushes out a magnetic field, so a small magnet floats in the air above it.
+! A light bulb most often burns out when it is switched on: a cold filament has a small resistance, and the current is very large in the first moment.
+@ 395 | 29
+& Electrons
+| I = envS | current through the drift speed
+| n = \frac{\rho_\text{m} N_A}{M} | concentration; $\rho_\text{m}$ is the density of the metal
+| v_\text{th} = \sqrt{\frac{3kT}{m}} | thermal speed by the classical estimate
+& Temperature
+| R = R_0(1 + \alpha t) | resistance; $R_0$ is that at 0 °C
+| \alpha = \frac{R - R_0}{R_0 t} | temperature coefficient
+| \frac{R_2}{R_1} = \frac{1 + \alpha t_2}{1 + \alpha t_1} | two temperatures
+| t = \frac{R - R_0}{\alpha R_0} | resistance thermometer
+~ What is the temperature of a lamp filament?
+: Cold filament: 40 Ω at 20 °C. Hot: the lamp has 220 V and 0.45 A, that is 490 Ω. For tungsten $\alpha \approx 0.0048 1/°C$.
+: $\frac{490}{40} = \frac{1 + 0.0048t}{1 + 0.0048 \cdot 20}$. Hence $1 + 0.0048t \approx 13.4$ and $t \approx 2600 °C$.
+~ Why do metals conduct both current and heat well?
+: In both cases free electrons do the work. They carry charge under the action of the field and energy from the hot end to the cold one.
+: So the order is almost the same: silver, copper, gold, aluminium. Insulators conduct both badly, although there is an exception, diamond.
+? The resistance of a copper wire at 0 °C is 50 Ω. What will it be at 100 °C? The coefficient is 0.004 1/°C.
+= 70 Ω
+> $R = 50 \cdot (1 + 0.004 \cdot 100) = 70\ \text{Ω}$
+? The resistance of the filament of a cold lamp is 40 Ω, of a hot one 480 Ω. How many times is the current at switching on greater than the working one?
+= 12
+> The voltage is the same: $\frac{480}{40} = 12$.
+? At what temperature is the resistance of a wire twice that at 0 °C? The coefficient is 0.005 1/°C.
+= 200 °C
+> $1 + 0.005 t = 2$, hence $t = \frac{1}{0.005} = 200$.
+? What happens to the resistance of a metal when it is heated?
++ It grows
+- It falls
+- It does not change
+> The ions of the lattice vibrate more and get in the way of electrons more often.
+? The resistance of a tungsten filament is 20 Ω at 0 °C and 230 Ω at work. Find its temperature. The coefficient is 0.005 1/°C.
+= 2100 °C
+> From $R = R_0(1 + \alpha t)$ we find the temperature.
+> $t = \frac{230 - 20}{20 \cdot 0.005} = 2100 °C$
+? The voltage on a wire is constant, and the wire was heated. What happened to the current?
++ It fell
+- It grew
+- It did not change
+> The resistance of a metal grows when it is heated, and the current becomes smaller.
+
+# media/2 Current in electrolytes
+Solutions and melts of salts, acids and alkalis conduct current. They are called electrolytes. In water the molecules break up into ions, positive and negative.
+Positive ions go to the cathode, negative ones to the anode. A substance is released at the electrodes. This is electrolysis.
+$ m = k I t | Faraday’s law: $k$ is the electrochemical equivalent, kg/C
+$ k = \frac{M}{n F} | $M$ is the molar mass; $n$ is the charge of the ion; $F = 96500\ \text{C}/\text{mol}$
+This is how aluminium and pure copper are made and how metal is coated with chrome or gold.
+* Why molecules break up
+Water molecules are themselves like small dipoles. They surround an ion of salt and tear it away from its neighbour. When ions meet, they can join again, and equilibrium is reached in the solution.
+* Combined Faraday’s law
+Substitute one formula into the other, and the mass is expressed at once through the molar mass and the charge of the ion.
+$ m = \frac{M I t}{n F} | mass of substance on an electrode, kg
+* The meaning of Faraday’s number
+It is the charge of one mole of electrons: the Avogadro constant times the charge of the electron. Electrolysis gave the first estimate of the charge of the electron.
+$ F = e N_A | Faraday constant, C/mol
+* Uses
+Refining is the purification of copper. Electroplating is a thin coating with another metal. Electroforming is an exact metal copy of an object. An accumulator works on these reactions too, only in both directions.
+* Dry salt and salt water
+Dry salt does not conduct current, and pure water hardly does. But their solution conducts well. Molten salt conducts without water too. What is needed is ions that can move.
+* Why water tears salt apart
+Salt is held by the attraction of ions of different signs. In water this attraction becomes 81 times weaker. Thermal motion is now enough to separate them. This is called electrolytic dissociation.
+* What happens at the electrodes
+A copper ion comes to the cathode without two electrons, receives them and settles on the cathode as an atom. The red layer grows. At the anode, on the contrary, electrons are given away. Positive ions are called cations, negative ones anions.
+* A metal dearer than gold
+Aluminium was obtained in the 1820s, but it was so hard to extract by chemistry that spoons made of it were given to guests of honour. In 1886 people learned to get it by electrolysis of a melt, and it became cheap. Plants are built next to power stations: a tonne takes about 15 000 kWh.
+! When an electrolyte is heated, its resistance falls, not grows: there are more ions, and they move more easily.
+@ 417 | 29
+& Mass
+| m = kIt | Faraday’s first law
+| m = kq | through the charge that passed
+| k = \frac{M}{nF} | second law; $n$ is the valency
+| m = \frac{MIt}{nF} | combined law
+& Number of particles
+| N = \frac{It}{ne} | how many atoms were released
+| F = eN_A \approx 96500\ \text{C}/\text{mol} | charge of a mole of electrons
+& Coating
+| h = \frac{kIt}{\rho S} | thickness of the layer; $S$ is the area, $\rho$ is the density of the metal
+| t = \frac{\rho S h}{kI} | time of coating
+& Energy
+| A = Uq = \frac{Um}{k} | how much energy the mass $m$ takes
+~ How much copper will settle in an hour at a current of 5 A?
+: Copper: $M = 0.064\ \text{kg}/\text{mol}$, $n = 2$. The charge is $q = 5 \cdot 3600 = 18000\ \text{C}$.
+: $m = \frac{0.064 \cdot 18000}{2 \cdot 96500} \approx 0.006\ \text{kg}$, that is 6 g.
+~ How was the charge of the electron found from electrolysis?
+: Releasing a mole of a monovalent substance always takes 96500 C. A mole has $6.02 \cdot 10^{23}$ ions.
+: Each has $\frac{96500}{6.02 \cdot 10^{23}} \approx 1.6 \cdot 10^{-19}\ \text{C}$. An ion with a valency of 2 carries twice as much. This showed that charge comes in portions.
+? How much copper will be released in 1000 s at a current of 5 A? For copper 0.33 mg/C, give the answer in grams.
+= 1.65 g
+> $m = kIt = 0.33 \cdot 5 \cdot 1000 = 1650\ \text{mg}$
+> This is $\frac{1650}{1000} = 1.65\ \text{g}$.
+? In what time will a current of 2 A deposit 2.24 g of silver? For silver 1.12 mg/C.
+= 1000 s
+> $t = \frac{m}{kI} = \frac{2240}{1.12 \cdot 2} = 1000\ \text{s}$
+? The current was increased 3 times and the time reduced 2 times. How many times did the mass of the substance grow?
+= 1.5
+> The mass is proportional to $It$: $\frac{3}{2} = 1.5$.
+? Pure water hardly conducts current, but salt water does. Why?
++ Salt water has many ions
+- Salt is a metal
+- Salt water has free electrons
+> Salt breaks up into ions, and they carry the charge.
+? What charge is needed to release 1 mol of hydrogen $H_2$? A hydrogen ion has one charge, give the answer in kilocoulombs.
+= 193 kC
+> There are two atoms in a molecule, each needs one electron: 2 mol of electrons.
+> $q = 2 \cdot 96.5 = 193\ \text{kC}$
+? How many grams of nickel will a current of 9.65 A deposit in 1000 s? The molar mass is 59 g/mol, the ion has two charges. Round to hundredths.
+= 2.95 g
+> $m = \frac{59 \cdot 9.65 \cdot 1000}{2 \cdot 96500} = 2.95\ \text{g}$
+
+# media/3 Current in gases
+An ordinary gas has no free charges and does not conduct current. For a current to flow, molecules must be split into ions and electrons. Heating, ultraviolet light or radiation do this.
+If the field is strong, an electron has time to speed up and knocks new electrons out of molecules itself. Their number grows like an avalanche, and the discharge becomes self-sustained.
+$ e E \lambda \ge W_\text{i} | $\lambda$ is the path of an electron between collisions, m; $W_\text{i}$ is the energy needed to tear off an electron
+Lightning is a spark discharge, welding an arc one, the light of advertising tubes a glow one. A gas in which almost all molecules have broken up into charges is called plasma. Stars consist of it.
+* Two kinds of discharge
+A non-self-sustained discharge goes only while an outside ioniser works, for example a flame. A self-sustained one keeps itself going: electrons speed up and knock out new ones.
+* Graph of the current
+At first the current grows with the voltage. Then it stops: all the ions the ioniser creates already reach the electrodes. This is the saturation current. At a still higher voltage an avalanche begins, and the current grows sharply.
+* Four kinds of self-sustained discharge
+Spark: a short flash at high voltage. Arc: bright and hot, at a large current. Glow: in a thin gas. Corona: a weak glow near a point, it can be heard under high-voltage wires.
+* Condition of ionisation
+Between collisions the field must give an electron at least the ionisation energy. In a thin gas the path is longer, so a discharge is easier to start.
+$ E \lambda = \varphi_\text{i} | $\varphi_\text{i}$ is the ionisation potential, V; $\lambda$ is the path between collisions, m
+* A flame between plates
+A charged electrometer is connected to two plates in the air. The pointer stands still. Bring a match, and the pointer falls: the hot gas has become a conductor. Take the flame away, and the ions and electrons will join again. This is recombination.
+* Avalanche
+One electron knocks out a second on its way, two knock out two more, then eight, sixteen. For the discharge not to die out, new electrons are needed at the cathode. Positive ions knock them out when they hit it.
+* Discharges around us
+Glow: in neon signs, the colour depends on the gas. Corona: near points and in laser printers, where it charges the paper. Arc: in welding, the temperature is above 4000 °C, and the light is dangerous for the eyes.
+* Geiger listens to particles
+In a Geiger counter the voltage is slightly below breakdown. One fast particle flies through, leaves a few ions, and at once there is an avalanche, a click. This is how radioactive particles are counted.
+* Plasma
+In plasma almost all atoms are ionised. On the whole it is neutral but conducts current perfectly and obeys a magnetic field. More than 99 % of the visible matter of the Universe consists of it.
+! Thunder is not clouds hitting each other but a sudden expansion of air heated by lightning to tens of thousands of degrees.
+@ 471 | 29
+& Starting a discharge
+| eE\lambda \ge W_\text{i} | the electron has gained the energy for ionisation
+| U_\text{s} = \frac{W_\text{i} d}{e\lambda} | ignition voltage; $d$ is the distance between the electrodes
+| W_\text{i} = \frac{mv^2}{2} | speed the electron needs
+& Non-self-sustained discharge
+| I_\text{s} = eN_1 | saturation current; $N_1$ is the number of ion pairs per second
+& Avalanche
+| N = 2^k | electrons after $k$ steps
+& Lightning
+| U = Ed | voltage between a cloud and the ground
+| W = \frac{qU}{2} | energy of the discharge
+~ Why is a discharge easier to start in a thin gas?
+: Fewer molecules mean a longer path $\lambda$ between collisions. In this time an electron gains enough energy even in a weak field.
+: But if almost everything is pumped out, an electron will reach the anode without meeting anyone. There is nothing to ionise, and again there is no discharge. So there is a most convenient pressure.
+~ What energy does lightning have?
+: Let a charge of 20 C be carried at a voltage of 100 MV. $W = \frac{20 \cdot 10^8}{2} = 10^9\ \text{J}$.
+: This is about 280 kWh, a month of life of one flat. But the discharge lasts thousandths of a second, so the power is enormous.
+? The voltage between a cloud and the ground is 100 MV, lightning carried a charge of 20 C. What energy was released in megajoules? Take the voltage as constant.
+= 2000 MJ
+> $W = qU = 20 \cdot 100 = 2000\ \text{MJ}$
+? Thunder was heard 6 s after the flash. How far away did the lightning strike? The speed of sound is 340 m/s.
+= 2040 m
+> Light arrives almost at once: $s = 340 \cdot 6 = 2040\ \text{m}$.
+? In a collision every electron knocks out one more. How many electrons will come from one after 10 such steps?
+= 1024
+> The number doubles at every step: $2^{10} = 1024$.
+? How can ordinary air be made to conduct current?
++ Bring a flame to it
+- Cool it
+- Remove the dust from it
+> A flame heats the air and splits molecules into ions and electrons.
+? The ionisation potential of mercury is 10.4 V, the path of an electron between collisions is 0.1 mm. What field strength is needed? Give the answer in kV/m.
+= 104 kV/m
+> $E = \frac{10.4}{10^{-4}} = 104000\ \text{V}/\text{m}$
+> $\frac{104000}{1000} = 104\ \text{kV}/\text{m}$
+? The voltage on a tube is increased, but the current does not grow. Why?
++ All the ions created already reach the electrodes
+- The gas stopped conducting current
+- The electrons stopped
+> This is saturation. No more charges can reach the electrodes than the ioniser gives.
+
+# media/4 Current in vacuum
+There are no charges in a vacuum, so by itself it does not conduct current. But a glowing metal gives off electrons. This is thermionic emission: fast electrons leave the metal as molecules evaporate from water.
+If a plate with a positive potential is placed nearby, the electrons will fly to it. No current goes the other way. This is how a vacuum diode works.
+$ \frac{m v^2}{2} = e U | speed of an electron that has passed the voltage $U$
+A beam of electrons is easy to control with an electric and a magnetic field. X-ray tubes and electron microscopes are based on this.
+* Work function
+Energy is needed to tear an electron out of a metal. It comes from heating, light, a strong field or impacts of other particles.
+$ \frac{m v^2}{2} \ge A_{\text{w}} | condition for an electron to leave; $A_{\text{w}}$ is the work function
+* Graph of a diode
+As the voltage grows, the current grows and then reaches saturation: the anode collects all the electrons the cathode gives off. For a greater current the cathode must be heated more.
+* Cathode-ray tube
+Electrons speed up, gather into a beam and fly between two pairs of plates. The voltage on the plates deflects the beam vertically and horizontally, and it draws a glowing line on the screen. Oscilloscopes and old TVs worked like this.
+* Properties of beams
+An electron beam heats a target, makes a phosphor glow and gives X-rays when it is stopped suddenly.
+* Edison and the lamp
+In the 1880s Edison was looking for the reason why lamps quickly turn black and burn out. He sealed a plate into the bulb and noticed a current between it and the glowing filament. The explanation was found later: the filament gives off electrons.
+* Why not every electron leaves
+The average thermal energy of an electron is tens of times less than the work function. But a few have much more than the average, and they break away. Heating sharply increases their number. Cathodes are coated with barium oxides: their work function is about 1 eV instead of 4.5 eV for tungsten.
+* A cloud near the cathode
+Electrons that have left hang near the cathode and repel the next ones. At a low voltage not all reach the anode. So the graph of the current first grows faster than a straight line and then flattens at saturation.
+* Rectifier
+A diode lets current through only one way. From an alternating current it cuts out the halves of one sign. Until the 1960s vacuum tubes did this work, now semiconductors do.
+* Oscilloscope
+A sawtooth voltage is applied to the horizontal plates: the beam runs evenly from left to right and returns at once. The signal goes to the vertical ones. The beam draws a graph of voltage against time.
+! It is convenient to measure the energy of particles in electronvolts: an electron gains 1 eV in passing a voltage of 1 V.
+@ 434 | 29
+& Leaving the metal
+| \frac{mv^2}{2} \ge A_{\text{w}} | an electron leaves the metal
+| 1\ \text{eV} = 1.6 \cdot 10^{-19}\ \text{J} | unit of the work function
+& Acceleration
+| eU = \frac{mv^2}{2} | energy at the anode
+| v = \sqrt{\frac{2eU}{m}} | speed at the anode
+| I_\text{s} = eN_1 | saturation; $N_1$ is the number of electrons from the cathode per second
+& Deflection by plates
+| t = \frac{l}{v} | time of flight between plates $l$ long
+| y = \frac{eU_y l^2}{2md v^2} | deflection; $U_y$ is the voltage, $d$ is the gap between the plates
+| y = \frac{U_y l^2}{4dU} | the same through the accelerating voltage $U$
+& Power of a beam
+| P = UI | heat at the anode every second
+~ Why does the deflection of the beam not depend on the mass of the particle?
+: Speed after acceleration: $v^2 = \frac{2eU}{m}$. Substitute into the formula of deflection: $y = \frac{eU_y l^2}{2md} \cdot \frac{m}{2eU} = \frac{U_y l^2}{4dU}$.
+: The mass and charge cancelled. A proton with the same voltage would be deflected equally, it would only fly longer.
+~ How are X-rays obtained?
+: Electrons are accelerated by tens of kilovolts and hit a metal. In a sudden stop part of the energy goes into radiation, the rest into heat.
+: More than 98 % of the energy is heat, so the anode is made of tungsten and cooled.
+? What energy in electronvolts will an electron gain in passing a voltage of 5 kV?
+= 5000 eV
+> One volt gives an electron 1 eV, so the energy is 5000 eV.
+? To what speed will a voltage of 182 V accelerate an electron? The ratio is $\frac{e}{m} = 1.76 \cdot 10^{11}$ C/kg. Give the answer in thousands of km/s, round to a whole number.
+= 8 thousand km/s
+> $v = \sqrt{2 \cdot 1.76 \cdot 10^{11} \cdot 182} = 8 \cdot 10^6\ \text{m}/\text{s}$
+> This is $\frac{8 \cdot 10^6}{10^6} = 8$ thousand km/s.
+? The voltage was increased 4 times. How many times did the speed of the electrons grow?
+= 2
+> The speed is proportional to the root of the voltage: $\sqrt{4} = 2$.
+? Why is the cathode heated in a vacuum tube?
++ So that electrons fly out of it
+- To reduce its resistance
+- To make it shine brighter
+> When heated, some of the electrons get enough energy to leave the metal.
+? The speed of electrons in a tube is $6 \cdot 10^7$ m/s, the distance from the anode to the screen is 30 cm. In how many nanoseconds will they get there?
+= 5 ns
+> $t = \frac{0.3}{6 \cdot 10^7} = 5 \cdot 10^{-9}\ \text{s}$
+> $\frac{5 \cdot 10^{-9}}{10^{-9}} = 5\ \text{ns}$
+? The voltage on a vacuum diode is increased, but the current no longer grows. How can it be increased?
++ Heat the cathode more
+- Heat the anode more
+- Swap the poles
+> All the electrons already reach the anode. The cathode must give off more of them.
+
+# media/5 Semiconductors
+Silicon and germanium conduct current worse than metals but better than insulators. When heated or lit, their resistance falls sharply: more free charges appear.
+When an electron leaves its place, a hole remains. A neighbouring electron can take it, and the hole shifts like a positive charge.
+Impurities change the properties of a crystal. Arsenic gives extra electrons, and we get a semiconductor of $n$-type. Indium gives holes, $p$-type.
+$ I = I_n + I_p | the current consists of the motion of electrons and holes
+At the boundary of the two types there is a $p$–$n$ junction. It lets current through only one way. Diodes, transistors, LEDs and solar cells are built on it.
+* How a pair is born
+A silicon atom has four outer electrons, each bonded with a neighbour. Heat or light breaks a bond, and an electron and a hole appear together. In a pure crystal there are equal numbers of them.
+* Donors and acceptors
+An atom with five outer electrons gives away the extra one, it is a donor. An atom with three takes an electron from its neighbour, it is an acceptor. The crystal stays neutral.
+* How a junction works
+At the boundary electrons and holes meet and disappear, and a layer without free charges is left. If the plus of a battery is connected to the $p$-region, the layer narrows and current flows. The other way round the layer grows, and the current is almost zero.
+$ I_{\text{fwd}} \gg I_{\text{rev}} | the forward current through a junction is much greater than the reverse one
+* Instruments
+A thermistor feels temperature, a photoresistor feels light. A diode rectifies alternating current. A transistor with two junctions amplifies a signal and serves as a switch: a processor has billions of them.
+* Why silicon
+In an insulator an electron needs 5 eV or more to break away from its atom, in silicon about 1.1 eV, in germanium 0.7 eV. At room temperature a cubic metre of silicon already has $10^{16}$ free electrons. For a metal this is negligible, for an insulator it is a lot.
+Silicon is obtained from sand, it is cheap and forms a strong layer of oxide. Tens of billions of transistors are placed on a crystal the size of a fingernail.
+* A pinch of impurity
+One atom of phosphorus per million atoms of silicon is enough for the conductivity to grow millions of times. So the crystal is first purified almost completely, and then exactly as much is added as is needed.
+* Why a junction blocks
+Electrons have gone from the $n$-region to the $p$-region, holes the other way. Fixed ions remain at the boundary: plus in $n$, minus in $p$. Their field stops further passage. An outer battery either weakens this field or strengthens it.
+* Light into current and back
+Light that hits a junction creates a pair, and the field takes the electron and the hole to different sides. A current appears: this is a solar cell. In an LED it is the other way round: an electron and a hole join and give their energy as light.
+! When heated, the resistance of a semiconductor falls, and that of a metal grows. This is how they are told apart.
+@ 451 | 29
+& Carriers
+| n = p | pure crystal
+| n \gg p | $n$-type: an impurity with five electrons
+| p \gg n | $p$-type: an impurity with three electrons
+| I = I_n + I_p | total current
+& Diode
+| U > U_0 | forward connection: current flows; for silicon $U_0 \approx 0.6\ \text{V}$
+| I \approx 0 | reverse connection
+| I = \frac{U - U_0}{R} | current through a diode and a resistor in series
+& Light
+| h\nu \ge \Delta E | light creates a pair; $\Delta E$ is the energy of breaking a bond
+~ Why does the resistance fall several times when heated?
+: In a metal the number of electrons is constant, only the obstacles grow. In a semiconductor the number of carriers itself grows, and very quickly.
+: Heat silicon by 10 °C and there will be about twice as many free electrons. The obstacles grow too, but much less.
+~ How to get direct current from a socket with diodes?
+: One diode lets through only half of a wave. A bridge of four diodes sends both halves the same way.
+: A capacitor charges at the peaks and gives its charge back in the gaps. The voltage becomes almost even. Any charger is built like this.
+? An LED has a voltage of 2 V at a current of 20 mA, the battery is 5 V. What resistance must be connected in series?
+= 150 Ω
+> The resistor is left with $5 - 2 = 3\ \text{V}$.
+> $R = \frac{3}{0.02} = 150\ \text{Ω}$
+? The resistance of a thermistor is 1000 Ω at 20 °C, and it halves for every 25 °C of heating. What will it be at 70 °C?
+= 250 Ω
+> Heating by 50 °C is two steps: $R = \frac{1000}{2^2} = 250\ \text{Ω}$.
+? A solar panel of 2 m² gives 400 W under light of 1000 W per square metre. Find its efficiency.
+= 20 %
+> The panel receives $1000 \cdot 2 = 2000\ \text{W}$.
+> $\eta = \frac{400}{2000} \cdot 100 = 20 \%$
+? What does a diode do?
++ Lets current through one way
+- Amplifies current
+- Stores charge
+> A $p$–$n$ junction is open for a current of one direction and closed for the other.
+? In pure germanium there is one free electron per $10^{9}$ atoms. How many free electrons are there in a piece of $4 \cdot 10^{22}$ atoms? Give the answer in units of $10^{13}$.
+= 4
+> $N = \frac{4 \cdot 10^{22}}{10^9} = 4 \cdot 10^{13}$
+> $\frac{4 \cdot 10^{13}}{10^{13}} = 4$
+? Atoms with five outer electrons were added to silicon. What type of conductivity will result?
++ $n$-type
+- $p$-type
+- The current will disappear
+> Four electrons will go into bonds, the fifth will become free. The main carriers are electrons.
+
+# magnetism/1 Magnetic flux density
+< electrodynamics/current/1
+A magnetic field is created by moving charges: a current in a wire or electrons in a magnet. The field acts on other currents and magnets. Its strength is described by magnetic induction.
+$ B = \frac{F_{max}}{I l} | $B$ is the induction, T; $F_{max}$ is the greatest force on a wire $l$ long with the current $I$
+Magnetic field lines are always closed: they have neither a beginning nor an end. Outside a magnet they go from the north pole to the south one.
+The right-hand rule gives the direction of the field of a straight current: the thumb along the current, the other fingers show which way the lines curl.
+$ B = \frac{\mu_0 I}{2 \pi r} | field of a straight wire; $\mu_0 = 4 \pi \cdot 10^{-7}\ \text{N}/\text{A}^2$; $r$ is the distance to it, m
+* History of the discovery
+In 1820 Ørsted noticed that a compass needle turns near a wire with a current. This is how the connection between electricity and magnetism was found. Ampère soon showed that two currents act on each other too.
+* Field of a loop and a coil
+Hold a coil with your right hand so that the fingers go along the current, and the thumb will point to the north pole. Inside a long coil the field is uniform, outside it is like that of a bar magnet.
+$ B = \frac{\mu_0 I}{2R}, \qquad B = \mu_0 \frac{N I}{l} | in the centre of a loop of radius $R$ and inside a coil $l$ long with $N$ turns
+* Adding fields
+The inductions of several currents are added as vectors.
+$ \vec{B} = \vec{B}_1 + \vec{B}_2 | principle of superposition
+* The Earth’s field
+The Earth is a large magnet. Its field deflects particles from the Sun, and near the poles they cause auroras. The north end of a needle points north because the south magnetic pole is there.
+* A case at a lecture
+They say that Ørsted’s students noticed the needle near the wire. He was showing how a current heats a wire, and a compass lay nearby. The needle jerked when the current was switched on. Before that electricity and magnetism were thought to be different phenomena.
+* How a field is measured
+A short wire with a current is turned until the force is greatest. The force grows with the current and with the length. It is divided by them, and what remains describes the field itself.
+The Earth’s field is about $5 \cdot 10^{-5}\ \text{T}$, that of a fridge magnet 0.01 T, of a scanner 1.5–3 T.
+* Iron filings
+Filings become magnetised and line up in chains along the lines. They show that the lines of a wire are circles, and those of a coil are like those of a bar magnet.
+* Two kinds of fields
+The lines of an electrostatic field begin and end on charges. The lines of a magnetic one are closed: nobody has found magnetic charges. Such a field is called a vortex field.
+! The poles of a magnet cannot be separated. If it is sawn in two, there will be two magnets, each with two poles.
+@ 261, 280 | 30
+& Field of currents
+| B = \frac{\mu_0 I}{2\pi r} | long straight wire
+| B = \frac{\mu_0 I}{2R} | centre of a loop
+| B = \frac{\mu_0 NI}{2R} | centre of a flat coil of $N$ turns
+| B = \mu_0 nI | inside a solenoid; $n = \frac{N}{l}$ is the number of turns per metre
+& Definition
+| B = \frac{F_{max}}{Il} | through the force on a wire
+| B = \frac{M_{max}}{IS} | through the torque that turns a loop
+& Addition
+| B = B_1 \pm B_2 | fields along one straight line
+| B = \sqrt{B_1^2 + B_2^2} | fields at a right angle
+~ Where between two wires is the field zero?
+: If the currents flow the same way, the fields between the wires are directed towards each other: $\frac{I_1}{x} = \frac{I_2}{d - x}$.
+: Hence $x = \frac{I_1 d}{I_1 + I_2}$. With equal currents it is exactly in the middle. If the currents are opposite, the fields between the wires add up, and there is no zero there.
+~ Why is a solenoid with a current like a magnet?
+: Inside, the field of every turn has the same direction, and the turns help each other. Outside, the fields almost cancel.
+: In a magnet tiny currents in the atoms play the same part. Where they meet, they cancel, and along the edge there remains one large current, as it were, as in a solenoid.
+? The greatest force on a wire 0.2 m long with a current of 5 A in a magnetic field is 0.1 N. Find the induction.
+= 0.1 T
+> $B = \frac{F}{Il} = \frac{0.1}{5 \cdot 0.2} = 0.1\ \text{T}$
+? Find the induction of the field at a distance of 10 cm from a wire with a current of 50 A. Give the answer in microteslas.
+= 100 μT
+> $B = \frac{2 \cdot 10^{-7} \cdot 50}{0.1} = 10^{-4}\ \text{T}$, that is 100 µT.
+? At a distance of 2 cm from a wire the induction is 60 µT. What is it at a distance of 6 cm?
+= 20 μT
+> The field is inversely proportional to the distance: $B = 60 \cdot \frac{2}{6} = 20\ \text{μT}$.
+? A magnet was sawn in half. What came of it?
++ Two magnets, each with both poles
+- A separate north and south pole
+- Two pieces without magnetic properties
+> There are no single poles: field lines are always closed.
+? A coil 20 cm long has 500 turns, the current is 2 A. Find the induction inside in milliteslas. Take $\mu_0 = 1.26 \cdot 10^{-6}$ N/A².
+= 6.3 mT
+> $B = \frac{1.26 \cdot 10^{-6} \cdot 500 \cdot 2}{0.2} = 0.0063\ \text{T}$
+> $0.0063 \cdot 1000 = 6.3\ \text{mT}$
+? Equal currents flow the same way through two parallel wires. What is the induction exactly in the middle?
++ Zero
+- Twice the induction of one wire
+- The induction of one wire
+> By the right-hand rule the fields there have opposite directions and are equal, so they cancel.
+
+# magnetism/2 Ampère force
+A force acts on a wire with a current in a magnetic field. It is greatest when the wire is perpendicular to the field and zero when it goes along the field.
+$ F = B I l \sin \alpha | $\alpha$ is the angle between the current and the field
+The left-hand rule gives the direction: the field enters the palm, four fingers go along the current, the thumb held out shows the force.
+Two parallel wires with currents of the same direction attract, with opposite ones they repel. Electric motors and loudspeakers work on the Ampère force.
+* How the Ampère force and the Lorentz force are connected
+A magnetic force acts on every moving electron. The electrons pass the push to the lattice, and together this gives the force on the whole wire.
+* Interaction of wires
+One wire creates a field, and the other is in it. Substitute the induction of a straight current into the Ampère force.
+$ F = \frac{\mu_0 I_1 I_2 l}{2 \pi r} | force between parallel wires, N
+* A hanging wire
+If the Ampère force is directed upwards and equals gravity, the wire will hang in the air. Trains on magnetic suspension are lifted like this, only the fields there are much stronger.
+$ B I l = m g | condition for a wire to hang in a field
+* Needle and wire
+In Ørsted’s experiment a wire turned a magnet. By Newton’s third law a magnet must act on a wire too. Ampère checked this in the same year 1820 and found the formula of the force.
+* Only the crosswise part
+A field can be split into two parts: along the wire and across it. The first gives no force. That is why the formula has a sine: it leaves only the crosswise part.
+* Railgun
+A huge current is sent through two rails, and a crosspiece between them closes the circuit. The Ampère force pushes it forward. Projectiles are accelerated in this way to several kilometres per second.
+* Loudspeaker
+A light coil in the gap of a magnet is glued to a paper cone. The current changes with the music, and the force pushes the coil to and fro. The cone moves the air, and we get sound. If you speak into a loudspeaker, it works as a microphone.
+! The Ampère force is always perpendicular to both the current and the field. It cannot pull a wire to the pole of a magnet, only push it sideways.
+@ 261 | 30
+& Force
+| F = BIl\sin\alpha | general case
+| F = BIl | wire across the field
+| F = 0 | wire along the field
+& Two wires
+| F = \frac{\mu_0 I_1 I_2 l}{2\pi r} | currents in the same direction attract
+& A wire in equilibrium
+| BIl = mg | hangs without support
+| \tan\alpha = \frac{BIl}{mg} | deflected on threads in a vertical field
+| BIl = \mu mg | about to move along rails; $\mu$ is friction
+| BIl = mg\tan\alpha | lies on smooth sloping rails, the field is vertical
+& Work
+| A = BIl s | the wire moved by $s$ along the force
+| A = I\Delta\Phi | through the change of flux
+~ What current will lift a wire in the Earth’s field?
+: A copper wire with a cross-section of $1\ \text{mm}^2$ weighs about 0.09 N per metre. The field is $5 \cdot 10^{-5}\ \text{T}$.
+: $I = \frac{mg}{Bl} = \frac{0.09}{5 \cdot 10^{-5}} \approx 1800\ \text{A}$. The wire will melt before it takes off.
+~ Why do parallel currents attract while charges of the same sign repel?
+: The wires as a whole are neutral, there is no electric force between them. Only the magnetic one is left.
+: Near the second wire the field of the first one is directed, for example, away from us. By the left-hand rule the force points to the first wire. Reverse the current and the force will turn round.
+? A wire 50 cm long with a current of 4 A lies at an angle of 30° to a field of 0.2 T. Find the force.
+= 0.2 N
+> $\sin 30^\circ = 0.5$
+> $F = 0.2 \cdot 4 \cdot 0.5 \cdot 0.5 = 0.2\ \text{N}$
+? A wire 0.4 m long with a current of 10 A is perpendicular to a field of 0.5 T. Find the force.
+= 2 N
+> $F = 0.5 \cdot 10 \cdot 0.4 = 2\ \text{N}$
+? A wire with a mass of 20 g and a length of 1 m hangs in the air in a field of 0.1 T perpendicular to it. What is the current in it? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 A
+> The Ampère force balances gravity: $BIl = mg$.
+> $I = \frac{0.02 \cdot 10}{0.1 \cdot 1} = 2\ \text{A}$
+? A wire with a current was placed along the field lines. What force acts on it?
++ Zero
+- The greatest
+- Equal to $BIl$
+> The angle is zero, so $\sin \alpha = 0$ and there is no force.
+? A wire 0.5 m long with a mass of 20 g hangs in a horizontal field of 0.1 T. What is the current in it? Take $g = 10\ \text{m}/\text{s}^2$.
+= 4 A
+> $I = \frac{mg}{Bl} = \frac{0.02 \cdot 10}{0.1 \cdot 0.5} = 4\ \text{A}$
+? Two wires are 10 cm apart, the currents are 100 A each. With what force in millinewtons does one act on every metre of the other? Take $\frac{\mu_0}{2\pi} = 2 \cdot 10^{-7}$ N/A².
+= 20 mN
+> $F = \frac{2 \cdot 10^{-7} \cdot 100 \cdot 100 \cdot 1}{0.1} = 0.02\ \text{N}$
+> $0.02 \cdot 1000 = 20\ \text{mN}$
+
+# magnetism/3 Loop with current
+Ampère forces act on the opposite sides of a loop in a magnetic field in opposite directions. They form a pair and turn the loop. The electric motor and pointer instruments are based on this.
+$ M = B I S \sin \alpha | $M$ is the torque, N·m; $S$ is the area of the loop; $\alpha$ is the angle between the field and the perpendicular to the loop
+* Where the formula comes from
+Let the sides of the loop be $a$ and $b$. The force $BIa$ acts on the side $a$, and the distance between two such forces is $b \sin \alpha$. Multiply: $BIab \sin \alpha$, where $ab$ is the area. For a loop of $N$ turns the torque is $N$ times greater.
+$ M = N B I S \sin \alpha | torque for a coil of $N$ turns
+* Where the loop stops
+The torque is greatest when the plane of the loop is parallel to the field and zero when it is perpendicular. In this position the loop is stable if its own field coincides with the outer one.
+* Electric motor
+For the loop to turn all the time, the current in it must be reversed every half-turn. A commutator does this, a ring of two halves with brushes sliding on them. Real motors have many loops, so they turn evenly.
+* Pointer instrument
+The loop is held by a small spring. The greater the current, the farther the pointer turns, until the torque of the spring equals that of the Ampère force.
+* How a motor is built
+The turning part is called the rotor, the fixed one the stator. Many turns are wound on an iron core: iron makes the field about a thousand times stronger. The brushes are made of graphite: it conducts current and slides almost without friction.
+* Two ways to connect the stator
+The stator is often an electromagnet, not a magnet. If its winding is connected in series with the rotor, the motor gives a strong pull at the start, this is done in trams. If in parallel, the speed hardly depends on the load, which is good for machine tools.
+* Two systems of instruments
+A moving-coil instrument is a loop between the poles of a magnet. It is very sensitive, its scale is even, but it works only on direct current. In a moving-iron one a piece of iron is drawn into a coil at any direction of the current, so it suits alternating current too.
+* Motor and generator
+A motor turns current into motion. Turn its shaft by hand, and it will give a current itself. This is how an electric car returns energy to the battery when braking.
+! The angle $\alpha$ is taken to the perpendicular to the loop, not to its plane.
+@ 295 | 30
+& Moment
+| M = BIS\sin\alpha | one turn
+| M = NBIS\sin\alpha | $N$ turns
+| M_{max} = NBIS | the plane of the loop is along the field
+| p_\text{m} = IS | magnetic moment of a loop, A·m²
+& Pointer instrument
+| NBIS = k\varphi | the loop is held by a spring of stiffness $k$
+| \varphi = \frac{NBS}{k} I | the angle is proportional to the current
+& Work of turning
+| A = BIS | from the plane along the field to the equilibrium position
+| A = 2BIS | from the unstable position to the stable one
+& Motor
+| P = M\omega | mechanical power
+| \eta = \frac{UI - I^2 R}{UI} | efficiency if there are losses only in the winding
+~ Why is the current of a motor greatest at the start?
+: When the rotor turns, a counter EMF of induction arises in it: $I = \frac{U - \mathcal{E}_\text{ind}}{R}$.
+: In the first moment the speed is zero, there is no counter EMF, and the current is limited only by the small resistance of the winding. For the same reason a jammed motor burns out.
+~ Which loop gives the greatest torque for a given length of wire?
+: The torque depends on the area, and for a given length a circle encloses the greatest area.
+: For a wire $l$ long: $S = \frac{l^2}{4\pi}$. A square of the same wire has an area 21 % smaller.
+? A loop of 200 cm² with a current of 5 A is in a field of 0.4 T. Its plane is parallel to the field. Find the torque.
+= 0.04 N·m
+> The angle between the field and the perpendicular is 90°, the sine is 1.
+> $M = 0.4 \cdot 5 \cdot 0.02 = 0.04\ \text{N} \cdot \text{m}$
+? A coil of 100 turns with an area of 10 cm² and a current of 2 A is in a field of 0.5 T. Find the greatest torque.
+= 0.1 N·m
+> $M = 100 \cdot 0.5 \cdot 2 \cdot 0.001 = 0.1\ \text{N} \cdot \text{m}$
+? The plane of a loop makes an angle of 60° with the field. The greatest torque is 0.8 N·m. What is it now?
+= 0.4 N·m
+> The angle with the perpendicular is $90^\circ - 60^\circ = 30^\circ$, $\sin 30^\circ = 0.5$.
+> $M = 0.8 \cdot 0.5 = 0.4\ \text{N} \cdot \text{m}$
+? The greatest torque on a loop of 50 cm² with a current of 4 A is 0.01 N·m. Find the induction of the field.
+= 0.5 T
+> $B = \frac{0.01}{4 \cdot 0.005} = 0.5\ \text{T}$
+? The side of a square loop was increased 3 times. How many times did the greatest torque grow?
+= 9
+> The torque is proportional to the area: $3^2 = 9$.
+? Why does an electric motor need a commutator?
++ To change the direction of the current in the loop every half-turn
+- To make the magnetic field stronger
+- To reduce friction
+> Without it the loop would turn by half a turn and stop in the equilibrium position.
+
+# magnetism/4 Lorentz force
+A magnetic field acts on a moving charge. This force is perpendicular to the velocity, so it does not speed up the particle but only turns it.
+$ F = q v B \sin \alpha | $\alpha$ is the angle between the velocity and the field
+If a particle flies in perpendicular to the field, it moves in a circle.
+$ R = \frac{m v}{q B} | radius of the circle, m
+$ T = \frac{2 \pi m}{q B} | the period does not depend on the speed
+This force deflects particles flying from the Sun to the Earth’s poles. There they cause auroras. It is also used in accelerators.
+* How a particle moves
+If the velocity is perpendicular to the field, the particle goes in a circle. If along the field, in a straight line. If at an angle, in a helix: one part of the velocity turns it, the other carries it along the field.
+$ h = v T \cos \alpha | pitch of the helix; $\alpha$ is the angle between the velocity and the field
+* Where the radius and period come from
+The magnetic force gives the acceleration towards the centre: $qvB = \frac{mv^2}{R}$. The period is found from the radius, and the speed cancels: fast and slow particles make a turn in the same time.
+$ T = \frac{2 \pi m}{q B} | period of rotation, s
+* Uses
+A mass spectrograph separates particles by mass. A cyclotron speeds them up with an electric field, and a magnetic one returns them for a new circle. The bend of a track in a chamber shows the sign of the charge and the momentum.
+* Two fields at once
+The electric and magnetic forces can balance each other. Then only particles with one speed will pass straight.
+$ v = \frac{E}{B} | speed of particles that are not deflected in crossed fields
+* From a wire to a particle
+A wire $l$ long holds $N$ charges, and each has a share of the Ampère force. Divide $BIl$ by $N$ and express the current through the speed of the charges, and the length and cross-section cancel.
+$ F = \frac{BIl}{N} = qvB | force on one charge moving across the field
+* Why the speed does not grow
+The force always points sideways, at a right angle to the motion. The work of such a force is zero. Only the direction of the velocity changes, and the kinetic energy stays the same.
+* Mass spectrograph
+Ions are accelerated by one voltage and sent into a magnetic field. Heavy ones follow an arc of greater radius and land in another place. Isotopes were discovered in this way, and today it helps to find traces of substances at the scene of a crime.
+$ R = \frac{1}{B}\sqrt{\frac{2mU}{q}} | radius of the arc after acceleration by the voltage $U$
+* Cyclotron
+Lawrence built it about 1930. A particle flies inside two hollow halves, and in the gap between them a field pushes it on. The period does not depend on the speed, so the field is changed at a constant frequency. The circles get wider and wider until the particle flies out.
+* The Earth’s shield
+Space particles curl round the Earth’s field lines and do not reach the equator. They slide along the lines to the poles, and there the sky glows. Without the magnetic field the Sun would gradually blow the atmosphere away.
+! A magnetic field does not act on a charge at rest. For a negative particle the force is directed the opposite way.
+@ 307 | 30
+& Force
+| F = |q|vB\sin\alpha | $\alpha$ is the angle between the velocity and the field
+| F = 0 | the velocity is along the field or the particle is at rest
+& Circular motion
+| R = \frac{mv}{|q|B} | radius
+| T = \frac{2\pi m}{|q|B} | period
+| \nu = \frac{|q|B}{2\pi m} | frequency of rotation
+| p = |q|BR | momentum from the track of a particle
+& Helix
+| R = \frac{mv\sin\alpha}{|q|B} | radius of a turn
+| h = \frac{2\pi mv\cos\alpha}{|q|B} | pitch
+& Instruments
+| E_\text{k} = \frac{q^2 B^2 R^2}{2m} | greatest energy in a cyclotron of radius $R$
+| v = \frac{E}{B} | velocity filter
+| \frac{m_1}{m_2} = \frac{R_1^2}{R_2^2} | ions of one charge in a mass spectrograph
+~ What is the radius for an electron in the Earth’s field?
+: Let $v = 10^7\ \text{m}/\text{s}$, $B = 5 \cdot 10^{-5}\ \text{T}$.
+: $R = \frac{9.1 \cdot 10^{-31} \cdot 10^7}{1.6 \cdot 10^{-19} \cdot 5 \cdot 10^{-5}} \approx 1.1\ \text{m}$. Compared with the Earth it is a point, so the electron is “tied” to its field line.
+~ Why do a proton and an alpha particle fly differently at one energy?
+: $R = \frac{\sqrt{2mE_\text{k}}}{qB}$. An alpha particle has 4 times the mass and 2 times the charge.
+: The root gives 2, and the charge in the denominator is also 2. The radii turn out equal! But the periods differ twice.
+? A proton flies in at a speed of $10^6$ m/s perpendicular to a field of 0.1 T. Find the radius of the circle in centimetres. The ratio of mass to charge of the proton is $1.04 \cdot 10^{-8}$ kg/C.
+= 10.4 cm
+> $R = \frac{mv}{qB} = \frac{1.04 \cdot 10^{-8} \cdot 10^6}{0.1} = 0.104\ \text{m}$
+> This is $0.104 \cdot 100 = 10.4\ \text{cm}$.
+? A charge of 2 µC flies at a speed of 500 m/s perpendicular to a field of 0.4 T. Find the force in millinewtons.
+= 0.4 mN
+> $F = 2 \cdot 10^{-6} \cdot 500 \cdot 0.4 = 0.0004\ \text{N}$
+> This is $0.0004 \cdot 1000 = 0.4\ \text{mN}$.
+? The speed of a particle grew 2 times, and the field 4 times. How many times did the radius of its circle fall?
+= 2
+> $R \sim \frac{v}{B}$: the radius changed $\frac{2}{4} = 0.5$ times, that is it fell $\frac{4}{2} = 2$ times.
+? How does the energy of a particle change while it circles in a constant magnetic field?
++ It does not change
+- It grows
+- It decreases
+> The force is perpendicular to the velocity, so it does no work.
+? A particle passes straight through crossed fields of 60 kV/m and 0.2 T. Find its speed in km/s.
+= 300 km/s
+> $v = \frac{60000}{0.2} = 300000\ \text{m}/\text{s}$
+> $\frac{300000}{1000} = 300\ \text{km}/\text{s}$
+? The speed of a proton in a magnetic field grew 2 times. What happened to the period of rotation?
++ It did not change
+- It grew 2 times
+- It fell 2 times
+> The radius doubled, and so did the path, but the speed is twice as great. The time of a turn is the same.
+
+# magnetism/5 Magnetic properties of matter
+Electrons in atoms move and are themselves like tiny magnets. So any substance changes the magnetic field inside itself.
+$ \mu = \frac{B}{B_0} | magnetic permeability: how many times the field in a substance differs from the field in a vacuum
+Diamagnets, such as water and copper, weaken the field slightly. Paramagnets, such as aluminium, strengthen it slightly. Ferromagnets, iron, nickel and cobalt, strengthen it hundreds and thousands of times.
+Iron consists of regions where all the atomic magnets point the same way. An outer field turns these regions, and the iron becomes magnetised. Strong heating destroys the order. For iron this happens at 770 °C.
+* Ampère’s hypothesis
+Ampère supposed that tiny circular currents flow inside a substance. Now it is known that this is the motion and the own magnetism of electrons. If the currents are turned in agreement, the body becomes a magnet.
+* Three kinds of substances
+Diamagnets weaken the field slightly and are pushed out of it: water, copper, gold. Paramagnets strengthen it slightly: aluminium, oxygen. Ferromagnets strengthen it hundreds and thousands of times: iron, nickel, cobalt.
+* Domains
+A ferromagnet is divided into small regions, each magnetised its own way. An outer field turns them and enlarges the suitable ones. After it is switched off, part of the order remains, and this gives a permanent magnet.
+* Soft and hard
+Magnetically soft steel is easy to remagnetise, transformer cores are made of it. Hard steel keeps its magnetisation and is used for permanent magnets.
+$ B = \mu \mu_0 \frac{N I}{l} | coil with a core, T
+* Where the field of a substance comes from
+An electron in orbit is a tiny loop with a current. It also has its own magnetism, spin. In most atoms these fields almost cancel, but in iron they remain.
+* Why diamagnets are repelled
+An outer field slightly changes the motion of electrons, and by Lenz’s law an opposite field appears. All substances have it, but it is usually lost behind stronger effects. In a field of 16 T even a live frog hangs in the air: it is almost all water.
+* Curie point
+Thermal motion disturbs the order. Above a certain temperature the domains disappear, and iron no longer sticks to a magnet. For iron this is 770 °C, for nickel 358 °C, for cobalt 1130 °C.
+* Hysteresis loop
+Magnetise iron and switch off the current: part of the field will remain. To remove it, a current of the opposite direction is needed. The graph of magnetisation is a loop. The wider it is, the better the material keeps its magnetisation.
+The area of the loop is the energy that goes into heat in one cycle. So steel with a narrow loop is taken for transformers.
+* Memory
+Tiny areas of the magnetic layer of a disk are magnetised one way or the other: these are zeros and ones. An electromagnet head writes, a sensor reads. Heat and a strong magnet erase the data.
+! A magnet does not attract every metal. Copper, aluminium and gold do not stick to it.
+@ 367 | 30
+& Permeability
+| \mu = \frac{B}{B_0} | definition
+| \mu < 1 | diamagnet; bismuth has 0.9998
+| \mu > 1 | paramagnet; platinum has 1.00036
+| \mu \gg 1 | ferromagnet; iron has hundreds and thousands
+& Field with a core
+| B = \mu\mu_0 nI | solenoid; $n$ is the number of turns per metre
+| L = \mu\mu_0 n^2 V | inductance; $V$ is the volume of the coil
+& Field of a substance
+| B = B_0 + B_1 | $B_1$ is the addition from the substance itself
+| B_1 = (\mu - 1)B_0 | size of the addition
+~ Why does a core stop helping at a large current?
+: When all the domains have turned along the field, iron has nothing more to add. This is saturation, it comes at about 2 T.
+: After that the field grows only because of the current itself. So the strongest magnets are made without iron, of superconductors.
+~ How to demagnetise a screwdriver?
+: Put it in a coil with an alternating current and take it out slowly. The field keeps changing direction and gets weaker.
+: Each time the domains turn a little less and end up in random directions. You can also heat it strongly or hit it, but this spoils the steel.
+? The field in a coil without a core is 2 mT. What will it be with an iron core whose permeability is 500? Give the answer in teslas.
+= 1 T
+> $B = \mu B_0 = 500 \cdot 0.002 = 1\ \text{T}$
+? With a core the field is 0.9 T, without it 3 mT. Find the magnetic permeability.
+= 300
+> $\mu = \frac{0.9}{0.003} = 300$
+? The current in a coil creates a field of 1.5 mT. How many times must a core strengthen it to get 1.2 T?
+= 800
+> $\frac{1.2}{0.0015} = 800$
+? A magnetised nail was heated red-hot and cooled. What happened to it?
++ It stopped being a magnet
+- It began to attract more strongly
+- Nothing changed
+> Above the Curie temperature the order of the atomic magnets is destroyed.
+? A steel core was put into a coil, and the induction grew from 2 mT to 1.2 T. Find the magnetic permeability of the steel.
+= 600
+> $\mu = \frac{1.2}{0.002} = 600$
+? What steel is used for the core of an electromagnet that must let go of a load?
++ Magnetically soft
+- Magnetically hard
+- Any will do
+> Soft steel loses almost all its magnetisation when the current is switched off, and the load falls.
+
+# induction/1 Magnetic flux
+< electrodynamics/magnetism/1
+Magnetic flux shows how many field lines pass through a loop. It is greatest when the loop is perpendicular to the field.
+$ \Phi = B S \cos \alpha | $\Phi$ is the flux, Wb; $S$ is the area, m²; $\alpha$ is the angle between the field and the perpendicular to the loop
+The flux can be changed in three ways: change the field, change the area of the loop or turn the loop.
+If the field lies in the plane of the loop, the lines slide along it and the flux is zero.
+* A picture of the meaning
+Flux is how many field lines pass through a loop. If the loop stands across the lines, the flux is greatest, if along them, zero.
+* Sign of the flux
+A direction of the perpendicular is chosen for the loop. If its angle with the field is more than 90°, the flux is negative. So when a loop is turned over, the flux changes twice as much as it seems.
+$ \Delta \Phi = 2 B S | change of flux when a loop is turned by 180°, Wb
+* How to change the flux
+There are three ways: change the induction, change the area, turn the loop. Any of them will cause a current in a closed conductor.
+* A hoop and the rain
+Imagine that the field lines are streams of rain and the loop is a hoop. Hold the hoop horizontally, and it catches the most drops. Hold it vertically, and it catches none. Tilt it, and it catches a part, which the cosine gives.
+* One weber
+A flux of 1 Wb is created by a field of 1 T through a square metre. If it falls to zero in a second, an EMF of 1 V appears in one turn.
+$ 1\ \text{Wb} = 1\ \text{T} \cdot \text{m}^2 = 1\ \text{V} \cdot \text{s} | unit of magnetic flux
+* Flux through a coil
+The same lines go through every turn. So the total flux through $N$ turns is $N$ times greater than through one.
+$ \Psi = N\Phi | total flux of a coil (flux linkage), Wb
+* Closed surface
+Magnetic field lines do not end anywhere. As many come out of a box as went into it. The flux through any closed surface is zero.
+! The angle is counted from the perpendicular to the plane, not from the plane itself.
+@ 326 | 31
+& Flow
+| \Phi = BS\cos\alpha | uniform field, flat loop
+| \Phi = BS | loop across the field
+| \Phi = LI | flux of its own current
+| \Psi = NBS\cos\alpha | coil of $N$ turns
+& Change of flux
+| \Delta\Phi = \Delta B \cdot S\cos\alpha | the field changes
+| \Delta\Phi = B\Delta S\cos\alpha | the area changes
+| \Delta\Phi = BS(\cos\alpha_2 - \cos\alpha_1) | the loop is turned
+& Area of a loop
+| S = \pi R^2 | circle
+| S = \frac{l^2}{4\pi} | circle made of a wire $l$ long
+| S = \frac{l^2}{16} | square made of the same wire
+~ What flux of the Earth’s field passes under you?
+: The vertical part of the Earth’s field is about $4.5 \cdot 10^{-5}\ \text{T}$. For a square of 10 by 10 m: $\Phi = 4.5 \cdot 10^{-5} \cdot 100 = 4.5 \cdot 10^{-3}\ \text{Wb}$.
+: A magnet of 0.5 T gives as much through an area of 9 by 10 cm. A strong field in a small area replaces a weak one in a large area.
+~ Does the flux change if a loop is moved in a uniform field?
+: If it moves without turning and all of it stays in the field, the flux is constant. No current appears.
+: The flux changes when the loop enters the field, leaves it, turns or gets to a place where the field is different.
+? A loop of 200 cm² is in a field of 0.5 T, the angle between the field and the perpendicular to the loop is 60°. Find the flux in milliwebers.
+= 5 mWb
+> Area: 0.02 m², $\cos 60^\circ = 0.5$.
+> $\Phi = 0.5 \cdot 0.02 \cdot 0.5 = 0.005\ \text{Wb}$, that is 5 mWb.
+? A field of 0.3 T is perpendicular to a loop with an area of 0.1 m². Find the flux in webers.
+= 0.03 Wb
+> $\Phi = 0.3 \cdot 0.1 = 0.03\ \text{Wb}$
+? The plane of a loop makes 30° with the lines of a field of 2 T, the area of the loop is 0.5 m². Find the flux.
+= 0.5 Wb
+> Angle with the perpendicular: $90 - 30 = 60$ degrees.
+> $\Phi = 2 \cdot 0.5 \cdot 0.5 = 0.5\ \text{Wb}$
+? A loop was turned so that the field lies in its plane. What did the flux become?
++ Zero
+- The greatest
+- It did not change
+> The field lines do not cross the plane of the loop.
+? A loop of 0.05 m² stands across a field of 0.4 T. It was turned by 180°. By how many milliwebers did the flux change?
+= 40 mWb
+> $\Delta \Phi = 2 \cdot 0.4 \cdot 0.05 = 0.04\ \text{Wb}$
+> $0.04 \cdot 1000 = 40\ \text{mWb}$
+? A ring was turned so that its plane became parallel to the field lines. What is the flux?
++ Zero
+- The greatest value
+- Half of the greatest
+> The lines slide along the plane of the ring and do not pass through it.
+
+# induction/2 Faraday’s law
+When the magnetic flux through a loop changes, a current appears in the loop. This is electromagnetic induction. The faster the flux changes, the greater the EMF.
+$ \mathcal{E} = \left| \frac{\Delta \Phi}{\Delta t} \right| N | $N$ is the number of turns; $\Delta \Phi$ is the change of flux, Wb
+An EMF also appears when a wire moves across a field and cuts its lines.
+$ \mathcal{E} = B l v \sin \alpha | $l$ is the length of the wire, m; $v$ is the speed, m/s
+The whole power industry rests on this law: in generators a coil or a magnet is turned, and a current is obtained. An induction hob and a wireless charger work in the same way.
+* Faraday’s experiments
+A magnet is pushed into a coil, and a galvanometer shows a current. The magnet stands still, and there is no current. What matters is not the field but its change. The faster the motion, the greater the current.
+* Two causes of one phenomenon
+If a conductor moves, the Lorentz force pushes the charges in it. If the conductor is at rest but the field changes, a vortex electric field pushes the charges. Its lines are closed, and the work round a circle is not zero.
+* The charge that passed
+The charge that will pass round a loop depends only on the change of flux, not on how fast it changes.
+$ q = \frac{\Delta \Phi}{R} | charge when the flux changes, C; $R$ is the resistance of the loop
+* Eddy currents
+In a solid piece of metal an alternating field creates closed currents. They heat pans on an induction hob but are harmful in transformers, so the core is built of thin plates.
+* Ampère almost discovered it
+Ampère put a magnet into a coil too. But his galvanometer stood in the next room, and while he was walking there, the current was already over. Faraday was helped by an assistant who watched the pointer at that very moment.
+* Nine years
+In 1822 Faraday wrote a task in his diary: turn magnetism into electricity. He solved it in 1831. Today almost all the electricity in the world is obtained by this law.
+* A moving wire
+A wire slides along rails across a field. The electrons move with it, and the Lorentz force pushes them along the wire. In a second the area of the loop changes by $lv$ and the flux by $Blv$. Two different causes give one formula.
+* Generator
+A loop turns, the flux changes as a cosine and the EMF as a sine. An alternating current is obtained. At power stations a magnet is turned inside fixed coils: it is easier to draw a large current this way.
+* Who does the work
+The current in a moving wire creates an Ampère force, and it slows the motion. Someone must pull to keep the speed up. The energy of the current is the work of the one who pulls.
+! What matters is not the flux itself but its change. A strong magnet at rest near a coil creates no current.
+@ 337 | 31
+& EMF
+| \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | one turn
+| \mathcal{E} = -N\frac{\Delta\Phi}{\Delta t} | coil
+| \mathcal{E} = Blv\sin\alpha | moving wire
+| \mathcal{E} = \frac{B\omega l^2}{2} | a rod turns about its end
+& Generator
+| \mathcal{E} = NBS\omega\sin\omega t | rotation of a loop
+| \mathcal{E}_{max} = NBS\omega | greatest EMF
+& Current and charge
+| I = \frac{\mathcal{E}}{R} | induced current
+| q = \frac{N\Delta\Phi}{R} | charge that passed
+& A crosspiece on rails
+| F = \frac{B^2 l^2 v}{R} | braking force
+| v = \frac{mgR}{B^2 l^2} | speed of falling along vertical rails
+~ What is the voltage on the wings of a plane?
+: A span of 60 m, a speed of 250 m/s, the vertical part of the Earth’s field $4.5 \cdot 10^{-5}\ \text{T}$.
+: $\mathcal{E} = 4.5 \cdot 10^{-5} \cdot 60 \cdot 250 \approx 0.7\ \text{V}$. It will not light a lamp: the wires to the lamp move with the plane, and an equal opposite EMF appears in them.
+~ Why does a magnet fall slowly in a copper pipe?
+: The flux through every ring of the pipe changes, and a current appears in it. Its field slows the magnet.
+: The speed grows until the braking equals the weight. Then the magnet goes down evenly, and its energy heats the pipe.
+? The flux through a coil of 100 turns changed from 2 to 8 mWb in 0.03 s. Find the EMF.
+= 20 V
+> Change of flux: $\Delta \Phi = 0.008 - 0.002 = 0.006\ \text{Wb}$.
+> $\mathcal{E} = \frac{0.006}{0.03} \cdot 100 = 20\ \text{V}$
+? The flux through a loop grew by 0.4 Wb in 0.2 s. Find the EMF.
+= 2 V
+> $\mathcal{E} = \frac{0.4}{0.2} = 2\ \text{V}$
+? The wings of a plane with a span of 30 m cross a field of 50 µT at a speed of 200 m/s. What EMF appears between their ends?
+= 0.3 V
+> $\mathcal{E} = 0.00005 \cdot 30 \cdot 200 = 0.3\ \text{V}$
+? A magnet lies at rest inside a coil. What is the current in the coil?
++ There is no current
+- A weak direct one
+- A strong direct one
+> The flux does not change, so the EMF is zero.
+? The flux through a loop with a resistance of 2 Ω changed by 0.1 Wb. What charge passed? Give the answer in millicoulombs.
+= 50 mC
+> $q = \frac{0.1}{2} = 0.05\ \text{C}$
+> $0.05 \cdot 1000 = 50\ \text{mC}$
+? A loop with a radius of 10 cm stands across a field, the induction grows by 0.5 T per second. Find the EMF in millivolts.
+= 15.7 mV
+> Area: $3.14 \cdot 0.1^2 = 0.0314\ \text{m}^2$.
+> $\mathcal{E} = 0.5 \cdot 0.0314 \cdot 1000 = 15.7\ \text{mV}$
+
+# induction/3 Lenz’s rule
+An induced current is always directed so as to oppose the cause that produced it.
+$ \mathcal{E} = -\frac{\Delta \Phi}{\Delta t} | the minus sign expresses Lenz’s law
+If a magnet is brought closer to a ring, the ring repels it. If it is taken away, the ring attracts it. This follows from conservation of energy: a current will not appear for free, work must be done.
+How to find the direction of the current. Decide whether the flux grows or falls. The field of the induced current is directed against the outer one if the flux grows and the same way if it falls. The right-hand rule gives the direction of the current itself.
+* Order of steps
+Decide where the outer field is directed and whether the flux grows. If it grows, the field of the induced current is opposite, if it falls, it has the same direction. Find the direction of the current by the right-hand rule.
+* Experiment with rings
+There are two aluminium rings on a light rod: a whole one and one with a cut. A magnet pushed into the whole ring repels it, but the cut one stays still: the current in it cannot close.
+* Connection with energy
+If the current helped the change, the flux would grow by itself, and the current too, and energy would come from nothing. So work must be done to move the magnet. This work becomes the energy of the current.
+$ \mathcal{E} = -\frac{\Delta \Phi}{\Delta t} | the minus in Faraday’s law is Lenz’s law
+* Three forms of one law
+The current opposes the change of flux. The current opposes the motion that caused it. The current creates an opposite field. Choose the form that suits your problem best.
+* Electromagnetic brake
+A disc turns between the poles of a magnet. Eddy currents appear in it, and the field slows them. No friction means no wear. Trains and rides are braked like this, and the pointers of instruments stop swinging.
+* A jumping ring
+An aluminium ring is put on the core of a coil, and the current is switched on. The flux grows sharply, the opposite current in the ring is huge, and the ring jumps. If it is cooled with liquid nitrogen, its resistance falls, and the jump is higher.
+* Superconducting ring
+The resistance is zero, so the EMF must be zero too: otherwise the current would become infinite. So the flux through such a ring does not change at all. The current adjusts itself and exactly cancels any change.
+$ LI + \Phi_{\text{ext}} = const | loop without resistance
+! The current opposes not the flux itself but its change.
+@ 326 | 31
+& Direction
+| \Delta\Phi > 0 | the flux grows: the field of the current is against the outer one
+| \Delta\Phi < 0 | the flux falls: the field of the current is along the outer one
+| \Delta\Phi = 0 | no current
+& Signs
+| \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | the minus is Lenz’s law
+| I = -\frac{1}{R}\frac{\Delta\Phi}{\Delta t} | current in the loop
+& Energy
+| Fs = I^2 Rt | the work against braking turns into heat
+| mgh = Q | a magnet goes down a pipe at a constant speed
+~ Which way does the current flow if the north pole of a magnet is taken away from a ring?
+: Let the magnet be under the ring with its north pole up. The field through the ring is directed upwards, the magnet is taken away, and the flux falls.
+: The current supports it: its own field is upwards too. By the right-hand rule the current goes anticlockwise, seen from above. The ring is attracted to the magnet.
+~ What does the graph of the current show when a magnet flies through a coil?
+: The magnet enters, the flux grows, the current has one sign. It leaves, the flux falls, the sign is opposite.
+: When the magnet falls, the second peak is higher and shorter: the magnet has already sped up. But the areas under the peaks are equal because the same charge passed.
+? The flux through a ring with a resistance of 0.5 Ω falls evenly from 0.06 Wb to zero in 0.2 s. Find the induced current.
+= 0.6 A
+> $\mathcal{E} = \frac{0.06}{0.2} = 0.3\ \text{V}$
+> $I = \frac{0.3}{0.5} = 0.6\ \text{A}$
+? To move a wire evenly in a field, a force of 0.2 N is applied at a speed of 3 m/s. What power turns into heat in the circuit?
+= 0.6 W
+> By conservation of energy all the work of the force goes into heat: $P = Fv = 0.2 \cdot 3 = 0.6\ \text{W}$.
+? A magnet is brought into a closed copper ring. How does the ring behave?
++ It is repelled by the magnet
+- It is attracted to the magnet
+- It does nothing
+> The flux grows, and the current in the ring creates an opposite field.
+? A magnet falls through a copper pipe. Why does it fall slowly?
++ Currents in the pipe slow it
+- Copper attracts the magnet
+- The magnet rubs against the air
+> Induced currents appear in the walls of the pipe. Their field opposes the motion of the magnet.
+? To move a conductor in a field at a constant speed of 2 m/s, a force of 0.3 N is applied. What power is released in the circuit if there is no friction?
+= 0.6 W
+> All the mechanical work becomes the energy of the current.
+> $P = Fv = 0.3 \cdot 2 = 0.6\ \text{W}$
+? A magnet falls inside a long copper pipe. How does it move?
++ Slowly, almost at a constant speed
+- As in free fall
+- It stops in the middle
+> Currents that oppose the motion appear in the walls. The magnet cannot stop: without motion there will be no currents either.
+
+# induction/4 Self-induction
+The current in a coil creates a flux through the coil itself. When the current changes, this flux changes too, and the coil gets an EMF of its own. It keeps the current from both growing and falling.
+$ \Phi = L I | $L$ is the inductance, H
+$ \mathcal{E} = -L \frac{\Delta I}{\Delta t} | EMF of self-induction, V
+Inductance is like mass in mechanics: the greater it is, the harder it is to change the current. It depends on the number of turns, the size of the coil and the core.
+So a lamp with a coil does not light at once, and a spark jumps when the circuit is broken.
+* Like inertia
+Inductance is to current what mass is to speed: it does not let it change at once. So a lamp in series with a coil lights with a delay.
+* Why a switch sparks
+When the circuit is broken, the current falls very quickly, and the EMF of self-induction can be many times the voltage of the mains. It breaks through the air between the contacts. The spark in a spark plug is obtained in the same way.
+* Inductance of a coil
+It grows as the square of the number of turns: more turns make a stronger field, and this field goes through more turns.
+$ L = \mu \mu_0 \frac{N^2 S}{l} | $S$ is the cross-section of the coil, $l$ is its length, $N$ is the number of turns
+* Experiment with two lamps
+One lamp is connected through a resistor, the other through a coil with the same resistance. Close the switch: the first flashes at once, the second brightens gradually. A second later they shine equally.
+* A neon lamp from a battery
+A neon lamp needs about 80 V, a battery gives 12 V. Connect the lamp in parallel with a coil. While the current flows, the lamp is dark. Open the switch and there is a bright flash: the EMF of self-induction is many times the voltage of the battery.
+* Dangerous switching off
+The faster a current is switched off, the higher the jump. It burns contacts and kills transistors. So a diode is put in parallel with relay coils, and a capacitor in vacuum cleaners and drills.
+* Where this is used
+The ignition coil in a car turns the 12 V of the battery into 20–30 thousand volts for the spark plug. Coils smooth the current in power supplies, and together with a capacitor they tune a receiver to a station.
+! If the current is constant, a coil behaves like an ordinary wire: the EMF of self-induction is zero.
+@ 349 | 31
+& Inductance
+| L = \frac{\Phi}{I} | definition
+| L = \mu\mu_0\frac{N^2 S}{l} | long coil
+| L = \mu\mu_0 n^2 V | through the number of turns per metre and the volume
+| 1\ \text{H} = 1 \frac{\text{V} \cdot \text{s}}{\text{A}} | unit
+& EMF of self-induction
+| \mathcal{E} = -L\frac{\Delta I}{\Delta t} | the current changes
+| L = \frac{|\mathcal{E}|\Delta t}{|\Delta I|} | find the inductance from an experiment
+& Circuit with a coil
+| I = \frac{\mathcal{E}_0 + \mathcal{E}_{\text{si}}}{R} | current at any moment; $\mathcal{E}_0$ is the EMF of the source
+| I = \frac{\mathcal{E}_0}{R} | the current has settled
+| I = \frac{\mathcal{E}_0}{L}t | no resistance: the current grows in a straight line
+~ What EMF will a coil give when it is switched off?
+: A current of 2 A in a coil of 0.5 H disappears in 0.01 s.
+: $\mathcal{E} = L\frac{\Delta I}{\Delta t} = 0.5 \cdot \frac{2}{0.01} = 100\ \text{V}$. The battery could be only 6 V.
+~ Why can the current in a coil not change in a jump?
+: A jump is a change in zero time. Then $\frac{\Delta I}{\Delta t}$ and the EMF would be infinite.
+: Right after the circuit is broken the current is the same as before. It looks for any path: through a parallel lamp or through the air as a spark.
+? The current in a coil with an inductance of 0.5 H fell evenly from 4 A to zero in 0.01 s. Find the EMF of self-induction.
+= 200 V
+> $\mathcal{E} = 0.5 \cdot \frac{4}{0.01} = 200\ \text{V}$
+? A current of 3 A creates a flux of 0.6 Wb in a coil. Find its inductance.
+= 0.2 H
+> $L = \frac{\Phi}{I} = \frac{0.6}{3} = 0.2\ \text{H}$
+? At what rate of change of current does an EMF of 10 V appear in a coil of 2 H?
+= 5 A/s
+> $\frac{\Delta I}{\Delta t} = \frac{10}{2} = 5\ \text{A}/\text{s}$
+? Why does a switch spark when a powerful motor is turned off?
++ The coils of the motor keep up the current by self-induction
+- The switch has overheated
+- The voltage of the mains has grown
+> When the circuit is broken, the current falls sharply, a large EMF appears, and it breaks through the air.
+? The ends of a coil of 0.7 H with a current of 2 A were shorted. The EMF of self-induction is kept at 0.35 V, the current falls evenly. In how many seconds will it disappear?
+= 4 s
+> $t = \frac{L I}{\mathcal{E}} = \frac{0.7 \cdot 2}{0.35} = 4\ \text{s}$
+? The number of turns of a coil was increased 3 times without changing its size. How many times did the inductance grow?
+= 9
+> $3^2 = 9$
+
+# induction/5 Energy of a magnetic field
+To create a current in a coil, work must be done against self-induction. This work is stored in the magnetic field.
+$ W = \frac{L I^2}{2} | $W$ is the energy, J; $L$ is the inductance, H; $I$ is the current, A
+The formula is like that of kinetic energy: inductance instead of mass, current instead of speed.
+$ \frac{L I^2}{2} \leftrightarrow \frac{m v^2}{2} | likeness of a coil and a moving body
+When the current is switched off, the energy of the field comes back: it turns into heat, a spark or charges a capacitor.
+* Where the formula comes from
+While the current grows, the source works against the EMF of self-induction. The flux grows from zero to $LI$, on average it is half as large, so the work is $\frac{LI \cdot I}{2}$.
+$ W = \frac{\Phi I}{2} = \frac{\Phi^2}{2L} | the same energy through the flux $\Phi$, J
+* Where it goes
+When the current is switched off, the energy of the field is released as a spark, heat or a flash of a lamp connected in parallel with the coil.
+* Similar formulas
+The energies of a coil $\frac{LI^2}{2}$, a capacitor $\frac{CU^2}{2}$, a moving body $\frac{mv^2}{2}$ and a spring $\frac{kx^2}{2}$ are built alike. This is not by chance: each was gathered gradually from zero.
+* Energy density
+The energy is in the field itself, and the stronger the field, the more of it there is in every cubic metre.
+$ w = \frac{B^2}{2 \mu \mu_0} | energy in a unit of volume, J/m³
+* Area under the graph
+An ideal coil is connected to a source: the current grows in a straight line. The charge that passed is the area of a triangle $\frac{It}{2}$. The work of the source is $\mathcal{E}q$, and all of it went into the field. Substitute $\mathcal{E}t = LI$ and you get the formula.
+$ A = \mathcal{E}\frac{It}{2} = \frac{LI^2}{2} | the work of the source equals the energy of the field
+* Superconducting storage
+In a ring of superconductor the current does not die out, and the energy of the field is kept almost without losses. Such stores give it back in fractions of a second and save factories from drops of voltage. The magnets of the Large Hadron Collider store about 10 GJ, like two tonnes of TNT.
+* A spark from a battery
+Take a coil with a large core and connect it to a battery for a moment. When the circuit is broken, all the energy comes out in thousandths of a second. The power at this moment is hundreds of times greater than the battery itself can give.
+* Towards electromagnetic waves
+An electric field can give its energy to a magnetic one, and the magnetic one can give it back. In a circuit with a coil and a capacitor this gives oscillations. And in empty space this is how a wave is born: light, radio, the heat of the Sun.
+! The current is squared: doubling the current increases the energy 4 times.
+@ 386 | 31
+& Energy of a coil
+| W = \frac{LI^2}{2} | through the current
+| W = \frac{\Phi I}{2} | through the flux and current
+| W = \frac{\Phi^2}{2L} | through the flux
+& Energy density
+| w = \frac{B^2}{2\mu\mu_0} | magnetic field
+| w = \frac{\varepsilon\varepsilon_0 E^2}{2} | electric field
+| W = wV | energy in the volume $V$
+& Conversions
+| Q = \frac{LI^2}{2} | heat after the source is switched off
+| \frac{LI^2}{2} = \frac{CU^2}{2} | all the energy went into a capacitor
+| U = I\sqrt{\frac{L}{C}} | voltage on it
+~ Which field stores more energy?
+: In air an electric field cannot be greater than $3 \cdot 10^6\ \text{V}/\text{m}$: $w = \frac{8.85 \cdot 10^{-12} \cdot 9 \cdot 10^{12}}{2} \approx 40\ \text{J}/\text{m}^3$.
+: An ordinary magnetic field of 1 T: $w = \frac{1}{2 \cdot 4\pi \cdot 10^{-7}} \approx 400000\ \text{J}/\text{m}^3$. Ten thousand times more. So motors are made magnetic, not electrostatic.
+~ How much heat will be released in a resistor after a coil is disconnected?
+: Let a resistor be in parallel with a coil of 2 H with a current of 3 A. The source was disconnected.
+: The current will die out through the resistor, and all the energy will become heat: $Q = \frac{2 \cdot 9}{2} = 9\ \text{J}$. The resistance affects only the time, not the heat.
+? A current of 10 A flows through a coil of 0.2 H. What energy will be released when the circuit is broken?
+= 10 J
+> $W = \frac{0.2 \cdot 10^2}{2} = 10\ \text{J}$
+? Find the energy of the field of a coil of 0.4 H at a current of 5 A.
+= 5 J
+> $W = \frac{0.4 \cdot 5^2}{2} = 5\ \text{J}$
+? At what current does a coil of 0.5 H store 4 J?
+= 4 A
+> $I = \sqrt{\frac{2W}{L}} = \sqrt{\frac{2 \cdot 4}{0.5}} = 4\ \text{A}$
+? The current in a coil was reduced 3 times. How did the energy of the field change?
++ It fell 9 times
+- It fell 3 times
+- It did not change
+> The energy is proportional to the square of the current: $3^2 = 9$.
+? The current in a coil of 0.5 H grew 3 times, and the energy increased by 16 J. What was the current at first? Round to hundredths.
+= 2.83 A
+> The energy became 9 times greater, the increase is 8 initial ones: $W_1 = \frac{16}{8} = 2\ \text{J}$.
+> $I = \sqrt{\frac{2 \cdot 2}{0.5}} = 2.83\ \text{A}$
+? The flux through a coil is 0.2 Wb at a current of 5 A. Find the energy of the field.
+= 0.5 J
+> $W = \frac{0.2 \cdot 5}{2} = 0.5\ \text{J}$

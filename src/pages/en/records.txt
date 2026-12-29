@@ -1,0 +1,164 @@
+# law
+Law of inertia | \vec{F} = 0 \;\Rightarrow\; \vec{v} = const | There are frames of reference in which a body is at rest or moves uniformly in a straight line if no forces act on it or they are balanced. This is Newton’s first law. | mechanics/dynamics/1
+Newton’s second law | \vec{F} = m \vec{a} | The resultant of all forces equals the product of the mass of the body and its acceleration. | mechanics/dynamics/2
+Newton’s third law | \vec{F}_{12} = -\vec{F}_{21} | Bodies act on each other with forces of the same nature, equal in magnitude and opposite in direction. These forces are applied to different bodies. | mechanics/dynamics/3
+Hooke’s law | F_x = -k x | For a small deformation the elastic force is proportional to the extension and directed against it. | mechanics/dynamics/4
+Law of dry friction | F_{\text{fr}} = \mu N | The force of sliding friction is proportional to the normal force and hardly depends on the area of contact. | mechanics/dynamics/5
+Law of universal gravitation | F = G \frac{m_1 m_2}{r^2} | Two point masses attract each other with a force proportional to their masses and inversely proportional to the square of the distance. | mechanics/dynamics/6
+Law of addition of velocities | \vec{v} = \vec{v}_{\text{rel}} + \vec{v}_{\text{fr}} | The velocity of a body relative to the fixed frame equals the sum of its velocity in the moving frame and the velocity of that frame. | mechanics/kinematics/2
+Law of conservation of momentum | m_1 \vec{v}_1 + m_2 \vec{v}_2 = const | In a closed system the vector sum of the momenta of the bodies does not change in any interactions inside it. | mechanics/conservation/1
+Kinetic energy theorem | A = E_{\text{k}2} - E_{\text{k}1} | The work of the resultant force equals the change of the kinetic energy of the body. | mechanics/conservation/3
+Law of conservation of mechanical energy | E_\text{k} + E_\text{p} = const | If only gravity and elastic forces do work, the sum of the kinetic and potential energy of a closed system is constant. | mechanics/conservation/5
+Rule of moments | M_1 + M_2 + \ldots = 0 | A body with a fixed axis does not turn if the sum of the moments of the forces, with their signs, is zero. | mechanics/statics/2
+Golden rule of mechanics | A_1 = A_2 | A simple machine gives no gain in work: as many times as you gain in force, so many times you lose in distance. | mechanics/statics/5
+Pascal’s law | \frac{F_1}{S_1} = \frac{F_2}{S_2} | A liquid and a gas pass on the pressure made by an external force unchanged to all points and in all directions. | mechanics/fluids/2
+Archimedes’ principle | F_A = \rho_\text{l} g V | A body immersed is acted on by an upward force equal to the weight of the liquid or gas displaced. | mechanics/fluids/5
+Bernoulli’s law | p + \rho g h + \frac{\rho v^2}{2} = const | In a flow without friction the pressure is lower where the speed is higher. | mechanics/fluids/6
+Ideal gas law | p V = \frac{m}{M} R T | Relates the pressure, volume and temperature of a given mass of an ideal gas. | molecular/gases/3
+Boyle’s law | p V = const | At constant temperature the pressure of a given mass of gas is inversely proportional to its volume. | molecular/gases/4
+Gay-Lussac’s law | \frac{V}{T} = const | At constant pressure the volume of a given mass of gas is proportional to the absolute temperature. | molecular/gases/5
+Charles’s law | \frac{p}{T} = const | At constant volume the pressure of a given mass of gas is proportional to the absolute temperature. | molecular/gases/6
+Dalton’s law | p = p_1 + p_2 + \ldots | The pressure of a mixture of gases equals the sum of the pressures each gas would make alone. | molecular/gases/3
+First law of thermodynamics | \Delta U = Q - A | Internal energy grows by the heat received and decreases by the work done by the gas. | molecular/thermodynamics/3
+Second law of thermodynamics | \Delta S \ge 0 | Heat does not pass by itself from a cold body to a hot one. The entropy of a closed system does not decrease. | molecular/thermodynamics/5
+Carnot’s theorem | \eta \le 1 - \frac{T_2}{T_1} | The efficiency of a heat engine cannot be higher than that of an ideal engine with the same heater and cooler. | molecular/thermodynamics/6
+Heat balance equation | Q_1 + Q_2 + \ldots = 0 | In heat exchange without losses and without work the sum of the heat given and received, with signs, is zero. | molecular/heat/3
+Law of conservation of charge | q_1 + q_2 + \ldots = const | The sum of the charges of a closed system, with their signs, does not change. | electrodynamics/electrostatics/1
+Coulomb’s law | F = k \frac{|q_1| |q_2|}{r^2} | Two point charges at rest in a vacuum interact with a force proportional to their magnitudes and inversely proportional to the square of the distance. | electrodynamics/electrostatics/2
+Ohm’s law for a conductor | I = \frac{U}{R} | Current is directly proportional to the voltage and inversely proportional to the resistance. | electrodynamics/current/2
+Joule–Lenz law | Q = I^2 R t | The heat given off by a conductor with a current is proportional to the square of the current, the resistance and the time. | electrodynamics/current/5
+Ohm’s law for a full circuit | I = \frac{\mathcal{E}}{R + r} | The current equals the EMF divided by the sum of the external and internal resistances. | electrodynamics/current/6
+Faraday’s law of electrolysis | m = k I t | The mass of the substance released at an electrode is proportional to the charge that has passed. | electrodynamics/media/2
+Ampère’s law | F = B I l \sin \alpha | A force acts on a conductor with a current in a magnetic field. Its direction is found by the left-hand rule. | electrodynamics/magnetism/2
+Law of electromagnetic induction | \mathcal{E} = -\frac{\Delta \Phi}{\Delta t} | The induced EMF in a loop equals the rate of change of the magnetic flux with the opposite sign. | electrodynamics/induction/2
+Lenz’s rule |  | An induced current is directed so that its magnetic field hinders the change of flux that caused this current. | electrodynamics/induction/3
+Thomson’s formula | T = 2 \pi \sqrt{L C} | The period of oscillation in a circuit without resistance depends only on the inductance and capacitance. | waves/alternating-current/1
+Law of reflection of light | \alpha = \beta | The angle of incidence equals the angle of reflection. Both rays and the perpendicular to the surface lie in one plane. | optics/reflection/4
+Law of refraction of light | n_1 \sin \alpha = n_2 \sin \gamma | The ratio of the sines of the angles of incidence and refraction is constant for two given media. | optics/refraction/1
+Wien’s law | \lambda_{max} T = b | The hotter a body, the shorter the wave at which it shines brightest. | atomic/quanta/1
+Malus’s law | I = I_0 \cos^2 \alpha | The intensity of polarised light after a polariser is proportional to the square of the cosine of the angle between their directions. | optics/wave-optics/5
+Laws of the photoelectric effect | h \nu = A + \frac{m v_{max}^2}{2} | The number of electrons torn out is proportional to the intensity of the light. Their greatest energy depends on the frequency, not on the brightness. Below the threshold there is no photoelectric effect. | atomic/quanta/4
+Law of radioactive decay | N = N_0 \cdot 2^{-t/T} | In every half-life half of the nuclei are left on average. It is impossible to predict when a single nucleus will decay. | atomic/radioactivity/3
+Displacement rules |  | In alpha decay the element shifts two squares towards the beginning of the periodic table, in beta decay one square towards the end. | atomic/radioactivity/2
+Relation of mass and energy | E = m c^2 | Any mass has a rest energy. If a system gives off energy, its mass decreases. | mechanics/relativity/6
+Stefan–Boltzmann law | R = \sigma T^4 | The power radiated by a square metre of a black body is proportional to the fourth power of its temperature. | atomic/quanta/1
+Brewster’s law | \tan\, \alpha_\text{B} = \frac{n_2}{n_1} | At this angle of incidence the reflected light is fully polarised and perpendicular to the refracted light. | optics/wave-optics/6
+# principle
+Galileo’s principle of relativity |  | All laws of mechanics are the same in all inertial frames of reference. No mechanical experiment inside a carriage will show whether it stands or moves uniformly. | mechanics/dynamics/1
+Principle of superposition of forces | \vec{F} = \vec{F}_1 + \vec{F}_2 + \ldots | Several forces can be replaced by one equal to their vector sum. Each acts as if there were no others. | mechanics/dynamics/2
+Principle of superposition of fields | \vec{E} = \vec{E}_1 + \vec{E}_2 + \ldots | The field of several charges equals the vector sum of the fields of each of them. | electrodynamics/electrostatics/3
+Statements of the molecular theory |  | Matter consists of particles. The particles move continuously and randomly. They attract and repel each other. | molecular/matter/1
+The Huygens–Fresnel principle |  | Every point of a wave front itself becomes a source of waves. They add up and give a new front. | optics/wave-optics/3
+Postulate of the constant speed of light | c = const | The speed of light in a vacuum is the same in all inertial frames and does not depend on the motion of the source. | mechanics/relativity/1
+Bohr’s first postulate | m v r = n \hbar | An electron in an atom can be only in certain orbits and does not radiate in them. | atomic/atom/2
+Bohr’s second postulate | h \nu = E_k - E_n | An atom gives off or absorbs a photon when an electron passes from one orbit to another. | atomic/atom/2
+Planck’s hypothesis | E = h \nu | Bodies radiate energy not continuously but in separate portions, quanta. | atomic/quanta/2
+De Broglie’s hypothesis | \lambda = \frac{h}{p} | Any moving particle has the properties of a wave. | atomic/atom/5
+Uncertainty relation | \Delta x \, \Delta p \ge \frac{\hbar}{2} | It is impossible to know exactly both the place of a particle and its momentum. | atomic/atom/5
+# definition
+Frame of reference |  | A reference body, a coordinate system fixed to it and a clock. | mechanics/kinematics/1
+Point mass |  | A body whose size can be neglected in the given problem. | mechanics/kinematics/1
+Trajectory |  | The line along which a body moves. | mechanics/kinematics/1
+Displacement | \vec{S} | The vector from the initial position of a body to the final one. | mechanics/kinematics/1
+Acceleration | \vec{a} = \frac{\Delta \vec{v}}{\Delta t} | How quickly the velocity changes. | mechanics/kinematics/3
+Free fall | a = g | The motion of a body under gravity alone. | mechanics/kinematics/4
+Persistence |  | The property of bodies to keep their velocity while no other bodies act on them. | mechanics/dynamics/1
+Mass | m | A measure of the inertia of a body and of its ability to attract other bodies. | mechanics/dynamics/2
+Force | \vec{F} | A measure of the action of one body on another. It is given by its magnitude, direction and point of application. | mechanics/dynamics/2
+Weight | \vec{P} | The force with which a body presses on a support or stretches a suspension. | mechanics/dynamics/6
+Weightlessness | P = 0 | A state in which a body does not press on its support because it moves together with it with the acceleration of free fall. | mechanics/dynamics/6
+Momentum of a body | \vec{p} = m \vec{v} | The product of the mass of a body and its velocity. | mechanics/conservation/1
+Work of a force | A = F s \cos \alpha | The product of the magnitudes of the force and displacement and the cosine of the angle between them. | mechanics/conservation/2
+Power | P = \frac{A}{t} | The work done in a unit of time. | mechanics/conservation/2
+Energy |  | A quantity that shows how much work a body or system can do. | mechanics/conservation/3
+Moment of force | M = F d | The product of the magnitude of a force and its arm, the shortest distance from the axis to the line of action of the force. | mechanics/statics/1
+Centre of gravity |  | The point to which the resultant of the forces of gravity on all parts of a body is applied. | mechanics/statics/3
+Pressure | p = \frac{F}{S} | The force acting perpendicularly on a unit of area. | mechanics/fluids/1
+Mole | \nu = 1\ \text{mol} | The amount of substance that has $6.02 \cdot 10^{23}$ particles. | molecular/matter/2
+Diffusion |  | The mixing of substances by themselves because of the motion of molecules. | molecular/matter/4
+Temperature | T | A measure of the mean kinetic energy of the random motion of molecules. | molecular/matter/5
+Ideal gas |  | A model: molecules are points that interact only in collisions. | molecular/gases/1
+Internal energy | U | The sum of the kinetic energy of the motion of the particles of a body and the energy of their interaction. | molecular/thermodynamics/1
+Specific heat capacity | c = \frac{Q}{m \Delta T} | The heat that warms 1 kg of a substance by 1 K. | molecular/heat/2
+Saturated vapour |  | Vapour in equilibrium with its liquid: as many molecules return as fly out. | molecular/heat/5
+Relative humidity | \varphi = \frac{p}{p_\text{s}} \cdot 100 \% | The ratio of the pressure of water vapour in the air to the pressure of saturated vapour at the same temperature. | molecular/heat/6
+Field strength | \vec{E} = \frac{\vec{F}}{q} | The force that acts on a unit positive charge at the given point. | electrodynamics/electrostatics/3
+Potential | \varphi = \frac{W}{q} | The potential energy of a unit positive charge at the given point of a field. | electrodynamics/electrostatics/4
+Capacitance | C = \frac{q}{U} | The ratio of the charge of a capacitor to the voltage between its plates. | electrodynamics/electrostatics/5
+Electric current | I = \frac{\Delta q}{\Delta t} | The ordered motion of charged particles. The current is the charge that passes through a cross-section in a second. | electrodynamics/current/1
+Electromotive force | \mathcal{E} = \frac{A_{\text{ext}}}{q} | The work of non-electric forces in moving a unit positive charge. | electrodynamics/current/6
+Magnetic flux density | B = \frac{F_{max}}{I l} | The greatest force acting on a unit length of a conductor with a current of 1 A. | electrodynamics/magnetism/1
+Magnetic flux | \Phi = B S \cos \alpha | Describes the number of field lines that pass through a loop. | electrodynamics/induction/1
+Self-induction |  | The appearance of an EMF in a loop when the current in the loop itself changes. | electrodynamics/induction/4
+Harmonic oscillations | x = A \cos(\omega t + \varphi_0) | Oscillations in which a quantity changes as a sine or cosine. | waves/oscillations/1
+Resonance | \nu_{\text{force}} = \nu_0 | A sharp growth of amplitude when the frequency of the external force is the same as the natural frequency of the system. | waves/oscillations/5
+Wavelength | \lambda = v T | The distance a wave travels in one period. | waves/mechanical-waves/2
+Interference |  | The addition of waves in step in which they strengthen each other in some places and cancel in others. | waves/mechanical-waves/3
+Diffraction |  | The bending of waves round obstacles, noticeable when the size of the obstacle is comparable to the wavelength. | optics/wave-optics/3
+Dispersion |  | The dependence of the refractive index on the frequency of light. Because of it a prism splits white light. | optics/dispersion/1
+Refractive index | n = \frac{c}{v} | Shows how many times slower light goes in a substance than in a vacuum. | optics/refraction/2
+Focal length | F | The distance from a lens to the point where rays parallel to its axis, or their extensions, meet. | optics/lenses/1
+Photoelectric effect |  | The tearing of electrons out of a substance by light. | atomic/quanta/3
+Photon | E = h \nu | A particle of light: it has no rest mass and always moves at the speed of light. | atomic/quanta/5
+Isotopes |  | Atoms of one element with different numbers of neutrons in the nucleus. | atomic/nucleus/2
+Binding energy | E = \Delta m \, c^2 | The energy needed to split a nucleus into separate protons and neutrons. | atomic/nucleus/4
+Half-life | T | The time in which half of the radioactive nuclei decay. | atomic/radioactivity/3
+Chain reaction |  | A fission reaction in which new neutrons cause the next fissions. | atomic/reactions/3
+Interference of light |  | The addition of waves in step in which light grows stronger in some places and goes out in others. | optics/wave-optics/1
+Polarization of light |  | Order in the direction of oscillation of the field of a light wave. | optics/wave-optics/5
+Antiparticle |  | A particle with the same mass and the opposite charge. When the two meet, they turn into photons. | atomic/particles/1
+Neutrinos | \nu | A particle without charge and almost without mass that takes part in the weak interaction. | atomic/particles/2
+Proper time | \tau_0 | The time shown by a clock that moves together with the body. It is the shortest. | mechanics/relativity/3
+# symbol
+Path | s | metre, m | mechanics/kinematics/1
+Velocity | v | metre per second, m/s | mechanics/kinematics/2
+Acceleration | a | metre per second squared, m/s² | mechanics/kinematics/3
+Acceleration of free fall | g | metre per second squared, m/s² | mechanics/kinematics/4
+Angular velocity | \omega | radian per second, rad/s | mechanics/kinematics/6
+Mass | m | kilogram, kg | mechanics/dynamics/2
+Force | F | newton, N = kg·m/s² | mechanics/dynamics/2
+Stiffness | k | newton per metre, N/m | mechanics/dynamics/4
+Coefficient of friction | \mu | no unit | mechanics/dynamics/5
+Momentum | p | kilogram metre per second, kg·m/s | mechanics/conservation/1
+Work | A | joule, J = N·m | mechanics/conservation/2
+Power | P | watt, W = J/s | mechanics/conservation/2
+Energy | E | joule, J | mechanics/conservation/3
+Moment of force | M | newton metre, N·m | mechanics/statics/1
+Pressure | p | pascal, Pa = N/m² | mechanics/fluids/1
+Density | \rho | kilogram per cubic metre, kg/m³ | mechanics/fluids/1
+Amount of substance | \nu | mole | molecular/matter/2
+Molar mass | M | kilogram per mole, kg/mol | molecular/matter/2
+Concentration | n | particles per cubic metre, m⁻³ | molecular/gases/1
+Absolute temperature | T | kelvin, K | molecular/matter/5
+Internal energy | U | joule, J | molecular/thermodynamics/1
+Quantity of heat | Q | joule, J | molecular/heat/2
+Specific heat capacity | c | J/(kg·K) | molecular/heat/2
+Specific heat of fusion | \lambda | joule per kilogram, J/kg | molecular/heat/4
+Surface tension | \sigma | newton per metre, N/m | molecular/states/1
+Electric charge | q | coulomb, C = A·s | electrodynamics/electrostatics/1
+Field strength | E | volt per metre, V/m = N/C | electrodynamics/electrostatics/3
+Potential | \varphi | volt, V | electrodynamics/electrostatics/4
+Voltage | U | volt, V = J/C | electrodynamics/electrostatics/4
+Capacitance | C | farad, F = C/V | electrodynamics/electrostatics/5
+Electric current | I | ampere, A | electrodynamics/current/1
+Resistance | R | ohm, Ω = V/A | electrodynamics/current/2
+Resistivity | \rho | ohm metre, Ω·m | electrodynamics/current/2
+Electromotive force | \mathcal{E} | volt, V | electrodynamics/current/6
+Magnetic flux density | B | tesla, T = N/(A·m) | electrodynamics/magnetism/1
+Magnetic flux | \Phi | weber, Wb = T·m² | electrodynamics/induction/1
+Inductance | L | henry, H = Wb/A | electrodynamics/induction/4
+Period | T | second, s | waves/oscillations/1
+Frequency | \nu | hertz, Hz = 1/s | waves/oscillations/1
+Wavelength | \lambda | metre, m | waves/mechanical-waves/2
+Refractive index | n | no unit | optics/refraction/2
+Optical power | D | dioptre, dptr = 1/m | optics/lenses/1
+Focal length | F | metre, m | optics/lenses/1
+Work function | A | joule, J, or electronvolt, eV | atomic/quanta/4
+Mass number | A | no unit | atomic/nucleus/1
+Charge number | Z | no unit | atomic/nucleus/1
+Activity | A | becquerel, Bq = 1/s | atomic/radioactivity/3
+Absorbed dose | D | gray, Gy = J/kg | atomic/radioactivity/4
+Equivalent dose | H | sievert, Sv | atomic/radioactivity/4
+Illuminance | E | lux, lx = lm/m² | optics/reflection/3
+Luminous flux | \Phi | lumen, lm | optics/reflection/3
+Luminous intensity | I | candela, cd | optics/reflection/3

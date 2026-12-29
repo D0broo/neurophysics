@@ -1,0 +1,1918 @@
+# reflection/1 Straight path of light
+< We see objects because light from them enters the eye. Some bodies shine by themselves, like the Sun and a lamp. Others only reflect light, like the Moon and a book.
+In a uniform medium light goes in a straight line. The line along which it travels is called a light ray.
+That is why there are shadows behind objects. If the source is small, the shadow is sharp. If it is large, there is a penumbra round it: only part of the source sends light there.
+$ \frac{H}{h} = \frac{L}{l} | similar triangles: the heights of objects are in the ratio of the lengths of their shadows
+A solar eclipse is the shadow of the Moon on the Earth, a lunar one is the shadow of the Earth on the Moon.
+* Shadow and penumbra
+A point-like bulb gives a sharp shadow. A real lamp is large, and the shadow has a soft edge. Only part of the lamp lights the penumbra: the farther from the shadow, the more of the lamp is seen and the lighter it is.
+* Eclipses
+The Moon covers the Sun, and its shadow, not more than 270 km wide, falls on the Earth. Those in the shadow see a total eclipse, those in the penumbra a partial one. In a lunar eclipse the whole Moon enters the Earth’s shadow, so half of the planet sees it at once.
+* A camera with a hole
+Pierce a box with a needle and replace its back wall with tracing paper. An upside-down street appears on it. Every ray goes straight, and light from the top of a house comes to the bottom. This is a camera obscura, the great-grandmother of the camera.
+$ \frac{H}{h} = \frac{f}{d} | $H$ and $h$ are the heights of the image and the object; $f$ and $d$ are the distances from the hole to the screen and to the object
+* Why rays do not disturb each other
+Two searchlights cross, and each shines on as if there were no other. Beams of light pass through each other independently. Otherwise nothing could be made out in a room where light comes from all sides.
+* A straight line as a tool
+A builder looks along a wall with one eye, a surveyor aims a laser, a marksman lines up the sight and the target. They all trust that light goes in a straight line.
+* When a straight line bends
+In a non-uniform medium a ray bends. Above hot asphalt the air near the road is thinner, and a ray from the sky curves upwards. We see a piece of the sky on the road, and it looks like a puddle.
+* Limits of the model
+A ray is a convenient line. If the hole is made smaller than a hundredth of a millimetre, the light behind it spreads out: its wave properties show, and the geometry of rays no longer works.
+! A ray is a line on a drawing and not a thin beam. A real beam of light always has a width.
+@ 7, 11 | 37
+& Shadows
+| \frac{H}{h} = \frac{L}{l} | the heights are in the ratio of the lengths of the shadows
+| \frac{H}{x + l} = \frac{h}{l} | a lamp at the height $H$, a person $h$ tall at $x$ from it; $l$ is the length of the shadow
+& Speed of light
+| s = c t | $c = 3 \cdot 10^8\ \text{m}/\text{s}$
+| 1\ \text{ly} \approx 9.46 \cdot 10^{15}\ \text{m} | path of light in a year
+& Camera obscura
+| \frac{H}{h} = \frac{f}{d} | the sizes are in the ratio of the distances to the hole
+& Penumbra
+| x = a \frac{l}{L} | width of the penumbra; $a$ is the size of the lamp, $L$ from the lamp to the object, $l$ from the object to the screen
+~ Why are the spots of sunlight under a tree round?
+: The gaps between leaves have any shape, but the spots on the ground are round. Every small gap works as a camera obscura and draws an image of the Sun.
+: During a partial eclipse all the spots turn into small crescents.
+~ Why does the Moon cover the Sun almost exactly?
+: The Sun is about 400 times larger than the Moon and about 400 times farther away. So they look the same size in the sky.
+: The Moon is slowly moving away from the Earth, about 4 cm a year. In hundreds of millions of years there will be no more total eclipses.
+? A stick 1 m high gives a shadow of 0.8 m, and at the same time a tree gives a shadow of 12 m. Find the height of the tree.
+= 15 m
+> The rays of the Sun are parallel, the triangles are similar.
+> $H = \frac{1 \cdot 12}{0.8} = 15\ \text{m}$
+? Light from the Sun takes 500 s to reach the Earth. Find the distance in millions of kilometres. The speed of light is 300 thousand km/s.
+= 150 million km
+> $s = 0.3 \cdot 500 = 150$ million km: in a second light goes 0.3 million km.
+? A bulb hangs at a height of 3 m. A person 1.8 m tall stands 2 m from the point under it. Find the length of their shadow.
+= 3 m
+> From similarity: $\frac{3}{2 + l} = \frac{1.8}{l}$, so $3l = 3.6 + 1.8l$.
+> $l = \frac{3.6}{3 - 1.8} = 3\ \text{m}$
+? At what phase of the Moon is a solar eclipse possible?
++ At new moon
+- At full moon
+- At any
+> The Moon must be exactly between the Sun and the Earth, that is its unlit side must face us.
+? In a camera obscura the screen is 20 cm from the hole. A tree 6 m high grows 12 m from it. Find the height of the image in centimetres.
+= 10 cm
+> $H = \frac{6 \cdot 0.2}{12} = 0.1\ \text{m}$, that is 10 cm.
+? A frosted lamp globe with a diameter of 20 cm hangs 2 m from a book, and a wall is 0.5 m behind the book. Find the width of the penumbra on the wall in centimetres.
+= 5 cm
+> The triangles are similar: $x = \frac{20 \cdot 0.5}{2} = 5\ \text{cm}$.
+
+# reflection/2 Speed of light
+< optics/reflection/1
+In the time you blink, light could run round the Earth several times. For a long time people thought that it comes at once. It turned out to have a speed, just a huge one.
+$ c = 299 792 458\ \text{m}/\text{s} \approx 3 \cdot 10^8\ \text{m}/\text{s} | speed of light in a vacuum
+Light takes a little more than a second to the Moon, and 8 minutes 20 seconds from the Sun. The farther we look, the deeper we see into the past.
+$ v = \frac{c}{n} | in a transparent substance light is slower; $n$ is the refractive index
+* Galileo’s experiment
+Two people with lanterns stood on hills. The first opened a shutter, the second answered with their lantern. Galileo measured only the speed of human hands: light needs hundred-thousandths of a second for such a path.
+* A clock in the sky
+In 1676 Ole Rømer watched Io, a moon of Jupiter. It comes out of the planet’s shadow every 42 and a half hours. But as the Earth moved away from Jupiter, this “clock” fell behind. Rømer understood: light simply had farther to fly.
+$ c = \frac{D}{\Delta t} | $D$ is the diameter of the Earth’s orbit, 300 million km; $\Delta t$ is the greatest delay
+* What Rømer got
+Rømer estimated the delay at 22 minutes, and the speed came out as 227 thousand km/s. In fact the delay is about 16.7 minutes. But the main thing was done: the speed of light is finite.
+* Fizeau’s toothed wheel
+In 1849 Fizeau sent a ray between the teeth of a wheel to a mirror 8.6 km away. If the wheel is turned fast, the returning ray hits a tooth and the light goes out. The speed of rotation gives the time of flight.
+$ c = 4 l N \nu | $l$ is the distance to the mirror, $N$ the number of teeth, $\nu$ the turns per second at the first darkening
+* Foucault’s mirror
+Léon Foucault replaced the wheel with a mirror that turned fast. The instrument fitted into a room, and light could be sent through a pipe of water. It went more slowly in water, as the wave theory demanded.
+* Michelson’s polygon
+There are 35 km between two mountains in California. A ray was reflected from a face of a rotating prism, flew there and back and came to the next face. The error was only a few kilometres a second.
+* The speed the metre is made of
+Since 1983 the speed of light is not measured. It was taken as an exact number, and the metre is defined through it: it is the path of light in $\frac{1}{299792458}$ of a second.
+! The speed $3 \cdot 10^8$ m/s is only in a vacuum, and almost the same in air. Light is 1.33 times slower in water and 2.42 times slower in diamond.
+@ 167, 171 | 37
+& Velocity
+| c = \frac{s}{t} | in a vacuum
+| v = \frac{c}{n} | in a substance
+| t = \frac{2 l}{c} | the signal reached the target and returned
+& How it was measured
+| c = \frac{D}{\Delta t} | Rømer: the diameter of the orbit and the delay
+| c = 4 l N \nu | Fizeau: the first darkening
+| c = 2 l N \nu | Michelson: a prism with $N$ faces, the light came to the next face
+& Large distances
+| 1\ \text{ly} \approx 9.46 \cdot 10^{15}\ \text{m} | path of light in a year
+| 1\ \text{AU} = 1.5 \cdot 10^{11}\ \text{m} \approx 500\ \text{light-seconds} | from the Earth to the Sun
+~ Do we see the stars as they are now?
+: No. Light takes 4.2 years from the nearest star after the Sun. From the Andromeda Galaxy it takes 2.5 million years.
+: If a star 600 light years away exploded yesterday, people will see it in 600 years.
+~ How was the distance to the Moon found exactly?
+: Astronauts left reflectors on the Moon. A laser pulse flies there and back in 2.56 s, and the distance is $\frac{3 \cdot 10^8 \cdot 2.56}{2} \approx 3.84 \cdot 10^8\ \text{m}$.
+: Time is measured to billionths of a second, so the distance is known to within centimetres.
+? A laser signal was sent to a satellite and returned after 0.12 s. Find the distance to the satellite in thousands of kilometres.
+= 18 thousand km
+> There and back: $3 \cdot 10^8 \cdot 0.12 = 3.6 \cdot 10^7\ \text{m}$.
+> One way is half as much: $\frac{36}{2} = 18$ thousand km.
+? The delay of Io is in fact about 1000 s, and the diameter of the Earth’s orbit is 300 million km. What is the speed of light in thousands of km/s?
+= 300 thousand km/s
+> $c = \frac{300000}{1000} = 300$ thousand km/s.
+? In how many microseconds does light go 6 km along a glass fibre with a refractive index of 1.5?
+= 30 μs
+> $v = \frac{3 \cdot 10^8}{1.5} = 2 \cdot 10^8\ \text{m}/\text{s}$
+> $t = \frac{6000}{2 \cdot 10^8} = 3 \cdot 10^{-5}\ \text{s}$
+? Why did Galileo fail to measure the speed of light?
++ The time of flight of light was much less than a person’s reaction time
+- The light of a lantern is too weak
+- The wind got in the way on the hills
+> For several kilometres light needs a hundred-thousandth of a second, but a person answers in tenths.
+? In an experiment the wheel had 720 teeth, the mirror was 8.6 km away, and the light first vanished at 12 turns a second. Find the speed of light in units of $10^8$ m/s. Round to hundredths.
+= 2.97
+> $c = 4 \cdot 8600 \cdot 720 \cdot 12 = 2.97 \cdot 10^8\ \text{m}/\text{s}$
+? A ray is reflected from an eight-sided prism, flies to a mirror 35 km away and returns to the next face. How many turns a second does the prism make? The speed of light is $3 \cdot 10^8$ m/s, round to a whole number.
+= 536
+> Time of flight: $t = \frac{2 \cdot 35000}{3 \cdot 10^8} = 2.333 \cdot 10^{-4}\ \text{s}$.
+> In this time the prism made $\frac{1}{8}$ of a turn: $\nu = \frac{1}{8 \cdot 2.333 \cdot 10^{-4}} = 536$.
+
+# reflection/3 Illuminance
+< optics/reflection/1
+The lamp is the same, but sometimes it is easy to read under it and sometimes too dark. Everything depends on how much light falls on each square metre of the page. This is illuminance.
+$ E = \frac{\Phi}{S} | illuminance, lx; $\Phi$ is the luminous flux, lm; $S$ is the area, m²
+Luminous flux shows how much light in all a source gives as judged by the eye. Luminous intensity shows how much of this flux is gathered in one direction.
+$ E = \frac{I \cos \varphi}{r^2} | from a small lamp; $I$ is the luminous intensity, cd; $r$ is the distance; $\varphi$ is the angle of incidence
+* The eye is not a wattmeter
+The eye sees yellow-green light with a wavelength of 555 nm best. Red and violet of the same power seem dimmer, and infrared is not seen at all. So light is measured not in watts but in lumens.
+$ \Phi = 683 K P | $P$ is the power of the radiation, W; $K$ is the visibility: 1 for 555 nm, less for other waves
+* Why incandescent lamps are thrown away
+Such a lamp gives about 12 lumens for each watt, the rest is heat. An LED lamp gives 110–130. The light is the same, but ten times less electricity is used. The limit for an ideal source is 683 lumens per watt.
+* Solid angle
+The beam of a torch takes up a cone. Its width is measured by a solid angle in steradians: the area of the spot on a sphere is divided by the square of the radius. A whole sphere is $4\pi$, about 12.6 steradians.
+* Why a torch has a mirror
+A bulb shines in all directions. A concave mirror gathers the same flux into a narrow cone. There is no more light, but the luminous intensity has grown hundreds of times.
+* Inverse-square law
+Go twice as far from a lamp, and the same light spreads over four times the area. The illuminance falls four times. Kepler found this law as early as 1604.
+* Cosine law
+Tilt a page, and the spot of light on it stretches. For the same reason the Sun warms weakly in the morning and in winter: its rays fall at a slant and are smeared over a large area.
+* How much light is needed
+Direct sunlight is 100 000 lx, a cloudy day from 3000, a desk with a lamp 300, a full Moon 0.3. The eye copes with all this although the illuminance differs hundreds of thousands of times.
+! The inverse square works for a small source. Near a large window or a long lamp the illuminance falls more slowly.
+@ 147, 160, 163
+& Source
+| \Phi = 683 K P | flux of light of one colour; $K$ is the visibility
+| I = \frac{\Phi}{\Omega} | luminous intensity, cd; $\Omega$ is the solid angle, sr
+| I = \frac{\Phi}{4 \pi} | the lamp shines equally in all directions
+| \eta = \frac{\Phi}{P} | luminous efficacy, lm/W
+& Illuminance
+| E = \frac{\Phi}{S} | flux per area, lx
+| E = \frac{I}{r^2} | the rays fall straight
+| E = \frac{I \cos \varphi}{r^2} | the rays fall at the angle $\varphi$ to the perpendicular
+| E = E_1 + E_2 + \ldots | several lamps
+& A lamp above a table
+| E = \frac{I h}{(h^2 + x^2)^{3/2}} | $h$ is the height of the lamp, $x$ is the distance from the point under it
+& Solid angle
+| \Omega = \frac{S}{r^2} | $S$ is a part of a sphere of radius $r$
+| \Omega_{\text{tot}} = 4 \pi | whole sphere
+~ Why is it dark on Neptune?
+: It is 30 times farther from the Sun than the Earth. A square metre there gets $30^2 = 900$ times less light.
+: But even this is 110 lx, as in a school corridor. One could read there.
+~ Where should a lamp hang above a round table?
+: Hang it low, and the middle is bright but the edges get slanting rays. High, and it is even but dark. For the edge of a table of radius $x$ the best height is $h = \frac{x}{\sqrt{2}}$.
+: For a table with a radius of 1 m this is 0.7 m above the top.
+? A lamp with a luminous intensity of 200 cd hangs at a height of 2 m straight above a book. Find the illuminance of the book.
+= 50 lx
+> $E = \frac{I}{r^2} = \frac{200}{2^2} = 50\ \text{lx}$
+? A flux of 450 lm falls evenly on a table with an area of 1.5 m². Find the illuminance.
+= 300 lx
+> $E = \frac{450}{1.5} = 300\ \text{lx}$
+? An LED lamp with a power of 10 W gives 1200 lm. Find its luminous efficacy.
+= 120 lm/W
+> $\eta = \frac{1200}{10} = 120\ \text{lm}/\text{W}$
+? The distance from a lamp to a wall was increased 3 times. What happened to the illuminance?
++ It fell 9 times
+- It fell 3 times
+- It did not change
+> The same flux is spread over an area $3^2 = 9$ times larger.
+? Sunlight falling straight gives 80 000 lx. What will the illuminance of an area be if the rays fall at an angle of 60° to the perpendicular? Give the answer in thousands of lux.
+= 40 thousand lx
+> $E = 80 \cdot \cos 60^\circ = 80 \cdot 0.5 = 40$ thousand lx.
+? A lamp of 125 cd hangs at a height of 3 m. Find the illuminance of the floor 4 m from the point under the lamp.
+= 3 lx
+> Distance to the point: $r = \sqrt{3^2 + 4^2} = 5\ \text{m}$, cosine of the angle of incidence $\frac{3}{5} = 0.6$.
+> $E = \frac{125 \cdot 0.6}{5^2} = 3\ \text{lx}$
+
+# reflection/4 Law of reflection
+< optics/reflection/1
+When light falls on the boundary of two media, part of it comes back. The angles are counted from the perpendicular to the surface at the point of incidence.
+$ \alpha = \beta | the angle of incidence equals the angle of reflection
+The incident ray, the reflected ray and the perpendicular lie in one plane. The path of rays is reversible: light can go the same way back.
+From a smooth surface parallel rays are reflected parallel, this is mirror reflection. From a rough one they go in all directions, this is diffuse reflection. Thanks to it we see objects from any side.
+* Plane of incidence
+It is not enough to say that the angles are equal. The incident ray, the reflected one and the perpendicular must lie in one plane. Otherwise the ray could go sideways at the same angle.
+* Why the angles are equal
+Out of all paths from a lamp to the eye by way of a mirror, light chooses the one that takes the least time. This is Fermat’s rule. If all points of the mirror are checked, the shortest path is exactly the one with equal angles.
+* Mirror and paper
+A sheet seems smooth, but under a microscope it looks like mountains. The law of reflection holds on every slope, only the slopes face different ways. So paper is seen from everywhere, and the spot of light from a mirror from one place.
+* When a surface is smooth
+The wavelength decides everything. If the bumps are much smaller than it, the surface is a mirror. A wire net is full of holes for light, but for radio waves it is an excellent mirror.
+* The way back
+If you see someone’s eyes in a mirror, they see yours. A ray can run the same path back.
+* A corner that returns light
+Two mirrors at a right angle turn a ray exactly back, however it came. Three such mirrors work in all directions. Bicycle reflectors and the reflectors on the Moon are made of them.
+* Periscope
+Two mirrors at 45° one above the other turn a ray by 90° twice. You can look over a fence or out of a submarine while staying below.
+! The angle of incidence is the angle between the ray and the perpendicular, not between the ray and the mirror.
+@ 16 | 37
+& Angles
+| \beta = \alpha | of reflection and incidence, from the perpendicular
+| \alpha = 90° - \varphi | $\varphi$ is the angle between the ray and the mirror
+| \delta = 2 \alpha | angle between the incident and reflected rays
+& Turning a mirror
+| \Delta \delta = 2 \Delta \varphi | the mirror was turned by $\Delta \varphi$, the ray turned twice as much
+& Two mirrors
+| \delta = 2 \varphi | turn of the ray after two reflections; $\varphi$ is the angle between the mirrors
+| \varphi = 90°: \quad \delta = 180° | the ray comes back
+~ How to send a spot of sunlight into a well?
+: The rays fall at an angle of 50° to the horizon and must be sent straight down. The angle between the incident and reflected rays is $90 + 50 = 140$ degrees.
+: The perpendicular to the mirror halves it, 70° each. So the mirror itself stands at an angle of 70° to the horizon.
+~ Why is the room seen in the dark glass of a window in the evening?
+: Glass always reflects about 8 % of light. By day hundreds of times more comes from the street, and the reflection is lost.
+: In the evening it is dark outside, and the weak reflection of the room is all that is seen.
+? The angle between a ray and a mirror is 35°. Find the angle between the incident and reflected rays.
+= 110 °
+> Angle of incidence: $90 - 35 = 55$ degrees.
+> The angle between the rays is twice as large: $2 \cdot 55 = 110$ degrees.
+? The angle between the incident and reflected rays is 80°. Find the angle of incidence.
+= 40 °
+> $\frac{80}{2} = 40$ degrees.
+? A mirror was turned by 10°. By what angle did the reflected ray turn?
+= 20 °
+> The angle of incidence and the angle of reflection each changed by 10°: $2 \cdot 10 = 20$ degrees.
+? Why do headlights light the way worse on a wet road at night?
++ Water reflects light forwards and not to the driver
+- Water absorbs all the light
+- Damp weakens the headlights
+> A wet road is like a mirror. The light goes forwards, and little returns to the driver.
+? A ray falls on a mirror, the angle between them is 25°. A second mirror stands at a right angle to the first. By how many degrees will the ray turn after two reflections?
+= 180 °
+> The turn is twice the angle between the mirrors: $2 \cdot 90 = 180$ degrees, at any angle of incidence.
+? The mirror of a galvanometer turned by 2°, the scale is 1 m from it. By how many centimetres did the spot of light shift? The tangent of 4° is 0.07.
+= 7 cm
+> The ray turned twice as much, by 4 degrees.
+> $x = 100 \cdot 0.07 = 7\ \text{cm}$
+
+# reflection/5 Plane mirror
+The image in a plane mirror is as far behind it as the object is in front of it. The size of the image equals the size of the object.
+$ d = f | $d$ is the distance from the object to the mirror; $f$ from the mirror to the image
+The image is virtual: the rays do not really cross there, the eye only continues them back. It cannot be caught on a screen.
+To draw the image of a point, draw a perpendicular to the mirror and mark off the same distance behind it.
+$ h_{\text{mirror}} = \frac{H}{2} | such a height is enough to see yourself full length
+* How to draw an image
+Drop a perpendicular from the point to the mirror and continue it as far again. If the mirror is short and the perpendicular misses it, continue the line of the mirror itself. For an arrow two points are enough, the beginning and the end.
+* Why the image is virtual
+There is no light behind the mirror. The reflected rays spread out, and the brain continues them back to the point where they would meet. There it “sees” the object.
+* The looking-glass as a window
+Imagine that the frame of a mirror is a window into another room. The nearer you come, the more of that room is seen. The region from which a given point is seen is limited by the rays through the edges of the mirror.
+* The right hand becomes the left
+Your image raises the other hand. This is mirror symmetry. So the word “ambulance” is written backwards on the bonnet: in a driver’s mirror it reads correctly.
+* A full-length mirror
+To see yourself whole, a mirror half your height is enough. Step back and nothing changes: you and your image move away equally.
+* Two mirrors at an angle
+Each mirror reflects both the object and the image in the other mirror. At a right angle there are three images, at 60° five. A kaleidoscope is built on this.
+* Mirrors facing each other
+Stand between two parallel mirrors, and a long corridor appears. A little light is lost at each reflection, so distant copies are darker and slightly greener: the glass of a mirror is faintly tinted.
+! A mirror swaps not left and right but front and back. So a raised right hand stays on the same side.
+@ 19, 23 | 37
+& Image
+| f = d | the image is at the same distance behind the mirror
+| H = h | the sizes are equal
+| L = 2 d | from the object to its image
+& Motion
+| v_{\text{image}} = 2 v | the object goes towards the mirror at the speed $v$, the image approaches it
+& Two mirrors
+| N = \frac{360°}{\alpha} - 1 | number of images if $\frac{360°}{\alpha}$ is an even number
+& Mirrors facing each other
+| L_1 = 2 a, \quad L_2 = 2 b | to the first images; $a$ and $b$ are the distances to the mirrors
+| L = 2 (a + b) | step with which the picture repeats
+~ Why does a photo of someone else look usual but your own does not?
+: You see yourself in a mirror every day, that is with the sides swapped. Faces are not quite symmetrical.
+: In a photo everything is in its place, and the brain notices the difference. Friends do not see it: they are used to exactly this view.
+~ Can you take a sharp photo of your own image?
+: You must focus not on the glass but on the image behind it. If you stand 1.5 m from the mirror, focus on 3 m.
+: If you focus on the mirror itself, the dust on the glass will be sharp and you will be blurred.
+? A person stands 2 m from a mirror and comes 0.5 m nearer. What will the distance between them and their image be?
+= 3 m
+> $2 - 0.5 = 1.5\ \text{m}$ is left to the mirror.
+> The image is at the same distance behind the mirror: $1.5 \cdot 2 = 3\ \text{m}$.
+? A person is 180 cm tall. What is the smallest height of a mirror that shows them whole?
+= 90 cm
+> $h = \frac{180}{2} = 90\ \text{cm}$
+? A child runs towards a mirror at 2 m/s. At what speed do the child and the image approach each other?
+= 4 m/s
+> The image moves towards the child at the same speed: $2 + 2 = 4\ \text{m}/\text{s}$.
+? What image does a plane mirror give?
++ Virtual, upright, of the same size
+- Real, upright, of the same size
+- Virtual, upside down, reduced
+> The rays do not cross behind the mirror, so the image is virtual. It is neither turned over nor enlarged.
+? The angle between two mirrors is 45°. How many images of an object standing between them can be seen?
+= 7
+> $\frac{360}{45} - 1 = 7$
+? A girl stands between two parallel mirrors: 1 m from the front one and 2 m from the back one. How far from her is the second image in the front mirror?
+= 6 m
+> The second image is the reflection of her copy from the back mirror. The copy stands 2 m behind it, that is $2 + 2 + 1 = 5\ \text{m}$ from the front mirror.
+> The image is 5 m behind the front mirror, and it is $5 + 1 = 6\ \text{m}$ from the girl.
+
+# reflection/6 Spherical mirrors
+< optics/reflection/4
+A concave mirror gathers parallel rays at one point, the focus. A convex one scatters them, and its focus is virtual.
+$ F = \frac{R}{2} | the focal length equals half of the radius of the sphere
+$ \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | $d$ is the distance to the object; $f$ to the image
+If the object is beyond the focus, a concave mirror gives a real, inverted image. If it is nearer, the image is virtual, upright and enlarged, as in a make-up mirror.
+A convex mirror always reduces but shows a wide area. So it is put up at crossroads.
+* Two kinds of mirrors
+Take a shiny spoon. Its inner side is a concave mirror, its outer one a convex mirror. In the first you are upside down if you hold the spoon at arm’s length, in the second always upright and small.
+* Why the focus is at half the radius
+The perpendicular to a sphere at any point is its radius. A ray parallel to the axis is reflected at the same angle to the radius. This gives an isosceles triangle, and the reflected ray crosses the axis exactly halfway between the mirror and the centre.
+* Three handy rays
+A ray parallel to the axis goes through the focus after reflection. A ray through the focus comes out parallel to the axis. A ray through the centre of the sphere returns along its own path. Two of them are enough to draw an image.
+* Five cases
+The object is beyond the centre: the image is reduced. At the centre: the same size. Between the centre and the focus: enlarged. All three are inverted. At the focus there is no image, and nearer than the focus it is virtual, upright and large.
+* Headlight and searchlight
+Put a lamp at the focus, and the light goes out in an almost parallel beam. In dipped headlights the lamp is shifted slightly so that the beam tilts towards the road.
+* A parabola instead of a sphere
+The edges of a large sphere gather rays nearer than the middle does, and the point is blurred. A parabolic mirror brings all parallel rays exactly to the focus. Telescopes and satellite dishes are made like this.
+* A solar furnace
+At Odeillo in France a concave mirror as high as a large house gathers sunlight into a spot the size of a saucepan. Metals are melted there at 3500 °C without coal or electricity.
+! For a convex mirror the focal length is taken with a minus sign. A negative $f$ means a virtual image.
+@ 93, 97, 100 | 37
+& Focus
+| F = \frac{R}{2} | concave mirror
+| F = -\frac{R}{2} | convex mirror, the focus is virtual
+& Image
+| \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | virtual image: $f < 0$
+| f = \frac{d F}{d - F} | distance to the image
+| \Gamma = \frac{|f|}{d} | magnification
+& Through the radius
+| \frac{2}{R} = \frac{1}{d} + \frac{1}{f} | concave mirror
+| d = R: \quad f = R | the object is at the centre of the sphere, magnification 1
+& What a concave mirror gives
+| d > 2F | real, inverted, reduced
+| F < d < 2F | real, inverted, enlarged
+| d < F | virtual, upright, enlarged
+~ Why do car mirrors say “objects are closer than they appear”?
+: The right-hand mirror is slightly convex. It takes in more of the road but reduces everything.
+: The brain judges distance by size: a small car seems far away. In fact it is already near.
+~ How is a telescope with a mirror built?
+: A large concave mirror gathers the light of a star at the focus, and a small one brings it out to the eye or a camera.
+: A mirror does not colour the edges, and it can be supported from below over its whole area. So the largest telescopes in the world use mirrors.
+? An object is 30 cm from a concave mirror with a radius of 40 cm. How far away is the image?
+= 60 cm
+> $F = \frac{40}{2} = 20\ \text{cm}$
+> $f = \frac{dF}{d - F} = \frac{30 \cdot 20}{30 - 20} = 60\ \text{cm}$
+? Find the focal length of a mirror with a radius of 1.2 m.
+= 0.6 m
+> $F = \frac{1.2}{2} = 0.6\ \text{m}$
+? How far from a concave mirror with a focal length of 15 cm must a lamp be placed to give a parallel beam? Give the answer in centimetres.
+= 15 cm
+> The path of rays is reversible: the lamp is put at the focus, that is 15 cm away.
+? What mirror is put up at a dangerous bend?
++ Convex
+- Concave
+- Plane
+> It reduces objects but shows a much larger part of the road.
+? A make-up mirror has a focal length of 30 cm. A face is 20 cm from it. How many times is the image enlarged?
+= 3
+> $f = \frac{20 \cdot 30}{20 - 30} = -60\ \text{cm}$, the image is virtual.
+> $\Gamma = \frac{60}{20} = 3$
+? A convex mirror has a radius of 2 m. A car is 4 m from it. How far behind the mirror is its image? Give the answer in centimetres.
+= 80 cm
+> $F = -\frac{2}{2} = -1\ \text{m}$
+> $f = \frac{4 \cdot (-1)}{4 + 1} = -0.8\ \text{m}$. The minus means that the image is behind the mirror, at 80 cm.
+
+# refraction/1 Law of refraction
+< optics/reflection/4
+At the boundary of two transparent media a ray changes direction. The reason is that the speed of light in them is different.
+$ n_1 \sin \alpha = n_2 \sin \gamma | $\alpha$ is the angle of incidence; $\gamma$ is the angle of refraction; $n$ are the refractive indices
+When it enters a denser medium, for example from air into water, a ray bends towards the perpendicular. When it leaves, it bends away from the perpendicular.
+Because of this a spoon in a glass looks broken, and the bottom of a pool nearer than it is.
+$ h' \approx \frac{h}{n} | apparent depth when looking from above
+* Why a ray bends
+Imagine a cart that rolls at a slant from asphalt onto sand. One wheel is already sinking, the other still rolls, and the cart turns. In the same way a wavefront turns when its edge is the first to enter a medium where light is slower.
+* The fastest path
+A lifeguard runs over sand faster than they swim. So they choose not a straight line to the drowning person but a broken one: more along the shore, less through the water. Light “does” the same, out of all paths it takes the fastest. The law of refraction follows from this rule of Fermat’s.
+* Reflection is always there
+Light divides at a boundary: part is refracted, part reflected. When it falls straight, glass reflects about 4 %, at a grazing angle almost everything. So the water of a lake is clear at your feet and shines in the distance.
+* The way back
+Send a ray back along the refracted path, and it comes out exactly along the first one. So a problem “from water into air” can be solved as “from air into water”.
+* The broken spoon
+Light from the tip of the spoon leaves the water and bends. The eye does not know this and continues the ray straight. The tip seems higher, and the spoon broken at the surface.
+* Who discovered the law
+Ptolemy made tables of angles as early as the second century but did not find the rule. Willebrord Snell derived it in 1621, and Descartes was the first to print it in the usual form, with sines.
+* Many layers
+If light goes through a stack of plates, the product $n \sin \alpha$ is the same in each. So the last angle does not depend on what was in the middle. The path of rays in the atmosphere is calculated like this.
+! If a ray falls perpendicular to the boundary, it does not change direction. Its speed changes all the same.
+@ 24, 28 | 37
+& Snell’s law
+| \frac{\sin \alpha}{\sin \gamma} = \frac{n_2}{n_1} | $\alpha$ in the first medium, $\gamma$ in the second
+| \frac{\sin \alpha}{\sin \gamma} = \frac{v_1}{v_2} | the same through the speeds of light
+| \sin \gamma = \frac{\sin \alpha}{n} | light enters from air
+& Apparent depth
+| h' \approx \frac{h}{n} | looking from above
+& Several layers
+| n_1 \sin \alpha_1 = n_2 \sin \alpha_2 = n_3 \sin \alpha_3 | the boundaries are parallel
+& Reflected and refracted rays
+| \delta = 180° - \alpha - \gamma | angle between them
+~ Why does a sunset last longer than it should?
+: The air lower down is denser, and the rays of the Sun bend smoothly towards the Earth. When we see the Sun touch the horizon, it is in fact already completely below it.
+: The lift is about half a degree, just the size of the Sun. This makes the day several minutes longer.
+~ Why do stars twinkle while planets hardly do?
+: The air is restless, warm and cold streams keep bending the ray a little. A star is a point, and its light is now gathered, now scattered.
+: A planet is a small disc. The trembling of its different points averages out, and the light is steady.
+? A ray falls from air on glass at an angle of 60°, the refractive index of the glass is 1.73. Find the angle of refraction.
+= 30 °
+> $\sin \gamma = \frac{0.866}{1.73} = 0.5$
+> A sine of 0.5 belongs to an angle of 30 degrees.
+? A pool is 2 m deep. How deep does it seem from above? The refractive index of water is 1.33, round to tenths.
+= 1.5 m
+> $h' = \frac{2}{1.33} = 1.5\ \text{m}$
+? The sine of the angle of incidence from air is 0.6, the sine of the angle of refraction is 0.4. Find the refractive index of the substance.
+= 1.5
+> $n = \frac{0.6}{0.4} = 1.5$
+? Where should someone fishing aim a spear if the fish is seen at a slant through the water?
++ Lower than the fish is seen
+- Higher than the fish is seen
+- Straight at the visible fish
+> Because of refraction a fish seems nearer to the surface than it really is.
+? A ray passes from water with an index of 1.33 into glass with an index of 1.596. The sine of the angle of incidence is 0.6. Find the sine of the angle of refraction.
+= 0.5
+> $\sin \gamma = \frac{1.33 \cdot 0.6}{1.596} = 0.5$
+? A ray falls on glass at an angle of 60°, the refracted one goes at an angle of 30°. Find the angle between the reflected and refracted rays.
+= 90 °
+> $180 - 60 - 30 = 90$ degrees.
+
+# refraction/2 Refractive index
+The refractive index shows how many times slower light is in a substance than in a vacuum.
+$ n = \frac{c}{v} | $c = 3 \cdot 10^8\ \text{m}/\text{s}$; $v$ is the speed of light in the substance
+For air it is almost 1, for water 1.33, for glass about 1.5, for diamond 2.42. Of two media the optically denser one is that with the greater $n$.
+The frequency of light does not change when it passes into another medium, and the wavelength decreases $n$ times.
+$ \lambda = \frac{\lambda_0}{n} | wavelength in the substance
+* Why light is slower in a substance
+The wave makes the electrons of atoms swing, and they become sources of waves themselves, only with a small delay. The waves add up, and the common crest moves more slowly. The more readily the electrons swing, the greater the index.
+* Absolute and relative
+The absolute index compares a substance with a vacuum. The relative one compares two substances. If they are equal, the boundary vanishes: a glass rod in a suitable oil becomes invisible.
+* What it depends on
+Heat air and it becomes thinner, so the index falls. Compress it and the index grows. It is also slightly different for different colours, and that is why there are rainbows.
+* Travel time and optical length
+Light goes through a centimetre of glass in the same time as through 1.5 cm of vacuum. The product $n s$ is called the optical path length. It will be useful when we add waves.
+* How to measure it
+Send a ray to a half-disc of glass exactly at the centre of its flat face. It is refracted on entering, and on leaving the arc it goes along a radius and does not bend. It only remains to read two angles and divide the sines.
+* Honey, alcohol and fakes
+A refractometer measures the index from a drop of liquid. It shows how much sugar there is in juice, whether honey is diluted and whether a diamond is real: glass has 1.5 and diamond 2.42.
+* Can it be less than one
+For X-rays the index of glass is slightly less than 1. This does not break the theory of relativity: the crests of the wave move faster, but the signal itself does not outrun light.
+! Optical density and ordinary density are different things. Oil is lighter than water but refracts more strongly.
+@ 24 | 37
+& Index
+| n = \frac{c}{v} | absolute, never less than 1 for visible light in transparent substances
+| n_{21} = \frac{n_2}{n_1} = \frac{v_1}{v_2} | relative
+& Light in a substance
+| v = \frac{c}{n} | speed
+| \lambda = \frac{\lambda_0}{n} | wavelength
+| \nu = \nu_0 | the frequency does not change
+| t = \frac{n s}{c} | time to pass a layer $s$ thick
+& Optical length
+| L = n s | path in a vacuum that takes as much time
+| \Delta = n s - s = (n - 1) s | delay because of a plate
+& Two media
+| \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{n_2}{n_1} | wavelengths, speeds, indices
+~ Why do diamonds sparkle but bits of glass do not?
+: Diamond has an index of 2.42. So it reflects 17 % of light, and glass only 4 %.
+: Besides, light inside a diamond is reflected from the faces many times before it comes out. And different colours part on the way.
+~ Why is wet cloth darker than dry?
+: There is air between dry fibres, the indices differ strongly, and light is scattered back to the eye.
+: Water is nearer to the fibres in its index. There are fewer reflections, and light goes deep and is absorbed.
+? Find the speed of light in diamond in thousands of km/s if the refractive index is 2.42. Round to a whole number.
+= 124 thousand km/s
+> $v = \frac{300}{2.42} = 124$ thousand km/s.
+? The speed of light in a liquid is 200 thousand km/s. Find the refractive index.
+= 1.5
+> $n = \frac{300}{200} = 1.5$
+? The wavelength of red light in a vacuum is 665 nm. What is it in water with an index of 1.33?
+= 500 nm
+> $\lambda = \frac{665}{1.33} = 500\ \text{nm}$
+? What changes when light enters glass from air?
++ Speed and wavelength
+- Only frequency
+- Frequency and speed
+> The source sets the frequency, it stays the same.
+? Light goes through a layer of water 3 m thick. What path in a vacuum would it cover in the same time? The index is 1.33, round to hundredths.
+= 3.99 m
+> $L = n s = 1.33 \cdot 3 = 3.99\ \text{m}$
+? The speed of light is 200 thousand km/s in one liquid and 240 thousand km/s in another. Find the index of the first relative to the second.
+= 1.2
+> $n = \frac{v_2}{v_1} = \frac{240}{200} = 1.2$
+
+# refraction/3 Total internal reflection
+When light goes from a dense medium into a less dense one, the ray bends away from the perpendicular. At a certain angle of incidence it glides along the boundary. If the angle is greater still, light does not come out at all but is wholly reflected inside.
+$ \sin \alpha_0 = \frac{n_2}{n_1} | $\alpha_0$ is the critical angle; $n_1 > n_2$
+$ \sin \alpha_0 = \frac{1}{n} | boundary with air
+The critical angle is about 49° for water, 42° for glass and only 24° for diamond. That is why a diamond sparkles so: light is reflected inside many times.
+Optical fibre works on this: light runs along a thin glass thread and does not come out even at bends.
+* What happens near the critical angle
+Increase the angle of incidence from water. The refracted ray presses closer to the surface and weakens, the reflected one brightens. At 49° the refracted ray lies on the boundary and vanishes.
+* Why “total”
+The best silver mirror absorbs several per cent of light. Total reflection loses nothing. So binoculars have prisms and not mirrors.
+* A fish’s window
+Raise your eyes under water. The whole world above, from horizon to horizon, is squeezed into a circle. Beyond its edge the water works as a mirror and shows the bottom.
+* Light guide
+A glass thread thinner than a hair has a core and a cladding with a slightly smaller index. A ray is reflected from the boundary thousands of times and goes tens of kilometres. One such thread carries millions of conversations at once.
+* A doctor’s flexible eye
+A bundle of thousands of fibres keeps the picture: each carries one point. A doctor puts it into the stomach and sees everything from inside without a cut.
+* A prism instead of a mirror
+A glass prism with angles of 45° turns a ray by 90° or 180°. Light falls on the face at 45°, which is more than the critical angle of glass, 42°.
+* Mirages
+In a desert the air near the sand is hot and thin. A ray going down from the top of a palm gradually straightens and turns up, as in total reflection. It seems that the palm is reflected in a lake.
+! Total reflection happens only when light goes from a dense medium into a less dense one. From air into water it is impossible.
+@ 30, 34 | 37
+& Critical angle
+| \sin \alpha_0 = \frac{n_2}{n_1} | only from the denser medium, $n_1 > n_2$
+| \sin \alpha_0 = \frac{1}{n} | boundary with air
+| \alpha > \alpha_0 | condition of total reflection
+& Bright circle above a source
+| R = h \, \tan\, \alpha_0 | $h$ is the depth of the source under water
+| R = \frac{h}{\sqrt{n^2 - 1}} | the same without the angle
+& Light guide
+| \sin \alpha_{max} = \sqrt{n_1^2 - n_2^2} | greatest angle of entry from air; $n_1$ is the core, $n_2$ the cladding
+& Index from the critical angle
+| n = \frac{1}{\sin \alpha_0} | the substance borders on air
+| \tan\, \alpha_0 = \frac{1}{\sqrt{n^2 - 1}} | tangent of the critical angle
+& Values
+| \alpha_0 = 49° | water
+| \alpha_0 = 42° | glass with an index of 1.5
+| \alpha_0 = 24° | diamond
+~ Why does a drop of dew sparkle only from certain places?
+: Light enters the drop, is reflected from its back wall and comes out in a narrow beam. If the beam hits your eye, the drop flashes.
+: Step aside, and the next one lights up. So a meadow sparkles as you walk.
+~ How to hide a coin in a glass?
+: Stand an empty glass on a coin and pour in water. From the side the coin will disappear.
+: Air is left between the bottom and the coin. Light from it enters the water at an angle less than the critical one, but at the side wall it falls at too great a slant and is reflected inside.
+? The refractive index of a substance is 2. Find the critical angle at the boundary with air.
+= 30 °
+> $\sin \alpha_0 = \frac{1}{2} = 0.5$
+> A sine of 0.5 belongs to an angle of 30 degrees.
+? The sine of the critical angle at the boundary with air is 0.8. Find the refractive index.
+= 1.25
+> $n = \frac{1}{0.8} = 1.25$
+? Light goes from glass with an index of 1.6 into water with an index of 1.28. Find the sine of the critical angle.
+= 0.8
+> $\sin \alpha_0 = \frac{1.28}{1.6} = 0.8$
+? Why does light not leave an optical fibre through its walls?
++ It falls on them at an angle greater than the critical one
+- The walls are covered with paint
+- Light loses speed in glass
+> The ray goes almost along the thread, the angle of incidence is large, and light is totally reflected.
+? A light source is at a depth of 30 cm. The radius of the bright circle on the surface is 40 cm. Find the refractive index of the liquid.
+= 1.25
+> $\sin \alpha_0 = \frac{40}{\sqrt{40^2 + 30^2}} = 0.8$
+> $n = \frac{1}{0.8} = 1.25$
+? A lamp is at a depth of 4 m in a liquid with an index of 1.25. Find the radius of the bright circle on the surface. Round to tenths.
+= 5.3 m
+> $R = \frac{4}{\sqrt{1.25^2 - 1}} = \frac{4}{0.75} = 5.3\ \text{m}$
+
+# refraction/4 Flat plate
+< optics/refraction/1
+Window glass refracts light twice: on entering and on leaving. The angles are equal, so the ray comes out parallel to itself, only shifted slightly aside.
+$ x = d \frac{\sin(\alpha - \gamma)}{\cos \gamma} | shift of the ray; $d$ is the thickness of the plate, $\alpha$ and $\gamma$ are the angles of incidence and refraction
+Through a thin window the world looks as usual: the shift is less than a millimetre. But an object behind thick glass seems nearer.
+$ h = d \left( 1 - \frac{1}{n} \right) | this is how much nearer the object seems when looking straight
+* Why the direction does not change
+On entering $\sin \alpha = n \sin \gamma$. On leaving, the angle of incidence from inside is again $\gamma$, and the law gives the same angle $\alpha$. The main thing is that the faces are parallel.
+* When there is no shift
+If a ray falls perpendicularly, it goes straight through. It is only slightly late: light goes more slowly in glass.
+* The greatest shift
+The greater the angle of incidence, the greater the shift. When the ray glides along the glass, it comes close to the thickness of the plate itself but is never greater.
+* Bad glass
+If the faces are not quite parallel, the glass works as a prism. In old windows the houses outside seem to float when you move your head. Good glass is made so that its thickness is the same everywhere.
+* Two images in a mirror
+A mirror is a plate with silver on its back. The front face also reflects a little light. Bring a match to a thick mirror at an angle, and you will see several flames.
+* Aquarium
+Looking at a fish through water and glass, you see it nearer than it is. The glass adds a little, and the water a quarter of the distance.
+* Where it is used
+By turning a thick plate in the path of a ray, it is shifted by fractions of a millimetre. Surveying instruments are aimed exactly like this, and a laser beam is moved slowly.
+! A plate shifts a ray but does not turn it. If the ray has turned, the faces are not parallel.
+@ 28 | 37
+& Angles
+| \alpha_{\text{out}} = \alpha_{\text{in}} | the ray comes out parallel to itself
+| \sin \gamma = \frac{\sin \alpha}{n} | inside the plate
+& Shift
+| x = d \frac{\sin(\alpha - \gamma)}{\cos \gamma} | any angle of incidence
+| x \approx d \alpha \left( 1 - \frac{1}{n} \right) | small angle in radians
+| x < d | the shift is always less than the thickness
+& Apparent approach
+| h = d \left( 1 - \frac{1}{n} \right) | looking perpendicular to the plate
+| h' = \frac{d_1}{n_1} + \frac{d_2}{n_2} | visible depth of two layers
+& Time
+| t = \frac{n d}{c} | the ray goes straight through the plate
+| \Delta t = \frac{(n - 1) d}{c} | delay compared with air
+~ Why does a diver need flat glass in the mask?
+: The eye is made for a boundary with air. In water the cornea hardly refracts, and everything is blurred.
+: Flat glass keeps a layer of air at the eye. The picture is sharp again, but objects seem nearer and larger by about a third.
+~ Does a star shift if you look at it through a window?
+: The rays from a star are parallel. The glass shifts them all equally but does not turn them. The direction to the star stays the same.
+: But a near object will shift: the rays from it go at different angles and are shifted differently.
+? A ray falls on a plate 3 cm thick at an angle of 60° and is refracted at an angle of 30°. Find the shift in centimetres. Round to hundredths.
+= 1.73 cm
+> $x = 3 \cdot \frac{\sin(60^\circ - 30^\circ)}{\cos 30^\circ} = 3 \cdot \frac{0.5}{0.866} = 1.73\ \text{cm}$
+? Glass 6 cm thick with an index of 1.5 lies on a page. By how many centimetres do the letters seem raised?
+= 2 cm
+> $h = 6 \cdot \left( 1 - \frac{1}{1.5} \right) = 6 - \frac{6}{1.5} = 2\ \text{cm}$
+? A ray falls on window glass at an angle of 40°. At what angle will it come out into the street?
+= 40 °
+> The faces are parallel, and the ray comes out parallel to itself: 40 degrees.
+? What does a flat plate do to a ray that falls at a slant?
++ Shifts it parallel to itself
+- Turns it towards the base
+- Gathers it into a point
+> Two refractions at parallel faces turn the ray opposite ways by one angle.
+? At the bottom of a vessel there is a layer of water of 26.6 cm with an index of 1.33, above it a layer of oil of 14 cm with an index of 1.4. How deep does it all seem?
+= 30 cm
+> $\frac{26.6}{1.33} + \frac{14}{1.4} = 20 + 10 = 30\ \text{cm}$
+? By how many nanoseconds is light delayed in a glass plate 60 cm thick with an index of 1.5?
+= 1 ns
+> $\Delta t = \frac{0.5 \cdot 0.6}{3 \cdot 10^8} = 10^{-9}\ \text{s}$, this is 1 ns.
+
+# refraction/5 Prism
+< optics/refraction/1
+Going through a prism, a ray is refracted twice and bends towards its base. The greater the refractive index, the stronger the deviation.
+$ \delta \approx (n - 1) \varphi | deviation by a thin prism; $\varphi$ is the angle at its apex
+The refractive index is slightly different for different colours: violet is refracted more than red. So a prism spreads white light into a rainbow.
+A right-angled glass prism can work as a mirror. Light falls on its face at an angle of 45°, the critical angle of glass is 42°, and the reflection is total. Such prisms are used in binoculars and periscopes.
+* Path of a ray
+A ray enters the prism and turns towards the base. At the second face it turns towards the base again: there it goes out into the air and bends away from the perpendicular. The turns add up and do not cancel as in a plate.
+* Least deviation
+Turn a prism slowly, and the spot on the wall first creeps one way, then stops and goes back. At the moment it stops, the ray inside is parallel to the base. This angle gives the index most exactly.
+* Thin wedge
+If the angle of a prism is small, the deviation does not depend on how the ray fell. Doctors put such wedges into glasses when the eyes look slightly different ways.
+* A ray may not come out
+If the angle at the apex is too large, there is total reflection at the second face. For glass with an index of 1.5 a ray will not go right through a prism with an angle of more than 84°.
+* A prism as a mirror
+A right-angled prism turns a ray by 90° if it enters through a short face, and by 180° if through the long one. Two such prisms in binoculars shorten the long tube and turn the picture the right way up.
+* Newton’s experiment
+In 1666 Newton made a hole in a shutter and put a prism in the path of the ray. Instead of a white circle a coloured band appeared on the wall. Newton called it a spectrum.
+* A lens made of prisms
+Divide a lens into narrow rings: each is like a piece of a prism. The farther from the middle, the larger the angle of the piece and the stronger the turn. This is how rays gather at one point.
+! A prism bends a ray towards its base if it is denser than the medium around. An air prism in water bends it towards the apex.
+@ 32, 42 | 37
+& Angles
+| \gamma_1 + \gamma_2 = \varphi | angles inside the prism and the angle at the apex
+| \delta = \alpha_1 + \alpha_2 - \varphi | deviation of the ray
+& Least deviation
+| \alpha_1 = \alpha_2 | the ray goes symmetrically
+| n = \frac{\sin \frac{\delta + \varphi}{2}}{\sin \frac{\varphi}{2}} | this is how the refractive index is measured
+& Thin prism
+| \delta \approx (n - 1) \varphi | small angles
+& Condition of coming out
+| \varphi < 2 \alpha_0 | otherwise the ray will not go right through the prism; $\alpha_0$ is the critical angle
+& Prism in a medium
+| \delta \approx \left( \frac{n_\text{p}}{n_\text{m}} - 1 \right) \varphi | thin prism; $n_\text{m}$ is the index of the medium
+~ Why do objects have a rainbow edge through a prism?
+: Light from a white sheet is spread out, but the colours of neighbouring points overlap and give white again.
+: Only at the edge there is nothing to overlap, and a coloured strip is seen: red and yellow on one side, blue and violet on the other.
+~ Which prism does not change direction but spreads the colours?
+: Glue a prism of light glass to an inverted one of heavy glass. With the right angles the deviation of the middle colour can be cancelled.
+: The spread of the colours remains. Pocket spectroscopes have such a glued prism.
+? The angle at the apex of a thin prism is 6°, its refractive index is 1.5. By how many degrees will a ray deviate?
+= 3 °
+> $\delta = (1.5 - 1) \cdot 6 = 3$ degrees.
+? A thin prism with an angle of 5° deviated a ray by 3°. Find the refractive index.
+= 1.6
+> $n = 1 + \frac{3}{5} = 1.6$
+? The index of a prism is 1.51 for red light and 1.53 for violet. The angle of the prism is 10°. Find the angle between these rays on leaving.
+= 0.2 °
+> $\Delta \delta = (1.53 - 1.51) \cdot 10 = 0.2$ degrees.
+? Which colour does a prism bend most?
++ Violet
+- Red
+- Green
+> The refractive index is greatest for violet light.
+? A prism with an angle of 60° turns a ray by 60° at least deviation. Find the refractive index. Round to hundredths.
+= 1.73
+> $n = \frac{\sin 60^\circ}{\sin 30^\circ} = \frac{0.866}{0.5} = 1.73$
+? A thin glass prism with an index of 1.5 and an angle of 8° was put into a liquid with an index of 1.2. By how many degrees will it bend a ray?
+= 2 °
+> $\delta = \left( \frac{1.5}{1.2} - 1 \right) \cdot 8 = 0.25 \cdot 8 = 2$ degrees.
+
+# refraction/6 Spherical surface
+< optics/refraction/1
+The convex side of a glass ball gathers rays. The front surface of the eye and each side of a lens work like this too. Understand one surface, and the lens formula comes by itself.
+$ F' = \frac{n R}{n - 1} | rays enter glass from air and meet inside it; $R$ is the radius of the surface
+$ F = \frac{R}{n - 1} | rays leave glass for air through a convex surface
+The more curved the surface, that is the smaller $R$, and the greater the index, the nearer the focus.
+* Where the turn comes from
+The perpendicular to a sphere is its radius. A ray along the axis falls at an angle to the radius, and the farther from the axis, the larger the angle. So far rays turn more and meet at the same point.
+* Only for rays near the axis
+The result is true when the angles are small: the sine is replaced by the angle itself. Rays far from the axis meet nearer. So large spherical lenses give a blurred point.
+* Concave surface
+It scatters rays, and its focus is virtual. In the formulas the radius is taken with a minus, and everything else stays the same.
+* Two surfaces add up
+Each side of a lens adds its own optical power $\frac{n - 1}{R}$. For a thin lens they are simply added. This gives the lens maker’s formula: with it a craftsman chooses which radii to grind.
+$ D = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | lens in air
+* A glass ball
+A ball with an index of 1.5 gathers the Sun’s rays at a point $\frac{R}{2}$ behind it. So a glass ball must not be left on a sunny windowsill: a curtain may catch fire.
+* The cornea of the eye
+The radius of the cornea is about 8 mm, its index is 1.34. It alone gives more than 40 dioptres, two thirds of the power of the whole eye. The lens of the eye only focuses.
+* A laser instead of glasses
+The cornea can be ground slightly with a laser to change its radius. Making it flatter corrects short sight, more curved long sight. Hundredths of a millimetre are removed.
+! The focus inside glass and the focus in air are different points. For one surface their distances differ $n$ times.
+@ 68, 71, 77 | 38
+& One surface
+| F' = \frac{n R}{n - 1} | focus in glass, rays from air
+| F = \frac{R}{n - 1} | focus in air, rays from glass
+| D = \frac{n - 1}{R} | optical power of the surface
+| D = \frac{n_2 - n_1}{R} | boundary of any two media
+& Lens
+| D = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | lens maker’s formula
+| D = \frac{n - 1}{R} | one side is flat
+| F = \frac{R}{2 (n - 1)} | both sides are equally convex
+| F = R | the same at $n = 1.5$
+& Ball
+| F = \frac{n R}{2 (n - 1)} | from the centre of the ball
+| x = F - R | from the surface of the ball
+& Signs
+| R > 0 | convex side
+| R < 0 | concave side
+| \frac{1}{R} = 0 | flat side
+~ Why is everything blurred under water?
+: The cornea gathers light because its index is 1.34 and that of air is 1. Water has 1.33, almost the same.
+: The optical power of the cornea falls from 42 dioptres almost to zero. The lens of the eye has not enough in reserve, and a person under water becomes very long-sighted.
+~ What will happen if a lens is put into oil?
+: For air the difference $1.5 - 1 = 0.5$ matters. For oil with an index of 1.45 the ratio is $\frac{1.5}{1.45} - 1 \approx 0.034$.
+: The lens will be about 15 times weaker. And in a liquid with an index of 1.6 it will begin to scatter.
+? A plano-convex lens has an index of 1.5 and a radius of 20 cm. Find the focal length in centimetres.
+= 40 cm
+> $F = \frac{R}{n - 1} = \frac{20}{1.5 - 1} = 40\ \text{cm}$
+? A biconvex lens with radii of 25 cm and 25 cm is made of glass with an index of 1.5. Find its optical power.
+= 4 D
+> $D = (1.5 - 1) \cdot \left( \frac{1}{0.25} + \frac{1}{0.25} \right) = 4\ \text{D}$
+? A parallel beam enters a thick glass block with a convex end of radius 5 cm. The index is 1.5. How far from the end will the rays meet inside?
+= 15 cm
+> $F' = \frac{1.5 \cdot 5}{1.5 - 1} = 15\ \text{cm}$
+? The sides of a lens were made flatter. What happened to the focal length?
++ It increased
+- It fell
+- Did not change
+> The radii grew, the optical power decreased, and the focus moved away.
+? One side of a lens is convex with a radius of 10 cm, the other concave with a radius of 25 cm. The index is 1.5. Find the optical power.
+= 3 D
+> $D = 0.5 \cdot \left( \frac{1}{0.1} - \frac{1}{0.25} \right) = 0.5 \cdot (10 - 4) = 3\ \text{D}$
+? A glass ball with a radius of 4 cm has an index of 1.6. How far from the centre will the Sun’s rays meet? Round to tenths, give the answer in centimetres.
+= 5.3 cm
+> $F = \frac{1.6 \cdot 4}{2 \cdot 0.6} = 5.3\ \text{cm}$
+
+# lenses/1 Types of lenses
+< optics/refraction/1
+A lens is a transparent body with curved surfaces. A glass lens that is thicker in the middle gathers parallel rays. Such a lens is converging. If the edges are thicker, the lens is diverging.
+The point where rays parallel to the principal axis gather is the focus. The distance to it is called the focal length. The smaller it is, the stronger the lens.
+$ D = \frac{1}{F} | $D$ is the optical power, dptr; $F$ is the focal length, m
+The focus of a diverging lens is virtual: the rays spread as if they came from it. Its optical power is negative.
+$ D = D_1 + D_2 | two thin lenses put close together
+* How to tell a lens by touch
+Feel the edges and the middle. A thicker middle means converging, a thicker edge diverging. Point it at a window and catch the picture on a wall: if there is one, the lens converges.
+* Principal axis and centre
+The line through the centres of both spheres is the principal axis. The point in the middle of a thin lens is the optical centre. A ray goes straight through it: the sides of the lens are parallel there, as in a plate.
+* Principal and secondary foci
+Rays parallel to the principal axis meet at the principal focus. Tilt the beam, and it meets at another point, to the side. All such points lie in one plane, the focal plane.
+* Why a lens gathers
+Light is slower in glass. The wave is late through the thick middle, and its edges go ahead and bend inwards. A plane front turns into a converging one.
+* Dioptres
+A lens of 5 dptr gathers rays 20 cm from itself, one of 10 dptr already at 10 cm. A prescription for glasses of “–3” means diverging lenses with a focal length of 33 cm.
+* The medium matters
+The same lens is different in air and in water. A glass one is almost four times weaker in water, and an air bubble in water diverges although it is convex.
+* Lenses around us
+A drop on a leaf, a door viewer, a magnifying glass, a lighthouse. The huge lens of a lighthouse would weigh tons. Fresnel left only the rings of its surface, and a thin ribbed plate came out.
+! Put the focal length in metres, otherwise you will not get dioptres.
+@ 37, 40, 44, 47 | 38
+& Optical power
+| D = \frac{1}{F} | dptr if $F$ is in metres
+| D > 0 | converging lens
+| D < 0 | diverging lens
+| D = D_1 + D_2 | lenses close together
+& Shape of a lens
+| D = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | lens in air; for a concave surface $R < 0$
+| D = \left( \frac{n_\text{l}}{n_\text{m}} - 1 \right) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | lens in a medium with the index $n_\text{m}$
+& Several lenses
+| D = D_1 + D_2 + \ldots + D_N | all put close together
+| \frac{1}{F} = \frac{1}{F_1} + \frac{1}{F_2} | through the focal lengths
+& Which lens in which medium
+| n_\text{l} > n_\text{m} | a convex one converges, a concave one diverges
+| n_\text{l} < n_\text{m} | everything is the other way round
+~ How to measure the focal length of a lens without instruments?
+: Catch on paper the image of a distant house or the Sun. The distance from the lens to the paper is the focal length.
+: For a diverging one, put it against a strong converging one. Find the total power and subtract: $D_2 = D - D_1$.
+~ Can a fire be lit with a lens of ice?
+: Yes. Ice is transparent to light and hardly heats up itself. A clear piece and smooth surfaces are needed.
+: The index of ice is 1.31, so the lens must be thicker than a glass one with the same focal length.
+? The focal length of a lens is 25 cm. Find its optical power.
+= 4 D
+> $D = \frac{1}{0.25} = 4\ \text{D}$
+? The optical power of a lens is 5 dptr. Find the focal length in centimetres.
+= 20 cm
+> $F = \frac{1}{5} = 0.2\ \text{m}$
+> This is $0.2 \cdot 100 = 20\ \text{cm}$.
+? Lenses of 6 dptr and –2 dptr were put close together. Find their common focal length in centimetres.
+= 25 cm
+> $D = 6 - 2 = 4\ \text{D}$
+> $F = \frac{100}{4} = 25\ \text{cm}$
+? An air bubble in water has the shape of a biconvex lens. How does it act on rays?
++ Scatters them
+- Gathers them
+- Has no effect
+> Air is optically less dense than water, so everything is the other way round.
+? A lens with an index of 1.5 has a power of 8 dptr in air. What will it be in water with an index of 1.33? Round to hundredths.
+= 2.05 D
+> The factor is $1.5 - 1 = 0.5$ in air and $\frac{1.5}{1.33} - 1 = 0.1278$ in water.
+> $D = 8 \cdot \frac{0.1278}{0.5} = 2.05\ \text{D}$
+? A diverging lens was put against a lens with a focal length of 20 cm, and the common focal length became 50 cm. Find the power of the diverging lens. Do not forget the sign.
+= -3 D
+> $D = \frac{1}{0.5} = 2\ \text{D}$, $D_1 = \frac{1}{0.2} = 5\ \text{D}$.
+> $D_2 = 2 - 5 = -3\ \text{D}$
+
+# lenses/2 Constructing images
+Two rays are enough to draw the image of a point. Three are handy.
+A ray through the centre of a lens does not change direction. A ray parallel to the principal axis goes through the focus after the lens. A ray through the front focus comes out parallel to the axis.
+$ \Gamma = \frac{H}{h} = \frac{f}{d} | magnification: $H$ is the height of the image, $h$ of the object
+A converging lens gives different pictures. The object is beyond twice the focal length: the image is reduced and inverted, as in a camera. Between the focus and twice the focal length: enlarged and inverted, as in a projector. Nearer than the focus: virtual, upright and enlarged, as in a magnifying glass.
+A diverging lens always gives a virtual, upright and reduced image.
+* A point on the axis
+For a point on the principal axis the three handy rays merge into one. Then any ray is taken, a line parallel to it is drawn through the centre of the lens, and a secondary focus is found. After the lens the ray will go through it.
+* Where to look for the image
+The object comes nearer from infinity, and the image goes away from the focus. At twice the focal length they are equal in size. The object has come to the focus, and the image has run off to infinity, and then it appears as a virtual one on the same side.
+* Real or virtual
+A real image is made of real rays, it can be caught on a screen. It is always inverted. A virtual one is seen only by the eye through the lens, and it is upright.
+* Cover half of a lens
+Every point of the object shines on the whole lens, and the whole lens takes part in every point of the image. The covered half only takes away light.
+* Find the lens from the picture
+Join a point of the object to its image: the line goes through the centre of the lens. Continue the object itself and its image: they cross in the plane of the lens. It only remains to draw the axis and find the focus.
+* Two lenses
+Draw the image from the first lens and treat it as the object for the second. The magnifications are then multiplied. Microscopes and camera lenses are calculated like this.
+* A long object along the axis
+A pencil lying along the axis is distorted in the image: the end nearer to the lens is enlarged more. So a nose in a close-up photo looks big.
+! A half-covered lens gives a whole image, only half as bright. Every part of it builds the whole picture.
+@ 48, 54, 58 | 38
+& Converging lens
+| d > 2F | real, inverted, reduced
+| d = 2F | real, inverted, of the same size
+| F < d < 2F | real, inverted, enlarged
+| d < F | virtual, upright, enlarged
+& Diverging lens
+| f < 0, \quad \Gamma < 1 | always virtual, upright, reduced
+& Magnification
+| \Gamma = \frac{H}{h} = \frac{|f|}{d} | ratio of the heights and of the distances
+& Two lenses
+| \Gamma = \Gamma_1 \Gamma_2 | the magnifications are multiplied
+| d_2 = L - f_1 | the first image is the object for the second lens; $L$ is between the lenses
+& Area
+| \frac{S'}{S} = \Gamma^2 | area of the image and the object
+~ Why is the whole corridor seen through a door viewer?
+: There is a diverging lens inside it. It always gives an upright reduced image next to itself, and a wide picture fits into a small circle.
+: Nothing is seen from outside: for someone looking from there almost all the picture is hidden by the small hole.
+~ What will change if the object and the screen swap places?
+: The path of rays is reversible, and the image stays sharp. But the distances have swapped roles, and the magnification has become the reciprocal.
+: It was enlarged 2 times and will be reduced 2 times.
+? An object 2 cm high is 10 cm from a lens, its image is 40 cm from it. Find the height of the image.
+= 8 cm
+> $\Gamma = \frac{40}{10} = 4$
+> $H = 2 \cdot 4 = 8\ \text{cm}$
+? The height of an object is 5 cm, that of the image 1 cm. How many times smaller is the image?
+= 5
+> $\frac{5}{1} = 5$
+? An object is at twice the focal length from a converging lens. What is the magnification?
+= 1
+> The image is also at twice the focal length, so $\Gamma = \frac{f}{d} = 1$.
+? Where must an object be put for a converging lens to work as a magnifying glass?
++ Nearer than the focus
+- At the focus
+- Beyond twice the focal length
+> Only nearer than the focus is the image upright and enlarged.
+? A slide with an area of 6 cm² was projected with a magnification of 20. Find the area of the image in square metres.
+= 0.24 m²
+> $S = 6 \cdot 20^2 = 2400\ \text{cm}^2$, this is 0.24 m².
+? The first lens enlarged an object 4 times, the second enlarged its image another 2.5 times. Find the total magnification.
+= 10
+> $\Gamma = 4 \cdot 2.5 = 10$
+
+# lenses/3 Thin lens formula
+The distances to the object and to the image are connected with the focal length.
+$ \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | $d$ is from the object to the lens; $f$ is from the lens to the image
+$ f = \frac{d F}{d - F} | form handy for calculation
+For a diverging lens $F$ is taken with a minus. If $f$ comes out negative, the image is virtual and lies on the same side as the object.
+If the object is very far away, the image is at the focus. So to photograph a near object, the lens is moved away from the sensor.
+* Where the formula comes from
+A ray through the centre of the lens gives one pair of similar triangles, a ray through the focus the other. Set the ratios of the heights equal, divide by the distances, and you get a formula with three reciprocals.
+* Rule of signs
+A converging lens has a plus before $F$, a diverging one a minus. An image on a screen has a plus before $f$, a virtual one a minus. If an already converging beam falls on the lens, a minus is needed before $d$ too.
+* It is simpler in dioptres
+Turn all the distances into reciprocals and add: an object at half a metre is 2, a screen at a quarter of a metre is 4, a lens of 6 dptr is needed. Opticians count exactly like this.
+* The shortest distance
+The screen cannot be nearer than $4F$ to the object. At this position both the object and the screen are at twice the focal length, and the magnification is 1.
+* Two positions of a lens
+If the screen is farther than $4F$, the lens can be put in two places, and both times the picture is sharp: once enlarged, once reduced. The shift of the lens gives the focal length exactly.
+* Where the image runs
+The object comes towards the focus from afar, and the image first almost stands still and then rushes away faster and faster. So it is hard to keep near objects sharp.
+* Depth of field
+A sensor tells apart only circles larger than its pixel. So not only points at the right distance are sharp but also those slightly nearer and farther. The narrower the hole, the greater this margin.
+! If the object is exactly at the focus, the rays are parallel after the lens and there is no image.
+@ 60, 64 | 38
+& Lens formula
+| \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | converging, the image is real
+| \frac{1}{F} = \frac{1}{d} - \frac{1}{|f|} | converging, the image is virtual
+| -\frac{1}{|F|} = \frac{1}{d} - \frac{1}{|f|} | diverging
+& Solution for one quantity
+| f = \frac{d F}{d - F} | distance to the image
+| d = \frac{f F}{f - F} | distance to the object
+| F = \frac{d f}{d + f} | focal length
+& Through the magnification
+| d = F \left( 1 + \frac{1}{\Gamma} \right) | real image
+| f = F (1 + \Gamma) | real image
+& Object and screen
+| L \ge 4F | smallest distance between them
+| F = \frac{L^2 - l^2}{4L} | $l$ is the shift of the lens between two sharp images
+& Speed of the image
+| u = v \Gamma^2 | the object moves along the axis at the speed $v$
+& Converging beam
+| \frac{1}{F} = -\frac{1}{d} + \frac{1}{f} | without the lens the rays would meet at a point $d$ behind it
+~ Why does a phone photograph close up but an old camera does not?
+: The focal length of a phone is about 5 mm. To focus from infinity to 10 cm, the lens is shifted by only a quarter of a millimetre.
+: A lens with a focal length of 50 mm would need 5 cm for this. An ordinary mount does not give so much.
+~ The object is at the focus. Why does the formula “break”?
+: At $d = F$ we get $\frac{1}{f} = 0$, that is $f$ is infinite. This is no mistake: the rays came out parallel.
+: The eye then sees the object perfectly, and without strain. This is how people look through a magnifying glass.
+? An object is 30 cm from a converging lens with a focal length of 20 cm. Where is the image?
+= 60 cm
+> $f = \frac{30 \cdot 20}{30 - 20} = 60\ \text{cm}$
+? An object is 15 cm from a lens, its image is on a screen 30 cm behind it. Find the focal length.
+= 10 cm
+> $F = \frac{15 \cdot 30}{15 + 30} = 10\ \text{cm}$
+? An object is 20 cm from a diverging lens with a focal length of 20 cm. How far from the lens is the virtual image?
+= 10 cm
+> Substitute $F = -20$ cm: $f = \frac{20 \cdot (-20)}{20 + 20} = -10$ cm.
+> The minus means that the image is virtual. The distance to it is $\frac{20 \cdot 20}{20 + 20} = 10\ \text{cm}$.
+? An object is moved from infinity to the focus of a converging lens. Where does the image move?
++ Away from the lens
+- Towards the lens
+- It stays in place
+> At first it is at the focus, and as the object comes to the focus, the image goes off to infinity.
+? An object 0.3 m from a lens gives a virtual image reduced 4 times. Find the optical power of the lens. Do not forget the sign.
+= -10 D
+> $|f| = \frac{0.3}{4} = 0.075\ \text{m}$, the image is virtual.
+> $D = \frac{1}{0.3} - \frac{1}{0.075} = -10\ \text{D}$
+? There is 1 m between a lamp and a screen. A lens gives a sharp image in two positions 20 cm apart. Find the focal length in centimetres.
+= 24 cm
+> $F = \frac{L^2 - l^2}{4L} = \frac{100^2 - 20^2}{4 \cdot 100} = 24\ \text{cm}$
+
+# lenses/4 Defects of lenses
+< optics/lenses/3
+The lens formula promises a point. A real lens draws a small spot instead, sometimes coloured, sometimes stretched. Such errors are called aberrations, and the whole history of camera lenses is a struggle with them.
+There are four main ones. Spherical aberration blurs the middle, chromatic aberration gives a coloured edge, astigmatism stretches points, distortion bends straight lines.
+$ \frac{1}{F} = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | the index $n$ is different for each colour, so the focus is too
+$ \Delta F \approx F \frac{n_\text{v} - n_\text{r}}{n - 1} | how much farther the red focus is than the violet one
+* Spherical aberration
+The edges of a lens turn rays more than they should. They meet nearer than rays from the middle, and there is a circle on the screen instead of a point. The wider the lens, the larger it is.
+* Diaphragm
+Cover the edges with a ring. Only rays near the axis are left, and the image gets sharper. The price is less light. So the eye also sees more clearly in bright sun: the pupil narrows.
+* Lenses that are not spherical
+A surface can be ground not spherical but of a slightly different shape. Such an aspheric lens gathers all parallel rays at a point. It used to be expensive, now they are moulded from plastic for phones.
+* Chromatic aberration
+Violet light is refracted more, and its focus is nearer. Move the screen: first you see a bluish spot with a red edge, then a red one with a blue edge. There is no white point anywhere.
+* Two lenses against the rainbow
+Glue a converging lens of light glass to a diverging one of heavy glass. The second spreads colours more strongly, so it cancels the edge before it has taken away all the power of the first. This is an achromat.
+* Astigmatism
+A slanting beam falls on a lens. In the vertical and horizontal planes it meets at different distances. A point turns into a dash: now vertical, now horizontal.
+* Distortion
+The magnification in the middle and at the edge is different. A square grid becomes a barrel or a cushion. The sharpness does not suffer, and a phone corrects the picture with a program.
+* Why Newton chose a mirror
+Newton decided that the coloured edge of lenses could not be removed and in 1668 built a telescope with a mirror: reflection does not depend on colour. Newton was wrong about lenses, but mirror telescopes won.
+! Mirrors have spherical aberration too. They have no chromatic aberration.
+@ 82, 85, 88
+& Chromatic aberration
+| F_\text{v} < F_\text{r} | the violet focus is nearer to the lens
+| \Delta F \approx F \frac{n_\text{v} - n_\text{r}}{n - 1} | distance between the foci
+| D_1 + D_2 = D | achromat: the sum of the powers is the one needed
+| \frac{D_1}{\nu_1} + \frac{D_2}{\nu_2} = 0 | and the colours are brought together; $\nu$ is the Abbe number of the glass
+| \nu = \frac{n - 1}{n_\text{v} - n_\text{r}} | Abbe number: the greater it is, the smaller the coloured edge
+& Light and diaphragm
+| N = \frac{F}{D} | f-number; $D$ is the diameter of the hole
+| E \sim \frac{1}{N^2} | illuminance of the sensor
+& Eye
+| D_{\text{vert}} \ne D_{\text{hor}} | astigmatism: cylindrical glasses are needed
+~ Why does an expensive camera lens consist of fifteen lenses?
+: Each lens corrects the errors of the others. One brings the colours together, another straightens lines, a third takes care of the edges of the frame.
+: Without antireflection coatings such a lens would let through only a third of the light: 4 % would be reflected at every boundary.
+~ How to notice astigmatism in yourself?
+: Look with one eye at a drawing of rays, like those on a clock face. If some rays are sharp and black and others grey, the cornea is curved unevenly.
+: Glasses with cylindrical lenses help: they add power in only one plane.
+? The index of the glass of a lens is 1.50 for red light and 1.52 for violet. The focal length for red is 50 cm. Find it for violet. Round to a whole number, give the answer in centimetres.
+= 48 cm
+> The shape of the lens is the same, so $F_\text{v} = F_\text{r} \frac{n_\text{r} - 1}{n_\text{v} - 1} = 50 \cdot \frac{0.5}{0.52} = 48\ \text{cm}$.
+? The diameter of a diaphragm opening was made 2 times smaller. How many times less light will reach the sensor?
+= 4
+> Light is proportional to the area of the opening: $2^2 = 4$.
+? The focal length of a camera lens is 50 mm, the diameter of the opening is 12.5 mm. Find the f-number.
+= 4
+> $N = \frac{50}{12.5} = 4$
+? Which fault disappears if a mirror is taken instead of a lens?
++ Chromatic aberration
+- Spherical aberration
+- Astigmatism
+> The angle of reflection does not depend on the wavelength, so all colours meet together.
+? An achromat is made of lenses of 5 dptr and –3 dptr. Find its focal length in centimetres.
+= 50 cm
+> $D = 5 - 3 = 2\ \text{D}$
+> $F = \frac{100}{2} = 50\ \text{cm}$
+? 96 % of light passes through one air–glass boundary. How many per cent will pass through a lens without a coating? Round to a whole number.
+= 92 %
+> A lens has two boundaries: $0.96^2 \cdot 100 = 92 \%$.
+
+# lenses/5 Eye and glasses
+The eye is like a camera: the cornea and the lens gather light on the retina. To see nearer or farther, the eye changes the curvature of its lens. This is accommodation.
+$ D = \frac{1}{d} + \frac{1}{f} | optical power of the eye; $f$ is the distance to the retina, about 17 mm
+A short-sighted eye gathers rays in front of the retina, so distant things are blurred. Diverging glasses help. A long-sighted eye gathers them behind the retina and needs converging ones.
+$ D_{\text{glasses}} = \frac{1}{0.25} - \frac{1}{d_0} | for reading at 25 cm; $d_0$ is the nearest point seen without glasses, m
+The normal distance for reading is 25 cm. It is called the distance of best vision.
+* What an eye is made of
+In front is the transparent cornea, behind it the iris with a hole, the pupil, then the lens. The cavity is filled with the vitreous body, and at the back is the retina, a living screen from which the optic nerve goes.
+* Focusing
+In a camera the lens is moved, in the eye its shape is changed. A ring muscle tightens, the lens becomes rounder, and near things are seen. When you look into the distance, the muscle rests. So after long reading it is good to look out of the window.
+* Short sight
+The eye is too long or its lens too strong, and the rays meet in front of the retina. Diverging glasses spread the rays slightly, and the meeting point moves back to its place.
+* Long sight
+The eye is short, and the rays do not have time to meet. Converging lenses help. After forty the lens hardens and no longer becomes round, so many people need reading glasses.
+* Getting used to the dark
+The pupil widens from 2 to 8 mm, which gives 16 times more light. The cells do the rest: in half an hour the sensitivity grows tens of thousands of times. One flash, and it all starts again.
+* Rods and cones
+There are about 120 million rods, they work at dusk and do not tell colours apart. There are 6–7 million cones of three kinds, and they need light. So at night all cats are grey.
+* Persistence
+The eye remembers a picture for about a tenth of a second. Show 24 frames a second, and they merge into motion. All cinema rests on this.
+* Why two eyes
+Each sees an object at its own angle, and from the difference the brain learns the distance. In 3D cinema each eye is shown its own picture, and glasses keep them from getting mixed up.
+! The image on the retina is inverted. The brain puts it right.
+@ 104, 106, 108, 117 | 38
+& Glasses
+| D = \frac{1}{d} - \frac{1}{d_0} | $d$ is where one must see from, $d_0$ is where one sees from without glasses, m
+| D = -\frac{1}{d_{\text{far}}} | short sight: glasses for distance; $d_{\text{far}}$ is the farthest visible point
+| D = 4 - \frac{1}{d_0} | long sight: reading at 25 cm
+& Accommodation
+| \Delta D = \frac{1}{d_{\text{near}}} - \frac{1}{d_{\text{far}}} | how much the eye changes its optical power
+& What the eye can do
+| \varphi_{min} \approx 1' = 2.9 \cdot 10^{-4}\ \text{rad} | smallest angle the eye can tell
+| x = d \varphi_{min} | smallest detail at the distance $d$
+& Light through the pupil
+| \frac{\Phi_2}{\Phi_1} = \left( \frac{D_2}{D_1} \right)^2 | the flux grows as the square of the diameter
+~ Why does the retina have a blind spot?
+: Where the nerve leaves the eye, there are no light-sensitive cells. The brain fills in the gap, and we do not notice it.
+: Check it: draw a cross and a dot 7 cm to the right. Close your left eye, look at the cross and bring the sheet nearer. At about 20–25 cm the dot disappears.
+~ Why does a screwed-up eye see more clearly?
+: The eyelids leave a narrow slit, like a small diaphragm. The rays from each point are thinner, and the spot on the retina is smaller.
+: Pierce a card with a needle and look through the hole without glasses: the letters become sharper.
+? A long-sighted person sees clearly not nearer than 50 cm. What glasses are needed to read at 25 cm?
+= 2 D
+> $D = \frac{1}{0.25} - \frac{1}{0.5} = 2\ \text{D}$
+? A short-sighted person sees clearly not farther than 50 cm. Find the optical power of glasses for distance. Do not forget the sign.
+= -2 D
+> Distant objects must be “moved” to 50 cm: $D = -\frac{1}{0.5} = -2\ \text{D}$.
+? Glasses have an optical power of –4 dptr. What is the greatest distance at which the person sees clearly without them? Give the answer in centimetres.
+= 25 cm
+> $d = \frac{100}{4} = 25\ \text{cm}$
+? Which glasses can gather sunlight into a bright point on paper?
++ Those of a long-sighted person
+- Those of a short-sighted person
+- Any
+> They have converging lenses, which bring the rays to a focus.
+? A person with glasses of +2 dptr reads at 25 cm. At what distance would they read without them? Give the answer in centimetres.
+= 50 cm
+> $\frac{1}{d} = 4 - 2 = 2$, so $d = \frac{100}{2} = 50\ \text{cm}$.
+? The eye can tell an angle of $3 \cdot 10^{-4}$ rad. Find the smallest detail visible from 10 m. Give the answer in millimetres.
+= 3 mm
+> $x = 10 \cdot 3 \cdot 10^{-4} = 0.003\ \text{m}$, that is 3 mm.
+
+# lenses/6 Optical instruments
+A magnifying glass enlarges the angle at which we see an object. The shorter its focal length, the greater the magnification.
+$ \Gamma = \frac{25\ \text{cm}}{F} | magnification of a magnifying glass; $F$ in centimetres
+A microscope consists of two converging lenses. The objective gives an enlarged image, and the eyepiece looks at it like a magnifying glass. The magnifications are multiplied.
+$ \Gamma = \Gamma_{\text{ob}} \cdot \Gamma_{\text{oc}} | magnification of a microscope
+A telescope gathers the light of distant stars. Its objective has a long focal length, its eyepiece a short one.
+$ \Gamma = \frac{F_{\text{ob}}}{F_{\text{oc}}} | magnification of a telescope
+* Angle of vision
+A coin at your eye covers the Moon. What matters is not the size of an object but the angle at which it is seen. The eye tells details apart if the angle between them is more than one minute of arc. All instruments enlarge exactly this angle.
+* Magnifying glass
+Bring an object right up to your eye: the angle grows, but the eye cannot focus. A magnifying glass helps: the object is at its focus, and the rays come almost parallel, as from a distant one.
+* Microscope
+The object is slightly beyond the focus of the objective. The objective draws an enlarged image in the tube, and the eyepiece looks at it like a magnifying glass. There is no point in enlarging more than 1000–1500 times: the wave nature of light gets in the way.
+* Two telescopes
+Kepler took two converging lenses: the field of view is wide, but the picture is inverted. Galileo used a diverging one as the eyepiece: the picture is upright, the tube shorter. Opera glasses are built like this.
+* Giant telescopes
+Refractors with lenses stopped growing at a diameter of 1 m: a lens sags under its own weight. Mirror reflectors are put together from hexagonal pieces and reach 10 m and more.
+* Camera
+The lens builds a reduced image on the sensor. The exposure time is how long the shutter is open, the aperture is how wide the hole is. Together they decide how much light gets into the photo.
+* Projector
+It does the opposite: a small picture is slightly beyond the focus and appears on a large wall. A condenser of two lenses gathers the light of the lamp so that the frame is lit evenly.
+! For a telescope the width of the objective matters more than the magnification: it decides how much light is gathered and what small details are seen.
+@ 121, 125, 133, 135, 138 | 38
+& Angular magnification
+| \Gamma = \frac{\tan\, \varphi}{\tan\, \varphi_0} | $\varphi$ is the angle of vision with the instrument, $\varphi_0$ without it
+& Magnifying glass
+| \Gamma = \frac{d_0}{F} | $d_0 = 25\ \text{cm}$, the eye is relaxed
+& Microscope
+| \Gamma = \Gamma_{\text{ob}} \Gamma_{\text{oc}} | product of the magnifications
+| \Gamma \approx \frac{\Delta \cdot d_0}{F_{\text{ob}} F_{\text{oc}}} | $\Delta$ is the distance between the foci of the objective and the eyepiece
+& Telescope
+| \Gamma = \frac{F_{\text{ob}}}{F_{\text{oc}}} | magnification
+| L = F_{\text{ob}} + F_{\text{oc}} | length of a Keplerian telescope
+& Camera
+| \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | the image is focused by changing $f$
+& Magnifying glass with a strained eye
+| \Gamma = \frac{d_0}{F} + 1 | image at a distance of 25 cm
+& Telescope and light
+| \frac{\Phi}{\Phi_{\text{eye}}} = \left( \frac{D}{D_{\text{pupil}}} \right)^2 | how many times more light than into the pupil
+& Projector
+| H = h (f D - 1) | height of the image; $D$ is the power of the lens, $f$ is the distance to the screen
+~ Why do stars stay points in a telescope?
+: They are trillions of kilometres away. Even a magnification of a thousand times does not turn a point into a noticeable disc.
+: But a telescope gathers more light. A mirror of 10 m against a pupil of 7 mm is two million times more, and stars millions of times fainter are seen.
+~ Why is digital zoom worse than optical zoom?
+: Optical zoom changes the focal length: a detail takes up more pixels on the sensor.
+: Digital zoom simply stretches ready pixels. No new details appear, and the picture becomes grainy.
+? The focal length of a telescope objective is 1.2 m, that of the eyepiece 2 cm. Find the magnification.
+= 60
+> Convert to centimetres: $\Gamma = \frac{120}{2} = 60$.
+? Find the magnification of a magnifying glass with a focal length of 5 cm.
+= 5
+> $\Gamma = \frac{25}{5} = 5$
+? The objective of a microscope enlarges 40 times, the eyepiece 10 times. Find the total magnification.
+= 400
+> $\Gamma = 40 \cdot 10 = 400$
+? Why do large telescopes have such a wide mirror?
++ To gather more light and see faint stars
+- To make the stars seem nearer
+- To make the telescope heavier
+> The light of stars is very faint. The larger the area of the mirror, the more light gets into the instrument.
+? The lens of a projector has 5.25 dptr, the screen is 4 m from it. The frame is 6 cm high. Find the height of the image in metres.
+= 1.2 m
+> $H = 0.06 \cdot (4 \cdot 5.25 - 1) = 0.06 \cdot 20 = 1.2\ \text{m}$
+? The diameter of a telescope objective is 14 cm, that of a pupil 7 mm. How many times more light does the telescope gather?
+= 400
+> $\left( \frac{140}{7} \right)^2 = 20^2 = 400$
+
+# dispersion/1 Dispersion of light
+< optics/refraction/5
+White light is a mixture of all colours. The refractive index depends on the colour, so a prism spreads them apart. This is dispersion, Newton studied it in detail.
+$ n = \frac{c}{v} | in glass violet light is slightly slower than red, and its index is greater
+Order of the colours: red, orange, yellow, green, light blue, blue, violet. Red has the longest wavelength, violet the shortest.
+A rainbow appears when sunlight is refracted and reflected in raindrops. We see it standing with our back to the Sun.
+* The experiment with a hole in a shutter
+Newton put a prism in the path of a sunbeam and got a coloured band on the wall five times longer than its width. Before Newton people thought that glass itself colours light. Newton proved the opposite.
+* The main experiment
+Newton picked one colour out of the band and sent it through a second prism. Red stayed red, it was only deviated. So colour is a property of light itself. And an inverted prism gathered all the colours back into white.
+* Why the index is different
+The nearer the frequency of light is to that of the electrons in glass, the more readily they swing. For glass this frequency lies in the ultraviolet. Violet is nearer to it, the swinging is stronger, the wave slower.
+* How different it is
+For light glass the index goes from 1.51 for red to 1.53 for violet. For heavy glass with lead from 1.64 to 1.69. For water only from 1.33 to 1.34, and yet how beautiful a rainbow is.
+* Pure colour
+Light of one frequency is called monochromatic. A laser gives such light. A lamp with red glass lets through a whole strip of frequencies, this is not a pure colour.
+* How many colours a rainbow has
+There are no borders between the colours, the change is smooth. Newton named seven, liking the similarity to the seven notes. Different languages count from five to seven colours.
+* How it hinders and helps
+Dispersion colours the edges in bad lenses and stretches pulses in light guides. But it reveals what the light of stars is made of and makes diamonds sparkle with colours.
+! A prism does not colour light. It only separates the colours that were already in it. A second prism can gather them back into white.
+@ 246, 248 | 39
+& Index and colour
+| n_\text{v} > n_\text{r} | violet is refracted more than red
+| v_\text{v} < v_\text{r} | and goes more slowly in glass
+& Spread of colours
+| \Delta \delta \approx (n_\text{v} - n_\text{r}) \varphi | width of the spectrum behind a thin prism
+& Colour and wavelength
+| 620 \ldots 760\ \text{nm} | red
+| 570 \ldots 620\ \text{nm} | yellow and orange
+| 500 \ldots 570\ \text{nm} | green
+| 450 \ldots 500\ \text{nm} | blue and light blue
+| 380 \ldots 450\ \text{nm} | violet
+& Light passes into a substance
+| \nu = const | the frequency and colour stay the same
+| \lambda = \frac{c}{n \nu} | the wavelength decreases
+~ Does the colour of a red fin change under water?
+: The wave is shorter in water: $\frac{700}{1.33} \approx 526\ \text{nm}$. In air green light would have such a length.
+: But the eye knows colour by frequency, and that is the same. The fin would stay red if water did not absorb red rays: at a depth of 10 m there are almost none.
+~ Is there dispersion in a vacuum?
+: No. When a star changes its brightness, all colours reach the Earth together although they flew for thousands of years.
+: This is one of the most exact tests: the speed of light in empty space does not depend on frequency.
+? The refractive index of glass is 1.5 for red light and 1.53 for violet. By how many thousand km/s is red faster? Round to tenths.
+= 3.9 thousand km/s
+> $v_\text{r} = \frac{300}{1.5} = 200$, $v_\text{v} = \frac{300}{1.53} = 196.1$.
+> $\Delta v = 200 - 196.1 = 3.9$ thousand km/s.
+? Find the frequency of red light with a wavelength of 750 nm in units of $10^{14}$ Hz.
+= 4
+> $\nu = \frac{3 \cdot 10^8}{750 \cdot 10^{-9}} = 4 \cdot 10^{14}\ \text{Hz}$
+> In units of $10^{14}$ Hz this is 4.
+? The frequency of violet light is $7.5 \cdot 10^{14}$ Hz. Find the wavelength in nanometres.
+= 400 nm
+> $\lambda = \frac{3 \cdot 10^8 \cdot 10^9}{7.5 \cdot 10^{14}} = 400\ \text{nm}$
+? A narrow red ray was sent through a prism. What will come out?
++ A red ray bent aside
+- The whole rainbow
+- A white ray
+> A red ray has no other colours, so there is nothing to separate.
+? The angle of a thin prism is 6°, the indices of heavy glass are 1.64 for red and 1.69 for violet. Find the angle between the outer rays in degrees.
+= 0.3 °
+> $\Delta \delta = (1.69 - 1.64) \cdot 6 = 0.3$ degrees.
+? The wavelength of light is 600 nm in a vacuum and 400 nm in glass. Find the refractive index.
+= 1.5
+> $n = \frac{600}{400} = 1.5$
+
+# dispersion/2 Rainbow
+< optics/dispersion/1
+The rain has gone, the sun shines on your back, and drops still hang ahead. Each drop is a small prism and a mirror at once. Together they draw an arc.
+A ray enters a drop and is refracted, is reflected from the back wall and comes out, refracted once more. Different colours come out at slightly different angles.
+$ \theta = 4 \gamma - 2 \alpha | angle between the Sun’s ray and the ray that has left the drop; $\alpha$ and $\gamma$ are the angles of incidence and refraction
+$ \theta_{\text{red}} \approx 42°, \qquad \theta_{\text{blue}} \approx 40.6° | drops shine brightest at these angles
+So red is on the outside of the arc and blue on the inside.
+* Descartes’ calculation
+In 1637 Descartes traced the path of ten thousand rays through one drop. Almost all came out at random, but the rays numbered about 8500–8600 gathered at one angle, 42°. That is where a drop shines brightest.
+* Why an arc
+The eye sees red from all the drops at an angle of 42° to the direction of your shadow. Such drops lie on a circle. The ground hides its lower part.
+* A whole circle
+From a plane or a high mountain the whole ring is sometimes seen. And the shadow of the plane is at its centre.
+* How high a rainbow rises
+The centre of the arc is opposite the Sun, as far below the horizon as the Sun is above it. The lower the Sun, the higher the rainbow. There is none at noon in summer: the Sun is higher than 42°.
+* The second rainbow
+Sometimes another one is seen above the first, paler and with the colours in reverse order. In it light was reflected in the drop twice. Each time part of the light is lost, so it is dim.
+* The dark band
+Between the two arcs the sky is noticeably darker. No ray leaves a drop at angles from 42° to 51°. This band was described by Alexander of Aphrodisias almost two thousand years ago.
+* Everyone has their own
+Take a step, and other drops draw the rainbow. Two people side by side see different rainbows. So you cannot come up to it.
+! A drop is not smaller than a hundredth of a millimetre, otherwise the law of refraction no longer works. In fog the drops are smaller, and the arc is white.
+@ 250 | 39
+& Path of a ray in a drop
+| \sin \alpha = n \sin \gamma | entry into the drop
+| \theta = 4 \gamma - 2 \alpha | one reflection inside
+| \cos \alpha = \sqrt{\frac{n^2 - 1}{3}} | angle of incidence of the brightest rays
+& Angles of the arcs
+| \theta_{\text{red}} \approx 42° | outer edge, red
+| \theta_{\text{blue}} \approx 40.6° | inner edge, blue
+| \theta_2 \approx 51° \ldots 53° | second rainbow, red on the inside
+& Position in the sky
+| \beta = 42° - h | height of the top of the arc; $h$ is the height of the Sun above the horizon
+| h > 42° | there is no rainbow above the ground
+& Size
+| R = L \tan\, 42° \approx 0.9 L | radius of the circle at the distance $L$ to the drops
+~ How to make a rainbow in the yard?
+: Stand with your back to the Sun in the morning or evening and spray water from a hose. Look for the arc at 42° from the shadow of your head.
+: A spread hand at arm’s length takes up about 20°. Two hands from the shadow, and you have found the place.
+~ Is there a lunar rainbow?
+: Yes, near waterfalls at full moon. There is little light, only the rods work, and the eye sees the arc as white.
+: A camera with a long exposure shows all the colours: the physics is the same.
+? The Sun is 20° above the horizon. How many degrees above the horizon will the top of the rainbow rise?
+= 22 °
+> $42 - 20 = 22$ degrees.
+? A ray falls on a drop at an angle of 59° and is refracted at an angle of 40°. Find the angle between the incident ray and the one that has come out.
+= 42 °
+> $\theta = 4 \cdot 40 - 2 \cdot 59 = 42$ degrees.
+? The red edge of the arc is seen at 42°, the blue one at 40.6°. Find the width of the band between them in degrees.
+= 1.4 °
+> $42 - 40.6 = 1.4$ degrees, almost three widths of the Sun.
+? Where should you look to find a rainbow?
++ In the direction opposite the Sun
+- At the Sun
+- Straight up
+> A drop sends light almost back, so the Sun must be behind you.
+? A wall of rain is 2 km from you. Find the radius of the rainbow circle in kilometres. The tangent of 42° is 0.9.
+= 1.8 km
+> $R = 2 \cdot 0.9 = 1.8\ \text{km}$
+? At what height of the Sun does the top of the rainbow just touch the horizon? Give the answer in degrees.
+= 42 °
+> $42 - h = 0$, so $h = 42$ degrees.
+
+# dispersion/3 Colours of bodies
+The colour of an object depends on which rays it reflects. A green leaf reflects green ones and absorbs the others. White paper reflects all colours, black absorbs almost everything.
+A transparent body has the colour of the rays it lets through: red glass lets red ones through.
+$ E_{\text{inc}} = E_{\text{refl}} + E_{\text{abs}} + E_{\text{trans}} | the energy of light is reflected, absorbed or passes through
+The eye tells apart three primary colours: red, green and blue. A phone screen mixes them and gets all the others.
+The sky is blue because air scatters short waves more strongly. At sunset light goes through a thick layer of air, the blue is scattered, and the red is left.
+* Three sensors in the eye
+There are three kinds of cones: some respond more to red, others to green, others to blue. For the brain any colour is three numbers. So the yellow light of a lamp and a mixture of red and green cannot be told apart.
+* Adding light
+Point three torches at a white wall. Red and green give yellow, green and blue give cyan, red and blue give magenta, and all together give white. Every screen works like this: look at it through a drop of water.
+* Subtracting paints
+Paint takes away part of the light. Cyan eats red, yellow eats blue. Mix them, and green is left. So a printer prints with cyan, magenta, yellow and black.
+* Complementary colours
+Two colours that together give white are called complementary: blue and yellow, red and cyan. Look at a red circle for a minute, then at a white sheet: cyan will appear.
+* Why the sky is blue
+Molecules of air scatter short waves more strongly, in the ratio of fourth powers. Blue flies to us from all sides. The drops in a cloud are large, they scatter everything equally, and the cloud is white.
+* Sunset
+In the evening light goes a path through the air tens of times longer. The blue has scattered on the way, the red has reached the eye. For the same reason brake lights are red: they are seen farther through fog and smoke.
+* When colours are not told apart
+For about one boy in twelve and one girl in two hundred one kind of cones works differently. Red and green look alike to them. This is called daltonism, after the chemist John Dalton.
+! Colour also depends on the lighting. In pure red light a green leaf looks almost black.
+@ 110, 112, 116 | 39
+& Energy balance
+| \rho + \alpha + \tau = 1 | shares of the light reflected, absorbed and passed through
+| \rho = \frac{E_{\text{refl}}}{E_{\text{inc}}} | reflectance
+| \tau = \frac{E_{\text{trans}}}{E_{\text{inc}}} | transmittance
+& Extreme cases
+| \rho \approx 1 | white or mirror-like body
+| \alpha \approx 1 | black body
+& Adding light
+| R + G = Y | red and green give yellow
+| G + B = C | green and blue give cyan
+| R + B = M | red and blue give magenta
+| R + G + B = W | all three give white
+& Scattering
+| I \sim \frac{1}{\lambda^4} | the particles are much smaller than the wavelength
+| \frac{I_1}{I_2} = \left( \frac{\lambda_2}{\lambda_1} \right)^4 | comparison of two colours
+& Light filter
+| I = I_0 \tau^N | $N$ equal glasses with a transmittance of $\tau$
+~ How many colours can a screen show?
+: The brightness of each of the three points of a pixel is set by a number from 0 to 255, that is 256 steps.
+: In all $256^3 \approx 16.8$ million combinations. The eye tells fewer apart, several million.
+~ Why do clothes have different colours in a shop and in the street?
+: Lamps give a different set of waves from the Sun. If the light of a lamp has little red, red cloth reflects little and looks dull.
+: So lamps are marked with a colour rendering index: the nearer it is to 100, the truer the colours.
+? 200 J of light fell on dark cloth, 20 J were reflected, nothing passed through. How much was absorbed?
+= 180 J
+> $E = 200 - 20 = 180\ \text{J}$
+? A surface reflects 85 % of light. How many joules will an opaque body absorb if 400 J fall on it?
+= 60 J
+> $100 - 85 = 15$ per cent are absorbed.
+> $E = 400 \cdot 0.15 = 60\ \text{J}$
+? Scattering in air is inversely proportional to the fourth power of the wavelength. How many times more is a wave of 400 nm scattered than one of 800 nm?
+= 16
+> $(\frac{800}{400})^4 = 2^4 = 16$
+? A blue inscription is looked at through red glass. What colour does it seem?
++ Black
+- Blue
+- Red
+> The inscription reflects blue rays, and red glass does not let them through.
+? One dark glass lets through 50 % of light. How many per cent will pass through three such glasses?
+= 12.5 %
+> $0.5^3 \cdot 100 = 12.5 \%$
+? How many times more is blue light of 450 nm scattered than red light of 675 nm? Round to tenths.
+= 5.1
+> $\left( \frac{675}{450} \right)^4 = 1.5^4 = 5.1$
+
+# dispersion/4 Types of spectra
+A spectrum shows which waves a radiation has. Red-hot solids, liquids and dense gases give a continuous spectrum, an unbroken rainbow.
+A rarefied gas of separate atoms gives a line spectrum: several bright lines on a dark background. Molecules give a band spectrum, many close lines.
+A cold gas absorbs exactly those waves that it gives off itself when hot. Dark lines appear on the background of the rainbow. This is an absorption spectrum.
+$ \lambda_{max} = \frac{b}{T} | Wien’s law: at what wavelength a body shines brightest; $b = 2.9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+* How to get a spectrum
+A narrow slit, a lens, a prism, another lens, and there is a row of coloured images of the slit on the screen. As many different waves in the light, as many strips. An instrument with an eyepiece is called a spectroscope, with a camera a spectrograph.
+* Why solids give a continuous one
+Atoms in iron are pressed together and disturb their neighbours. Their levels blur, and any frequency is possible. So the spectrum of a red-hot nail does not show that it is made of iron.
+* Why a gas has lines
+In a rarefied gas the atoms are free. Each radiates only its own frequencies, the same on the Earth and on a star. Sodium always shines with a yellow pair of lines, 589.0 and 589.6 nm.
+* Molecules and bands
+A molecule also rotates and vibrates. Hundreds of neighbouring lines are added to each line, and they merge into bands.
+* Dark lines of the Sun
+In 1814 Joseph Fraunhofer saw hundreds of dark dashes in the spectrum of the Sun. The atmosphere of the Sun takes its own waves out of the light coming from inside.
+* The experiment with sodium
+Send white light through cold sodium vapour, and a black line appears in place of the yellow one. Put out the lamp, and the heated vapour glows with the same line. A gas absorbs what it can radiate.
+* The colour of fire
+Bring salt to a flame, and it turns yellow. Copper gives green, strontium red, potassium violet. Fireworks are made like this.
+! The hotter a body, the shorter its main wave. So blue stars are hotter than red ones.
+@ 253, 260 | 39, 42
+& Thermal radiation
+| \lambda_{max} T = b | Wien’s law, $b = 2.9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+| R = \sigma T^4 | Stefan–Boltzmann law: power from 1 m² of a black body
+| \sigma = 5.67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4) | Stefan–Boltzmann constant
+| P = \sigma S T^4 | power of the whole surface
+& What gives which spectrum
+| \nu – \text{any} | continuous: solids, liquids, dense gas
+| \nu = \nu_1, \nu_2, \nu_3 \ldots | line spectrum: rarefied gas of atoms
+| \nu_{\text{abs}} = \nu_{\text{em}} | the dark lines stand in the places of the bright ones
+& Instruments
+| \Delta \varphi = \frac{\Delta n}{\Delta \lambda} \varphi \, \Delta \lambda | prism: angle between close lines
+| R = \frac{\lambda}{\Delta \lambda} | resolving power: which lines the instrument still separates
+~ What does the spectrum of a fluorescent lamp look like?
+: Look at its reflection in a compact disc: separate bright bands are seen, green, yellow and violet. These are the lines of mercury.
+: The weak rainbow between them is the light of the powder on the walls of the tube. An LED and an ordinary lamp have a continuous band.
+~ Why did street lamps use to be yellow?
+: Sodium vapour glowed inside, and almost all its visible light is one yellow pair of lines.
+: In such light a blue car and a red one are equally grey: they have nothing to reflect but yellow.
+? The surface of the Sun has a temperature of 5800 K. At what wavelength does it shine brightest? Give the answer in nanometres.
+= 500 nm
+> $\lambda = \frac{2.9 \cdot 10^{-3} \cdot 10^9}{5800} = 500\ \text{nm}$
+? A star shines brightest at a wavelength of 290 nm. Find the temperature of its surface.
+= 10000 K
+> $T = \frac{2.9 \cdot 10^{-3}}{290 \cdot 10^{-9}} = 10000\ \text{K}$
+? At what wavelength does a body with a temperature of 290 K radiate most strongly? Give the answer in micrometres.
+= 10 μm
+> $\lambda = \frac{2.9 \cdot 10^{-3} \cdot 10^6}{290} = 10\ \text{μm}$
+? What spectrum does a glowing neon tube have?
++ A line spectrum
+- A continuous one
+- An absorption spectrum
+> This is a rarefied gas, its atoms radiate only certain waves.
+? What resolving power does an instrument need to separate the sodium lines 589.0 and 589.6 nm? Round to a whole number.
+= 982
+> $R = \frac{589}{0.6} = 982$
+? The temperature of a body was raised from 1000 K to 3000 K. How many times will the power of its radiation grow?
+= 81
+> By the Stefan–Boltzmann law: $\left( \frac{3000}{1000} \right)^4 = 3^4 = 81$.
+
+# dispersion/5 Spectral analysis
+Each chemical element has its own set of lines, like fingerprints. A spectrum shows what a substance is made of without touching it. This is spectral analysis.
+In this way helium was found on the Sun earlier than on the Earth. The method senses billionths of a gram, so it is used in metallurgy, medicine and forensic science.
+The shift of the lines gives the speed of stars. If a star moves away, its waves are stretched and the lines shift to the red.
+$ \frac{\Delta \lambda}{\lambda} = \frac{v}{c} | Doppler effect; $v$ is the speed of the star, much smaller than $c$
+* The print of an element
+Iron has thousands of lines, hydrogen has four in visible light. The sets do not repeat. Compare the lines of a sample with a table, and you learn which elements it has.
+* How elements were discovered
+In 1860 Bunsen and Kirchhoff saw two unknown blue lines in the spectrum of mineral water. This is how caesium was found, and then rubidium. Their names mean “sky blue” and “dark red”.
+* Helium on the Sun
+In 1868 a yellow line that no known substance had was noticed in the light of the solar corona. The element was called helium. It was found on the Earth only 27 years later.
+* How much of a substance
+The more atoms, the brighter the line. The brightness shows not only what is there but also its share: for example how much chromium steel has. The analysis takes less than a minute.
+* The speed of stars
+An ambulance comes nearer and its sound is higher, it drives away and the sound is lower. It is the same with light: the lines of a star moving away shift to the red end. Planets of other stars are found like this too: the star sways slightly.
+* The expansion of the Universe
+The lines of almost all distant galaxies are shifted to the red. And the farther a galaxy, the more. So the distances between them are growing.
+* Analysis at a distance
+Dark lines show what the air of other planets is made of. When a planet passes in front of its star, its atmosphere adds its own dashes to the spectrum.
+! Analysis needs the spectrum of separate atoms. A piece of red-hot metal gives a continuous spectrum, and it does not show what the piece is made of.
+@ 253, 264 | 42
+& Lines of a spectrum
+| \nu_{\text{abs}} = \nu_{\text{em}} | Kirchhoff’s law: a gas absorbs the same lines that it radiates
+| \lambda = \frac{h c}{E_k - E_n} | wavelength of a line
+& Doppler effect
+| \frac{\Delta \lambda}{\lambda} = \frac{v}{c} | at $v$ much smaller than $c$
+| v = c \frac{\Delta \lambda}{\lambda} | speed of a star along the line of sight
+| \Delta \lambda > 0 | red shift: the star is moving away
+& Red shift
+| z = \frac{\Delta \lambda}{\lambda_0} | $\lambda_0$ is the wavelength in the laboratory
+| v = z c | speed while $z$ is much less than 1
+& Galaxies
+| v = H r | Hubble’s law; $H \approx 70\ \text{km}/\text{s}$ per megaparsec
+~ How does a spectrum show that a star rotates?
+: One edge of its disc flies towards us, the other away from us. Half of the light is shifted to the blue, half to the red.
+: The line does not shift, it gets wider. Its width gives the speed at the star’s equator.
+~ How is a sample made to glow?
+: A piece of metal is touched with an electric spark or a laser, and it evaporates. The atoms of the vapour are free and give their own lines.
+: A Mars rover analyses stones several metres away like this: a laser flash, a small cloud of plasma, a spectrum.
+? A line with a wavelength of 600 nm in the spectrum of a star is shifted by 0.2 nm to the red. At what speed is the star moving away? Give the answer in km/s.
+= 100 km/s
+> $v = \frac{300000 \cdot 0.2}{600} = 100\ \text{km}/\text{s}$
+? A galaxy is moving away at 3000 km/s. By how many nanometres will the 500 nm line shift?
+= 5 nm
+> $\Delta \lambda = \frac{500 \cdot 3000}{300000} = 5\ \text{nm}$
+? Lines of three elements were found in a sample: 4 lines of one, 7 of another and 5 of the third, none coincided. How many lines does the spectrum have?
+= 16
+> The lines of the elements simply lie over each other: $4 + 7 + 5 = 16$.
+? How do we know what stars are made of?
++ From the lines in their spectrum
+- From samples of their substance
+- From their brightness
+> Atoms in the atmosphere of a star absorb their own waves, and dark lines appear in the spectrum.
+? The hydrogen line of 656 nm was found at 672.4 nm in the spectrum of a galaxy. Find the speed at which it moves away in thousands of km/s.
+= 7.5 thousand km/s
+> $\Delta \lambda = 672.4 - 656 = 16.4\ \text{nm}$
+> $v = 300 \cdot \frac{16.4}{656} = 7.5$ thousand km/s.
+? The speed of a galaxy is 7000 km/s. How far is it in megaparsecs? The Hubble constant is 70 km/s per megaparsec.
+= 100
+> $r = \frac{v}{H} = \frac{7000}{70} = 100$ megaparsecs.
+
+# dispersion/6 Invisible rays
+< waves/electromagnetic-waves/4
+On both sides of a rainbow there is light the eye does not see. Beyond the red edge are infrared rays, beyond the violet one ultraviolet. X-rays lie farther still.
+$ E = \frac{1240}{\lambda} | energy of a portion in electronvolts, $\lambda$ in nanometres: the shorter the wave, the stronger its action
+Infrared rays heat, ultraviolet rays change molecules, X-rays go right through.
+$ \lambda_{min} = \frac{h c}{e U} | shortest wave of an X-ray tube with the voltage $U$
+* A thermometer beyond the edge of the rainbow
+In 1800 William Herschel measured the heat of different colours with a thermometer. It grew from blue to red, and beyond the red edge, where no light is seen, it was stronger still. This is how infrared rays were found.
+* Living heat
+The human body shines most strongly at a wavelength of about 10 μm. A firefighter with a thermal camera finds people in smoke, a doctor finds inflammation, a builder finds gaps in a wall.
+* Beyond the violet edge
+A year later Johann Ritter noticed that silver salts blacken fastest where violet ends. This is ultraviolet. Ordinary glass hardly lets it through, so you will not get a tan behind a window.
+* Benefit and harm
+Under ultraviolet light security marks on money glow and bacteria die. But it harms the skin and eyes. A welder puts on a mask, and dark glasses are needed in the mountains or near snow.
+* Röntgen’s discovery
+On the evening of 8 November 1895 Wilhelm Röntgen noticed that a screen at the other end of the room was glowing although the tube was covered with black cardboard. Six weeks later he took a picture of his wife’s hand with a ring.
+* How X-rays are born
+Electrons are accelerated by a voltage of tens of thousands of volts and strike a metal. Their braking gives a continuous spectrum, and electrons knocked out from deep in the atom also give separate lines, different for each metal.
+* A crystal as a grating
+The distances between atoms are fractions of a nanometre, just the wavelength of X-rays. A crystal reflects rays only at special angles. They revealed the structure of salt, proteins and DNA.
+$ 2 d \sin \theta = k \lambda | Bragg’s condition; $d$ is between the layers of atoms, $\theta$ is the angle to the layer
+* CT scanner
+An ordinary X-ray picture adds all the organs into one shadow. A CT scanner takes pictures from all sides, and a computer restores a slice from hundreds of shadows.
+! X-rays do not make the body radioactive. Once the tube is switched off, there is no more radiation.
+@ 267, 270, 278 | 36
+& Portion of energy
+| E = h \nu = \frac{h c}{\lambda} | the shorter the wave, the greater
+| E < 1.6\ \text{eV} | infrared
+| 3.3\ \text{eV} < E < 124\ \text{eV} | ultraviolet
+| E > 124\ \text{eV} | X-rays and gamma rays
+& X-ray tube
+| e U = h \nu_{max} | all the energy of the electron went into one portion
+| \lambda_{min} = \frac{1240}{U} | in nanometres, $U$ in volts
+& Crystal
+| 2 d \sin \theta = k \lambda | Bragg’s condition
+& Attenuation
+| I = I_0 e^{-\mu x} | $\mu$ is the attenuation coefficient, $x$ is the thickness of the layer
+~ Why are bones white in an X-ray picture?
+: The picture is a negative: where more rays went through, it is darker. Bones have calcium with its heavy atoms, which stop rays more than soft tissue does.
+: The lungs are full of air and let almost everything through, so they are black.
+~ Why does the radiographer leave the room?
+: One picture gives a small dose. But a radiographer takes dozens a day, every day.
+: The wall and the distance make this dose thousands of times smaller. One picture does the patient no noticeable harm.
+? The voltage across an X-ray tube is 62 kV. Find the shortest wavelength in nanometres.
+= 0.02 nm
+> $\lambda = \frac{1240}{62000} = 0.02\ \text{nm}$
+? The energy of a portion of ultraviolet is 6.2 eV. Find the wavelength in nanometres.
+= 200 nm
+> $\lambda = \frac{1240}{6.2} = 200\ \text{nm}$
+? How many times greater is the energy of a portion of X-rays of 0.1 nm than that of infrared radiation of 10 μm?
+= 100000
+> 10 μm is 10 000 nm: $\frac{10000}{0.1} = 100000$.
+? Why is it almost impossible to get a tan behind window glass?
++ Glass stops ultraviolet
+- Glass stops heat
+- Light becomes slower in glass
+> A tan is caused by ultraviolet, and ordinary glass is opaque to its most active part.
+? X-rays with a wavelength of 0.2 nm were reflected from a crystal at an angle of 30° to its layers in the first order. Find the distance between the layers in nanometres.
+= 0.2 nm
+> $d = \frac{\lambda}{2 \sin \theta} = \frac{0.2}{2 \cdot 0.5} = 0.2\ \text{nm}$
+? A layer of lead lets through a tenth of X-rays. What percentage will two such layers let through?
+= 1 %
+> $0.1 \cdot 0.1 \cdot 100 = 1 \%$
+
+# wave-optics/1 Interference of light
+< waves/mechanical-waves/3
+Light is a wave, so two of its beams can strengthen or cancel each other. For this they must be coherent: have one frequency and a constant phase shift. Usually one beam is split into two.
+$ \Delta = k \lambda | bright fringe: the path difference equals a whole number of waves
+$ \Delta = (2k + 1) \frac{\lambda}{2} | dark fringe
+A soap bubble and petrol on a puddle shimmer because waves reflected from the two sides of a thin film add up. At different thicknesses different colours are strengthened.
+A thin film that cancels reflected light is put on camera lenses.
+$ d = \frac{\lambda}{4n} | thickness of such an antireflection film
+* Young’s experiment
+In 1801 Thomas Young sent light through two close slits. Not two strips appeared on the screen but a whole row of bright and dark ones. Light plus light gave darkness, and Newton’s particles could not explain this.
+* Why the fringes alternate
+In the middle the paths from the slits are equal, and the waves come crest to crest. Move aside: one path has become half a wave longer, and a crest has met a trough. A little farther it is bright again.
+* What path difference is
+What matters is not how far each wave has gone but how much one lags behind. If a wave went through glass, its path is multiplied by the index: more waves fit into the same length there.
+* Coherence
+The atoms of a lamp shine in flashes of a hundred-millionth of a second and do not agree with each other. So the light of one flash is split in half and added to itself.
+* Where the energy goes
+It does not vanish in a dark fringe. Exactly as much is added in the bright ones: they are four times brighter than with one slit, although there are only two slits.
+* Coloured fringes
+In white light each colour has its own spacing. The middle is white because all colours are in phase there. At the sides the fringes are coloured, blue nearer to the centre, red farther.
+* How this measures the world
+An interferometer notices a shift of a fraction of a wavelength. The LIGO instruments with arms of 4 km caught gravitational waves: the length of an arm changed by less than a thousandth of a proton.
+! Two ordinary lamps give no interference: their waves do not keep in step.
+@ 178, 181, 187 | 39
+& Conditions
+| \Delta = k \lambda | bright fringe
+| \Delta = (2k + 1) \frac{\lambda}{2} | dark fringe
+| \Delta = n (d_2 - d_1) | optical path difference in a medium
+& Young’s experiment
+| \Delta x = \frac{\lambda L}{d} | distance between the fringes; $L$ is to the screen, $d$ is between the slits
+| x_k = k \frac{\lambda L}{d} | place of the bright fringe number $k$
+& Brightness
+| I_{max} = 4 I_1 | two equal waves in phase
+| I_{min} = 0 | in antiphase
+& A plate in the path of a ray
+| \Delta = (n - 1) h | extra path difference; $h$ is the thickness
+| N = \frac{(n - 1) h}{\lambda} | the pattern shifts by this many fringes
+~ Why are there no fringes in a room with two lamps?
+: The lamps shine independently, the phase shift changes a hundred million times a second. There are fringes, but they jump so fast that the eye sees even light.
+: Two identical lasers can already give fringes if their frequencies match very exactly.
+~ How to make the fringes wider?
+: The spacing of the fringes is $\frac{\lambda L}{d}$. Bring the slits closer, move the screen away or take red light instead of blue.
+: With slits 0.5 mm apart and a screen at 2 m red light of 650 nm gives a spacing of 2.6 mm, seen without a magnifying glass.
+? Find the thickness of an antireflection film for a wavelength of 550 nm if the refractive index of the film is 1.375.
+= 100 nm
+> $d = \frac{550}{4 \cdot 1.375} = 100\ \text{nm}$
+? The path difference of two rays is 3 μm, the wavelength is 600 nm. How many wavelengths fit into it?
+= 5
+> $\frac{3000}{600} = 5$. The number is whole, so it is bright at this point.
+? The path difference is 900 nm. How many half-waves of light of 600 nm fit into it?
+= 3
+> $\frac{900}{300} = 3$. The number is odd, so it is dark at this point.
+? Why does a soap bubble shimmer with colours?
++ Waves from the two sides of the film add up
+- Soap is coloured
+- The bubble works as a prism
+> The thickness of the film varies, and different colours are strengthened in different places.
+? The slits are 0.5 mm apart, the screen is at 2 m, the light is 500 nm. Find the distance between neighbouring bright fringes in millimetres.
+= 2 mm
+> $\Delta x = \frac{\lambda L}{d} = \frac{500 \cdot 10^{-9} \cdot 2}{0.5 \cdot 10^{-3}} = 2 \cdot 10^{-3}\ \text{m}$
+? One of the slits was covered with a plate 6 μm thick with an index of 1.5. The light is 600 nm. By how many fringes did the pattern shift?
+= 5
+> $N = \frac{0.5 \cdot 6000}{600} = 5$
+
+# wave-optics/2 Thin films
+< optics/wave-optics/1
+A soap bubble has no colour but shimmers with every one. Light is reflected from the outer and the inner side of the film. The two waves add up, and the thickness decides which colour is strengthened.
+$ 2 n h = (2k + 1) \frac{\lambda}{2} | film in air, reflected light is strengthened; $h$ is the thickness, $n$ is the index
+$ 2 n h = k \lambda | reflected light is cancelled
+On reflection from a denser medium a wave loses half a wave. So the conditions have “swapped places” compared with two slits.
+* Two reflections
+The first wave is reflected at once. The second goes through the film there and back and lags by $2nh$. Both came from one flash of an atom, so they keep in step.
+* Loss of half a wave
+Push a rope tied to a wall: the wave comes back inverted. Tie it to a light thread, and it comes back the same. Light behaves alike: on reflection from a denser medium a crest becomes a trough.
+* A black spot on a bubble
+Before bursting, the top of a bubble turns black. The thickness there is much less than a wavelength, almost no path is added, but half a wave is lost. The waves cancel each other.
+* Petrol on a puddle
+Petrol spreads in a layer of fractions of a micrometre. Where it is thicker, red is strengthened, where thinner, blue. The colour also changes with the angle: lean over, and the colours flow.
+* Why camera lenses are violet
+Without a coating every glass surface reflects 4 % of light, and less than a third would pass through 15 lenses. A layer a quarter of a wave thick is put on the glass, it cancels the reflection of green. Red and blue are left, hence the violet gloss.
+$ h = \frac{\lambda}{4 n} | antireflection layer; best of all $n = \sqrt{n_{\text{glass}}}$
+* Newton’s rings
+Put a convex lens on glass. There is a wedge of air between them, and its thickness grows from the centre. Dark and bright rings are seen, and a dark spot at the very centre.
+$ r_k = \sqrt{k \lambda R} | radii of the dark rings in reflected light; $R$ is the radius of the lens surface
+* Checking lenses
+A craftsman puts an exact sample against a lens. If the rings are even, the shape is right. If they bend by one ring, the error is half a wave, 0.0003 mm.
+! Before writing the condition, count the lost half-waves. With one the conditions swap places, with two or none they stay as usual.
+@ 196, 203, 207 | 39
+& Film in air
+| 2 n h = (2k + 1) \frac{\lambda}{2} | bright in reflected light
+| 2 n h = k \lambda | dark in reflected light
+| h_{min} = \frac{\lambda}{4 n} | thinnest film that strengthens
+& Film on glass
+| h = \frac{\lambda}{4 n} | cancels reflection, its index is less than that of glass
+| n = \sqrt{n_{\text{g}}} | reflection is cancelled completely
+& Many surfaces
+| \frac{I}{I_0} = (1 - r)^k | passed through $k$ boundaries; $r$ is the reflected share
+| r = \left( \frac{n - 1}{n + 1} \right)^2 | reflection at normal incidence
+& Newton’s rings
+| r_k = \sqrt{k \lambda R} | dark rings, $k = 0, 1, 2 \ldots$
+| r_k = \sqrt{(2k - 1) \frac{\lambda R}{2}} | bright rings, $k = 1, 2, 3 \ldots$
+| h = \frac{r^2}{2 R} | thickness of the gap at the distance $r$ from the centre
+~ Why does window glass not shimmer?
+: It is too thick. Thousands of waves fit into 4 mm, and the condition of strengthening is met for a great many colours at once.
+: Together they give white. Besides, the flash of an atom is shorter than such a path, and the two waves no longer meet.
+~ Where does the colour of a morpho butterfly’s wings come from?
+: There is no paint in them. The scales are covered with stacks of thin plates that strengthen blue.
+: Wet a wing with alcohol, and it turns green: the index between the plates has changed. When it dries, it is blue again.
+? A film of oil with an index of 1.47 on water looks orange from above, 588 nm. Find its smallest thickness in nanometres.
+= 100 nm
+> Half a wave is lost only at the upper side: the index of water is smaller.
+> $h = \frac{588}{4 \cdot 1.47} = 100\ \text{nm}$
+? How many per cent of light will pass through a camera lens of three uncoated lenses? Each boundary reflects 4 %. Round to a whole number.
+= 78 %
+> There are $3 \cdot 2 = 6$ boundaries.
+> $0.96^6 \cdot 100 = 78 \%$
+? The radius of a lens is 2 m, the light is 500 nm. Find the radius of the fourth dark ring in millimetres.
+= 2 mm
+> $r = \sqrt{4 \cdot 500 \cdot 10^{-9} \cdot 2} = 2 \cdot 10^{-3}\ \text{m}$
+? Why is the top of a soap film black before it breaks?
++ The reflected waves cancel each other
+- There is no soap there
+- The film absorbs light
+> The film is much thinner than a wave, only the loss of half a wave is left: the waves are in antiphase.
+? A soap film with an index of 1.33 is 300 nm thick. Which wavelength of visible light will be strengthened in reflection? Give the answer in nanometres, the order is $k = 1$.
+= 532 nm
+> $2 n h = 2 \cdot 1.33 \cdot 300 = 798\ \text{nm}$
+> $\lambda = \frac{2 \cdot 798}{3} = 532\ \text{nm}$, green.
+? The index of glass is 1.5. What percentage of light does one of its surfaces reflect at normal incidence?
+= 4 %
+> $\left( \frac{1.5 - 1}{1.5 + 1} \right)^2 \cdot 100 = 0.2^2 \cdot 100 = 4 \%$
+
+# wave-optics/3 Diffraction of light
+A wave bends round an obstacle and enters the region of its shadow. This is diffraction. It is noticeable if the size of the obstacle is close to the wavelength or if you look from afar.
+Light waves are very short, less than a thousandth of a millimetre. So in everyday life we see sharp shadows.
+$ b \sin \varphi = k \lambda | dark fringes behind a slit of width $b$; $k = 1, 2, 3 \ldots$
+The narrower the slit, the wider light spreads. A bright spot appears at the centre of the shadow of a small disc: this convinced scientists that light is a wave.
+$ \sin \varphi \approx 1.22 \frac{\lambda}{D} | smallest angle an instrument with an objective of width $D$ can tell
+* Who noticed it first
+In the seventeenth century Francesco Grimaldi let light through a tiny hole and saw that the shadow of a hair was wider than it should be and coloured fringes ran along its edges. Grimaldi also invented the word “diffraction”.
+* The Huygens–Fresnel principle
+Every point of a wave itself shines in all directions. Behind a wide window these small waves add up into a straight beam. Leave a narrow slit, and there is almost nothing to add, so light spreads like a fan.
+* The argument about the spot
+In 1818 Poisson decided to mock the wave theory: by it there must be a bright spot at the centre of the shadow of a ball. Arago checked, and the spot was there. The mockery became a proof and now bears Poisson’s name.
+* Pattern from a slit
+There is a bright band in the middle and weak ones at the sides. Make the slit half as wide: there is less light, but the band becomes twice as wide. With rays it would be the other way round.
+* Two kinds of diffraction
+If the screen is near, the pattern is complex and changes with distance, this is Fresnel diffraction. If it is far or there is a lens, only angles are left, this is Fraunhofer diffraction. The second is simpler to calculate.
+* The limit of a telescope
+The light of a star in a telescope is not a point but a small disc with rings. Two close stars merge. Only a wide mirror helps: it makes the disc smaller.
+* The limit of a microscope
+In ordinary light details smaller than 200 nm cannot be seen. A virus is about 100 nm. To see it, shorter waves are needed, and electrons are taken instead of light.
+! Diffraction sets a limit to any microscope: details smaller than half a wavelength cannot be seen in ordinary light.
+@ 213, 216 | 39
+& One slit
+| b \sin \varphi = k \lambda | dark fringes, $k = 1, 2, 3 \ldots$
+| \Delta x \approx \frac{2 \lambda L}{b} | width of the bright middle on the screen
+& When diffraction is seen
+| L \gtrsim \frac{b^2}{\lambda} | distance at which the shadow blurs
+& Resolution
+| \varphi_{min} \approx 1.22 \frac{\lambda}{D} | $D$ is the diameter of the objective
+& Fresnel zones
+| r_k = \sqrt{k \lambda L} | radii of the zones on a plane wave; $L$ is to the point of observation
+& The limit of a microscope
+| x_{min} \approx \frac{\lambda}{2} | smallest visible detail
+~ Why is there a coloured corona round a street lamp in fog?
+: Drops of fog are about the same size, close to a hundredth of a millimetre. Each gives a small disc with rings, and they all lie over each other.
+: Red bends more, so the edge of the corona is reddish. The smaller the drops, the wider the corona.
+~ Will a telescope see the flag on the Moon?
+: The flag is about a metre, the Moon is 384 000 km away, the angle is $2.6 \cdot 10^{-9}$ rad. For light of 550 nm a mirror of $\frac{1.22 \cdot 550 \cdot 10^{-9}}{2.6 \cdot 10^{-9}} \approx 260\ \text{m}$ is needed.
+: There are no such telescopes. The tracks of the expeditions were photographed by craft flying 50 km above the Moon.
+? Light with a wavelength of 500 nm goes through a slit 0.1 mm wide. Find the sine of the angle of the first dark fringe in thousandths.
+= 5
+> $\sin \varphi = \frac{500 \cdot 10^{-9}}{10^{-4}} = 0.005$
+> In thousandths this is $0.005 \cdot 1000 = 5$.
+? The first dark fringe is seen when the sine of the angle is 0.01, the wavelength is 600 nm. Find the width of the slit in micrometres.
+= 60 μm
+> $b = \frac{0.6}{0.01} = 60\ \text{μm}$
+? A slit was made 3 times narrower. How many times did the sine of the angle of the first dark fringe grow?
+= 3
+> $\sin \varphi = \frac{\lambda}{b}$, so it grew 3 times.
+? Why is sound heard from round a corner but light not seen?
++ The wavelength of sound is much longer
+- Sound is faster
+- Light is weaker
+> Sound waves about a metre long easily bend round the corner of a house. Light waves are millions of times shorter.
+? The diameter of a telescope mirror is 6.1 m, the light is 500 nm. What is the smallest angle it can tell? Give the answer in units of $10^{-7}$ rad.
+= 1
+> $\varphi = 1.22 \cdot \frac{500 \cdot 10^{-9}}{6.1} = 10^{-7}$ rad.
+? A slit 0.2 mm wide is lit with light of 500 nm, the screen is at 2 m. Find the width of the bright middle in millimetres.
+= 10 mm
+> $\Delta x = \frac{2 \lambda L}{b} = \frac{2 \cdot 500 \cdot 10^{-9} \cdot 2}{0.2 \cdot 10^{-3}} = 0.01\ \text{m}$, this is 10 mm.
+
+# wave-optics/4 Diffraction grating
+A grating is a great many thin equal slits at equal distances. The light from all the slits adds up and gives narrow bright lines.
+$ d \sin \varphi = k \lambda | $d$ is the period of the grating, m; $k$ is the number of the line: 0, 1, 2…
+$ d = \frac{1}{N} | $N$ is the number of rulings per unit length
+Each colour has its own angle, so a grating spreads light into a spectrum. It bends red more than violet, the opposite of a prism. The rainbow gleams on a compact disc are the same effect.
+* Why many slits
+Two slits give wide blurred fringes. Add a thousand more, and everything changes: slightly aside from the maximum the waves from different slits come out of step and cancel. Thin bright lines are left.
+* Where the formula comes from
+The path difference between the rays of neighbouring slits is $d \sin \varphi$. If a whole number of waves fits into it, all the slits strengthen each other, however many there are.
+* Spectra by orders
+White light gives a white line in the middle and rainbows at the sides: of the first order, the second, the third. The second spectrum is twice as wide as the first, and the third already runs into it.
+* Overlapping of orders
+Waves with equal products $k \lambda$ come at one angle. Violet of 420 nm in the fourth order gets to the same place as yellow-green of 560 nm in the third.
+* How gratings are made
+A diamond cutter draws up to several thousand rulings per millimetre on glass or metal. Now they are more often recorded with light: two laser beams are added and the fringes are fixed.
+* Gratings around us
+The tracks of a compact disc are 1.6 μm apart, and it sparkles like a rainbow. If you screw up your eyes at a street lamp, your eyelashes also give coloured rays. Hologram stickers on bank cards are made in the same way.
+* Prism or grating
+A prism squeezes the red part and stretches the violet. A grating spreads the waves almost evenly, and it is easy to measure their length with it. So instruments more often have a grating.
+! The central line, where $k = 0$, is white: all colours go together there.
+@ 219, 222 | 39
+& Grating
+| d = \frac{l}{N} | period: $N$ rulings on the length $l$
+| d \sin \varphi = k \lambda | principal maxima
+| k_{max} \le \frac{d}{\lambda} | greatest number of a line, a whole number
+| m = 2 k_{max} + 1 | how many bright lines there are in all
+& Pattern on the screen
+| x_k \approx \frac{k \lambda L}{d} | small angles; $L$ is the distance to the screen
+| \lambda \approx \frac{d x_k}{k L} | this is how a wavelength is measured
+& Two orders in one place
+| k_1 \lambda_1 = k_2 \lambda_2 | different colours at one angle
+& Quality of a grating
+| R = k N | resolving power; $N$ is the total number of lit rulings
+| \Delta \lambda = \frac{\lambda}{k N} | closest lines it can separate
+~ How to measure the track of a disc with a laser pointer?
+: Point a red ray of 650 nm at the disc and catch the reflected spots on a wall. Suppose the first went off at an angle whose sine is 0.41.
+: $d = \frac{650}{0.41} \approx 1590\ \text{nm}$, that is 1.6 μm. For a DVD it will be about half as much, 0.74 μm.
+~ What will happen if a grating is put into water?
+: The wave is 1.33 times shorter in water, and all the angles decrease: $d \sin \varphi = \frac{k \lambda}{n}$.
+: More lines will then fit: the greatest order grows by the same 1.33 times.
+? A grating has 500 rulings per millimetre. Find the sine of the angle of the first line for light of 600 nm.
+= 0.3
+> Period: $d = \frac{10^{-3}}{500} = 2 \cdot 10^{-6}\ \text{m}$.
+> $\sin \varphi = \frac{600 \cdot 10^{-9}}{2 \cdot 10^{-6}} = 0.3$
+? The period of a grating is 2 μm, the second line is seen at an angle of 30°. Find the wavelength in nanometres.
+= 500 nm
+> $\lambda = \frac{2000 \cdot 0.5}{2} = 500\ \text{nm}$
+? The period of a grating is 2.2 μm, the wavelength is 500 nm. What is the greatest number of a line that can be seen?
+= 4
+> The sine is not greater than one: $k \le \frac{2200}{500} = 4.4$. We take the whole part.
+> The greatest number is $k = 4$.
+? How does the spectrum of a grating differ from that of a prism?
++ Red is bent more than violet
+- It has no red
+- It has only one colour
+> By the formula the angle grows with the wavelength, and red has the longest one.
+? A grating with 1250 rulings per millimetre bent a ray in the first order by an angle whose sine is 0.7. Find the wavelength in nanometres.
+= 560 nm
+> $d = \frac{10^6}{1250} = 800\ \text{nm}$
+> $\lambda = 800 \cdot 0.7 = 560\ \text{nm}$
+? The 420 nm line of the fourth order coincided with a line of the third order. Find the wavelength of the second line in nanometres.
+= 560 nm
+> $\lambda = \frac{4 \cdot 420}{3} = 560\ \text{nm}$
+
+# wave-optics/5 Polarization of light
+Light is a transverse wave: its field oscillates across the ray. In ordinary light the oscillations go in all transverse directions at once. A polariser lets through only one.
+If a second polariser is put behind the first and turned, the light gets now brighter, now darker.
+$ I = I_0 \cos^2 \alpha | Malus’s law: $I_0$ is the light before the second polariser; $\alpha$ is the angle between them
+Ordinary light loses half its brightness after the first polariser.
+$ I_1 = \frac{I_{\text{nat}}}{2} | ordinary light after one polariser
+Light reflected from water and roads is partly polarised. So polarising glasses remove glare. Phone screens work on polarisation too.
+* A rope and a fence
+Shake a rope passed between the boards of a fence. Vertical waves go through, horizontal ones get stuck. Put a second fence turned by 90° behind it, and nothing goes through. Light behaves like this too.
+* Why the light of a lamp is not polarised
+Each atom gives off a wave with one direction of the field. But there are many atoms, and all have different directions. Together they make a mixture in which none stands out.
+* Polaroid
+This is a film with long molecules stretched one way. A field along the molecules drives electrons along them and spends energy, a field across hardly does. Only one direction goes through.
+* A crystal that doubles
+In 1669 Erasmus Bartholin put Iceland spar on a book and saw every letter twice. The crystal splits a ray into two, polarised across each other. Light goes in them at different speeds.
+* How a screen works
+A layer of liquid crystals lies between two crossed polaroids. It turns the polarisation, and light passes. Apply a voltage, and the molecules stand straight, there is no turn, and the point is dark.
+* Stresses in plastic
+Put a transparent ruler between crossed polaroids, and coloured patterns appear. Where the material is squeezed, it doubles the ray. Engineers find the weak places of parts like this on transparent models.
+* 3D cinema
+Two projectors give pictures for the right and the left eye with different polarisation. Glasses let the right one through to each eye.
+! Polarisation proves that a light wave is transverse. A longitudinal wave cannot be polarised.
+@ 226, 229, 232 | 39
+& Malus’s law
+| I = I_0 \cos^2 \alpha | polarised light through a polariser
+| I_1 = \frac{I_{\text{nat}}}{2} | natural light through the first polariser
+| I_2 = \frac{I_{\text{nat}}}{2} \cos^2 \alpha | through two polarisers at the angle $\alpha$
+| \alpha = 90°: \quad I_2 = 0 | crossed polarisers let no light through
+& Chain of polarisers
+| I = \frac{I_0}{2} \cos^2 \alpha \cos^2 \beta | three in a row: angles between the first and second, the second and third
+& Degree of polarisation
+| P = \frac{I_{max} - I_{min}}{I_{max} + I_{min}} | when the analyser is turned
+~ How does a third polariser “revive” two crossed ones?
+: Put a third at 45° between crossed ones. Without it, it is dark, with it, light.
+: $\frac{1}{2} \cdot 0.5 \cdot 0.5 = 0.125$: an eighth of the light passes. The middle polariser did not add light, it turned the direction of the oscillations.
+~ Do animals see polarisation?
+: Bees do. The light of the blue sky is partly polarised, and by its pattern they find the direction to the Sun even when it is behind a cloud.
+: The Vikings may have had a “sunstone” for this, a crystal of spar.
+? Ordinary light with an intensity of 80 W/m² passes through two polarisers at 60° to each other. Find the intensity of the light that comes out.
+= 10 W/m²
+> After the first: $I_1 = \frac{80}{2} = 40\ \text{W}/\text{m}^2$.
+> After the second: $I = 40 \cdot 0.5^2 = 10\ \text{W}/\text{m}^2$.
+? Ordinary light of 50 W/m² has passed one polariser. Find the intensity.
+= 25 W/m²
+> $I = \frac{50}{2} = 25\ \text{W}/\text{m}^2$
+? How many times will a second polariser weaken polarised light at an angle of 45°?
+= 2
+> $\cos^2 45^\circ = 0.5$, so the light becomes $\frac{1}{0.5} = 2$ times weaker.
+? Two polarisers were crossed at an angle of 90°. What is seen through them?
++ Almost nothing
+- Bright light
+- A rainbow
+> The second polariser does not let through the oscillations that the first has let through.
+? Polarised light of 80 W/m² passes a polariser at an angle of 30°. Find the intensity of the light that comes out.
+= 60 W/m²
+> $\cos^2 30^\circ = 0.75$
+> $I = 80 \cdot 0.75 = 60\ \text{W}/\text{m}^2$
+? Ordinary light of 160 W/m² passes three polarisers, each turned by 45° from the one before. Find the intensity of the light that comes out.
+= 20 W/m²
+> 80 after the first, then the factor 0.5 twice.
+> $I = 80 \cdot 0.5 \cdot 0.5 = 20\ \text{W}/\text{m}^2$
+
+# wave-optics/6 Brewster’s angle
+< optics/wave-optics/5
+The glare of water makes it hard to see the bottom. A fisherman puts on polarising glasses, and the glare vanishes. The point is that reflected light is polarised, and at one special angle completely.
+$ \tan\, \alpha_\text{B} = \frac{n_2}{n_1} | Brewster’s angle: reflected light is completely polarised
+At this angle the reflected and refracted rays are perpendicular to each other.
+$ \alpha_\text{B} + \gamma = 90° | $\gamma$ is the angle of refraction
+* Why exactly this angle
+The reflected wave is made by electrons inside the substance: the refracted ray swings them. But an electron does not radiate along the line of its oscillations. If the reflected ray would go exactly along it, one of the two polarisations disappears from it.
+* What is left
+In reflected light the field oscillates along the surface. For water and a road this is horizontal. The glasses let through vertical oscillations and cancel the glare.
+* Deriving the formula
+At $\alpha + \gamma = 90°$ the sine of $\gamma$ equals the cosine of $\alpha$. Put it into the law of refraction, and the tangent is left. That is the whole formula.
+* Refracted ray
+It is polarised only partly: it has lost a little of one direction. Send it through a stack of ten glasses, and it loses more at each. Polarisers were made like this before films were invented.
+* A photographer at a shop window
+The filter on the lens is turned until the reflection of the street in the glass vanishes. It is best to stand at an angle of about 56° to the perpendicular. A reflection straight opposite the glass cannot be removed.
+* The sky through a polaroid
+Light scattered by air at a right angle to the Sun is polarised too. Turn the filter, and the sky darkens while the clouds become brighter.
+* Windows of a laser
+The tube of a gas laser is closed with glasses at Brewster’s angle. One polarisation passes them with no reflection at all. Over hundreds of passes this saves almost all the light.
+! Metals do not behave like this: they have no angle at which the glare is completely polarised. So the glasses cancel the shine of chrome badly.
+@ 236, 240 | 39
+& Brewster’s angle
+| \tan\, \alpha_\text{B} = \frac{n_2}{n_1} | light goes from medium 1 into medium 2
+| \tan\, \alpha_\text{B} = n | from air
+| \alpha_\text{B} + \gamma = 90° | the rays are perpendicular
+| \tan\, \gamma = \frac{1}{n} | angle of refraction in this case
+& Values for air
+| \alpha_\text{B} \approx 53° | water
+| \alpha_\text{B} \approx 56° | glass with an index of 1.5
+| \alpha_\text{B} \approx 67.5° | diamond
+& The Sun over water
+| h = 90° - \alpha_\text{B} | height of the Sun at which the glare is completely polarised
+& Comparison with the critical angle
+| \sin \alpha_0 = \frac{1}{n}, \quad \tan\, \alpha_\text{B}' = \frac{1}{n} | from the substance into air
+| \alpha_\text{B}' < \alpha_0 | Brewster’s angle comes before total reflection
+~ How to check that glasses are polarising?
+: Look through them at a phone screen and turn it by 90°. If the screen darkens, the glasses are real.
+: Or take two pairs, put them together and turn one. Ordinary dark glasses will change nothing.
+~ Can Brewster’s angle be used for measuring?
+: Yes. Turn a plate until its glare through a polaroid goes out. The tangent of this angle is the refractive index.
+: This is how the index of opaque substances is measured, through which no ray can be sent.
+? The tangent of Brewster’s angle for a liquid is 1.4. Find the speed of light in it in thousands of km/s. Round to a whole number.
+= 214 thousand km/s
+> $n = \tan\, \alpha_\text{B} = 1.4$
+> $v = \frac{300}{1.4} = 214$ thousand km/s.
+? Light falls on glass at Brewster’s angle of 56°. Find the angle of refraction.
+= 34 °
+> $90 - 56 = 34$ degrees.
+? At what height of the Sun above the horizon is the glare on water completely polarised? Brewster’s angle for water is 53°.
+= 37 °
+> The angle of incidence is counted from the vertical: $90 - 53 = 37$ degrees.
+? How does the field oscillate in light reflected from a lake at Brewster’s angle?
++ Horizontally, along the surface
+- Vertically
+- In all directions
+> The second direction goes completely into the water with the refracted ray.
+? Brewster’s angle at the boundary with air is 60°. Find the refractive index of the substance. Round to hundredths.
+= 1.73
+> $n = \tan\, 60° = \frac{0.866}{0.5} = 1.73$
+? Light goes from water with an index of 1.33 into glass with an index of 1.53. Find the tangent of Brewster’s angle. Round to hundredths.
+= 1.15
+> $\frac{1.53}{1.33} = 1.15$

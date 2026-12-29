@@ -1,0 +1,746 @@
+# Constants
+Acceleration of free fall | $g = 9.8\ \text{m}/\text{s}^2$
+Gravitational constant | $G = 6.674 \cdot 10^{-11}\ \text{N} \cdot \text{m}^2/\text{kg}^2$
+Speed of light in a vacuum | $c = 2.998 \cdot 10^8\ \text{m}/\text{s}$
+Elementary charge | $e = 1.602 \cdot 10^{-19}\ \text{C}$
+Coefficient in Coulomb’s law | $k = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$
+Electric constant | $\varepsilon_0 = 8.854 \cdot 10^{-12}\ \text{F}/\text{m}$
+Magnetic constant | $\mu_0 = 1.257 \cdot 10^{-6}\ \text{H}/\text{m}$
+Planck constant | $h = 6.626 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+Boltzmann constant | $k = 1.38 \cdot 10^{-23}\ \text{J}/\text{K}$
+Avogadro constant | $N_A = 6.022 \cdot 10^{23}\ \text{mol}^{-1}$
+Gas constant | $R = 8.31\ \text{J}/(\text{mol} \cdot \text{K})$
+Faraday constant | $F = 9.648 \cdot 10^4\ \text{C}/\text{mol}$
+Mass of an electron | $m_e = 9.11 \cdot 10^{-31}\ \text{kg} = 0.00055\ \text{u}$
+Mass of a proton | $m_p = 1.6726 \cdot 10^{-27}\ \text{kg} = 1.00728\ \text{u}$
+Mass of a neutron | $m_n = 1.6749 \cdot 10^{-27}\ \text{kg} = 1.00866\ \text{u}$
+Atomic mass unit | $1\ \text{u} = 1.6605 \cdot 10^{-27}\ \text{kg}$
+Electronvolt | $1\ \text{eV} = 1.602 \cdot 10^{-19}\ \text{J}$
+Absolute zero | $0\ \text{K} = -273.15 °C$
+Normal atmospheric pressure | $p_0 = 101 325\ \text{Pa}$
+
+# Prefixes
+exa, E | $10^{18}$
+peta, P | $10^{15}$
+tera, T | $10^{12}$
+giga, G | $10^9$
+mega, M | $10^6$
+kilo, k | $10^3$
+hecto, h | $10^2$
+deca, da | $10^1$
+deci, d | $10^{-1}$
+centi, c | $10^{-2}$
+milli, m | $10^{-3}$
+micro, μ | $10^{-6}$
+nano, n | $10^{-9}$
+pico, p | $10^{-12}$
+femto, f | $10^{-15}$
+atto, a | $10^{-18}$
+
+# Units of measurement
+: Quantity | Formula | Unit | Symbol
+& Base units
+Length | $l$ | metre | m
+Mass | $m$ | kilogram | kg
+Time | $t$ | second | s
+Temperature | $T$ | kelvin | K
+Amount of substance | $\nu$ | mole | mole
+Electric current | $I$ | ampere | A
+Luminous intensity | $I$ | candela | cd
+& Mechanics
+Plane angle | $\varphi = \frac{l}{R}$ | radian | rad
+Area | $S = l^2$ | square metre | m²
+Volume | $V = l^3$ | cubic metre | m³
+Velocity | $v = \frac{\Delta l}{\Delta t}$ | metre per second | m/s
+Acceleration | $a = \frac{\Delta v}{\Delta t}$ | metre per second squared | m/s²
+Angular velocity | $\omega = \frac{\Delta \varphi}{\Delta t}$ | radian per second | rad/s
+Period of revolution or oscillation | $T = \frac{t}{N}$ | second | s
+Frequency of revolution | $n = \frac{N}{t}$ | revolution per second | 1/s
+Frequency of oscillation | $\nu = \frac{N}{t}$ | hertz | Hz = 1/s
+Density of a substance | $\rho = \frac{m}{V}$ | kilogram per cubic metre | kg/m³
+Force | $F = ma$ | newton | N = kg·m/s²
+Momentum of a body | $p = mv$ | kilogram metre per second | kg·m/s
+Impulse of a force | $F \cdot \Delta t$ | newton second | N·s = kg·m/s
+Mechanical work | $A = FS \cos\alpha$ | joule | J = N·m
+Mechanical energy | $\Delta E = A$ | joule | J = N·m
+Mechanical power | $P = \frac{A}{t}$ | watt | W = J/s
+Efficiency of a machine | $\eta = \frac{A_{\text{use}}}{A_{\text{in}}}$ | no unit | 1
+Moment of force | $M = Fl$ | newton metre | N·m
+Pressure | $p = \frac{F}{S}$ | pascal | Pa = N/m²
+& Molecular physics and thermodynamics
+Quantity of heat | $Q = \Delta E$ | joule | J = N·m
+Heat capacity of a body | $C = \frac{Q}{\Delta T}$ | joule per kelvin | J/K
+Specific heat capacity | $c = \frac{Q}{m \cdot \Delta T}$ | joule per kilogram kelvin | J/(kg·K)
+Specific heat of fusion | $\lambda = \frac{Q}{m}$ | joule per kilogram | J/kg
+Specific heat of vaporisation | $r = \frac{Q}{m}$ | joule per kilogram | J/kg
+Specific heat of combustion | $q = \frac{Q}{m}$ | joule per kilogram | J/kg
+Internal energy | $\Delta U = A' + Q$ | joule | J = N·m
+Molar mass | $M = m_0 \cdot N_A$ | kilogram per mole | kg/mol
+Concentration of particles | $n = \frac{N}{V}$ | one per cubic metre | 1/m³
+Relative humidity | $\varphi = \frac{\rho}{\rho_{\text{s}}} = \frac{p}{p_{\text{s}}}$ | no unit | 1
+Surface tension | $\sigma = \frac{F_{\text{t}}}{l}$ | newton per metre | N/m
+Extension | $x = \Delta l$ | metre | m
+Strain | $\varepsilon = \frac{\Delta l}{l_0}$ | no unit | 1
+Mechanical stress | $\sigma = \frac{F_{\text{el}}}{S}$ | pascal | Pa = N/m²
+Elastic modulus | $E = \frac{\sigma}{\varepsilon}$ | pascal | Pa = N/m²
+Safety factor | $n = \frac{\sigma_{\text{u}}}{\sigma}$ | no unit | 1
+Stiffness | $k = \frac{F_{\text{el}}}{x}$ | newton per metre | N/m
+& Electricity and magnetism
+Electric charge | $q = I \cdot \Delta t$ | coulomb | C = A·s
+Field strength | $E = \frac{F}{q} = \frac{U}{l}$ | volt per metre | V/m = N/C
+Relative permittivity | $\varepsilon = \frac{E_0}{E}$ | no unit | 1
+Potential of the field | $\varphi = \frac{W_{\text{p}}}{q}$ | volt | V = J/C
+Voltage | $U = \Delta\varphi = \frac{A_{\text{el}}}{q}$ | volt | V = J/C
+Capacitance | $C = \frac{q}{U}$ | farad | F = C/V
+Energy density of the field | $w = \frac{W_{\text{el}}}{V}$ | joule per cubic metre | J/m³
+Current density | $j = \frac{I}{S}$ | ampere per square metre | A/m²
+Electrical resistance | $R = \frac{U}{I}$ | ohm | Ω = V/A
+Resistivity | $\rho = \frac{RS}{l}$ | ohm metre | Ω·m
+Temperature coefficient of resistance | $\alpha = \frac{\Delta R}{R_0 \Delta T}$ | one per kelvin | 1/K
+EMF of a current source | $\mathcal{E} = \frac{A_{\text{ext}}}{q}$ | volt | V = J/C
+Electrochemical equivalent | $k = \frac{m}{q}$ | kilogram per coulomb | kg/C
+Magnetic flux density | $B = \frac{F_{A\,max}}{I \cdot l}$ | tesla | T = N/(A·m)
+Magnetic flux | $\Phi = BS \cos\alpha$ | weber | Wb = T·m² = V·s
+Inductance | $L = \frac{|\mathcal{E}_{is}| \cdot \Delta t}{\Delta I}$ | henry | H = V·s/A
+Transformation ratio | $k = \frac{N_1}{N_2} = \frac{U_1}{U_2}$ | no unit | 1
+& Optics and nuclear physics
+Absolute refractive index | $n = \frac{c}{v}$ | no unit | 1
+Optical power of a lens | $D = \frac{1}{F}$ | dioptre | dptr = 1/m
+Luminous flux | $\Phi = \frac{W}{t}$ | lumen | lm
+Luminous intensity of a source | $I = \frac{\Phi}{4\pi}$ | candela | cd
+Illuminance | $E = \frac{I}{R^2}$ | lux | lx = cd/m²
+Activity of a radionuclide | $A = \frac{N_{\text{dec}}}{t}$ | becquerel | Bq = 1/s
+Absorbed dose | $D = \frac{E}{m}$ | gray | Gy = J/kg
+Exposure dose | $D_{\text{exp}} = \frac{q}{m}$ | coulomb per kilogram | C/kg
+Dose rate | $P = \frac{D}{t}$ | gray per second | Gy/s
+
+# Density, kg/m³
+& Solids
+Cork | 240
+Ice | 900
+Aluminium | 2700
+Limestone | 3000
+Chromium | 7200
+Iron | 7800
+Steel | 7800
+Copper | 8900
+Silver | 10 500
+Lead | 11 300
+Tungsten | 19 300
+Gold | 19 300
+& Liquids
+Petrol | 700
+Alcohol | 790
+Kerosene | 800
+Oil | 800
+Water | 1000
+Sea water | 1030
+Mercury | 13 600
+& Gases at 0 °C and 760 mmHg
+Hydrogen | 0.09
+Air | 1.29
+Oxygen | 1.43
+
+# Surface tension, mN/m
+! The values are given for a temperature of 20 °C.
+Alcohol | 22
+Kerosene | 24
+Oil | 30
+Soap solution | 40
+Water | 73
+Mercury | 510
+
+# Specific heat capacity, J/(kg·K)
+! For gases the values are given at constant pressure.
+Hydrogen | 14 000
+Water | 4200
+Alcohol | 2400
+Ice | 2100
+Air | 1000
+Aluminium | 880
+Iron | 460
+Steel | 460
+Copper | 380
+Tin | 230
+Silver | 230
+Mercury | 140
+Lead | 130
+
+# Melting point, °C
+Ice | 0
+Tin | 232
+Lead | 327
+Aluminium | 660
+Copper | 1083
+Steel | 1400
+
+# Specific heat of fusion, kJ/kg
+Lead | 25
+Tin | 59
+Steel | 82
+Copper | 180
+Ice | 330
+Aluminium | 380
+
+# Boiling point, °C
+! At normal atmospheric pressure.
+Liquid nitrogen | −196
+Alcohol | 78
+Water | 100
+Petrol | 150
+Mercury | 357
+Tungsten | 5830
+
+# Specific heat of vaporisation, kJ/kg
+! At normal atmospheric pressure.
+Mercury | 290
+Ether | 355
+Alcohol | 850
+Ammonia | 1380
+Water | 2300
+Iron | 6300
+
+# Specific heat of combustion, MJ/kg
+Gunpowder | 3.8
+Wood, approximately | 10
+Peat | 15
+Hard coal | 29
+Alcohol | 29
+Standard fuel | 29
+Natural gas | 36
+Diesel fuel | 42
+Fuel oil | 42
+Oil | 43
+Petrol | 46
+Kerosene | 46
+
+# Tensile strength, MPa
+Lead | 15
+Tin | 20
+Aluminium | 100
+Limestone | 100
+Copper | 400
+Steel | 500
+
+# Young’s modulus, GPa
+Lead | 15
+Tin | 50
+Aluminium | 70
+Silver | 80
+Copper | 120
+Steel | 200
+
+# Saturated water vapour
+! Pressure and density of saturated water vapour at different temperatures.
+: Temperature | Pressure, kPa | Density, g/m³
+& From −5 to 7 °C
+−5 °C | 0.40 | 3.2
+0 °C | 0.61 | 4.8
+1 °C | 0.65 | 5.2
+2 °C | 0.71 | 5.6
+3 °C | 0.76 | 6.0
+4 °C | 0.81 | 6.4
+5 °C | 0.88 | 6.8
+6 °C | 0.93 | 7.3
+7 °C | 1.00 | 7.8
+& From 8 to 20 °C
+8 °C | 1.06 | 8.3
+9 °C | 1.14 | 8.8
+10 °C | 1.23 | 9.4
+11 °C | 1.33 | 10.0
+12 °C | 1.40 | 10.7
+13 °C | 1.49 | 11.4
+14 °C | 1.60 | 12.1
+15 °C | 1.71 | 12.8
+16 °C | 1.81 | 13.6
+17 °C | 1.93 | 14.5
+18 °C | 2.07 | 15.4
+19 °C | 2.20 | 16.3
+20 °C | 2.33 | 17.3
+
+# Psychrometric table
+! The numbers inside the table are the relative humidity of air in per cent. Choose the reading of the dry thermometer on the left and by how many degrees the wet thermometer shows less at the top.
+: Dry | 0 °C | 1 °C | 2 °C | 3 °C | 4 °C | 5 °C | 6 °C | 7 °C | 8 °C | 9 °C | 10 °C
+0 °C | 100 | 82 | 63 | 45 | 28 | 11 | — | — | — | — | —
+2 °C | 100 | 84 | 68 | 51 | 35 | 20 | — | — | — | — | —
+4 °C | 100 | 85 | 70 | 56 | 42 | 28 | 14 | — | — | — | —
+6 °C | 100 | 86 | 73 | 60 | 47 | 35 | 23 | 10 | — | — | —
+8 °C | 100 | 87 | 75 | 63 | 51 | 40 | 28 | 18 | 7 | — | —
+10 °C | 100 | 88 | 76 | 65 | 54 | 44 | 34 | 24 | 14 | 4 | —
+12 °C | 100 | 89 | 78 | 68 | 57 | 48 | 38 | 29 | 20 | 11 | —
+14 °C | 100 | 90 | 79 | 70 | 60 | 51 | 42 | 33 | 25 | 17 | 9
+16 °C | 100 | 90 | 81 | 71 | 62 | 54 | 45 | 37 | 30 | 22 | 15
+18 °C | 100 | 91 | 82 | 73 | 64 | 56 | 48 | 41 | 34 | 26 | 20
+20 °C | 100 | 91 | 83 | 74 | 66 | 59 | 51 | 44 | 37 | 30 | 24
+22 °C | 100 | 92 | 83 | 76 | 68 | 61 | 54 | 47 | 40 | 34 | 28
+24 °C | 100 | 92 | 84 | 77 | 69 | 62 | 56 | 49 | 43 | 37 | 31
+26 °C | 100 | 92 | 85 | 78 | 71 | 64 | 58 | 50 | 45 | 40 | 34
+28 °C | 100 | 93 | 85 | 78 | 72 | 65 | 59 | 53 | 48 | 42 | 37
+30 °C | 100 | 93 | 86 | 79 | 73 | 67 | 61 | 55 | 50 | 44 | 39
+
+# Relative permittivity
+Paper | 2
+Paraffin wax | 2
+Kerosene | 2.1
+Mica | 6
+Glass | 7
+Water | 81
+
+# Resistivity, Ω·mm²/m
+! The values are given for a temperature of 20 °C. To convert to Ω·m, multiply the number by $10^{-6}$.
+Silver | 0.016
+Copper | 0.017
+Aluminium | 0.028
+Tungsten | 0.055
+Iron | 0.10
+Lead | 0.21
+Nickeline | 0.42
+Nichrome | 1.1
+Carbon | 40
+
+# Temperature coefficient of resistance, 1/K
+Carbon | −0.0008
+Nickeline | 0.0001
+Nichrome | 0.0001
+Lead | 0.004
+Silver | 0.004
+Aluminium | 0.0042
+Copper | 0.0043
+Tungsten | 0.0048
+Steel | 0.006
+
+# Electrochemical equivalent, mg/C
+! The Roman numeral is the valency of the element.
+Hydrogen H (I) | 0.0104
+Oxygen O (II) | 0.0829
+Aluminium Al (III) | 0.0932
+Chromium Cr (III) | 0.1800
+Nickel Ni (II) | 0.3041
+Copper Cu (II) | 0.33
+Zinc Zn (II) | 0.3388
+Chlorine Cl (I) | 0.3674
+Silver Ag (I) | 1.1179
+
+# Refractive index
+! Average value for visible rays.
+Air | 1.0003
+Ice | 1.31
+Water | 1.33
+Alcohol | 1.36
+Quartz | 1.5
+Glass | 1.5–1.9
+Carbon disulfide | 1.63
+Diamond | 2.42
+
+# Work function, eV
+Caesium | 1.8
+Lithium | 2.4
+Lead | 4.0
+Zinc | 4.2
+Silver | 4.3
+Tungsten | 4.5
+
+# Masses of isotopes, u
+Hydrogen-1 | $^{1}_{1}\mathrm{H} \quad 1.00783$
+Hydrogen-2, deuterium | $^{2}_{1}\mathrm{H} \quad 2.01410$
+Hydrogen-3, tritium | $^{3}_{1}\mathrm{H} \quad 3.01605$
+Helium-3 | $^{3}_{2}\mathrm{He} \quad 3.01602$
+Helium-4 | $^{4}_{2}\mathrm{He} \quad 4.00260$
+Lithium-6 | $^{6}_{3}\mathrm{Li} \quad 6.01513$
+Lithium-7 | $^{7}_{3}\mathrm{Li} \quad 7.01601$
+Beryllium-8 | $^{8}_{4}\mathrm{Be} \quad 8.00531$
+Boron-10 | $^{10}_{5}\mathrm{B} \quad 10.01294$
+Boron-11 | $^{11}_{5}\mathrm{B} \quad 11.00931$
+Carbon-12 | $^{12}_{6}\mathrm{C} \quad 12.00000$
+Nitrogen-14 | $^{14}_{7}\mathrm{N} \quad 14.00307$
+Oxygen-16 | $^{16}_{8}\mathrm{O} \quad 15.99491$
+Oxygen-17 | $^{17}_{8}\mathrm{O} \quad 16.99913$
+Aluminium-27 | $^{27}_{13}\mathrm{Al} \quad 26.98154$
+
+# Half-lives
+Sodium-24 | $^{24}_{11}\mathrm{Na} \quad 15\ \text{h}$
+Bismuth-210 | $^{210}_{83}\mathrm{Bi} \quad 5.01\ \text{days}$
+Iodine-131 | $^{131}_{53}\mathrm{I} \quad 8\ \text{days}$
+Polonium-210 | $^{210}_{84}\mathrm{Po} \quad 138\ \text{days}$
+Radium-226 | $^{226}_{88}\mathrm{Ra} \quad 1600\ \text{years}$
+Uranium-238 | $^{238}_{92}\mathrm{U} \quad 4.5 \cdot 10^9\ \text{years}$
+
+# Speed of sound, m/s
+Air under normal conditions | 330
+Water | 1500
+Steel | 5100
+
+# The Sun, the Earth and the Moon
+! The Sun moves round the centre of the Galaxy, the Earth round the Sun, the Moon round the Earth.
+: Quantity | The Sun | Earth | Moon
+Mass, kg | $1.99 \cdot 10^{30}$ | $5.98 \cdot 10^{24}$ | $7.35 \cdot 10^{22}$
+Mean radius, m | $6.96 \cdot 10^8$ | $6.37 \cdot 10^6$ | $1.74 \cdot 10^6$
+Mean density, kg/m³ | 1400 | 5518 | 3350
+Mean speed of motion, km/s | 250 | 29.78 | 1.02
+Mean distance to the Earth, m | $1.496 \cdot 10^{11}$ | — | $3.844 \cdot 10^8$
+
+# Sines and tangents
+: Angle | sin | tan
+& From 0° to 30°
+0° | 0.0000 | 0.000
+1° | 0.0175 | 0.0175
+2° | 0.0349 | 0.0349
+3° | 0.0523 | 0.0524
+4° | 0.0698 | 0.0699
+5° | 0.0872 | 0.0875
+6° | 0.1045 | 0.1051
+7° | 0.1219 | 0.1228
+8° | 0.1392 | 0.1405
+9° | 0.1564 | 0.1584
+10° | 0.1736 | 0.1763
+11° | 0.1908 | 0.1944
+12° | 0.2079 | 0.2126
+13° | 0.2250 | 0.2309
+14° | 0.2419 | 0.2493
+15° | 0.2588 | 0.2679
+16° | 0.2756 | 0.2867
+17° | 0.2924 | 0.3057
+18° | 0.3090 | 0.3249
+19° | 0.3256 | 0.3443
+20° | 0.3420 | 0.3640
+21° | 0.3584 | 0.3839
+22° | 0.3746 | 0.4040
+23° | 0.3907 | 0.4245
+24° | 0.4067 | 0.4452
+25° | 0.4226 | 0.4663
+26° | 0.4384 | 0.4877
+27° | 0.4540 | 0.5095
+28° | 0.4695 | 0.5317
+29° | 0.4848 | 0.5543
+30° | 0.5000 | 0.5774
+& From 31° to 60°
+31° | 0.5150 | 0.6009
+32° | 0.5299 | 0.6249
+33° | 0.5446 | 0.6494
+34° | 0.5592 | 0.6745
+35° | 0.5736 | 0.7002
+36° | 0.5878 | 0.7265
+37° | 0.6018 | 0.7536
+38° | 0.6157 | 0.7813
+39° | 0.6293 | 0.8098
+40° | 0.6428 | 0.8391
+41° | 0.6561 | 0.8693
+42° | 0.6691 | 0.9004
+43° | 0.6820 | 0.9325
+44° | 0.6947 | 0.9657
+45° | 0.7071 | 1.0000
+46° | 0.7193 | 1.036
+47° | 0.7314 | 1.072
+48° | 0.7431 | 1.111
+49° | 0.7547 | 1.150
+50° | 0.7660 | 1.192
+51° | 0.7771 | 1.235
+52° | 0.7880 | 1.280
+53° | 0.7986 | 1.327
+54° | 0.8090 | 1.376
+55° | 0.8192 | 1.428
+56° | 0.8290 | 1.483
+57° | 0.8387 | 1.540
+58° | 0.8480 | 1.600
+59° | 0.8572 | 1.664
+60° | 0.8660 | 1.732
+& From 61° to 90°
+61° | 0.8746 | 1.804
+62° | 0.8829 | 1.881
+63° | 0.8910 | 1.963
+64° | 0.8988 | 2.050
+65° | 0.9063 | 2.145
+66° | 0.9135 | 2.246
+67° | 0.9205 | 2.356
+68° | 0.9272 | 2.475
+69° | 0.9336 | 2.605
+70° | 0.9397 | 2.747
+71° | 0.9455 | 2.904
+72° | 0.9511 | 3.078
+73° | 0.9563 | 3.271
+74° | 0.9613 | 3.487
+75° | 0.9659 | 3.732
+76° | 0.9703 | 4.011
+77° | 0.9744 | 4.331
+78° | 0.9781 | 4.705
+79° | 0.9816 | 5.145
+80° | 0.9848 | 5.671
+81° | 0.9877 | 6.314
+82° | 0.9903 | 7.115
+83° | 0.9925 | 8.144
+84° | 0.9945 | 9.514
+85° | 0.9962 | 11.43
+86° | 0.9976 | 14.30
+87° | 0.9986 | 19.08
+88° | 0.9994 | 28.64
+89° | 0.9998 | 57.29
+90° | 1.0000 | ∞
+
+# Main formulas
+& Uniform motion in a straight line
+Projection of displacement | $s_x = v_x t$
+Equation of motion | $x = x_0 + v_x t$
+Average speed along the path | $v_{\text{av}} = \frac{l}{t} = \frac{l_1 + l_2 + \ldots + l_n}{t_1 + t_2 + \ldots + t_n}$
+Average velocity | $\vec v_{\text{av}} = \frac{\vec s}{t} = \frac{\vec s_1 + \vec s_2 + \ldots + \vec s_n}{t_1 + t_2 + \ldots + t_n}$
+Addition of displacements | $\vec s = \vec s_1 + \vec s_2$ | $\vec s$ is in the fixed frame of reference, $\vec s_1$ in the moving one, $\vec s_2$ is the displacement of the moving frame itself
+Addition of velocities | $\vec v = \vec v_1 + \vec v_2$ | $\vec v$ is in the fixed frame of reference, $\vec v_1$ in the moving one, $\vec v_2$ is the velocity of the moving frame itself
+& Uniformly accelerated motion in a straight line
+Projection of velocity | $v_x = v_{0x} + a_x t$
+Displacement through time | $s_x = v_{0x} t + \frac{a_x t^2}{2}$
+Displacement without time | $s_x = \frac{v_x^2 - v_{0x}^2}{2a_x}$
+Displacement through two velocities | $s_x = \frac{v_{0x} + v_x}{2} \cdot t$
+Equation of motion | $x = x_0 + v_{0x} t + \frac{a_x t^2}{2}$
+& Body thrown at an angle to the horizontal
+Range of flight | $l = v_0 \cos\alpha \cdot t = \frac{2v_0^2 \sin\alpha \cos\alpha}{g}$
+Maximum height | $h = \frac{v_0^2 \sin^2\alpha}{2g} = v_0 \sin\alpha \cdot t_{\text{up}} - \frac{gt_{\text{up}}^2}{2}$
+Time of rise | $t_{\text{up}} = \frac{v_0 \sin\alpha}{g}$
+& Uniform circular motion
+Length of an arc | $l = R\varphi$
+Period of revolution | $T = \frac{t}{N}$
+Frequency of revolution | $n = \frac{N}{t} = \frac{1}{T}$
+Linear speed | $v = \frac{l}{t} = \frac{2\pi R}{T} = \omega R$
+Angular velocity | $\omega = \frac{\varphi}{t} = \frac{2\pi}{T} = 2\pi n$
+Centripetal acceleration | $a = \frac{v^2}{R} = \omega^2 R$
+& Newton’s laws
+Resultant force | $\vec F = \vec F_1 + \vec F_2 + \ldots + \vec F_n$
+Mass of a body | $m = \rho V$
+Newton’s second law | $m\vec a = \vec F_1 + \vec F_2 + \ldots + \vec F_n$
+Newton’s third law | $\vec F_1 = -\vec F_2$
+& Forces in nature
+Law of universal gravitation | $F = G\frac{m_1 m_2}{r^2}$
+Force of gravity | $F_{\text{g}} = G\frac{M_{\text{E}} m}{r^2} = mg$
+Acceleration of free fall at the height h | $g_h = G\frac{M_{\text{E}}}{(R_{\text{E}} + h)^2} = g\frac{R_{\text{E}}^2}{(R_{\text{E}} + h)^2}$
+First cosmic velocity | $v_1 = \sqrt{\frac{GM}{r}} = \sqrt{\frac{GM}{R + h}}$ | Speed of a satellite in a circular orbit
+Elastic force | $F_{\text{el}} = k|x|$
+Mechanical stress | $\sigma = E\varepsilon$ | $E$ is Young’s modulus, $\varepsilon = \frac{|\Delta l|}{l_0}$ is the strain
+Maximum elastic force | $F_{max} = \sigma_{\text{u}} S$
+Safety factor | $n = \frac{\sigma_{\text{u}}}{\sigma}$
+Stiffness of a body | $k = \frac{ES}{l_0}$ | $l_0$ is the initial length of the body, $S$ is the cross-sectional area
+Stiffness of springs in parallel | $k_{\text{par}} = k_1 + k_2$
+Stiffness of springs in series | $\frac{1}{k_{\text{ser}}} = \frac{1}{k_1} + \frac{1}{k_2}$
+Weight of a body at rest | $P_0 = mg$ | And in uniform motion in a straight line
+Weight with upward acceleration | $P = m(g + a)$
+Weight with downward acceleration | $P = m(g - a)$
+Weight with horizontal acceleration | $P = m\sqrt{g^2 + a^2}$
+G-force factor | $k = \frac{P}{P_0}$
+Force of sliding friction | $F_{\text{fr}} = \mu N$
+Force of pressure | $F_{\text{p}} = pS$
+Buoyant force | $F_A = \rho_{\text{l}} V_{\text{sub}} g = P_0 - P$ | $P_0$ is the weight of the body in a vacuum, $P$ is its weight in a liquid or gas
+Force of surface tension | $F_{\text{t}} = \sigma l$
+Coulomb force | $F = k\frac{|q_1| \cdot |q_2|}{\varepsilon r^2}$
+Electric force | $\vec F = q\vec E$
+Ampère force | $F_A = BIl \sin\alpha$
+Lorentz force | $F_{\text{L}} = q_0 vB \sin\alpha$
+& Statics
+Moment of force | $M = Fl$ | $l$ is the arm of the force
+Equilibrium of forces | $\vec F_1 + \vec F_2 + \ldots + \vec F_n = 0$
+Equilibrium of moments | $M_1 + M_2 + \ldots + M_n = 0$
+& Conservation laws in mechanics
+Momentum of a body | $\vec p = m\vec v$
+Newton’s second law in terms of momentum | $\Delta \vec p = \vec F \cdot \Delta t$
+Law of conservation of momentum | $\vec p_1 + \vec p_2 + \ldots + \vec p_n = const$
+Energy of a raised body | $E_{\text{p}} = mgh$
+Energy of a deformed spring | $E_{\text{p}} = \frac{kx^2}{2}$
+Kinetic energy | $E_{\text{k}} = \frac{mv^2}{2}$
+Total mechanical energy | $E = E_{\text{p}} + E_{\text{k}}$
+Conservation of energy | $E_1 = E_2$ | In a closed mechanical system
+Energy in an inelastic collision | $E_1 = E_2 + Q$
+Mechanical work | $A = FS \cos\alpha$
+Potential energy theorem | $A = -\Delta E_{\text{p}} = E_{\text{p}1} - E_{\text{p}2}$
+Kinetic energy theorem | $A = \Delta E_{\text{k}} = E_{\text{k}2} - E_{\text{k}1}$
+Work and total energy | $A = E_2 - E_1$
+Mechanical power | $P = \frac{A}{t} = Fv \cos\alpha$
+Efficiency of a machine | $\eta = \frac{A_{\text{use}}}{A_{\text{in}}} = \frac{P_{\text{use}}}{P_{\text{in}}}$
+& Hydrostatics and hydrodynamics
+Pressure | $p = \frac{F_{\text{p}}}{S}$
+Pressure of a column of liquid | $p = \rho gh$
+Communicating vessels | $\frac{h_1}{h_2} = \frac{\rho_2}{\rho_1}$
+Hydraulic machine | $\frac{F_2}{F_1} = \frac{S_2}{S_1}$
+Bernoulli’s law | $p + \rho gh + \frac{\rho v^2}{2} = const$ | $p + \rho gh$ is the static pressure, $\frac{\rho v^2}{2}$ is the dynamic pressure
+& Molecules
+Molar mass | $M = m_0 N_A$ | $m_0$ is the mass of one molecule or atom
+Amount of substance | $\nu = \frac{m}{M} = \frac{N}{N_A}$ | $N$ is the number of particles
+Amount of substance in a mixture | $\nu = \nu_1 + \nu_2 + \ldots + \nu_n$
+Number of particles | $N = \nu N_A = \frac{m}{M} N_A$
+Concentration | $n = \frac{N}{V}$
+Density of a substance | $\rho = \frac{m}{V} = m_0 n$
+& Ideal gas
+Mean kinetic energy of molecules | $\langle E_{\text{k}} \rangle = \frac{3}{2} kT$
+Celsius and Kelvin scales | $T = t + 273$
+Basic equation of the kinetic theory | $p = \frac{1}{3} m_0 n \langle v_{\text{sq}}^2 \rangle = \frac{2}{3} n \langle E_{\text{k}} \rangle = nkT$
+Dalton’s law | $p = p_1 + p_2 + \ldots + p_n$
+Ideal gas equation | $pV = \nu RT = \frac{m}{M} RT$
+Combined gas law | $\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2} = const$
+Boyle’s law | $p_1 V_1 = p_2 V_2$ | The temperature is constant
+Gay-Lussac’s law | $\frac{V_1}{T_1} = \frac{V_2}{T_2}$ | The pressure is constant
+Charles’s law | $\frac{p_1}{T_1} = \frac{p_2}{T_2}$ | The volume is constant
+& Air humidity
+Relative humidity | $\varphi = \frac{\rho}{\rho_{\text{s}}} = \frac{p}{p_{\text{s}}}$
+Humidity through the dew point | $\varphi = \frac{\rho_{\text{s}}(t_{\text{d}})}{\rho_{\text{s}}(t)} = \frac{p_{\text{s}}(t_{\text{d}})}{p_{\text{s}}(t)}$
+& Surface tension
+Surface energy | $W = \sigma S$ | $\sigma$ is the surface tension
+Work of the tension forces | $A = \sigma \cdot \Delta S = \Delta W$
+Tension force | $F_{\text{t}} = \sigma l$
+Height of a liquid in a capillary | $h = \frac{2\sigma}{\rho gR}$
+& Thermodynamics of a gas
+Internal energy of a monatomic gas | $U = \frac{3}{2} \nu RT = \frac{3}{2} \cdot \frac{m}{M} RT = \frac{3}{2} pV$
+Work at constant pressure | $A_p = p\Delta V = \nu R\Delta T = \frac{m}{M} R\Delta T$
+Work at constant volume | $A_V = 0$
+First law of thermodynamics | $Q = \Delta U + A$
+Heat at constant volume | $Q_V = c_V m\Delta T$
+Heat at constant pressure | $Q_p = c_p m\Delta T$
+Efficiency of a heat engine | $\eta = \frac{A}{Q_1} = \frac{Q_1 - Q_2}{Q_1} < 1$
+Efficiency of the Carnot cycle | $\eta_{max} = \frac{T_1 - T_2}{T_1} < 1$
+& Heat exchange
+Heating and cooling | $Q = cm\Delta T = C\Delta T$
+Melting and crystallisation | $Q = \lambda m$
+Vaporisation and condensation | $Q = rm$
+Combustion | $Q = qm$
+Heater or cooler | $Q = P\tau$
+Heat balance equation | $Q_{\text{rel}} = Q_{\text{abs}}$
+Heat balance with losses | $\eta Q_{\text{rel}} = Q_{\text{abs}}$
+& Electric field
+Law of conservation of charge | $q_1 + q_2 + \ldots + q_n = const$
+Coulomb’s law | $F = k\frac{|q_1| \cdot |q_2|}{\varepsilon r^2}$ | $k = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$, coefficient of proportionality
+Force in an electric field | $\vec F = q\vec E$
+Field strength of a point charge | $E = k\frac{|q|}{\varepsilon r^2}$
+Principle of superposition | $\vec E = \vec E_1 + \vec E_2 + \ldots + \vec E_n$
+Energy of interaction of charges | $W_{\text{p}} = \frac{kq_1 q_2}{\varepsilon r}$
+Potential | $\varphi = \frac{W_{\text{p}}}{q}$
+Potential of a point charge | $\varphi = \frac{kq}{\varepsilon r}$
+Potential of a system of charges | $\varphi = \varphi_1 + \varphi_2 + \ldots + \varphi_n$
+Potential difference | $U = \varphi_1 - \varphi_2 = \frac{A}{q}$
+Voltage and field strength | $U = dE$
+Work of the field | $A = qU = q(\varphi_1 - \varphi_2)$
+Surface charge density | $\sigma = \frac{q}{S}$
+& Capacitors
+Capacitance | $C = \frac{q}{U}$
+Capacitance of a parallel-plate capacitor | $C = \frac{\varepsilon \varepsilon_0 S}{d}$
+Energy of a capacitor | $W = \frac{CU^2}{2} = \frac{q^2}{2C}$
+Energy density of the field | $w = \frac{W}{V} = \frac{\varepsilon \varepsilon_0 E^2}{2}$
+Capacitors in series | $\frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2}$ | $q = q_1 = q_2$, and the voltages add up: $U = U_1 + U_2$
+Capacitors in parallel | $C = C_1 + C_2$ | $U = U_1 = U_2$, and the charges add up: $q = q_1 + q_2$
+& Electric current
+Electric current | $I = \frac{q}{t} = q_0 nSv_{\text{av}}$
+Current density | $j = \frac{I}{S}$
+Voltage | $U = \frac{A}{q}$
+Resistance | $R = \frac{U}{I} = \frac{\rho l}{S}$
+Resistance and temperature | $R = R_0 (1 + \alpha t)$
+& Section of a circuit
+Ohm’s law for a conductor | $I = \frac{U}{R}$
+Conductors in series | $R = R_1 + R_2$ | $I = I_1 = I_2$, and the voltages add up: $U = U_1 + U_2$
+Conductors in parallel | $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}$ | $U = U_1 = U_2$, and the currents add up: $I = I_1 + I_2$
+Work of a current | $A = qU = UIt$
+Power of a current | $P = \frac{A}{t} = UI = I^2 R = \frac{U^2}{R}$
+Joule’s law | $Q = I^2 Rt = \frac{U^2}{R} t$
+& Closed circuit
+Electromotive force | $\mathcal{E} = \frac{A_{\text{ext}}}{q}$
+Ohm’s law for a closed circuit | $I = \frac{\mathcal{E}}{R + r}$
+Short-circuit current | $I_{\text{sc}} = \frac{\mathcal{E}}{r}$
+Useful power | $P_{\text{use}} = UI = I^2 R = \frac{U^2}{R}$
+Apparent power | $P_{\text{tot}} = \mathcal{E} I = I^2 (R + r)$
+Efficiency of a source | $\eta = \frac{P_{\text{use}}}{P_{\text{tot}}} = \frac{U}{\mathcal{E}} = \frac{R}{R + r}$
+& Electrolysis
+Faraday’s first law | $m = kIt = kq$
+Faraday’s second law | $k = \frac{M}{Fn}$ | $F = eN_A$ is the Faraday constant, $n$ is the valency
+& Magnetic field
+Ampère force | $F_A = BIl \sin\alpha$ | Acts on a conductor with a current
+Lorentz force | $F_{\text{L}} = q_0 vB \sin\alpha$ | Acts on a moving charge
+Addition of magnetic fields | $\vec B = \vec B_1 + \vec B_2 + \ldots + \vec B_n$
+& Electromagnetic induction
+Magnetic flux | $\Phi = BS \cos\alpha$
+Law of electromagnetic induction | $\mathcal{E}_i = -N\frac{\Delta \Phi}{\Delta t}$
+EMF in a moving conductor | $\mathcal{E}_i = vBl \sin\alpha$
+EMF of self-induction | $\mathcal{E}_{is} = -L\frac{\Delta I}{\Delta t}$
+Inductance of a coil | $L = \frac{\Phi}{I}$
+Energy of the magnetic field of a coil | $W_{\text{mag}} = \frac{LI^2}{2}$
+& Mechanical oscillations
+Period of oscillation | $T = \frac{t}{N}$
+Frequency of oscillation | $\nu = \frac{N}{t} = \frac{1}{T}$
+Angular frequency | $\omega = 2\pi \nu = \frac{2\pi}{T}$
+Phase of oscillation | $\varphi = \omega t + \varphi_0$
+Equation of harmonic oscillations | $x(t) = x_m \sin(\omega t + \varphi_0)$
+Projection of velocity | $v_x = x'(t)$
+Maximum speed | $v_m = x_m \omega$
+Projection of acceleration | $a_x = v_x'(t) = x''(t) = -\omega^2 x(t)$
+Maximum acceleration | $a_m = x_m \omega^2$
+Projection of force | $F_x = ma_x = -m\omega^2 x(t) = -kx$
+Period of a simple pendulum | $T = 2\pi \sqrt{\frac{l}{g}}$
+Period of a spring pendulum | $T = 2\pi \sqrt{\frac{m}{k}}$
+& Mechanical waves
+Speed of the wave | $v = \frac{S}{t}$
+Wavelength | $\lambda = vT = \frac{v}{\nu}$
+& Oscillating circuit
+Oscillations of charge | $q = q_m \cos\omega t$
+Oscillations of voltage | $U = \frac{q_m}{C} \cos\omega t = U_m \cos\omega t$
+Oscillations of current | $i = q'(t) = -q_m \omega \sin\omega t$
+Maximum current | $I_m = q_m \omega$
+Period of oscillation in a circuit | $T = \frac{t}{N} = 2\pi \sqrt{LC}$
+Frequency of oscillation in a circuit | $\nu = \frac{N}{t} = \frac{1}{T} = \frac{1}{2\pi \sqrt{LC}}$
+Angular frequency of a circuit | $\omega = 2\pi \nu = \frac{2\pi}{T} = \frac{1}{\sqrt{LC}}$
+Transformations of energy | $W_{\text{el}\,max} = W_{\text{el}} + W_{\text{mag}} = W_{\text{mag}\,max}$
+Greatest energy of the capacitor | $W_{\text{el}\,max} = \frac{q_m^2}{2C} = \frac{CU_m^2}{2}$
+Greatest energy of the coil | $W_{\text{mag}\,max} = \frac{LI_m^2}{2}$
+Total energy of the circuit | $W_{\text{el}} + W_{\text{mag}} = \frac{q^2}{2C} + \frac{Li^2}{2}$
+& Alternating current
+Flux through a rotating loop | $\Phi = BS \cos\omega t$
+EMF of a loop | $e = -N\Phi'(t) = NBS\omega \sin\omega t$
+Maximum EMF | $\mathcal{E}_m = NBS\omega$
+Transformation ratio | $k = \frac{\mathcal{E}_1}{\mathcal{E}_2} = \frac{N_1}{N_2}$
+Transformer without load | $\frac{U_1}{U_2} = \frac{N_1}{N_2} = k$
+Transformer under load | $\frac{\mathcal{E}_1}{\mathcal{E}_2} \approx \frac{I_2}{I_1} \approx k$
+Efficiency of a transformer | $\eta = \frac{P_2}{P_1} = \frac{I_2 U_2}{I_1 U_1}$
+Power of a power station | $P = P_{\text{loss}} + P_{\text{c}} = UI$ | Passed into the power line
+Losses in the line | $P_{\text{loss}} = I^2 R_{\text{w}}$
+Power at the consumer | $P_{\text{c}} = U_{\text{c}} I = I^2 R_{\text{c}}$
+efficiency of the line | $\eta_{\text{l}} = \frac{P_{\text{c}}}{P}$
+& Basics of radio engineering
+Length of an electromagnetic wave | $\lambda = cT_{\text{w}} = \frac{c}{\nu_{\text{w}}}$
+Condition for a circuit to receive a wave | $T_{\text{w}} = T_{\text{c}} = 2\pi \sqrt{CL}$
+Number of oscillations in a pulse | $N_{\text{o}} = \frac{t_0}{T}$ | $t_0$ is the duration of the pulse, $T$ is the period of the wave
+Number of radar pulses | $N_{\text{p}} = \frac{t}{\tau}$ | $\tau$ is the time between two neighbouring pulses
+Smallest distance to an object | $S_{min} = \frac{c \cdot t_0}{2}$
+Greatest distance to an object | $S_{max} = \frac{c \cdot \tau}{2}$
+Power of one pulse | $P_0 = \frac{W_0}{t_0}$ | $W_0$ is the energy of one pulse
+Power consumed by the radar | $P_{\text{c}} = \frac{W_{\text{c}}}{t}$ | $W_{\text{c}}$ is the energy consumed in the time $t$
+Efficiency of the radar | $\eta = \frac{P}{P_{\text{c}}}$
+& Geometrical optics
+Absolute refractive index | $n = \frac{c}{v}$
+Relative refractive index | $n_{21} = \frac{n_2}{n_1} = \frac{v_1}{v_2}$
+Law of reflection of light | $\alpha = \beta$
+Law of refraction of light | $\frac{\sin\alpha}{\sin\gamma} = n_{21}$
+Total internal reflection | $\sin\alpha_{\text{c}} = n_{21}$
+& Lenses
+Optical power of a lens | $D = \frac{1}{F}$
+Power of a system of lenses put together | $D = D_1 + D_2 + \ldots + D_N$
+Thin lens formula | $D = \frac{1}{F} = \frac{1}{d} + \frac{1}{f}$ | $d$ is the distance from the object to the lens, $f$ from the image to the lens
+Linear magnification | $\Gamma = \frac{H}{h} = \frac{f}{d}$
+& Wave optics
+Refractive index and wavelength | $\frac{n_2}{n_1} = \frac{v_1}{v_2} = \frac{\lambda_1}{\lambda_2}$
+Optical path difference | $\delta = n_2 l_2 - n_1 l_1$
+Interference maxima | $\delta = 2k \cdot \frac{\lambda}{2}$ | $k = 0, 1, 2, \ldots$ is the order of the maximum
+Interference minima | $\delta = (2k + 1) \cdot \frac{\lambda}{2}$ | $k = 0, 1, 2, \ldots$ is the order of the minimum
+Period of a diffraction grating | $d = \frac{l}{N}$
+Diffraction maxima | $d \sin\varphi = k\lambda$
+Highest order of a maximum | $k_{max} = \frac{d}{\lambda}$ | Only the whole part of the number is taken
+& Theory of relativity
+Addition of high velocities | $v = \frac{v_1 + v_2}{1 + \frac{v_1 v_2}{c^2}}$
+Contraction of distances | $l = l_0 \sqrt{1 - \frac{v^2}{c^2}}$
+Time dilation | $\tau = \frac{\tau_0}{\sqrt{1 - \frac{v^2}{c^2}}}$
+Relativistic mass | $m = \frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}}$
+Relation of energy and mass | $E = mc^2$
+& Light quanta
+Energy of a photon | $E = h\nu = \frac{hc}{\lambda}$ | $h$ is the Planck constant
+Momentum of a photon | $p = \frac{h\nu}{c} = \frac{h}{\lambda}$
+Einstein’s equation for the photoelectric effect | $h\nu = A_{\text{w}} + \frac{mv_{max}^2}{2}$
+Threshold of the photoelectric effect | $h\nu_{min} = \frac{hc}{\lambda_{max}} = A_{\text{w}}$
+Stopping voltage | $\frac{mv_{max}^2}{2} = eU_{\text{s}}$
+& Atomic physics
+Energy of a hydrogen atom | $E_n = -\frac{E_i}{n^2}$ | $E_i$ is the ionisation energy, $n$ is the number of the level
+Bohr’s second postulate | $h\nu = E_m - E_n$
+& Nuclear physics
+Mass defect of a nucleus | $\Delta m = Zm_p + Nm_n - m_{\text{nuc}}$
+Binding energy of a nucleus | $E_{\text{b}} = \Delta mc^2$
+Binding energy per nucleon | $\varepsilon_{\text{b}} = \frac{E_{\text{b}}}{A}$
+Energy of a nuclear reaction | $E_{\text{out}} = \Delta mc^2 = (m_1 - m_2)c^2$ | $m_1$ is the mass of the particles before the reaction, $m_2$ after it
+Law of radioactive decay | $N = N_0 \cdot 2^{-\frac{t}{T}}$

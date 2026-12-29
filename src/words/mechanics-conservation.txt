@@ -1,0 +1,604 @@
+Мяч ударяется и останавливается. Импульс, который он отдаёт, один и тот же, но отдать его можно быстро или медленно. Площадь под графиком силы не меняется, меняется её форма.
+М’яч ударяється і зупиняється. Імпульс, який він віддає, той самий, але віддати його можна швидко або повільно. Площа під графіком сили не змінюється, змінюється її форма.
+A ball strikes and stops. The momentum it gives up is the same, but it can be given up quickly or slowly. The area under the force graph does not change, its shape does.
+Ein Ball prallt auf und bleibt stehen. Der abgegebene Impuls ist derselbe, man kann ihn aber schnell oder langsam abgeben. Die Fläche unter dem Kraftgraphen ändert sich nicht, nur ihre Form.
+
+Подушка безопасности, маты и согнутые колени при прыжке растягивают удар во времени и поэтому уменьшают силу.
+Подушка безпеки, мати і зігнуті коліна під час стрибка розтягують удар у часі й тому зменшують силу.
+An airbag, mats and bent knees in a jump stretch a blow in time and so make the force smaller.
+Airbag, Matten und gebeugte Knie beim Sprung dehnen den Stoß zeitlich und verringern so die Kraft.
+
+В бетон
+У бетон
+Into concrete
+Auf Beton
+
+Удар длится сотую долю секунды, и сила огромная: импульс 5 кг·м/с нужно погасить почти мгновенно.
+Удар триває соту частку секунди, і сила величезна: імпульс 5 кг·м/с потрібно погасити майже миттєво.
+The blow lasts a hundredth of a second, and the force is huge: a momentum of 5 kg·m/s must be stopped almost at once.
+Der Stoß dauert eine Hundertstelsekunde, und die Kraft ist riesig: Ein Impuls von 5 kg·m/s muss fast sofort abgebaut werden.
+
+В подушку
+У подушку
+Into a cushion
+Auf ein Kissen
+
+Время в 10 раз больше, и сила в 10 раз меньше. Импульс погашен тот же.
+Час у 10 разів більший, і сила в 10 разів менша. Імпульс погашено той самий.
+The time is 10 times longer, and the force 10 times smaller. The momentum stopped is the same.
+Die Zeit ist 10-mal länger und die Kraft 10-mal kleiner. Der abgebaute Impuls ist derselbe.
+
+Тяжёлый мяч
+Важкий м’яч
+Heavy ball
+Schwerer Ball
+
+Импульс вырос вчетверо, и сила тоже: погасить его нужно за то же время.
+Імпульс зріс учетверо, і сила теж: погасити його потрібно за той самий час.
+The momentum grew four times, and so did the force: it must be stopped in the same time.
+Der Impuls wuchs auf das Vierfache und die Kraft auch: Man muss ihn in derselben Zeit abbauen.
+
+Масса мяча
+Маса м’яча
+Mass of the ball
+Masse des Balls
+
+кг
+кг
+kg
+kg
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+м/с
+м/с
+m/s
+m/s
+
+Время удара
+Час удару
+Time of the blow
+Stoßzeit
+
+с
+с
+s
+s
+
+F = {0} Н
+F = {0} Н
+F = {0} N
+F = {0} N
+
+время удара, с
+час удару, с
+time of the blow, s
+Stoßzeit, s
+
+F, Н
+F, Н
+F, N
+F, N
+
+Импульс мяча
+Імпульс м’яча
+Momentum of the ball
+Impuls des Balls
+
+кг·м/с
+кг·м/с
+kg·m/s
+kg·m/s
+
+Средняя сила удара
+Середня сила удару
+Mean force of the blow
+Mittlere Stoßkraft
+
+Н
+Н
+N
+N
+
+Наибольшая сила
+Найбільша сила
+Greatest force
+Größte Kraft
+
+Осталось импульса
+Залишилося імпульсу
+Momentum left
+Übriger Impuls
+
+Санки тянут за верёвку под углом. Работу совершает только та часть силы, которая направлена вдоль движения: зелёная стрелка. Потяни за руку и измени угол.
+Санки тягнуть за мотузку під кутом. Роботу виконує тільки та частина сили, яка напрямлена вздовж руху: зелена стрілка. Потягни за руку і зміни кут.
+A sledge is pulled by a rope at an angle. Only the part of the force along the motion does work: the green arrow. Pull the hand and change the angle.
+Ein Schlitten wird an einem Seil schräg gezogen. Arbeit verrichtet nur der Teil der Kraft längs der Bewegung: der grüne Pfeil. Zieh an der Hand und ändere den Winkel.
+
+Поэтому тяжёлые санки выгодно тянуть за длинную верёвку: угол меньше, и сила расходуется не зря.
+Тому важкі санки вигідно тягнути за довгу мотузку: кут менший, і сила витрачається не даремно.
+So it pays to pull a heavy sledge by a long rope: the angle is smaller, and the force is not wasted.
+Deshalb zieht man schwere Schlitten besser an einem langen Seil: Der Winkel ist kleiner, und die Kraft geht nicht verloren.
+
+Вдоль дороги
+Уздовж дороги
+Along the road
+Längs des Wegs
+
+Косинус нуля равен единице: вся сила работает, на каждый метр уходит 100 Дж.
+Косинус нуля дорівнює одиниці: уся сила працює, на кожен метр іде 100 Дж.
+The cosine of zero is one: all the force works, 100 J go on every metre.
+Der Kosinus von null ist eins: Die ganze Kraft arbeitet, jeder Meter kostet 100 J.
+
+Под углом 60°
+Під кутом 60°
+At 60°
+Unter 60°
+
+cos 60° = 0,5, поэтому полезна только половина силы. Остальное лишь приподнимает санки.
+cos 60° = 0,5, тому корисна тільки половина сили. Решта лише трохи піднімає санки.
+cos 60° = 0.5, so only half of the force is useful. The rest just lifts the sledge a little.
+cos 60° = 0,5, daher nützt nur die Hälfte der Kraft. Der Rest hebt den Schlitten nur ein wenig an.
+
+Быстрее
+Швидше
+Faster
+Schneller
+
+Работа на метр не изменилась, но метры бегут вдвое быстрее, и мощность вдвое больше.
+Робота на метр не змінилася, але метри біжать удвічі швидше, і потужність удвічі більша.
+The work per metre has not changed, but the metres run twice as fast, and the power is twice as great.
+Die Arbeit pro Meter blieb gleich, aber die Meter laufen doppelt so schnell, und die Leistung ist doppelt so groß.
+
+Сила
+Сила
+Force
+Kraft
+
+Угол верёвки
+Кут мотузки
+Angle of the rope
+Seilwinkel
+
+{0} Н
+{0} Н
+{0} N
+{0} N
+
+s, м
+s, м
+s, m
+s, m
+
+F вдоль пути, Н
+F уздовж шляху, Н
+F along the path, N
+F längs des Wegs, N
+
+Пройдено
+Пройдено
+Covered
+Zurückgelegt
+
+м
+м
+m
+m
+
+Работа
+Робота
+Work
+Arbeit
+
+Дж
+Дж
+J
+J
+
+Мощность
+Потужність
+Power
+Leistung
+
+Вт
+Вт
+W
+W
+
+E_к = \frac{m v^2}{2}
+E_к = \frac{m v^2}{2}
+E_{k} = \frac{m v^2}{2}
+E_{kin} = \frac{m v^2}{2}
+
+Машина тормозит с постоянной силой. Чтобы остановиться, она должна отдать всю кинетическую энергию на работу трения. Энергия растёт как квадрат скорости, и тормозной путь тоже.
+Машина гальмує зі сталою силою. Щоб зупинитися, вона має віддати всю кінетичну енергію на роботу тертя. Енергія зростає як квадрат швидкості, і гальмівний шлях теж.
+A car brakes with a constant force. To stop, it must give all its kinetic energy to the work of friction. The energy grows as the square of the speed, and so does the braking distance.
+Ein Auto bremst mit konstanter Kraft. Zum Anhalten muss es die ganze kinetische Energie an die Reibungsarbeit abgeben. Die Energie wächst mit dem Quadrat der Geschwindigkeit und der Bremsweg auch.
+
+Поэтому в городе скорость ограничивают: на 60 км/ч тормозной путь почти в полтора раза длиннее, чем на 50.
+Тому в місті швидкість обмежують: на 60 км/год гальмівний шлях майже в півтора раза довший, ніж на 50.
+That is why speed is limited in towns: at 60 km/h the braking distance is almost one and a half times longer than at 50.
+Deshalb begrenzt man in der Stadt das Tempo: Bei 60 km/h ist der Bremsweg fast eineinhalbmal so lang wie bei 50.
+
+36 км/ч
+36 км/год
+36 km/h
+36 km/h
+
+Энергия 50 кДж. При силе торможения 7000 Н её хватает на 7 метров.
+Енергія 50 кДж. За гальмівної сили 7000 Н її вистачає на 7 метрів.
+The energy is 50 kJ. At a braking force of 7000 N it is enough for 7 metres.
+Die Energie ist 50 kJ. Bei 7000 N Bremskraft reicht sie für 7 Meter.
+
+72 км/ч
+72 км/год
+72 km/h
+72 km/h
+
+Скорость вдвое больше, а энергия и тормозной путь больше вчетверо.
+Швидкість удвічі більша, а енергія і гальмівний шлях більші вчетверо.
+The speed is twice as great, but the energy and the braking distance are four times greater.
+Die Geschwindigkeit ist doppelt so groß, Energie und Bremsweg aber viermal.
+
+Гружёная
+Навантажена
+Loaded
+Beladen
+
+Масса вдвое больше, энергия тоже вдвое больше. Масса входит в формулу без квадрата.
+Маса вдвічі більша, енергія теж удвічі більша. Маса входить у формулу без квадрата.
+The mass is twice as great, and so is the energy. Mass comes into the formula without a square.
+Die Masse ist doppelt so groß und die Energie auch. Die Masse steht in der Formel ohne Quadrat.
+
+Масса
+Маса
+Mass
+Masse
+
+тормоз
+гальмо
+brake
+Bremse
+
+F тр
+F тер
+F fr
+F R
+
+{0} м
+{0} м
+{0} m
+{0} m
+
+Eк
+Eк
+Ek
+Ekin
+
+тепло
+тепло
+heat
+Wärme
+
+v, м/с
+v, м/с
+v, m/s
+v, m/s
+
+Eк, кДж
+Eк, кДж
+Ek, kJ
+Ekin, kJ
+
+Энергия вначале
+Енергія спочатку
+Energy at the start
+Energie am Anfang
+
+кДж
+кДж
+kJ
+kJ
+
+Скорость сейчас
+Швидкість зараз
+Speed now
+Geschwindigkeit jetzt
+
+Тормозной путь
+Гальмівний шлях
+Braking distance
+Bremsweg
+
+Перешло в тепло
+Перейшло в тепло
+Turned into heat
+Zu Wärme geworden
+
+E_п = m g h
+E_п = m g h
+E_{p} = m g h
+E_{pot} = m g h
+
+Молот поднимают, и он запасает энергию. Когда он падает, эта энергия забивает сваю в землю. Подними молот выше, потянув за него, и свая войдёт глубже.
+Молот піднімають, і він запасає енергію. Коли він падає, ця енергія забиває палю в землю. Підніми молот вище, потягнувши за нього, і паля ввійде глибше.
+The hammer is lifted, and it stores energy. When it falls, this energy drives the pile into the ground. Pull the hammer higher, and the pile goes in deeper.
+Der Hammer wird gehoben und speichert Energie. Fällt er, treibt diese Energie den Pfahl in den Boden. Zieh den Hammer höher, und der Pfahl geht tiefer hinein.
+
+Вода за плотиной ГЭС – такой же поднятый груз: падая, она крутит турбины.
+Вода за греблею ГЕС – такий самий піднятий вантаж: падаючи, вона крутить турбіни.
+The water behind a dam is the same kind of raised load: as it falls, it turns turbines.
+Das Wasser hinter einem Staudamm ist eine ebensolche gehobene Last: Im Fallen dreht es Turbinen.
+
+Поднять на 2 м
+Підняти на 2 м
+Lift to 2 m
+Auf 2 m heben
+
+Запасено 3,9 кДж. Грунт сопротивляется с силой 20 кН, и этого хватает на 20 см.
+Запасено 3,9 кДж. Ґрунт опирається із силою 20 кН, і цього вистачає на 20 см.
+3.9 kJ are stored. The ground resists with a force of 20 kN, and this is enough for 20 cm.
+Gespeichert sind 3,9 kJ. Der Boden leistet 20 kN Widerstand, und das reicht für 20 cm.
+
+Поднять на 4 м
+Підняти на 4 м
+Lift to 4 m
+Auf 4 m heben
+
+Высота вдвое больше, энергия и глубина тоже вдвое больше.
+Висота вдвічі більша, енергія і глибина теж удвічі більші.
+The height is twice as great, and so are the energy and the depth.
+Die Höhe ist doppelt so groß, Energie und Tiefe auch.
+
+Тяжёлый молот
+Важкий молот
+Heavy hammer
+Schwerer Hammer
+
+Масса работает так же, как высота: в 2,5 раза тяжелее молот, в 2,5 раза глубже свая.
+Маса працює так само, як висота: у 2,5 раза важчий молот, у 2,5 раза глибше паля.
+Mass works just like height: the hammer is 2.5 times heavier, the pile goes 2.5 times deeper.
+Die Masse wirkt wie die Höhe: Der Hammer ist 2,5-mal schwerer, der Pfahl geht 2,5-mal tiefer.
+
+Масса молота
+Маса молота
+Mass of the hammer
+Masse des Hammers
+
+Высота
+Висота
+Pitch
+Tonhöhe
+
+{0} кг
+{0} кг
+{0} kg
+{0} kg
+
+{0} см
+{0} см
+{0} cm
+{0} cm
+
+Eп
+Eп
+Ep
+Epot
+
+работа
+робота
+work
+Arbeit
+
+Запас энергии
+Запас енергії
+Energy stored
+Energievorrat
+
+Высота сейчас
+Висота зараз
+Height now
+Höhe jetzt
+
+Свая входит на
+Паля входить на
+The pile goes in by
+Der Pfahl geht hinein um
+
+см
+см
+cm
+cm
+
+E_п + E_к = const
+E_п + E_к = const
+E_{p} + E_{k} = const
+E_{pot} + E_{kin} = const
+
+Тележка катится по горкам. Внизу она быстрее всего, наверху почти останавливается: энергия перетекает из одного вида в другой, а сумма без трения не меняется. Потяни за тележку и подними старт.
+Візок котиться гірками. Унизу він найшвидший, нагорі майже зупиняється: енергія перетікає з одного виду в інший, а сума без тертя не змінюється. Потягни за візок і підніми старт.
+A trolley rolls over hills. At the bottom it is fastest, at the top it almost stops: energy flows from one form into another, and without friction the sum does not change. Pull the trolley and raise the start.
+Ein Wagen rollt über Hügel. Unten ist er am schnellsten, oben bleibt er fast stehen: Energie fließt von einer Form in die andere, und die Summe ändert sich ohne Reibung nicht. Zieh am Wagen und hebe den Start.
+
+Американские горки работают без мотора: его заменяет запас высоты на первом подъёме.
+Американські гірки працюють без мотора: його замінює запас висоти на першому підйомі.
+A roller coaster works without a motor: the store of height on the first climb replaces it.
+Eine Achterbahn fährt ohne Motor: Ihn ersetzt der Höhenvorrat des ersten Anstiegs.
+
+Хватит на горку
+Вистачить на гірку
+Enough for the hill
+Reicht für den Hügel
+
+Старт выше средней горки, поэтому тележка перевалит через неё и поднимется справа на ту же высоту.
+Старт вищий за середню гірку, тому візок перевалить через неї і підніметься праворуч на ту саму висоту.
+The start is higher than the middle hill, so the trolley gets over it and climbs to the same height on the right.
+Der Start ist höher als der mittlere Hügel, daher kommt der Wagen hinüber und steigt rechts auf dieselbe Höhe.
+
+Не хватит
+Не вистачить
+Not enough
+Reicht nicht
+
+Энергии меньше, чем нужно для вершины. Тележка качается в одной яме.
+Енергії менше, ніж потрібно для вершини. Візок гойдається в одній ямі.
+There is less energy than the top needs. The trolley swings in one valley.
+Die Energie ist kleiner, als der Gipfel verlangt. Der Wagen pendelt in einer Senke.
+
+С трением
+З тертям
+With friction
+Mit Reibung
+
+Сумма столбиков «Eп» и «Eк» тает, зато растёт «тепло». Энергия не исчезла, она перешла в нагрев.
+Сума стовпчиків «Eп» і «Eк» тане, зате зростає «тепло». Енергія не зникла, вона перейшла в нагрівання.
+The sum of the bars “Ep” and “Ek” melts away, but “heat” grows. The energy did not vanish, it went into heating.
+Die Summe der Säulen „Epot“ und „Ekin“ schmilzt, dafür wächst „Wärme“. Die Energie ist nicht verschwunden, sie wurde zu Wärme.
+
+Высота старта
+Висота старту
+Height of the start
+Starthöhe
+
+Трение
+Тертя
+Friction
+Reibung
+
+Нет
+Немає
+No
+Nein
+
+Есть
+Є
+Yes
+Ja
+
+высота старта
+висота старту
+height of the start
+Starthöhe
+
+Eп + Eк на 1 кг
+Eп + Eк на 1 кг
+Ep + Ek per 1 kg
+Epot + Ekin pro 1 kg
+
+Ушло в тепло
+Пішло в тепло
+Gone into heat
+In Wärme übergegangen
+
+Две тележки сталкиваются. Сумма импульсов до и после удара одна и та же при любом ударе. А кинетическая энергия сохраняется, только если удар упругий: при слипании часть её уходит в тепло и смятие.
+Два візки стикаються. Сума імпульсів до і після удару та сама за будь-якого удару. А кінетична енергія зберігається, тільки якщо удар пружний: під час злипання частина її йде в тепло і зминання.
+Two trolleys collide. The sum of their momenta before and after is the same in any collision. But kinetic energy is conserved only if the collision is elastic: when they stick together, part of it goes into heat and crumpling.
+Zwei Wagen stoßen zusammen. Die Summe der Impulse vor und nach dem Stoß ist immer gleich. Die kinetische Energie bleibt aber nur beim elastischen Stoß erhalten: Kleben sie zusammen, geht ein Teil in Wärme und Verformung.
+
+Мятые зоны автомобилей специально делают удар неупругим: металл забирает энергию вместо пассажиров.
+Зони зминання автомобілів спеціально роблять удар непружним: метал забирає енергію замість пасажирів.
+The crumple zones of cars are made to turn a collision inelastic: the metal takes the energy instead of the passengers.
+Knautschzonen machen den Stoß bei Autos absichtlich unelastisch: Das Metall nimmt die Energie statt der Insassen auf.
+
+Равные, упруго
+Рівні, пружно
+Equal, elastic
+Gleiche, elastisch
+
+Тележки обменялись скоростями: первая встала, вторая поехала. Так ведут себя бильярдные шары.
+Візки обмінялися швидкостями: перший зупинився, другий поїхав. Так поводяться більярдні кулі.
+The trolleys exchanged velocities: the first stopped, the second went off. Billiard balls behave like this.
+Die Wagen tauschten ihre Geschwindigkeiten: Der erste blieb stehen, der zweite fuhr los. So verhalten sich Billardkugeln.
+
+Равные, слиплись
+Рівні, злиплися
+Equal, stuck together
+Gleiche, verklebt
+
+Общая скорость вдвое меньше. Импульс прежний, а половина энергии ушла в тепло.
+Спільна швидкість удвічі менша. Імпульс той самий, а половина енергії пішла в тепло.
+The common speed is half as great. The momentum is the same, but half of the energy went into heat.
+Die gemeinsame Geschwindigkeit ist halb so groß. Der Impuls ist derselbe, die halbe Energie ging in Wärme.
+
+Лёгкая в тяжёлую
+Легкий у важкий
+Light into heavy
+Leichter in schweren
+
+Лёгкая отскакивает назад, а тяжёлая едва сдвигается, как мяч от стены.
+Легкий відскакує назад, а важкий ледь зсувається, як м’яч від стіни.
+The light one bounces back, and the heavy one hardly moves, like a ball off a wall.
+Der leichte prallt zurück, der schwere bewegt sich kaum, wie ein Ball an der Wand.
+
+Масса синей
+Маса синього
+Mass of the blue one
+Masse des blauen
+
+Масса красной
+Маса червоного
+Mass of the red one
+Masse des roten
+
+Скорость синей
+Швидкість синього
+Velocity of the blue one
+Geschwindigkeit des blauen
+
+Скорость красной
+Швидкість червоного
+Velocity of the red one
+Geschwindigkeit des roten
+
+Удар
+Удар
+Impact
+Aufprall
+
+Упругий
+Пружний
+Elastic
+Elastisch
+
+Слиплись
+Злиплися
+Stuck together
+Verklebt
+
+импульс
+імпульс
+momentum
+Impuls
+
+сумма
+сума
+sum
+Summe
+
+энергия
+енергія
+energy
+Energie
+
+Импульс до и после
+Імпульс до і після
+Momentum before and after
+Impuls vorher und nachher
+
+Скорости после
+Швидкості після
+Velocities after
+Geschwindigkeiten danach
+
+{0} и {1} м/с
+{0} і {1} м/с
+{0} and {1} m/s
+{0} und {1} m/s
+
+Энергия до удара
+Енергія до удару
+Energy before the collision
+Energie vor dem Stoß

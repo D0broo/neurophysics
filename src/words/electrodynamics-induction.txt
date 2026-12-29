@@ -1,0 +1,519 @@
+Магнитный поток показывает, сколько линий поля прошло сквозь рамку. Поставь её поперёк линий, и поток наибольший. Поверни ребром, и ни одна линия через неё не пройдёт. Сцену можно вращать.
+Магнітний потік показує, скільки ліній поля пройшло крізь рамку. Постав її впоперек ліній, і потік найбільший. Поверни ребром, і жодна лінія крізь неї не пройде. Сцену можна обертати.
+Magnetic flux shows how many field lines have passed through the loop. Put it across the lines, and the flux is greatest. Turn it edge on, and not one line will pass through it. The scene can be turned.
+Der magnetische Fluss zeigt, wie viele Feldlinien durch die Leiterschleife gehen. Stelle sie quer zu den Linien, und der Fluss ist am größten. Drehe sie auf die Kante, und keine Linie geht hindurch. Die Szene kann man drehen.
+
+Когда поток меняется, в рамке появляется ток. На этом основаны все электростанции.
+Коли потік змінюється, у рамці з’являється струм. На цьому засновані всі електростанції.
+When the flux changes, a current appears in the loop. All power stations are based on this.
+Ändert sich der Fluss, entsteht in der Leiterschleife ein Strom. Darauf beruhen alle Kraftwerke.
+
+Поперёк поля
+Упоперек поля
+Across the field
+Quer zum Feld
+
+Нормаль смотрит вдоль линий, cos 0° = 1: поток наибольший.
+Нормаль дивиться вздовж ліній, cos 0° = 1: потік найбільший.
+The normal looks along the lines, cos 0° = 1: the flux is greatest.
+Die Normale zeigt längs der Linien, cos 0° = 1: Der Fluss ist am größten.
+
+Под 60°
+Під 60°
+At 60°
+Unter 60°
+
+cos 60° = 0,5, и через рамку проходит вдвое меньше линий.
+cos 60° = 0,5, і крізь рамку проходить удвічі менше ліній.
+cos 60° = 0.5, and half as many lines pass through the loop.
+cos 60° = 0,5, und durch die Leiterschleife gehen halb so viele Linien.
+
+Ребром
+Ребром
+Edge on
+Auf der Kante
+
+Линии скользят мимо: поток равен нулю, хотя поле никуда не делось.
+Лінії ковзають повз: потік дорівнює нулю, хоча поле нікуди не поділося.
+The lines slip past: the flux is zero, though the field has not gone anywhere.
+Die Linien gleiten vorbei: Der Fluss ist null, obwohl das Feld noch da ist.
+
+Поле B
+Поле B
+Field B
+Feld B
+
+Тл
+Тл
+T
+T
+
+Площадь рамки
+Площа рамки
+Area of the loop
+Fläche der Leiterschleife
+
+см²
+см²
+cm²
+cm²
+
+Поворот
+Поворот
+Turn
+Drehung
+
+мВб
+мВб
+mWb
+mWb
+
+Магнитный поток
+Магнітний потік
+Magnetic flux
+Magnetischer Fluss
+
+Наибольший поток
+Найбільший потік
+Greatest flux
+Größter Fluss
+
+Линий сквозь рамку
+Ліній крізь рамку
+Lines through the loop
+Linien durch die Leiterschleife
+
+Магнит двигается в катушке, поток через витки меняется, и в них рождается напряжение. Важна именно скорость изменения: неподвижный магнит, даже самый сильный, ничего не даёт. Возьми магнит рукой и подвигай сам.
+Магніт рухається в котушці, потік крізь витки змінюється, і в них народжується напруга. Важлива саме швидкість зміни: нерухомий магніт, навіть найсильніший, нічого не дає. Візьми магніт рукою і порухай сам.
+A magnet moves in a coil, the flux through the turns changes, and a voltage is born in them. It is the speed of the change that matters: a magnet at rest, even the strongest one, gives nothing. Take the magnet and move it yourself.
+Ein Magnet bewegt sich in einer Spule, der Fluss durch die Windungen ändert sich, und in ihnen entsteht Spannung. Wichtig ist, wie schnell er sich ändert: Ein ruhender Magnet, selbst der stärkste, gibt nichts. Nimm den Magneten und bewege ihn selbst.
+
+Так устроены генератор на электростанции, фонарик, который трясут, и беспроводная зарядка.
+Так працюють генератор на електростанції, ліхтарик, який трясуть, і бездротова зарядка.
+This is how a generator at a power station, a shake torch and wireless charging work.
+So arbeiten der Generator im Kraftwerk, die Schütteltaschenlampe und das kabellose Laden.
+
+Медленно
+Повільно
+Slow
+Langsam
+
+Поток меняется медленно, лампа едва тлеет.
+Потік змінюється повільно, лампа ледь жевріє.
+The flux changes slowly, the lamp hardly glows.
+Der Fluss ändert sich langsam, die Lampe glimmt kaum.
+
+Быстро
+Швидко
+Fast
+Schnell
+
+Скорость почти вчетверо больше, и напряжение во столько же раз больше.
+Швидкість майже вчетверо більша, і напруга в стільки ж разів більша.
+The speed is almost four times greater, and so is the voltage.
+Die Geschwindigkeit ist fast viermal größer und die Spannung ebenso.
+
+Остановить
+Зупинити
+Stop
+Anhalten
+
+Магнит внутри катушки, но неподвижен: напряжение равно нулю.
+Магніт усередині котушки, але нерухомий: напруга дорівнює нулю.
+The magnet is inside the coil but at rest: the voltage is zero.
+Der Magnet ist in der Spule, aber in Ruhe: Die Spannung ist null.
+
+Место магнита
+Місце магніту
+Place of the magnet
+Ort des Magneten
+
+см
+см
+cm
+cm
+
+Витков
+Витків
+Turns
+Windungen
+
+Качать магнит
+Гойдати магніт
+Swing the magnet
+Magnet schwingen
+
+раз/с
+раз/с
+times/s
+Mal/s
+
+{0} В
+{0} В
+{0} V
+{0} V
+
+t, с
+t, с
+t, s
+t, s
+
+ЭДС, В
+ЕРС, В
+EMF, V
+Spannung, V
+
+ЭДС
+ЕРС
+EMF
+EMK
+
+В
+В
+V
+V
+
+Поток через виток
+Потік крізь виток
+Flux through a turn
+Fluss durch eine Windung
+
+Магнит
+Магніт
+Magnet
+Magnet
+
+неподвижен
+нерухомий
+at rest
+in Ruhe
+
+движется
+рухається
+moving
+bewegt sich
+
+Минус в формуле важен. Наведённый ток всегда мешает тому, что его вызвало. Магнит падает в медной трубе, в ней бегут кольцевые токи и своим полем тормозят его. В пластиковой трубе токов нет, и магнит падает свободно.
+Мінус у формулі важливий. Наведений струм завжди заважає тому, що його спричинило. Магніт падає в мідній трубі, у ній біжать кільцеві струми і своїм полем гальмують його. У пластиковій трубі струмів немає, і магніт падає вільно.
+The minus in the formula is important. An induced current always hinders what has caused it. A magnet falls in a copper tube, ring currents run in it, and their field brakes the magnet. There are no currents in a plastic tube, and the magnet falls freely.
+Das Minus in der Formel ist wichtig. Ein induzierter Strom hemmt immer das, was ihn verursacht. Ein Magnet fällt in einem Kupferrohr, darin fließen Ringströme und bremsen ihn mit ihrem Feld. Im Kunststoffrohr gibt es keine Ströme, und der Magnet fällt frei.
+
+Так тормозят поезда и аттракционы: без трения и износа. Индукционная плита греет кастрюлю такими же токами.
+Так гальмують поїзди й атракціони: без тертя і зносу. Індукційна плита гріє каструлю такими самими струмами.
+Trains and rides are braked like this: without friction and wear. An induction hob heats a pan with the same currents.
+So bremst man Züge und Achterbahnen: ohne Reibung und Verschleiß. Ein Induktionsherd erwärmt den Topf mit denselben Strömen.
+
+Медь и пластик
+Мідь і пластик
+Copper and plastic
+Kupfer und Kunststoff
+
+Трубы не притягивают магнит, но в медной он плывёт вниз, как в меду.
+Труби не притягують магніт, але в мідній він пливе вниз, як у меду.
+The tubes do not attract the magnet, but in the copper one it floats down as if in honey.
+Die Rohre ziehen den Magneten nicht an, aber im Kupferrohr schwebt er hinab wie in Honig.
+
+Сильный магнит
+Сильний магніт
+Strong magnet
+Starker Magnet
+
+Поле вдвое больше, а токи и тормозящая сила вчетверо: падает ещё медленнее.
+Поле вдвічі більше, а струми і гальмівна сила вчетверо: падає ще повільніше.
+The field is twice as great, the currents and braking force four times: it falls even slower.
+Das Feld ist doppelt so groß, Ströme und Bremskraft viermal: Er fällt noch langsamer.
+
+Разрезанная труба
+Розрізана труба
+Cut tube
+Geschlitztes Rohr
+
+Разрез не даёт току замкнуться в кольцо, и тормозить почти нечему.
+Розріз не дає струму замкнутися в кільце, і гальмувати майже нічому.
+The cut does not let the current close into a ring, and there is almost nothing to brake with.
+Der Schlitz lässt den Strom keinen Ring schließen, und fast nichts bremst.
+
+Левая труба
+Ліва труба
+Left tube
+Linkes Rohr
+
+Медь
+Мідь
+Copper
+Kupfer
+
+Алюминий
+Алюміній
+Aluminium
+Aluminium
+
+Медь с разрезом
+Мідь із розрізом
+Copper with a cut
+Kupfer mit Schlitz
+
+Сила магнита
+Сила магніту
+Strength of the magnet
+Stärke des Magneten
+
+пластик
+пластик
+plastic
+Kunststoff
+
+медь
+мідь
+copper
+Kupfer
+
+алюминий
+алюміній
+aluminium
+Aluminium
+
+с разрезом
+з розрізом
+with a cut
+mit Schlitz
+
+с
+с
+s
+s
+
+v, м/с
+v, м/с
+v, m/s
+v, m/s
+
+Скорость в трубе
+Швидкість у трубі
+Speed in the tube
+Geschwindigkeit im Rohr
+
+м/с
+м/с
+m/s
+m/s
+
+Установится
+Установиться
+Settles at
+Stellt sich ein
+
+Пластик пролетит за
+Пластик пролетить за
+Plastic is passed in
+Durch Kunststoff in
+
+Ключ сам включается и выключается. Лампа без катушки загорается сразу, а лампа с катушкой – с задержкой: растущий ток создаёт поле, и катушка этому сопротивляется. При выключении она, наоборот, поддерживает ток, и лампы гаснут не сразу.
+Ключ сам вмикається і вимикається. Лампа без котушки загоряється відразу, а лампа з котушкою – із затримкою: струм, що зростає, створює поле, і котушка цьому опирається. Під час вимикання вона, навпаки, підтримує струм, і лампи гаснуть не відразу.
+The switch turns on and off by itself. The lamp without a coil lights up at once, the lamp with a coil after a delay: a growing current makes a field, and the coil resists this. When switched off, it on the contrary keeps the current going, and the lamps do not go out at once.
+Der Schalter geht von selbst an und aus. Die Lampe ohne Spule leuchtet sofort auf, die mit Spule verzögert: Der wachsende Strom baut ein Feld auf, und die Spule wehrt sich dagegen. Beim Ausschalten hält sie den Strom dagegen aufrecht, und die Lampen gehen nicht sofort aus.
+
+Из-за самоиндукции искрит вилка, выдернутая на ходу. А в машине так получают искру для свечи.
+Через самоіндукцію іскрить вилка, висмикнута на ходу. А в машині так отримують іскру для свічки.
+Because of self-induction a plug sparks when pulled out during work. And in a car this gives the spark for the plug.
+Wegen der Selbstinduktion funkt ein Stecker, den man im Betrieb herauszieht. Im Auto gewinnt man so den Funken für die Zündkerze.
+
+Без катушки
+Без котушки
+Without a coil
+Ohne Spule
+
+Индуктивность мала, обе лампы загораются почти одновременно.
+Індуктивність мала, обидві лампи загоряються майже одночасно.
+The inductance is small, both lamps light up almost together.
+Die Induktivität ist klein, beide Lampen leuchten fast gleichzeitig auf.
+
+Большая катушка
+Велика котушка
+Large coil
+Große Spule
+
+Ток нарастает целую секунду: столько времени нужно, чтобы создать магнитное поле.
+Струм наростає цілу секунду: стільки часу потрібно, щоб створити магнітне поле.
+The current grows for a whole second: so much time is needed to make the magnetic field.
+Der Strom wächst eine ganze Sekunde: So lange dauert es, das Magnetfeld aufzubauen.
+
+Большое сопротивление
+Великий опір
+Large resistance
+Großer Widerstand
+
+Ток меньше, поле создавать проще, и задержка короче: τ = L / R.
+Струм менший, поле створювати простіше, і затримка коротша: τ = L / R.
+The current is smaller, the field is easier to make, and the delay is shorter: τ = L / R.
+Der Strom ist kleiner, das Feld leichter aufzubauen und die Verzögerung kürzer: τ = L / R.
+
+Индуктивность
+Індуктивність
+Inductance
+Induktivität
+
+Гн
+Гн
+H
+H
+
+Сопротивление
+Опір
+Resistance
+Widerstand
+
+Ом
+Ом
+Ω
+Ω
+
+включено
+увімкнено
+switched on
+eingeschaltet
+
+выключено
+вимкнено
+switched off
+ausgeschaltet
+
+12 В
+12 В
+12 V
+12 V
+
+L = {0} Гн
+L = {0} Гн
+L = {0} H
+L = {0} H
+
+ток катушки, А
+струм котушки, А
+coil current, A
+Spulenstrom, A
+
+{0} А
+{0} А
+{0} A
+{0} A
+
+Ток катушки
+Струм котушки
+Coil current
+Spulenstrom
+
+А
+А
+A
+A
+
+Время нарастания L / R
+Час наростання L / R
+Rise time L / R
+Anstiegszeit L / R
+
+Энергия поля
+Енергія поля
+Energy of the field
+Energie des Felds
+
+Дж
+Дж
+J
+J
+
+Чтобы создать магнитное поле, нужно потратить энергию, и она остаётся в поле, как в сжатой пружине. Когда цепь размыкают, поле исчезает и возвращает всё обратно вспышкой.
+Щоб створити магнітне поле, потрібно витратити енергію, і вона залишається в полі, як у стисненій пружині. Коли коло розмикають, поле зникає і повертає все назад спалахом.
+To make a magnetic field energy must be spent, and it stays in the field as in a compressed spring. When the circuit is broken, the field vanishes and gives everything back in a flash.
+Um ein Magnetfeld aufzubauen, muss man Energie aufwenden, und sie bleibt im Feld wie in einer gespannten Feder. Öffnet man den Stromkreis, verschwindet das Feld und gibt alles in einem Blitz zurück.
+
+Сверхпроводящие катушки запасают энергию для энергосетей, а катушка зажигания копит её для искры.
+Надпровідні котушки запасають енергію для енергомереж, а котушка запалювання накопичує її для іскри.
+Superconducting coils store energy for power grids, and an ignition coil gathers it for a spark.
+Supraleitende Spulen speichern Energie für Stromnetze, und eine Zündspule sammelt sie für den Funken.
+
+Вдвое больше ток
+Удвічі більший струм
+Twice the current
+Doppelter Strom
+
+Энергия растёт как квадрат тока: вчетверо больше, чем при 4 А.
+Енергія зростає як квадрат струму: учетверо більше, ніж за 4 А.
+The energy grows as the square of the current: four times more than at 4 A.
+Die Energie wächst mit dem Quadrat des Stroms: viermal mehr als bei 4 A.
+
+Вдвое больше L
+Удвічі більша L
+Twice the L
+Doppeltes L
+
+Индуктивность входит без квадрата, и энергия только удвоилась.
+Індуктивність входить без квадрата, і енергія тільки подвоїлася.
+Inductance comes without a square, and the energy has only doubled.
+Die Induktivität steht ohne Quadrat, und die Energie hat sich nur verdoppelt.
+
+Наибольшая
+Найбільша
+The greatest
+Die größte
+
+200 джоулей: столько же нужно, чтобы поднять килограмм на 20 метров.
+200 джоулів: стільки ж потрібно, щоб підняти кілограм на 20 метрів.
+200 joules: as much as is needed to lift a kilogram 20 metres.
+200 Joule: So viel braucht man, um ein Kilogramm 20 Meter zu heben.
+
+Ток
+Струм
+Current
+Strom
+
+поле запасает энергию
+поле запасає енергію
+the field stores energy
+das Feld speichert Energie
+
+поле отдаёт энергию
+поле віддає енергію
+the field gives energy back
+das Feld gibt Energie ab
+
+пусто
+порожньо
+empty
+leer
+
+I, А
+I, А
+I, A
+I, A
+
+W, Дж
+W, Дж
+W, J
+W, J
+
+1 кг
+1 кг
+1 kg
+1 kg
+
+поднимет 1 кг на {0} м
+підніме 1 кг на {0} м
+lifts 1 kg by {0} m
+hebt 1 kg um {0} m
+
+Сейчас в поле
+Зараз у полі
+Now in the field
+Jetzt im Feld
+
+Поднимет 1 кг на
+Підніме 1 кг на
+Lifts 1 kg by
+Hebt 1 kg um
+
+м
+м
+m
+m

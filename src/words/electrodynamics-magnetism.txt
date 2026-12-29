@@ -1,0 +1,464 @@
+Вокруг тока возникает магнитное поле. Опилки и стрелка компаса выстраиваются вдоль его линий. У прямого провода это кольца, а если свернуть провод в катушку, поля витков сложатся, и получится магнит с двумя полюсами.
+Навколо струму виникає магнітне поле. Ошурки і стрілка компаса вишиковуються вздовж його ліній. У прямого дроту це кільця, а якщо згорнути дріт у котушку, поля витків додадуться, і вийде магніт із двома полюсами.
+A magnetic field appears round a current. Iron filings and a compass needle line up along its lines. Round a straight wire these are rings, but if the wire is rolled into a coil, the fields of the turns add up and make a magnet with two poles.
+Um einen Strom entsteht ein Magnetfeld. Eisenspäne und die Kompassnadel ordnen sich längs seiner Linien. Beim geraden Draht sind es Ringe, wickelt man ihn aber zur Spule, addieren sich die Felder der Windungen, und es entsteht ein Magnet mit zwei Polen.
+
+Электромагнитами поднимают металлолом, открывают домофонные двери и смотрят внутрь человека в томографе.
+Електромагнітами піднімають металобрухт, відчиняють домофонні двері й дивляться всередину людини в томографі.
+Electromagnets lift scrap metal, open entry-phone doors and look inside a person in a scanner.
+Elektromagnete heben Schrott, öffnen Türen mit Sprechanlage und schauen im Tomographen in den Menschen hinein.
+
+Провод
+Дріт
+Wire
+Draht
+
+Провод смотрит на тебя. Линии поля – кольца вокруг него, начала и конца у них нет.
+Дріт дивиться на тебе. Лінії поля – кільця навколо нього, початку й кінця в них немає.
+The wire looks at you. The field lines are rings round it, they have no beginning or end.
+Der Draht zeigt auf dich. Die Feldlinien sind Ringe um ihn, sie haben weder Anfang noch Ende.
+
+Повернуть ток
+Повернути струм
+Reverse the current
+Strom umkehren
+
+Ток потёк обратно, и стрелка компаса развернулась на 180°.
+Струм потік назад, і стрілка компаса розвернулася на 180°.
+The current flowed back, and the compass needle turned through 180°.
+Der Strom floss zurück, und die Kompassnadel drehte sich um 180°.
+
+Катушка
+Котушка
+Coil
+Spule
+
+Внутри катушки линии ровные и густые: поле почти одинаковое в каждой точке.
+Усередині котушки лінії рівні й густі: поле майже однакове в кожній точці.
+Inside the coil the lines are even and dense: the field is almost the same at every point.
+In der Spule sind die Linien gerade und dicht: Das Feld ist fast überall gleich.
+
+Ток
+Струм
+Current
+Strom
+
+А
+А
+A
+A
+
+Форма
+Форма
+Shape
+Form
+
+Виток
+Виток
+Single turn
+Windung
+
+Компас вправо
+Компас праворуч
+Compass right
+Kompass rechts
+
+Компас вверх
+Компас угору
+Compass up
+Kompass hoch
+
+Поле у компаса
+Поле біля компаса
+Field at the compass
+Feld am Kompass
+
+мкТл
+мкТл
+μT
+μT
+
+В сравнении с полем Земли
+Порівняно з полем Землі
+Compared with the Earth’s field
+Verglichen mit dem Erdfeld
+
+Точка на проводе
+Точка на дроті
+Dot on the wire
+Punkt am Draht
+
+ток идёт на нас
+струм іде на нас
+the current comes towards us
+der Strom fließt auf uns zu
+
+Крестик
+Хрестик
+Cross
+Kreuz
+
+ток идёт от нас
+струм іде від нас
+the current goes away from us
+der Strom fließt von uns weg
+
+Между полюсами магнита висит проводник. Пускаешь ток, и его выталкивает вбок: не к полюсам, а поперёк и тока, и поля. Меняешь направление тока – сила разворачивается. Картинку можно вращать.
+Між полюсами магніту висить провідник. Пускаєш струм, і його виштовхує вбік: не до полюсів, а впоперек і струму, і поля. Змінюєш напрямок струму – сила розвертається. Картинку можна обертати.
+A conductor hangs between the poles of a magnet. Switch on a current, and it is pushed aside: not to the poles but across both the current and the field. Change the direction of the current, and the force turns round. The picture can be turned.
+Zwischen den Polen eines Magneten hängt ein Leiter. Schaltest du Strom ein, wird er zur Seite gedrückt: nicht zu den Polen, sondern quer zu Strom und Feld. Änderst du die Stromrichtung, kehrt sich die Kraft um. Das Bild kann man drehen.
+
+Этой силой крутятся все электромоторы и дрожит диффузор динамика.
+Цією силою крутяться всі електромотори і тремтить дифузор динаміка.
+This force turns all electric motors and makes the cone of a loudspeaker tremble.
+Diese Kraft dreht alle Elektromotoren und lässt die Membran des Lautsprechers zittern.
+
+Ток вперёд
+Струм уперед
+Current forward
+Strom vorwärts
+
+Сила 1 Н. Направление подскажет левая рука: поле в ладонь, пальцы по току, большой палец покажет силу.
+Сила 1 Н. Напрямок підкаже ліва рука: поле в долоню, пальці за струмом, великий палець покаже силу.
+The force is 1 N. Your left hand shows the direction: the field into the palm, the fingers along the current, the thumb shows the force.
+Die Kraft ist 1 N. Die Richtung zeigt die linke Hand: das Feld in die Handfläche, die Finger längs des Stroms, der Daumen zeigt die Kraft.
+
+Ток назад
+Струм назад
+Current back
+Strom rückwärts
+
+Тот же ток в другую сторону: проводник отклонился в обратную сторону.
+Той самий струм в інший бік: провідник відхилився у зворотний бік.
+The same current the other way: the conductor moved the opposite way.
+Derselbe Strom andersherum: Der Leiter wich zur anderen Seite aus.
+
+Сильный магнит
+Сильний магніт
+Strong magnet
+Starker Magnet
+
+Поле вдвое больше, и сила вдвое больше.
+Поле вдвічі більше, і сила вдвічі більша.
+The field is twice as great, and so is the force.
+Das Feld ist doppelt so groß und die Kraft auch.
+
+Поле B
+Поле B
+Field B
+Feld B
+
+Тл
+Тл
+T
+T
+
+Длина в поле
+Довжина в полі
+Length in the field
+Länge im Feld
+
+см
+см
+cm
+cm
+
+Сила Ампера
+Сила Ампера
+Ampère force
+Ampere-Kraft
+
+Н
+Н
+N
+N
+
+Поднимет груз
+Підніме вантаж
+Lifts a load of
+Hebt eine Last von
+
+г
+г
+g
+g
+
+Направление
+Напрямок
+Direction
+Richtung
+
+вправо
+праворуч
+to the right
+nach rechts
+
+влево
+ліворуч
+to the left
+nach links
+
+силы нет
+сили немає
+no force
+keine Kraft
+
+На две стороны рамки сила Ампера действует в разные стороны, поэтому рамка поворачивается. Коллектор – разрезанное кольцо – каждые пол-оборота меняет направление тока, и рамка крутится без остановки.
+На дві сторони рамки сила Ампера діє в різні боки, тому рамка повертається. Колектор – розрізане кільце – кожні пів оберта змінює напрямок струму, і рамка крутиться без зупинки.
+The Ampère force acts on two sides of the loop in opposite directions, so the loop turns. The commutator, a cut ring, changes the direction of the current every half turn, and the loop turns without stopping.
+Auf zwei Seiten der Leiterschleife wirkt die Ampèrekraft in verschiedene Richtungen, daher dreht sie sich. Der Kommutator, ein geschlitzter Ring, kehrt jede halbe Umdrehung den Strom um, und die Schleife dreht sich ohne Halt.
+
+Это электродвигатель: он есть в вентиляторе, стиральной машине, электромобиле и дрели.
+Це електродвигун: він є у вентиляторі, пральній машині, електромобілі й дрилі.
+This is an electric motor: there is one in a fan, a washing machine, an electric car and a drill.
+Das ist ein Elektromotor: Es gibt ihn im Ventilator, in der Waschmaschine, im Elektroauto und in der Bohrmaschine.
+
+Без коллектора
+Без колектора
+Without a commutator
+Ohne Kommutator
+
+Ток всегда в одну сторону. Рамка доворачивается до положения равновесия, качается и замирает.
+Струм завжди в один бік. Рамка довертається до положення рівноваги, гойдається і завмирає.
+The current always goes one way. The loop turns to its equilibrium, swings and stops.
+Der Strom fließt immer in eine Richtung. Die Schleife dreht sich ins Gleichgewicht, pendelt und bleibt stehen.
+
+С коллектором
+З колектором
+With a commutator
+Mit Kommutator
+
+В нужный момент ток переключается, и рамка каждый раз проскакивает мёртвую точку.
+У потрібний момент струм перемикається, і рамка щоразу проскакує мертву точку.
+The current switches at the right moment, and the loop slips past the dead point every time.
+Im richtigen Moment schaltet der Strom um, und die Schleife kommt jedes Mal über den toten Punkt.
+
+Больше ток
+Більший струм
+More current
+Mehr Strom
+
+Момент вдвое больше, мотор раскручивается быстрее.
+Момент удвічі більший, мотор розкручується швидше.
+The torque is twice as great, the motor speeds up faster.
+Das Drehmoment ist doppelt so groß, der Motor kommt schneller auf Touren.
+
+Коллектор
+Колектор
+Commutator
+Kommutator
+
+Есть
+Є
+Yes
+Ja
+
+Нет
+Немає
+No
+Nein
+
+Момент сейчас
+Момент зараз
+Torque now
+Drehmoment jetzt
+
+мН·м
+мН·м
+mN·m
+mN·m
+
+Наибольший момент
+Найбільший момент
+Greatest torque
+Größtes Drehmoment
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+об/мин
+об/хв
+rpm
+U/min
+
+Магнитное поле смотрит от нас. Оно толкает летящую частицу всегда вбок, поэтому не разгоняет её, а заворачивает в круг. Быстрые и тяжёлые частицы идут по большому кругу, лёгкие по маленькому.
+Магнітне поле дивиться від нас. Воно штовхає частинку, що летить, завжди вбік, тому не розганяє її, а завертає в коло. Швидкі й важкі частинки йдуть великим колом, легкі маленьким.
+The magnetic field looks away from us. It always pushes a flying particle sideways, so it does not speed it up but turns it into a circle. Fast and heavy particles go in a large circle, light ones in a small one.
+Das Magnetfeld zeigt von uns weg. Es stößt ein fliegendes Teilchen immer zur Seite, macht es also nicht schneller, sondern lenkt es auf einen Kreis. Schnelle und schwere Teilchen laufen auf einem großen Kreis, leichte auf einem kleinen.
+
+Так удерживают плазму, измеряют массы атомов и заворачивают протоны в ускорителях. Полярное сияние – это частицы Солнца, пойманные полем Земли.
+Так утримують плазму, вимірюють маси атомів і завертають протони у прискорювачах. Полярне сяйво – це частинки Сонця, спіймані полем Землі.
+This is how plasma is held, the masses of atoms are measured and protons are turned in accelerators. The aurora is particles of the Sun caught by the Earth’s field.
+So hält man Plasma, misst Atommassen und lenkt Protonen in Beschleunigern. Polarlicht sind Teilchen der Sonne, die das Erdfeld eingefangen hat.
+
+Протон
+Протон
+Proton
+Das Proton
+
+Круг радиусом 10 см. Переключи на электрон: он в 1836 раз легче, крутится по крошечному кругу и в другую сторону.
+Коло радіусом 10 см. Перемкни на електрон: він у 1836 разів легший, крутиться крихітним колом і в інший бік.
+A circle with a radius of 10 cm. Switch to an electron: it is 1836 times lighter, goes in a tiny circle and the other way.
+Ein Kreis mit 10 cm Radius. Schalte auf das Elektron: Es ist 1836-mal leichter, läuft auf einem winzigen Kreis und andersherum.
+
+Сильное поле
+Сильне поле
+Strong field
+Starkes Feld
+
+Поле вчетверо сильнее, и круг вчетверо меньше.
+Поле вчетверо сильніше, і коло вчетверо менше.
+The field is four times stronger, and the circle four times smaller.
+Das Feld ist viermal stärker und der Kreis viermal kleiner.
+
+Быстрее
+Швидше
+Faster
+Schneller
+
+Скорость вдвое больше, радиус вдвое больше, а время одного оборота прежнее. На этом построен циклотрон.
+Швидкість удвічі більша, радіус удвічі більший, а час одного оберту той самий. На цьому побудовано циклотрон.
+The speed is twice as great, so is the radius, but the time of one turn is the same. The cyclotron is built on this.
+Die Geschwindigkeit ist doppelt so groß, der Radius auch, die Umlaufzeit aber dieselbe. Darauf beruht das Zyklotron.
+
+10⁶ м/с
+10⁶ м/с
+10⁶ m/s
+10⁶ m/s
+
+Частица
+Частинка
+Particle
+Teilchen
+
+Электрон
+Електрон
+Electron
+Das Elektron
+
+Альфа
+Альфа
+Alpha
+Alpha
+
+Радиус круга
+Радіус кола
+Radius of the circle
+Kreisradius
+
+мкм
+мкм
+μm
+μm
+
+Время оборота
+Час оберту
+Time of a turn
+Umlaufzeit
+
+нс
+нс
+ns
+ns
+
+Сила
+Сила
+Force
+Kraft
+
+не меняется
+не змінюється
+does not change
+ändert sich nicht
+
+Железо разбито на области, и каждая – маленький магнит. Обычно они смотрят кто куда и гасят друг друга. Внешнее поле разворачивает их в одну сторону. Убери поле – часть останется повёрнутой: железка стала магнитом.
+Залізо розбите на області, і кожна – маленький магніт. Зазвичай вони дивляться хто куди і гасять одна одну. Зовнішнє поле розвертає їх в один бік. Прибери поле – частина залишиться повернутою: залізо стало магнітом.
+Iron is divided into domains, and each is a small magnet. Usually they look every way and cancel each other. An external field turns them one way. Take the field away, and some stay turned: the iron has become a magnet.
+Eisen ist in Bezirke geteilt, und jeder ist ein kleiner Magnet. Gewöhnlich zeigen sie in alle Richtungen und löschen sich aus. Ein äußeres Feld dreht sie in eine Richtung. Nimm das Feld weg, und ein Teil bleibt gedreht: Das Eisen ist ein Magnet geworden.
+
+На этой памяти работают жёсткие диски и магнитные карты. А нагрев выше 770 °C стирает её полностью.
+На цій пам’яті працюють жорсткі диски й магнітні картки. А нагрівання понад 770 °C стирає її повністю.
+Hard disks and magnetic cards work on this memory. And heating above 770 °C wipes it completely.
+Auf diesem Gedächtnis beruhen Festplatten und Magnetkarten. Erhitzen über 770 °C löscht es ganz.
+
+Намагнитить
+Намагнітити
+Magnetise
+Magnetisieren
+
+Все области повернулись, железо усилило поле в тысячи раз.
+Усі області повернулися, залізо підсилило поле в тисячі разів.
+All the domains have turned, the iron has strengthened the field thousands of times.
+Alle Bezirke haben sich gedreht, das Eisen verstärkte das Feld tausendfach.
+
+Убрать поле
+Прибрати поле
+Remove the field
+Feld wegnehmen
+
+Железо намагнитили и поле убрали. Поля уже нет, а магнит остался: точка не вернулась в ноль. Это остаточная намагниченность.
+Залізо намагнітили і поле прибрали. Поля вже немає, а магніт залишився: точка не повернулася в нуль. Це залишкова намагніченість.
+The iron was magnetised and the field was removed. The field is gone, but the magnet is left: the point did not return to zero. This is residual magnetisation.
+Man magnetisierte das Eisen und nahm das Feld weg. Das Feld ist fort, der Magnet blieb: Der Punkt kehrte nicht zur Null zurück. Das ist die Restmagnetisierung.
+
+Прокалить
+Розжарити
+Make it red-hot
+Ausglühen
+
+Выше точки Кюри, 770 °C, тепловое движение сбивает порядок, и железо перестаёт быть магнитом.
+Вище за точку Кюрі, 770 °C, тепловий рух збиває порядок, і залізо перестає бути магнітом.
+Above the Curie point, 770 °C, thermal motion breaks the order, and iron stops being a magnet.
+Über der Curie-Temperatur, 770 °C, zerstört die Wärmebewegung die Ordnung, und Eisen ist kein Magnet mehr.
+
+Внешнее поле
+Зовнішнє поле
+External field
+Äußeres Feld
+
+Температура
+Температура
+Temperature
+Temperatur
+
+B железа
+B заліза
+B of the iron
+B des Eisens
+
+Намагниченность
+Намагніченість
+Magnetisation
+Magnetisierung
+
+Железо
+Залізо
+Iron
+Eisen
+
+не магнит: слишком горячо
+не магніт: надто гаряче
+not a magnet: too hot
+kein Magnet: zu heiß
+
+магнит
+магніт
+magnet
+Magnet
+
+почти не магнит
+майже не магніт
+hardly a magnet
+kaum ein Magnet
+
+До точки Кюри
+До точки Кюрі
+To the Curie point
+Bis zur Curie-Temperatur
+
+пройдена
+пройдено
+passed
+überschritten

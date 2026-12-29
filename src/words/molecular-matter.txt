@@ -1,0 +1,524 @@
+d \approx 3 \cdot 10^{-10}\ \text{м}
+d \approx 3 \cdot 10^{-10}\ \text{м}
+d \approx 3 \cdot 10^{-10}\ \text{m}
+d \approx 3 \cdot 10^{-10}\ \text{m}
+
+Приближай каплю воды. Сначала видно только гладкую воду, потом волос рядом с ней станет толстым, как бревно, потом появятся бактерия и вирус. И только при увеличении в десятки миллионов раз видно, что вода состоит из отдельных молекул.
+Наближай краплю води. Спочатку видно тільки гладку воду, потім волосина поруч із нею стане товстою, як колода, потім з’являться бактерія і вірус. І тільки за збільшення в десятки мільйонів разів видно, що вода складається з окремих молекул.
+Zoom in on a drop of water. At first only smooth water is seen, then a hair beside it becomes as thick as a log, then a bacterium and a virus appear. And only magnified tens of millions of times does water show that it consists of separate molecules.
+Zoome auf einen Wassertropfen. Zuerst sieht man nur glattes Wasser, dann wird ein Haar daneben dick wie ein Baumstamm, dann erscheinen ein Bakterium und ein Virus. Und erst bei zigmillionenfacher Vergrößerung sieht man, dass Wasser aus einzelnen Molekülen besteht.
+
+Такие картинки получают электронные и атомно-силовые микроскопы. Обычный световой микроскоп останавливается на бактериях.
+Такі картинки отримують електронні й атомно-силові мікроскопи. Звичайний світловий мікроскоп зупиняється на бактеріях.
+Such pictures are made by electron and atomic force microscopes. An ordinary light microscope stops at bacteria.
+Solche Bilder liefern Elektronen- und Rasterkraftmikroskope. Ein gewöhnliches Lichtmikroskop endet bei Bakterien.
+
+Волос
+Волосина
+Hair
+Haar
+
+Толщина волоса примерно 0,08 мм. В его ширине уместилось бы около 250 тысяч молекул воды.
+Товщина волосини приблизно 0,08 мм. У її ширині вмістилося б близько 250 тисяч молекул води.
+A hair is about 0.08 mm thick. About 250 thousand water molecules would fit across it.
+Ein Haar ist etwa 0,08 mm dick. Quer hinein passten etwa 250 Tausend Wassermoleküle.
+
+Бактерия
+Бактерія
+Bacterium
+Bakterium
+
+Два микрометра: это предел для обычного микроскопа.
+Два мікрометри: це межа для звичайного мікроскопа.
+Two micrometres: this is the limit for an ordinary microscope.
+Zwei Mikrometer: Das ist die Grenze für ein gewöhnliches Mikroskop.
+
+Молекулы
+Молекули
+Molecules
+Moleküle
+
+Каждая молекула воды: один атом кислорода и два водорода. Они всё время толкаются и дрожат.
+Кожна молекула води: один атом кисню і два водню. Вони весь час штовхаються і тремтять.
+Each water molecule has one oxygen atom and two hydrogen atoms. They push and tremble all the time.
+Jedes Wassermolekül hat ein Sauerstoffatom und zwei Wasserstoffatome. Sie stoßen sich ständig und zittern.
+
+Увеличение, степень десяти
+Збільшення, степінь десяти
+Magnification, power of ten
+Vergrößerung, Zehnerpotenz
+
+волос 0,08 мм
+волосина 0,08 мм
+hair 0.08 mm
+Haar 0,08 mm
+
+бактерия 2 мкм
+бактерія 2 мкм
+bacterium 2 μm
+Bakterium 2 μm
+
+вирус 0,1 мкм
+вірус 0,1 мкм
+virus 0.1 μm
+Virus 0,1 μm
+
+мм
+мм
+mm
+mm
+
+мкм
+мкм
+μm
+μm
+
+нм
+нм
+nm
+nm
+
+Увеличение
+Збільшення
+Magnification
+Vergrößerung
+
+Ширина картинки
+Ширина картинки
+Width of the picture
+Breite des Bildes
+
+м
+м
+m
+m
+
+Молекул по ширине
+Молекул по ширині
+Molecules across
+Moleküle in der Breite
+
+Моль – это порция вещества, в которой всегда одинаковое число частиц: 6,02·10²³. Но весит эта порция по-разному, потому что частицы разных веществ разные. Кубик показывает, сколько места она занимает.
+Моль – це порція речовини, у якій завжди однакове число частинок: 6,02·10²³. Але важить ця порція по-різному, бо частинки різних речовин різні. Кубик показує, скільки місця вона займає.
+A mole is a portion of a substance that always has the same number of particles: 6.02·10²³. But this portion weighs differently, because particles of different substances are different. The cube shows how much room it takes up.
+Ein Mol ist eine Portion Stoff, in der immer gleich viele Teilchen sind: 6,02·10²³. Diese Portion wiegt aber verschieden viel, weil die Teilchen verschiedener Stoffe verschieden sind. Der Würfel zeigt, wie viel Platz sie braucht.
+
+Химики отмеряют вещества молями, чтобы молекулам хватило пары для реакции.
+Хіміки відмірюють речовини молями, щоб молекулам вистачило пари для реакції.
+Chemists measure substances in moles so that every molecule finds a partner for the reaction.
+In der Chemie misst man Stoffe in Mol ab, damit jedes Molekül einen Partner für die Reaktion findet.
+
+Моль воды
+Моль води
+A mole of water
+Ein Mol Wasser
+
+18 граммов: это примерно столовая ложка. В ней 6·10²³ молекул.
+18 грамів: це приблизно столова ложка. У ній 6·10²³ молекул.
+18 grams: this is about a tablespoon. It holds 6·10²³ molecules.
+18 Gramm: Das ist etwa ein Esslöffel. Darin sind 6·10²³ Moleküle.
+
+Моль золота
+Моль золота
+A mole of gold
+Ein Mol Gold
+
+Частиц столько же, но атом золота в 11 раз тяжелее молекулы воды, поэтому 197 граммов.
+Частинок стільки ж, але атом золота в 11 разів важчий за молекулу води, тому 197 грамів.
+There are as many particles, but a gold atom is 11 times heavier than a water molecule, so 197 grams.
+Es sind gleich viele Teilchen, aber ein Goldatom ist 11-mal schwerer als ein Wassermolekül, daher 197 Gramm.
+
+Моль алюминия
+Моль алюмінію
+A mole of aluminium
+Ein Mol Aluminium
+
+27 граммов. Кубик чуть меньше, чем у золота по массе, но по размеру почти такой же: атомы у них близки по величине.
+27 грамів. За масою це менше, ніж у золота, але розмір кубика майже такий самий: атоми в них близькі за величиною.
+27 grams. This is less mass than gold has, but the cube is almost the same size: their atoms are close in size.
+27 Gramm. Das ist weniger Masse als bei Gold, aber der Würfel ist fast gleich groß: Ihre Atome sind ähnlich groß.
+
+Количество
+Кількість
+Amount
+Menge
+
+моль
+моль
+mole
+Mol
+
+Вещество
+Речовина
+Substance
+Stoff
+
+Вода
+Вода
+Water
+Wasser
+
+Соль
+Сіль
+Salt
+Salz
+
+Алюминий
+Алюміній
+Aluminium
+Aluminium
+
+Золото
+Золото
+Gold
+Gold
+
+{0} г
+{0} г
+{0} g
+{0} g
+
+{0} см
+{0} см
+{0} cm
+{0} cm
+
+Масса
+Маса
+Mass
+Masse
+
+г
+г
+g
+g
+
+Молярная масса
+Молярна маса
+Molar mass
+Molare Masse
+
+г/моль
+г/моль
+g/mol
+g/mol
+
+Число частиц
+Кількість частинок
+Number of particles
+Teilchenzahl
+
+На каждого жителя Земли
+На кожного жителя Землі
+For every person on the Earth
+Für jeden Menschen der Erde
+
+Большая пылинка дрожит и блуждает, хотя её никто не трогает. Её со всех сторон бьют невидимые молекулы, и удары слева и справа всё время немного не равны. Светлый след показывает её путь.
+Велика порошинка тремтить і блукає, хоча її ніхто не чіпає. Її з усіх боків б’ють невидимі молекули, і удари зліва і справа весь час трохи не рівні. Світлий слід показує її шлях.
+A large speck of dust trembles and wanders, though nobody touches it. Invisible molecules hit it from all sides, and the blows from the left and right are always slightly unequal. The light trail shows its path.
+Ein großes Staubkorn zittert und irrt umher, obwohl es niemand berührt. Unsichtbare Moleküle stoßen es von allen Seiten, und die Stöße von links und rechts sind immer etwas ungleich. Die helle Spur zeigt seinen Weg.
+
+По дрожанию пылинок Эйнштейн и Перрен в начале XX века доказали, что молекулы действительно существуют.
+За тремтінням порошинок Ейнштейн і Перрен на початку XX століття довели, що молекули справді існують.
+From the trembling of specks Einstein and Perrin proved at the beginning of the 20th century that molecules really exist.
+Am Zittern von Staubkörnern bewiesen Einstein und Perrin Anfang des 20. Jahrhunderts, dass es Moleküle wirklich gibt.
+
+Холодно
+Холодно
+Cold
+Kalt
+
+Молекулы движутся медленнее, толчки слабее, пылинка почти стоит.
+Молекули рухаються повільніше, поштовхи слабші, порошинка майже стоїть.
+The molecules move more slowly, the pushes are weaker, the speck almost stands still.
+Die Moleküle bewegen sich langsamer, die Stöße sind schwächer, das Staubkorn steht fast still.
+
+Горячо
+Гаряче
+Hot
+Heiß
+
+Удары чаще и сильнее, след пылинки разбегается дальше.
+Удари частіші й сильніші, слід порошинки розбігається далі.
+The blows are more frequent and stronger, the trail of the speck runs farther.
+Die Stöße sind häufiger und stärker, die Spur des Staubkorns läuft weiter auseinander.
+
+Крупная пылинка
+Велика порошинка
+Large speck
+Großes Staubkorn
+
+Ударов больше, они лучше гасят друг друга, а сама пылинка тяжелее. Поэтому крупные предметы не дрожат.
+Ударів більше, вони краще гасять одне одного, а сама порошинка важча. Тому великі предмети не тремтять.
+There are more blows, they cancel each other better, and the speck itself is heavier. That is why large objects do not tremble.
+Es gibt mehr Stöße, sie gleichen sich besser aus, und das Staubkorn selbst ist schwerer. Deshalb zittern große Gegenstände nicht.
+
+Температура
+Температура
+Temperature
+Temperatur
+
+К
+К
+K
+K
+
+Размер пылинки
+Розмір порошинки
+Size of the speck
+Größe des Staubkorns
+
+Ушла от начала на
+Пішла від початку на
+Moved from the start by
+Vom Anfang entfernt um
+
+Молекулы быстрее, чем при 300 К, в
+Молекули швидші, ніж за 300 К, у
+Molecules are faster than at 300 K by
+Moleküle schneller als bei 300 K
+
+Перегородку убрали, и вещества перемешиваются сами. Никто не гонит молекулы в чужую половину: они просто блуждают беспорядочно, поэтому рано или поздно распределяются поровну.
+Перегородку прибрали, і речовини перемішуються самі. Ніхто не жене молекули в чужу половину: вони просто блукають безладно, тому рано чи пізно розподіляються порівну.
+The partition was taken away, and the substances mix by themselves. Nobody drives the molecules into the other half: they simply wander at random, so sooner or later they share the room equally.
+Die Trennwand ist weg, und die Stoffe mischen sich von selbst. Niemand treibt die Moleküle in die andere Hälfte: Sie irren einfach ungeordnet umher und verteilen sich daher früher oder später gleichmäßig.
+
+Диффузией распространяются запахи, засаливаются огурцы, а кислород попадает из лёгких в кровь.
+Дифузією поширюються запахи, засолюються огірки, а кисень потрапляє з легень у кров.
+Diffusion spreads smells, salts cucumbers and brings oxygen from the lungs into the blood.
+Durch Diffusion breiten sich Gerüche aus, salzen Gurken durch und gelangt Sauerstoff aus der Lunge ins Blut.
+
+Газ
+Газ
+Gas
+Gas
+
+В газе молекулы летят свободно, и запах заполняет комнату за минуты.
+У газі молекули летять вільно, і запах заповнює кімнату за хвилини.
+In a gas molecules fly freely, and a smell fills a room in minutes.
+Im Gas fliegen Moleküle frei, und ein Geruch füllt das Zimmer in Minuten.
+
+Жидкость
+Рідина
+Liquid
+Flüssigkeit
+
+В жидкости молекулам тесно: они толкаются на месте. Чернила в стакане расходятся часами.
+У рідині молекулам тісно: вони штовхаються на місці. Чорнило в склянці розходиться годинами.
+In a liquid molecules are crowded: they jostle in place. Ink in a glass spreads for hours.
+In einer Flüssigkeit ist es eng: Die Moleküle drängeln auf der Stelle. Tinte im Glas verteilt sich stundenlang.
+
+Нагреть
+Нагріти
+Heat it
+Erhitzen
+
+Чем выше температура, тем быстрее движение. Поэтому чай лучше заваривается в кипятке.
+Чим вища температура, тим швидший рух. Тому чай краще заварюється в окропі.
+The higher the temperature, the faster the motion. That is why tea brews better in boiling water.
+Je höher die Temperatur, desto schneller die Bewegung. Deshalb zieht Tee in kochendem Wasser besser.
+
+Среда
+Середовище
+Medium
+Medium
+
+Твёрдое тело
+Тверде тіло
+Solid
+Fester Körper
+
+место
+місце
+place
+Ort
+
+синих молекул
+синіх молекул
+blue molecules
+blaue Moleküle
+
+Перешли в чужую половину
+Перейшли в чужу половину
+Moved into the other half
+In die andere Hälfte gewandert
+
+При полном смешивании
+За повного змішування
+When fully mixed
+Bei voller Mischung
+
+Состояние
+Стан
+State
+Zustand
+
+перемешалось
+перемішалося
+mixed
+gemischt
+
+смешивается
+змішується
+mixing
+mischt sich
+
+Температура показывает, как быстро в среднем движутся молекулы. Нагреваешь – они мечутся быстрее. При −273,15 °C движение почти замирает: холоднее не бывает, поэтому отсюда считают кельвины.
+Температура показує, як швидко в середньому рухаються молекули. Нагріваєш – вони метушаться швидше. За −273,15 °C рух майже завмирає: холодніше не буває, тому звідси рахують кельвіни.
+Temperature shows how fast molecules move on average. Heat them, and they rush about faster. At −273.15 °C the motion almost stops: nothing can be colder, so kelvins are counted from here.
+Die Temperatur zeigt, wie schnell sich Moleküle im Mittel bewegen. Erhitzt man sie, rasen sie schneller umher. Bei −273,15 °C hört die Bewegung fast auf: Kälter geht es nicht, daher zählt man von hier die Kelvin.
+
+Вот почему в формулах газа всегда стоят кельвины, а не градусы Цельсия.
+Ось чому у формулах газу завжди стоять кельвіни, а не градуси Цельсія.
+That is why gas formulas always use kelvins and not degrees Celsius.
+Deshalb stehen in Gasformeln immer Kelvin und nicht Grad Celsius.
+
+Почти ноль
+Майже нуль
+Almost zero
+Fast null
+
+Молекулы едва шевелятся. Настоящий абсолютный нуль недостижим, к нему можно только приближаться.
+Молекули ледь ворушаться. Справжній абсолютний нуль недосяжний, до нього можна тільки наближатися.
+The molecules hardly stir. True absolute zero cannot be reached, one can only come nearer to it.
+Die Moleküle regen sich kaum. Den wahren absoluten Nullpunkt erreicht man nicht, man kann sich ihm nur nähern.
+
+Комната
+Кімната
+Room
+Zimmer
+
+20 °C. Молекулы воздуха летят в среднем быстрее 500 м/с: это скорость пули.
+20 °C. Молекули повітря летять у середньому швидше за 500 м/с: це швидкість кулі.
+20 °C. Air molecules fly faster than 500 m/s on average: this is the speed of a bullet.
+20 °C. Luftmoleküle fliegen im Mittel schneller als 500 m/s: So schnell ist eine Gewehrkugel.
+
+Вчетверо горячее
+Учетверо гарячіше
+Four times hotter
+Viermal so heiß
+
+Кельвинов вчетверо больше, энергия тоже, а скорость только вдвое: в энергии она в квадрате.
+Кельвінів учетверо більше, енергія теж, а швидкість тільки вдвічі: в енергії вона у квадраті.
+There are four times more kelvins, the energy too, but the speed only doubled: it is squared in the energy.
+Es sind viermal mehr Kelvin, viermal mehr Energie, aber nur doppelte Geschwindigkeit: In der Energie steht sie im Quadrat.
+
+0 К
+0 К
+0 K
+0 K
+
+1200 К
+1200 К
+1200 K
+1200 K
+
+По Цельсию
+За Цельсієм
+In Celsius
+In Celsius
+
+Средняя энергия молекулы
+Середня енергія молекули
+Mean energy of a molecule
+Mittlere Energie eines Moleküls
+
+Дж
+Дж
+J
+J
+
+Скорость молекул азота
+Швидкість молекул азоту
+Speed of nitrogen molecules
+Geschwindigkeit der Stickstoffmoleküle
+
+м/с
+м/с
+m/s
+m/s
+
+При нагреве атомы колеблются размашистее и занимают больше места, поэтому стержень удлиняется. На глаз это незаметно, так что картинка увеличена. Внизу пластинка из двух металлов: один удлиняется сильнее, и она изгибается.
+Під час нагрівання атоми коливаються розмашистіше і займають більше місця, тому стрижень довшає. На око це непомітно, тож картинку збільшено. Унизу пластинка з двох металів: один довшає сильніше, і вона вигинається.
+On heating atoms swing more widely and take up more room, so a rod gets longer. The eye cannot see this, so the picture is exaggerated. At the bottom is a strip of two metals: one lengthens more, and the strip bends.
+Beim Erhitzen schwingen die Atome weiter und brauchen mehr Platz, daher wird der Stab länger. Mit bloßem Auge sieht man das nicht, das Bild ist übertrieben. Unten ist ein Streifen aus zwei Metallen: Eines dehnt sich stärker, und der Streifen biegt sich.
+
+Из-за расширения на мостах делают зазоры, а провода летом провисают. Биметалл выключает утюг и чайник.
+Через розширення на мостах роблять проміжки, а дроти влітку провисають. Біметал вимикає праску і чайник.
+Because of expansion bridges have gaps, and wires sag in summer. A bimetal strip switches off an iron and a kettle.
+Wegen der Ausdehnung haben Brücken Fugen, und Leitungen hängen im Sommer durch. Bimetall schaltet Bügeleisen und Wasserkocher ab.
+
+Летний рельс
+Літня рейка
+Rail in summer
+Schiene im Sommer
+
+Рельс длиной 25 м от +20 до +40 °C вырастет на 6 мм. Без зазоров путь выгнуло бы.
+Рейка завдовжки 25 м від +20 до +40 °C виросте на 6 мм. Без проміжків колію вигнуло б.
+A rail 25 m long grows by 6 mm from +20 to +40 °C. Without gaps the track would buckle.
+Eine 25 m lange Schiene wächst von +20 bis +40 °C um 6 mm. Ohne Fugen würde sich das Gleis verbiegen.
+
+Алюминий расширяется вдвое сильнее стали.
+Алюміній розширюється вдвічі сильніше за сталь.
+Aluminium expands twice as much as steel.
+Aluminium dehnt sich doppelt so stark wie Stahl.
+
+Инвар
+Інвар
+Invar
+Invar
+
+Особый сплав железа с никелем почти не меняет длину. Из него делают точные приборы.
+Особливий сплав заліза з нікелем майже не змінює довжину. З нього роблять точні прилади.
+A special alloy of iron and nickel hardly changes its length. Precise instruments are made of it.
+Eine besondere Legierung aus Eisen und Nickel ändert ihre Länge kaum. Daraus baut man genaue Geräte.
+
+Материал
+Матеріал
+Material
+Material
+
+Сталь
+Сталь
+Steel
+Stahl
+
+{0} мм
+{0} мм
+{0} mm
+{0} mm
+
+медный сплав снизу
+мідний сплав знизу
+copper alloy below
+Kupferlegierung unten
+
+сталь сверху
+сталь зверху
+steel above
+Stahl oben
+
+контакт: чайник выключен
+контакт: чайник вимкнено
+contact: the kettle is off
+Kontakt: Wasserkocher ist aus
+
+контакта нет
+контакту немає
+no contact
+kein Kontakt
+
+Удлинение 25 м
+Видовження 25 м
+Extension of 25 m
+Verlängerung von 25 m
+
+Коэффициент α
+Коефіцієнт α
+Coefficient α
+Koeffizient α
+
+Длина
+Довжина
+Length
+Länge

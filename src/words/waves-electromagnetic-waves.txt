@@ -1,0 +1,844 @@
+\oint \vec E\,d\vec l = -\frac{d\Phi}{dt}, \qquad I_{см} = \varepsilon_0\frac{d\Phi_E}{dt}
+\oint \vec E\,d\vec l = -\frac{d\Phi}{dt}, \qquad I_{зм} = \varepsilon_0\frac{d\Phi_E}{dt}
+\oint \vec E\,d\vec l = -\frac{d\Phi}{dt}, \qquad I_{d} = \varepsilon_0\frac{d\Phi_E}{dt}
+\oint \vec E\,d\vec l = -\frac{d\Phi}{dt}, \qquad I_{V} = \varepsilon_0\frac{d\Phi_E}{dt}
+
+Меняющееся магнитное поле окружает себя кольцами электрического. А меняющееся электрическое – кольцами магнитного, будто между пластинами конденсатора тоже идёт ток. Кольца сильнее всего не тогда, когда поле большое, а когда оно быстро меняется.
+Змінне магнітне поле оточує себе кільцями електричного. А змінне електричне – кільцями магнітного, ніби між пластинами конденсатора теж іде струм. Кільця найсильніші не тоді, коли поле велике, а коли воно швидко змінюється.
+A changing magnetic field surrounds itself with rings of an electric one. And a changing electric field surrounds itself with rings of a magnetic one, as if a current went between the capacitor plates too. The rings are strongest not when the field is large but when it changes fast.
+Ein sich änderndes Magnetfeld umgibt sich mit Ringen eines elektrischen. Und ein sich änderndes elektrisches mit Ringen eines magnetischen, als flösse auch zwischen den Kondensatorplatten Strom. Die Ringe sind nicht dann am stärksten, wenn das Feld groß ist, sondern wenn es sich schnell ändert.
+
+Так поля рождают друг друга и бегут дальше уже без проводов: это и есть электромагнитная волна. На кольцах тока работает индукционная плита.
+Так поля народжують одне одного і біжать далі вже без дротів: це і є електромагнітна хвиля. На кільцях струму працює індукційна плита.
+So the fields give birth to each other and run on without any wires: this is an electromagnetic wave. An induction hob works on rings of current.
+So erzeugen die Felder einander und laufen ohne Drähte weiter: Das ist eine elektromagnetische Welle. Mit Stromringen arbeitet das Induktionskochfeld.
+
+Меняется B
+Змінюється B
+B changes
+B ändert sich
+
+Красный столб – магнитное поле. Золотые кольца – вихревое электрическое, у него нет ни начала, ни конца.
+Червоний стовп – магнітне поле. Золоті кільця – вихрове електричне, у нього немає ні початку, ні кінця.
+The red column is the magnetic field. The golden rings are a curled electric field, it has neither beginning nor end.
+Die rote Säule ist das Magnetfeld. Die goldenen Ringe sind ein elektrisches Wirbelfeld, es hat weder Anfang noch Ende.
+
+Меняется E
+Змінюється E
+E changes
+E ändert sich
+
+Проводов между пластинами нет, но магнитные кольца появляются и там. Это ток смещения.
+Дротів між пластинами немає, але магнітні кільця з’являються й там. Це струм зміщення.
+There are no wires between the plates, but magnetic rings appear there too. This is displacement current.
+Zwischen den Platten gibt es keine Drähte, aber magnetische Ringe entstehen auch dort. Das ist der Verschiebungsstrom.
+
+Не меняется
+Не змінюється
+It does not change
+Er bleibt gleich
+
+Поле есть, но постоянное, и колец нет.
+Поле є, але стале, і кілець немає.
+There is a field, but it is constant, and there are no rings.
+Es gibt ein Feld, aber es ist konstant, und Ringe fehlen.
+
+Что меняется
+Що змінюється
+What changes
+Was sich ändert
+
+Магнитное поле
+Магнітне поле
+Magnetic field
+Magnetfeld
+
+Электрическое поле
+Електричне поле
+Electric field
+Elektrisches Feld
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+Гц
+Гц
+Hz
+Hz
+
+период
+період
+period
+Umlaufzeit
+
+поле и кольца
+поле і кільця
+field and rings
+Feld und Ringe
+
+Поле сейчас
+Поле зараз
+Field now
+Feld jetzt
+
+Скорость изменения
+Швидкість зміни
+Speed of the change
+Änderungsgeschwindigkeit
+
+Кольца
+Кільця
+Rings
+Ringe
+
+исчезли
+зникли
+vanished
+verschwunden
+
+магнитные
+магнітні
+magnetic
+magnetische
+
+электрические
+електричні
+electric
+elektrische
+
+\vec a \ne 0 \Rightarrow \text{излучение}, \qquad P \sim \nu^4
+\vec a \ne 0 \Rightarrow \text{випромінювання}, \qquad P \sim \nu^4
+\vec a \ne 0 \Rightarrow \text{radiation}, \qquad P \sim \nu^4
+\vec a \ne 0 \Rightarrow \text{Strahlung}, \qquad P \sim \nu^4
+
+Заряд в антенне ходит вверх-вниз. Поле вокруг не успевает перестроиться сразу: новость о движении расходится со скоростью света. Поэтому от антенны отрываются волны. Сильнее всего они идут вбок, а вдоль антенны не идут совсем.
+Заряд в антені ходить угору-вниз. Поле навколо не встигає перебудуватися відразу: новина про рух розходиться зі швидкістю світла. Тому від антени відриваються хвилі. Найсильніше вони йдуть убік, а вздовж антени не йдуть зовсім.
+A charge in an antenna moves up and down. The field around has no time to rebuild at once: the news of the motion spreads at the speed of light. So waves break away from the antenna. They are strongest to the sides, and along the antenna there are none at all.
+Eine Ladung in der Antenne geht auf und ab. Das Feld ringsum kann sich nicht sofort umbauen: Die Nachricht von der Bewegung breitet sich mit Lichtgeschwindigkeit aus. Deshalb lösen sich Wellen von der Antenne. Am stärksten sind sie zur Seite, längs der Antenne gibt es gar keine.
+
+Так работают антенна телефона, роутер и радиомачта. А небо голубое потому, что короткие волны излучаются гораздо сильнее длинных.
+Так працюють антена телефону, роутер і радіощогла. А небо блакитне тому, що короткі хвилі випромінюються набагато сильніше за довгі.
+A phone antenna, a router and a radio mast work like this. And the sky is blue because short waves are radiated much more strongly than long ones.
+So arbeiten Handyantenne, Router und Funkmast. Und der Himmel ist blau, weil kurze Wellen viel stärker abgestrahlt werden als lange.
+
+Длинная волна
+Довга хвиля
+Long wave
+Lange Welle
+
+Частота низкая, волны редкие, и мощность совсем небольшая.
+Частота низька, хвилі рідкі, і потужність зовсім невелика.
+The frequency is low, the waves are sparse, and the power is quite small.
+Die Frequenz ist niedrig, die Wellen sind selten, und die Leistung ist sehr klein.
+
+Короткая волна
+Коротка хвиля
+Short wave
+Kurze Welle
+
+Частота выше в 2,6 раза, а излучённая мощность выросла в 44 раза!
+Частота вища у 2,6 раза, а випромінена потужність зросла в 44 рази!
+The frequency is 2.6 times higher, but the radiated power has grown 44 times!
+Die Frequenz ist 2,6-mal höher, die abgestrahlte Leistung wuchs aber auf das 44-Fache!
+
+Заряд стоит
+Заряд стоїть
+Charge at rest
+Ladung in Ruhe
+
+Поле есть, но оно неподвижно. Без ускорения волн нет.
+Поле є, але воно нерухоме. Без прискорення хвиль немає.
+There is a field, but it does not move. Without acceleration there are no waves.
+Es gibt ein Feld, aber es bewegt sich nicht. Ohne Beschleunigung keine Wellen.
+
+Длина волны
+Довжина хвилі
+Wavelength
+Die Wellenlänge
+
+м
+м
+m
+m
+
+Заряд
+Заряд
+Charge
+Ladung
+
+Колеблется
+Коливається
+Oscillates
+Schwingt
+
+Стоит
+Стоїть
+At rest
+In Ruhe
+
+λ = {0} м
+λ = {0} м
+λ = {0} m
+λ = {0} m
+
+куда излучает
+куди випромінює
+where it radiates
+wohin sie strahlt
+
+МГц
+МГц
+MHz
+MHz
+
+Излучённая мощность
+Випромінена потужність
+Radiated power
+Abgestrahlte Leistung
+
+×{0} от волны 100 м
+×{0} від хвилі 100 м
+×{0} of the 100 m wave
+×{0} der 100-m-Welle
+
+Вдоль антенны
+Уздовж антени
+Along the antenna
+Längs der Antenne
+
+не излучает
+не випромінює
+does not radiate
+strahlt nicht
+
+Слева передатчик, справа приёмник. Красные стрелки – электрическое поле, синие – магнитное, они всегда под прямым углом. Поставь на пути металл, стекло или решётку и смотри, что дойдёт. Картинку можно вращать.
+Ліворуч передавач, праворуч приймач. Червоні стрілки – електричне поле, сині – магнітне, вони завжди під прямим кутом. Постав на шляху метал, скло або ґратку і дивися, що дійде. Картинку можна обертати.
+On the left is a transmitter, on the right a receiver. Red arrows are the electric field, blue ones the magnetic field, they are always at a right angle. Put metal, glass or a grid in the way and see what gets through. The picture can be turned.
+Links ist ein Sender, rechts ein Empfänger. Rote Pfeile sind das elektrische Feld, blaue das magnetische, sie stehen immer im rechten Winkel. Stelle Metall, Glas oder ein Gitter in den Weg und sieh, was ankommt. Das Bild kann man drehen.
+
+Дверца микроволновки – решётка: свет проходит, а волны длиной 12 см нет. Поляризационные очки работают так же.
+Дверцята мікрохвильовки – ґратка: світло проходить, а хвилі завдовжки 12 см ні. Поляризаційні окуляри працюють так само.
+The door of a microwave oven is a grid: light passes, but waves 12 cm long do not. Polarising glasses work in the same way.
+Die Tür der Mikrowelle ist ein Gitter: Licht geht durch, 12 cm lange Wellen nicht. Eine Polarisationsbrille arbeitet genauso.
+
+Металл
+Метал
+Metal
+Metall
+
+Электроны металла гасят волну и отражают её. Поэтому в лифте нет связи.
+Електрони металу гасять хвилю і відбивають її. Тому в ліфті немає зв’язку.
+The electrons of the metal cancel the wave and reflect it. That is why there is no signal in a lift.
+Die Elektronen des Metalls löschen die Welle und werfen sie zurück. Deshalb hat man im Aufzug keinen Empfang.
+
+Решётка вдоль E
+Ґратка вздовж E
+Grid along E
+Gitter längs E
+
+Поле гоняет электроны вдоль прутьев, и волна отражается. Не проходит!
+Поле ганяє електрони вздовж прутів, і хвиля відбивається. Не проходить!
+The field drives electrons along the bars, and the wave is reflected. It does not pass!
+Das Feld treibt Elektronen längs der Stäbe, und die Welle wird reflektiert. Sie geht nicht durch!
+
+Решётка поперёк
+Ґратка впоперек
+Grid across
+Gitter quer
+
+Поперёк прутьев электронам бежать некуда, и волна проходит. Значит, волна поперечная.
+Упоперек прутів електронам бігти нікуди, і хвиля проходить. Отже, хвиля поперечна.
+Across the bars the electrons have nowhere to run, and the wave passes. So the wave is transverse.
+Quer zu den Stäben können die Elektronen nirgends hin, und die Welle geht durch. Also ist die Welle transversal.
+
+На пути
+На шляху
+In the way
+Im Weg
+
+Ничего
+Нічого
+Nothing
+Nichts
+
+Стекло
+Скло
+Glass
+Glas
+
+Прутья вдоль E
+Прути вздовж E
+Bars along E
+Stäbe längs E
+
+Прутья поперёк
+Прути впоперек
+Bars across E
+Stäbe quer
+
+мм
+мм
+mm
+mm
+
+отразилась
+відбилася
+reflected
+reflektiert
+
+передатчик
+передавач
+transmitter
+Sender
+
+Дошло энергии
+Дійшло енергії
+Energy that got through
+Angekommene Energie
+
+Отразилось
+Відбилося
+Reflected
+Reflektiert
+
+ГГц
+ГГц
+GHz
+GHz
+
+Радио, тепло, свет и рентген – одно и то же. Отличается только длина волны. Веди ползунок слева направо: волны становятся короче, а энергия каждой порции растёт. Видимый свет – тонкая полоска посередине.
+Радіо, тепло, світло і рентген – те саме. Відрізняється тільки довжина хвилі. Веди повзунок зліва направо: хвилі стають коротшими, а енергія кожної порції зростає. Видиме світло – тонка смужка посередині.
+Radio, heat, light and X-rays are one and the same thing. Only the wavelength is different. Move the slider from left to right: the waves get shorter, and the energy of each portion grows. Visible light is a thin strip in the middle.
+Radio, Wärme, Licht und Röntgenstrahlen sind dasselbe. Nur die Wellenlänge ist verschieden. Schiebe den Regler von links nach rechts: Die Wellen werden kürzer, und die Energie jeder Portion wächst. Sichtbares Licht ist ein schmaler Streifen in der Mitte.
+
+Длинные волны обходят дома, инфракрасные чувствуются теплом, ультрафиолет даёт загар, а гамма-лучи проходят сквозь стену.
+Довгі хвилі обходять будинки, інфрачервоні відчуваються теплом, ультрафіолет дає засмагу, а гамма-промені проходять крізь стіну.
+Long waves go round houses, infrared is felt as heat, ultraviolet gives a tan, and gamma rays pass through a wall.
+Lange Wellen gehen um Häuser herum, Infrarot spürt man als Wärme, Ultraviolett bräunt, und Gammastrahlen gehen durch die Wand.
+
+Микроволновка
+Мікрохвильовка
+Microwave oven
+Mikrowelle
+
+12 см. Волна раскачивает молекулы воды, и еда греется.
+12 см. Хвиля розгойдує молекули води, і їжа гріється.
+12 cm. The wave swings water molecules, and food gets hot.
+12 cm. Die Welle bringt Wassermoleküle ins Schwingen, und das Essen wird warm.
+
+Зелёный свет
+Зелене світло
+Green light
+Grünes Licht
+
+0,54 микрона. На эти волны глаз чувствительнее всего.
+0,54 мікрона. До цих хвиль око найчутливіше.
+0.54 of a micron. The eye is most sensitive to these waves.
+0,54 Mikrometer. Für diese Wellen ist das Auge am empfindlichsten.
+
+Рентген
+Рентген
+X-rays
+Röntgen
+
+Волна размером с атом. Проходит сквозь мышцы, но застревает в костях.
+Хвиля завбільшки з атом. Проходить крізь м’язи, але застрягає в кістках.
+A wave the size of an atom. It passes through muscles but gets stuck in bones.
+Eine Welle von der Größe eines Atoms. Sie geht durch Muskeln, bleibt aber in Knochen stecken.
+
+Длина волны, степень 10
+Довжина хвилі, степінь 10
+Wavelength, power of 10
+Wellenlänge, Potenz von 10
+
+радио
+радіо
+radio
+Radio
+
+антенна
+антена
+antenna
+Antenne
+
+радио, телевидение, связь
+радіо, телебачення, зв’язок
+radio, television, communication
+Radio, Fernsehen, Funk
+
+микроволны
+мікрохвилі
+microwaves
+Mikrowellen
+
+магнетрон
+магнетрон
+magnetron
+Magnetron
+
+СВЧ-печь, Wi-Fi, радар
+мікрохвильовка, Wi-Fi, радар
+microwave oven, Wi-Fi, radar
+Mikrowelle, WLAN, Radar
+
+инфракрасные
+інфрачервоні
+infrared
+Infrarot
+
+всё тёплое
+усе тепле
+everything warm
+alles Warme
+
+пульт, тепловизор, обогрев
+пульт, тепловізор, обігрів
+remote control, thermal camera, heating
+Fernbedienung, Wärmebild, Heizen
+
+свет
+світло
+light
+Licht
+
+Солнце, лампа
+Сонце, лампа
+Sun, lamp
+Sonne, Lampe
+
+зрение, фото
+зір, фото
+sight, photos
+Sehen, Fotos
+
+ультрафиолет
+ультрафіолет
+ultraviolet
+Ultraviolett
+
+Солнце, ртутная лампа
+Сонце, ртутна лампа
+Sun, mercury lamp
+Sonne, Quecksilberlampe
+
+загар, обеззараживание
+засмага, знезараження
+tan, disinfection
+Bräune, Entkeimung
+
+рентген
+рентген
+X-rays
+Röntgen
+
+рентгеновская трубка
+рентгенівська трубка
+X-ray tube
+Röntgenröhre
+
+снимки костей, кристаллы
+знімки кісток, кристали
+pictures of bones, crystals
+Bilder von Knochen, Kristalle
+
+гамма
+гамма
+gamma
+Gamma
+
+ядра атомов
+ядра атомів
+atomic nuclei
+Atomkerne
+
+лечение опухолей
+лікування пухлин
+treatment of tumours
+Behandlung von Tumoren
+
+УФ
+УФ
+UV
+UV
+
+1 км
+1 км
+1 km
+1 km
+
+1 м
+1 м
+1 m
+1 m
+
+1 мм
+1 мм
+1 mm
+1 mm
+
+1 мкм
+1 мкм
+1 μm
+1 μm
+
+1 нм
+1 нм
+1 nm
+1 nm
+
+стадион
+стадіон
+stadium
+Stadion
+
+дом
+будинок
+house
+Haus
+
+человек
+людина
+person
+Mensch
+
+монета
+монета
+coin
+Münze
+
+песчинка
+піщинка
+grain of sand
+Sandkorn
+
+волос
+волосина
+hair
+Haar
+
+клетка
+клітина
+cell
+Zelle
+
+бактерия
+бактерія
+bacterium
+Bakterium
+
+вирус
+вірус
+virus
+Virus
+
+молекула
+молекула
+molecule
+Molekül
+
+атом
+атом
+atom
+Atom
+
+меньше атома
+менше за атом
+smaller than an atom
+kleiner als ein Atom
+
+ядро
+ядро
+nucleus
+Kern
+
+размером как
+завбільшки як
+the size of
+so groß wie
+
+откуда
+звідки
+comes from
+woher
+
+где пригодится
+де знадобиться
+used for
+wozu
+
+Вид
+Вид
+Kind
+Art
+
+км
+км
+km
+km
+
+см
+см
+cm
+cm
+
+мкм
+мкм
+μm
+μm
+
+нм
+нм
+nm
+nm
+
+Энергия кванта
+Енергія кванта
+Energy of a quantum
+Energie eines Quants
+
+эВ
+еВ
+eV
+eV
+
+Голос колеблется слишком медленно, чтобы антенна могла его излучить. Поэтому его сажают на быструю волну: меняют её высоту или частоту. Приёмник настраивается на эту волну, отрезает быстрое дрожание и достаёт голос обратно.
+Голос коливається надто повільно, щоб антена могла його випромінити. Тому його садять на швидку хвилю: змінюють її висоту або частоту. Приймач налаштовується на цю хвилю, відрізає швидке тремтіння і дістає голос назад.
+A voice vibrates too slowly for an antenna to radiate it. So it is put on a fast wave: the height or the frequency of the wave is changed. A receiver tunes to this wave, cuts off the fast trembling and gets the voice back.
+Eine Stimme schwingt zu langsam, als dass eine Antenne sie abstrahlen könnte. Deshalb setzt man sie auf eine schnelle Welle: Man ändert deren Höhe oder Frequenz. Der Empfänger stellt sich auf diese Welle ein, schneidet das schnelle Zittern ab und holt die Stimme zurück.
+
+Так работают радио, рация, Bluetooth и сотовая связь. Станции не мешают друг другу, потому что у каждой своя несущая частота.
+Так працюють радіо, рація, Bluetooth і стільниковий зв’язок. Станції не заважають одна одній, бо в кожної своя несна частота.
+Radio, walkie-talkies, Bluetooth and mobile phones work like this. Stations do not disturb each other because each has its own carrier frequency.
+So arbeiten Radio, Funkgerät, Bluetooth und Mobilfunk. Die Sender stören einander nicht, weil jeder seine eigene Trägerfrequenz hat.
+
+Меняется высота волны. По контуру видно голос.
+Змінюється висота хвилі. За контуром видно голос.
+The height of the wave changes. Its outline shows the voice.
+Die Höhe der Welle ändert sich. Am Umriss sieht man die Stimme.
+
+Высота одна и та же, меняется частота. Помехи портят высоту, поэтому FM звучит чище.
+Висота та сама, змінюється частота. Завади псують висоту, тому FM звучить чистіше.
+The height is the same, the frequency changes. Interference spoils the height, so FM sounds cleaner.
+Die Höhe bleibt gleich, die Frequenz ändert sich. Störungen verderben die Höhe, daher klingt FM sauberer.
+
+Мимо станции
+Повз станцію
+Past the station
+Neben dem Sender
+
+Контур приёмника настроен на другую частоту. Слышен только шум.
+Контур приймача налаштований на іншу частоту. Чути тільки шум.
+The circuit of the receiver is tuned to another frequency. Only noise is heard.
+Der Kreis des Empfängers ist auf eine andere Frequenz eingestellt. Man hört nur Rauschen.
+
+Глубина
+Глибина
+Depth
+Tiefe
+
+Способ
+Спосіб
+Way
+Art
+
+AM: высота
+AM: висота
+AM: height
+AM: Höhe
+
+FM: частота
+FM: частота
+FM: frequency
+FM: Frequenz
+
+Настройка приёмника
+Налаштування приймача
+Tuning of the receiver
+Einstellung des Empfängers
+
+голос
+голос
+voice
+Stimme
+
+волна: меняется частота
+хвиля: змінюється частота
+wave: the frequency changes
+Welle: Frequenz ändert sich
+
+волна: меняется высота
+хвиля: змінюється висота
+wave: the height changes
+Welle: Höhe ändert sich
+
+в динамике
+у динаміку
+in the speaker
+im Lautsprecher
+
+диктор
+диктор
+announcer
+Ansage
+
+Приём
+Приймання
+Reception
+Empfang
+
+есть
+є
+yes
+ja
+
+нет, другая частота
+немає, інша частота
+none, another frequency
+keiner, andere Frequenz
+
+Сила сигнала
+Сила сигналу
+Signal strength
+Signalstärke
+
+Высота волны
+Висота хвилі
+Height of the wave
+Höhe der Welle
+
+постоянная
+стала
+constant
+konstant
+
+меняется на {0} %
+змінюється на {0} %
+changes by {0} %
+ändert sich um {0} %
+
+Радар посылает короткий импульс и ждёт эхо. Волна летит со скоростью света, и по времени легко найти расстояние. А телевизор складывает картинку из точек трёх цветов: чем больше строк, тем чётче.
+Радар посилає короткий імпульс і чекає на відлуння. Хвиля летить зі швидкістю світла, і за часом легко знайти відстань. А телевізор складає картинку з точок трьох кольорів: чим більше рядків, тим чіткіше.
+A radar sends a short pulse and waits for the echo. The wave flies at the speed of light, and the time easily gives the distance. And a television makes up its picture of points of three colours: the more lines, the clearer it is.
+Ein Radar sendet einen kurzen Impuls und wartet auf das Echo. Die Welle fliegt mit Lichtgeschwindigkeit, und aus der Zeit findet man leicht den Abstand. Ein Fernseher setzt das Bild aus Punkten dreier Farben zusammen: Je mehr Zeilen, desto schärfer.
+
+Радары ведут самолёты, предупреждают о ливне и помогают машине не врезаться. Экран телефона устроен так же, как телевизор.
+Радари ведуть літаки, попереджають про зливу і допомагають машині не врізатися. Екран телефону влаштований так само, як телевізор.
+Radars guide planes, warn of heavy rain and help a car not to crash. A phone screen is made in the same way as a television.
+Radare leiten Flugzeuge, warnen vor Starkregen und helfen dem Auto, Unfälle zu vermeiden. Der Handybildschirm ist wie ein Fernseher gebaut.
+
+Самолёт
+Літак
+Plane
+Flugzeug
+
+Эхо вернулось через тысячную долю секунды: до самолёта 150 км.
+Відлуння повернулося через тисячну частку секунди: до літака 150 км.
+The echo came back in a thousandth of a second: the plane is 150 km away.
+Das Echo kam nach einer Tausendstelsekunde zurück: Das Flugzeug ist 150 km entfernt.
+
+Далеко
+Далеко
+Far
+Weit weg
+
+Время больше, и эхо гораздо слабее: оно падает как четвёртая степень расстояния.
+Час більший, і відлуння набагато слабше: воно падає як четвертий степінь відстані.
+The time is longer, and the echo is much weaker: it falls as the fourth power of the distance.
+Die Zeit ist länger und das Echo viel schwächer: Es sinkt mit der vierten Potenz des Abstands.
+
+Экран: 16 строк
+Екран: 16 рядків
+Screen: 16 lines
+Bildschirm: 16 Zeilen
+
+Строк мало, видны отдельные точки. Каждая состоит из красной, зелёной и синей полоски.
+Рядків мало, видно окремі точки. Кожна складається з червоної, зеленої і синьої смужки.
+There are few lines, separate points are seen. Each consists of a red, a green and a blue strip.
+Es sind wenige Zeilen, man sieht einzelne Punkte. Jeder besteht aus einem roten, einem grünen und einem blauen Streifen.
+
+Что показать
+Що показати
+What to show
+Was zeigen
+
+Радар
+Радар
+Radar
+Radar
+
+Экран
+Екран
+Screen
+Schirm
+
+До самолёта
+До літака
+To the plane
+Bis zum Flugzeug
+
+Строк на экране
+Рядків на екрані
+Lines on the screen
+Zeilen auf dem Bildschirm
+
+одна точка
+одна точка
+one point
+ein Punkt
+
+Точек на экране
+Точок на екрані
+Points on the screen
+Punkte auf dem Schirm
+
+Строк
+Рядків
+Lines
+Zeilen
+
+В экране Full HD
+В екрані Full HD
+In a Full HD screen
+In einem Full-HD-Bildschirm
+
+2 073 600 точек
+2 073 600 точок
+2 073 600 points
+2 073 600 Punkte
+
+{0} км
+{0} км
+{0} km
+{0} km
+
+t, мс
+t, мс
+t, ms
+t, ms
+
+сигнал
+сигнал
+signal
+Signal
+
+Эхо вернётся через
+Відлуння повернеться через
+The echo returns in
+Das Echo kommt zurück nach
+
+мс
+мс
+ms
+ms
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+Эхо слабее, чем с 20 км
+Відлуння слабше, ніж із 20 км
+Echo weaker than from 20 km
+Echo schwächer als aus 20 km

@@ -1,0 +1,1856 @@
+# electrostatics/1 Elektrische Ladung
+< Jeder Stoff besteht aus Atomen. In der Mitte des Atoms ist ein positiver Kern, um ihn herum negative Elektronen. Meist sind die Ladungen gleich groß, und das Atom ist insgesamt neutral.
+Es gibt zwei Arten elektrischer Ladung: positive und negative. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an.
+Jede Ladung besteht aus einer ganzen Zahl von Elementarladungen. Kleiner als die Ladung des Elektrons ist sie bei einem freien Teilchen nie.
+$ q = N e | $q$ ist die Ladung, C; $e = 1,6 \cdot 10^{-19}\ \text{C}$; $N$ ist eine ganze Zahl
+Reibt man Körper aneinander, gehen Elektronen von einem zum anderen über. Ladungen werden dabei nicht erzeugt, nur getrennt. In einem abgeschlossenen System bleibt die Gesamtladung erhalten.
+$ q_1 + q_2 = const | Ladungserhaltungssatz
+* Drei Arten, einen Körper aufzuladen
+Durch Reibung: Elektronen gehen von einem Körper zum anderen über. Durch Berührung: Die Ladung teilt sich auf die Körper auf. Durch Influenz: Man nähert einen geladenen Körper einem Leiter, und die freien Elektronen darin verschieben sich.
+* Leiter und Isolatoren
+In Leitern wie Metallen, Salzwasser und dem menschlichen Körper gibt es freie Ladungen. In Isolatoren wie Glas, Gummi und trockener Luft sind die Ladungen gebunden und können sich nur wenig verschieben.
+* Elektroskop
+Ein Stab mit zwei leichten Blättchen. Berührt man ihn mit einem geladenen Körper, erhalten die Blättchen gleiche Ladung und spreizen sich. Je größer die Ladung, desto größer der Winkel.
+* Versuch von Millikan
+Winzige Öltropfen hielt man mit einem elektrischen Feld in der Luft. Aus dem Gleichgewicht von Schwerkraft und elektrischer Kraft fand man ihre Ladungen. Alle waren Vielfache einer Zahl, der Ladung des Elektrons.
+$ mg = qE | Gleichgewicht eines geladenen Tropfens im Feld
+* Woher das Wort kommt
+Thales von Milet beschrieb vor etwa 2500 Jahren, wie geriebener Bernstein Flaum anzieht. Bernstein heißt auf Griechisch „Elektron“. Davon stammen alle Wörter dieses Abschnitts.
+* Woraus ein Atom besteht
+1911 richtete Rutherford Alphateilchen auf eine dünne Goldfolie. Fast alle gingen hindurch, einige wenige prallten zurück. Also sitzt die positive Ladung in einem winzigen Kern, und ringsum ist fast nur leerer Raum.
+Im Kern sind Protonen und Neutronen. Die Zahl der Protonen bestimmt das Element. Atome eines Elements mit verschiedener Neutronenzahl heißen Isotope.
+$ q_\text{K} = Z e, \qquad N = A - Z | Kernladung und Zahl der Neutronen; $Z$ ist die Ordnungszahl, $A$ die Massenzahl
+* Warum ein ungeladenes Papierstück angezogen wird
+Neben dem Stab verschieben sich die Ladungen im Papier: Das andere Vorzeichen ist näher, das gleiche weiter weg. Das nahe wird stärker angezogen, als das ferne abgestoßen wird, und das Papier fliegt zum Stab.
+* Mit dem Finger aufladen
+Man nähert einen geladenen Stab der Kugel eines Elektrometers und berührt sie mit dem Finger. Ein Teil der Ladungen fließt in die Erde. Man nimmt den Finger weg, dann den Stab: Die Kugel trägt das entgegengesetzte Vorzeichen, obwohl der Stab sie nicht berührt hat.
+! Ein Körper wird nicht positiv, weil er Protonen erhält, sondern weil er Elektronen verliert.
+@ 7, 23, 40 | 23
+& Ladung
+| q = Ne | die Ladung jedes Körpers ist ein Vielfaches der Elementarladung
+| N = \frac{q}{e} | wie viele Elektronen zu viel oder zu wenig sind
+| q_1 + q_2 + ... = const | abgeschlossenes System
+| q = \frac{q_1 + q_2}{2} | gleiche Kugeln berührten sich und trennten sich
+& Atom
+| q_\text{K} = Ze | Kernladung
+| A = Z + N | Protonen und Neutronen zusammen
+& Gleichgewicht im Feld
+| mg = qE | ein geladener Tropfen schwebt
+| N = \frac{mg}{eE} | Zahl der überschüssigen Elektronen auf ihm
+~ Wie viele Elektronen gingen auf den Stab über?
+: Die Ladung des Stabs sei –16 nC, also $1,6 \cdot 10^{-8}\ \text{C}$.
+: $N = \frac{1,6 \cdot 10^{-8}}{1,6 \cdot 10^{-19}} = 10^{11}$. Hundert Milliarden Elektronen, aber ihre gesamte Masse ist nur $9 \cdot 10^{-20}\ \text{kg}$, man kann sie nicht bemerken.
+~ Warum gelingen Versuche mit Reibungselektrizität im Winter leichter?
+: Im Winter ist die Luft im Haus trocken und leitet schlecht. Die Ladung bleibt lange auf Pullover und Haaren.
+: In feuchter Luft liegt auf Gegenständen ein dünner Wasserfilm, und die Ladung fließt schnell ab.
+? Zwei gleiche Kugeln mit den Ladungen 6 nC und –2 nC berührten sich und trennten sich. Welche Ladung hat nun jede?
+= 2 nC
+> Die Gesamtladung bleibt erhalten und teilt sich gleichmäßig auf.
+> $q = \frac{6 - 2}{2} = 2\ \text{nC}$
+? Ein Körper verlor $5 \cdot 10^{10}$ Elektronen. Finde seine Ladung in Nanocoulomb.
+= 8 nC
+> $q = Ne = 5 \cdot 10^{10} \cdot 1,6 \cdot 10^{-19} = 8 \cdot 10^{-9}\ \text{C}$, also 8 nC.
+? Wie viele überschüssige Elektronen hat ein Tropfen mit der Ladung $-4,8 \cdot 10^{-19}$ C?
+= 3
+> $N = \frac{4,8 \cdot 10^{-19}}{1,6 \cdot 10^{-19}} = 3$
+? Nach dem Kämmen zieht ein Kamm Papierstücke an. Was geschah mit ihm?
++ Elektronen gingen von den Haaren auf ihn über
+- Er verlor Protonen
+- In ihm entstanden neue Ladungen
+> Beim Reiben gehen Elektronen von einem Körper zum anderen über. Kamm und Haare erhalten gleich große Ladungen mit verschiedenen Vorzeichen.
+? Ein Tropfen der Masse $3,2 \cdot 10^{-15}$ kg schwebt im Feld der Stärke $10^5$ V/m. Wie viele überschüssige Elektronen trägt er? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2
+> Ladung: $q = \frac{3,2 \cdot 10^{-15} \cdot 10}{10^5} = 3,2 \cdot 10^{-19}\ \text{C}$.
+> $N = \frac{3,2 \cdot 10^{-19}}{1,6 \cdot 10^{-19}} = 2$
+? Man näherte einem ungeladenen Elektroskop einen geladenen Stab, ohne es zu berühren. Die Blättchen spreizten sich. Warum?
++ Die Ladungen im Elektroskop trennten sich
+- Die Ladung ging durch die Luft über
+- Die Blättchen wurden magnetisch
+> Das ist Influenz: Die Elektronen verschoben sich, und auf den Blättchen gibt es einen Überschuss eines Vorzeichens. Nimmst du den Stab weg, fallen die Blättchen zusammen.
+
+# electrostatics/2 Coulombsches Gesetz
+Zwei ruhende Punktladungen wirken aufeinander mit einer Kraft, die mit den Ladungen wächst und mit dem Abstand schnell sinkt.
+$ F = k \frac{|q_1| |q_2|}{r^2} | $k = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$; $r$ ist der Abstand, m
+Die Kraft wirkt entlang der Geraden durch beide Ladungen. Die Formel ähnelt dem Gravitationsgesetz, aber elektrische Kräfte sind unvergleichlich stärker und können auch abstoßen.
+In einem Stoff ist die Kraft $\varepsilon$-mal kleiner als im Vakuum. Die Zahl $\varepsilon$ heißt Dielektrizitätszahl. Für Wasser ist sie 81.
+* Wie das Gesetz entdeckt wurde
+Coulomb verdrillte einen dünnen Faden, an dem ein Stab mit einer geladenen Kugel hing. Aus dem Drehwinkel erfuhr er die Kraft. Um eine Ladung genau zu halbieren, berührte er die Kugel mit einer gleichen ungeladenen.
+* Wann die Formel gilt
+Die Ladungen müssen punktförmig sein, also viel kleiner als ihr Abstand, oder gleichmäßig geladene Kugeln. Bei Kugeln nimmt man den Abstand der Mittelpunkte.
+* Addition der Kräfte
+Bei mehreren Ladungen findet man die Kraft jeder einzeln, als gäbe es die anderen nicht, und addiert sie dann als Vektoren.
+$ \vec{F} = \vec{F}_1 + \vec{F}_2 + ... | Superpositionsprinzip
+* Verbindung mit der elektrischen Feldkonstante
+Den Koeffizienten $k$ schreibt man auch anders. Das ist in Formeln für Kondensatoren praktischer.
+$ k = \frac{1}{4 \pi \varepsilon_0} | $\varepsilon_0 = 8,85 \cdot 10^{-12}\ \text{F}/\text{m}$
+* Ein Militäringenieur
+Charles Coulomb baute Festungen und erforschte Reibung und das Verdrillen von Fäden. Die Waage mit verdrilltem Draht erfand er für andere Aufgaben. Gerade sie machte es 1785 möglich, winzige Kräfte zwischen Ladungen zu messen.
+* Wie man das Quadrat des Abstands sah
+Die Kugeln stießen sich ab, und der Faden drehte sich um 36°. Um sie auf den halben Abstand zu bringen, musste man den Faden auf 144° drehen. Der Winkel wuchs auf das Vierfache, also auch die Kraft.
+* Eine riesige Einheit
+Zwei Ladungen von je einem Coulomb würden sich in einem Meter Abstand mit 9 Milliarden Newton abstoßen. Deshalb hat man es in Versuchen mit Nano- und Mikrocoulomb zu tun. Praktisch ist das Coulomb beim Strom: So viel fließt bei 1 A in einer Sekunde.
+* Warum sich Salz in Wasser löst
+In Wasser ist die Kraft zwischen Ionen 81-mal schwächer als im Vakuum. Die Wärmebewegung reicht, um sie zu trennen. Deshalb löst sich Salz in Wasser, in Öl aber nicht.
+! Der Abstand steht im Quadrat: Verdoppelt man ihn, sinkt die Kraft auf ein Viertel.
+@ 54 | 23
+& Kraft
+| F = k\frac{|q_1||q_2|}{r^2} | im Vakuum und in Luft
+| F = k\frac{|q_1||q_2|}{\varepsilon r^2} | in einem Stoff
+| F = \frac{|q_1||q_2|}{4\pi \varepsilon_0 r^2} | über die elektrische Feldkonstante
+& Vergleich
+| \frac{F_2}{F_1} = \left(\frac{r_1}{r_2}\right)^2 | der Abstand wurde geändert, die Ladungen nicht
+| r = \sqrt{\frac{k|q_1||q_2|}{F}} | Abstand aus bekannter Kraft
+& Addition
+| F = F_1 \pm F_2 | Ladungen auf einer Geraden
+| F = \sqrt{F_1^2 + F_2^2} | Kräfte im rechten Winkel
+& Kugel am Faden
+| \tan \alpha = \frac{F}{mg} | $\alpha$ ist der Winkel des Fadens zur Senkrechten
+~ Wievielmal stärker ist die elektrische Kraft als die Gravitation?
+: Nehmen wir ein Proton und ein Elektron. Beide Kräfte sinken mit dem Quadrat des Abstands, er kürzt sich also im Verhältnis.
+: $\frac{F_\text{e}}{F_\text{G}} = \frac{k e^2}{G m_p m_e} \approx 2 \cdot 10^{39}$. Die Gravitation ist nur deshalb merklich, weil große Körper neutral sind, die Masse sich aber immer addiert.
+~ Wohin muss man eine dritte Ladung setzen, damit sie im Gleichgewicht ist?
+: Zwischen zwei gleichnamigen Ladungen wirken die Kräfte gegeneinander. Bedingung: $\frac{q_1}{x^2} = \frac{q_2}{(r - x)^2}$.
+: Zieh die Wurzel: $\frac{r - x}{x} = \sqrt{\frac{q_2}{q_1}}$. Bei $q_2 = 4q_1$ erhalten wir $x = \frac{r}{3}$, näher an der kleineren Ladung.
+? Die Ladungen 2 µC und 3 µC haben den Abstand 30 cm. Finde die Kraft.
+= 0,6 N
+> $F = 9 \cdot 10^9 \cdot \frac{2 \cdot 10^{-6} \cdot 3 \cdot 10^{-6}}{0,3^2} = 0,6\ \text{N}$
+? Zwei Ladungen von je 1 µC stoßen sich mit 0,9 N ab. Finde ihren Abstand in Zentimetern.
+= 10 cm
+> $r = \sqrt{\frac{9 \cdot 10^9 \cdot 10^{-12}}{0,9}} = 0,1\ \text{m}$
+> Das sind $0,1 \cdot 100 = 10\ \text{cm}$.
+? Eine Ladung wurde verdoppelt, die andere verdreifacht und der Abstand verdoppelt. Auf das Wievielfache wuchs die Kraft?
+= 1,5
+> $\frac{2 \cdot 3}{2^2} = 1,5$
+? Ladungen brachte man bei gleichem Abstand aus der Luft ins Wasser. Was geschah mit der Kraft?
++ Sie wurde 81-mal kleiner
+- Sie blieb gleich
+- Sie wurde 81-mal größer
+> Die Wassermoleküle drehen sich und schwächen die Wirkung der Ladungen. Die Dielektrizitätszahl von Wasser ist 81.
+? Zwei gleiche Kugeln mit den Ladungen 1 und –5 nC berührten sich und kehrten an ihre Plätze zurück. Wievielmal kleiner wurde die Kraft?
+= 1,25
+> Nach der Berührung hat jede $\frac{1 - 5}{2} = -2\ \text{nC}$.
+> Produkte der Ladungen: vorher $1 \cdot 5 = 5$, nachher $2 \cdot 2 = 4$. Verhältnis $\frac{5}{4} = 1,25$.
+? Auf einer Geraden stehen alle 10 cm drei Ladungen von je 1 µC. Welche Kraft wirkt auf die äußere? Runde die Antwort auf Hundertstel.
+= 1,13 N
+> Von der nahen: $\frac{9 \cdot 10^9 \cdot 10^{-12}}{0,1^2} = 0,9\ \text{N}$, von der fernen: $\frac{9 \cdot 10^9 \cdot 10^{-12}}{0,2^2} = 0,225\ \text{N}$.
+> $F = 0,9 + 0,225 = 1,13\ \text{N}$
+
+# electrostatics/3 Elektrisches Feld
+Eine Ladung erzeugt um sich ein elektrisches Feld, und das Feld wirkt auf andere Ladungen. Die Kraft, mit der das Feld auf eine positive Einheitsladung wirkt, heißt Feldstärke.
+$ \vec{E} = \frac{\vec{F}}{q} | $E$ ist die Feldstärke, N/C oder V/m
+$ E = k \frac{|q|}{r^2} | Feld einer Punktladung
+Feldlinien beginnen auf positiven Ladungen und enden auf negativen. Wo die Linien dichter sind, ist das Feld stärker.
+Bei mehreren Ladungen addieren sich ihre Felder als Vektoren. In einem Leiter im Gleichgewicht gibt es kein Feld, daher schützt die Metallkarosserie eines Autos vor Blitzen.
+* Wozu man das Feld braucht
+Ladungen wirken nicht direkt durch den leeren Raum aufeinander. Eine erzeugt ein Feld, und das Feld wirkt auf die andere. Verschiebt man eine Ladung, erreicht die Änderung des Feldes den Nachbarn nicht sofort, sondern mit Lichtgeschwindigkeit.
+* Feld einer Platte und eines Kondensators
+Das Feld einer großen geladenen Platte ist homogen: Die Linien sind parallel, und die Feldstärke hängt nicht vom Abstand ab. Zwischen zwei entgegengesetzt geladenen Platten addieren sich die Felder, außen heben sie sich auf.
+$ E = \frac{q}{\varepsilon_0 S} | Feld zwischen Platten mit der Ladung $q$ und der Fläche $S$ in Luft
+* Leiter im Feld
+Freie Elektronen verschieben sich, bis ihr eigenes Feld das äußere aufhebt. Innen bleibt null, und die ganze Ladung sitzt an der Oberfläche. Am dichtesten sammelt sie sich an Spitzen, daher macht man Blitzableiter spitz.
+* Isolator im Feld
+Die Ladungen der Moleküle drehen sich nur oder verschieben sich etwas, das ist Polarisation. Sie schwächt das Feld innen, aber nicht bis null.
+$ E = \frac{E_0}{\varepsilon} | Feld in einem homogenen Isolator, V/m
+* Faradays Umschlag
+1832 schrieb Faraday eine Vermutung auf: Die elektrische Wirkung breitet sich nicht augenblicklich durch den Raum aus. Er versiegelte den Brief und gab ihn in Verwahrung. Geöffnet wurde er erst 1936, als das alles längst bewiesen war.
+* Probeladung
+Um ein Feld zu messen, bringt man eine kleine positive Ladung in den Punkt und teilt die Kraft durch ihren Betrag. Die Ladung kürzt sich, und es bleibt eine Eigenschaft des Feldes selbst. Sie muss klein sein, um andere Ladungen nicht zu verschieben.
+* Faradayscher Käfig
+In einem Metallnetz gibt es kein Feld, egal welche Blitze außen einschlagen. Deshalb steckt man Geräte in Metallgehäuse. Aus demselben Grund verschwindet im Aufzug der Empfang.
+* Spitze und Blitz
+An einer Spitze ist das Feld so stark, dass die Luft zu leiten beginnt. Der Blitzableiter fängt den Blitz auf und leitet die Ladung in die Erde. Die ersten solchen Stäbe stellte Franklin 1752–1760 auf.
+1753 kam Richmann ums Leben: Sein Gerät zur Erforschung von Gewittern war in seinem Haus nicht geerdet.
+* Warum die Dielektrizitätszahl von Wasser 81 ist
+Ein Wassermolekül gleicht selbst einem Dipol: Ein Ende ist positiv, das andere negativ. Im Feld drehen sich die Moleküle. Auf diesen Drehungen beruht auch die Mikrowelle. Im Eis sind die Moleküle fest, daher erwärmt sie Eis viel schlechter als Wasser.
+! Auf eine negative Ladung wirkt die Kraft gegen die Feldrichtung.
+@ 23, 68, 85 | 23
+& Feldstärke
+| E = \frac{F}{q} | Definition
+| F = qE | Kraft auf eine Ladung
+| E = k\frac{|q|}{\varepsilon r^2} | Punktladung oder Kugel von außen
+& Platten
+| \sigma = \frac{q}{S} | Flächenladungsdichte
+| E = \frac{\sigma}{2\varepsilon_0} | eine große Platte
+| E = \frac{\sigma}{\varepsilon \varepsilon_0} | zwischen zwei Platten
+& Addition der Felder
+| \vec{E} = \vec{E}_1 + \vec{E}_2 | Superpositionsprinzip
+| E = \sqrt{E_1^2 + E_2^2} | Felder im rechten Winkel
+& Bewegung im Feld
+| a = \frac{qE}{m} | Beschleunigung einer Ladung
+~ Wo ist das Feld zwischen den Ladungen q und 4q null?
+: Bei gleichnamigen Ladungen sind die Felder dazwischen gegeneinander gerichtet: $\frac{kq}{x^2} = \frac{4kq}{(r - x)^2}$.
+: Daraus $r - x = 2x$ und $x = \frac{r}{3}$ von der kleineren Ladung.
+: Bei verschiedenen Vorzeichen liegt der Punkt außen, hinter der kleineren Ladung.
+~ Warum schneiden sich Feldlinien nicht?
+: Die Tangente an die Linie zeigt die Richtung der Kraft auf eine positive Ladung.
+: Im Schnittpunkt gäbe es zwei Richtungen, in jedem Punkt gibt es aber nur eine Kraft.
+~ Welches Feld durchschlägt Luft?
+: Etwa $3 \cdot 10^6\ \text{V}/\text{m}$, also 30 kV pro Zentimeter. Aus der Länge eines Funkens kann man die Spannung schätzen: 5 mm sind 15 kV.
+? Auf eine Ladung von 2 nC wirkt die Kraft 6 µN. Finde die Feldstärke.
+= 3000 N/C
+> $E = \frac{F}{q} = \frac{6 \cdot 10^{-6}}{2 \cdot 10^{-9}} = 3000\ \text{N}/\text{C}$
+? Finde die Feldstärke einer Ladung von 4 nC im Abstand 6 m.
+= 1 N/C
+> $E = 9 \cdot 10^9 \cdot \frac{4 \cdot 10^{-9}}{6^2} = 1\ \text{N}/\text{C}$
+? Zwei Ladungen erzeugen in einem Punkt die Felder 3 kN/C und 4 kN/C im rechten Winkel. Finde das Gesamtfeld in kN/C.
+= 5 kN/C
+> Die Vektoren stehen senkrecht: $E = \sqrt{3^2 + 4^2} = 5\ \text{kN}/\text{C}$.
+? Zwei gleiche positive Ladungen sind befestigt. Wie groß ist das Feld genau in der Mitte zwischen ihnen?
++ Null
+- Das Doppelte des Feldes einer Ladung
+- Das Feld einer Ladung
+> Die Felder sind gleich groß und gegeneinander gerichtet, daher heben sie sich auf.
+? Die Ladungen 1 und 4 nC haben den Abstand 30 cm. In welchem Abstand in Zentimetern von der ersten ist das Feld null?
+= 10 cm
+> Zwischen den Ladungen sind die Felder gegeneinander gerichtet. Aus $\frac{1}{x^2} = \frac{4}{(30 - x)^2}$ erhalten wir $30 - x = 2x$.
+> $x = \frac{30}{1 + 2} = 10\ \text{cm}$
+? Ein Staubteilchen der Masse $2 \cdot 10^{-9}$ kg schwebt im Feld 10 kV/m. Finde seine Ladung in Pikocoulomb. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 pC
+> $q = \frac{mg}{E} = \frac{2 \cdot 10^{-9} \cdot 10}{10^4} = 2 \cdot 10^{-12}\ \text{C}$
+> $\frac{2 \cdot 10^{-12}}{10^{-12}} = 2\ \text{pC}$
+
+# electrostatics/4 Potential und Spannung
+Ein Feld kann eine Ladung bewegen und Arbeit verrichten. Die Arbeit hängt nicht von der Form des Weges ab, nur Anfangs- und Endpunkt zählen.
+Das Potential eines Punkts ist die Energie einer Einheitsladung darin. Den Potentialunterschied zweier Punkte nennt man Spannung.
+$ U = \varphi_1 - \varphi_2 = \frac{A}{q} | $U$ ist die Spannung, V; $A$ die Arbeit des Feldes, J
+$ E = \frac{U}{d} | homogenes Feld; $d$ ist der Abstand entlang der Feldlinie, m
+Das Feld zeigt immer dorthin, wo das Potential kleiner ist. In allen Punkten eines Leiters im Gleichgewicht ist das Potential gleich.
+* Potentielle Energie einer Ladung
+Das Feld ähnelt dem Schwerefeld: Je „höher“ eine positive Ladung steht, desto größer ist ihre Energie. Null wählt man meist unendlich weit weg oder auf der Erde.
+$ W = q \varphi | Energie einer Ladung im Punkt mit dem Potential $\varphi$, J
+* Potential einer Punktladung
+Es sinkt mit der ersten Potenz des Abstands und hat das Vorzeichen der Ladung. Potentiale addiert man wie gewöhnliche Zahlen, nicht als Vektoren, daher sind sie leichter zu berechnen als Feldstärken.
+$ \varphi = k \frac{q}{r} | Potential im Abstand $r$, V
+* Äquipotentialflächen
+Das sind Flächen mit überall gleichem Potential. Entlang ihnen bewegt sich eine Ladung ohne Arbeit des Feldes, und Feldlinien schneiden sie im rechten Winkel. Bei einer Punktladung sind es Kugelflächen.
+* Elektronenvolt
+Die Energie von Teilchen misst man bequem in Elektronenvolt: So viel gewinnt ein Elektron beim Durchlaufen von 1 V.
+$ 1\ \text{eV} = 1,6 \cdot 10^{-19}\ \text{J} | Energieeinheit für Teilchen
+* Warum die Arbeit nicht vom Weg abhängt
+Die Kraft ist im homogenen Feld überall gleich. Jeden krummen Weg kann man in kurze Stücke teilen. Verschiebungen quer zum Feld geben keine Arbeit, Verschiebungen längs ergeben zusammen den einen Abstand $d$.
+$ A = qEd | Arbeit des Feldes; $d$ ist die Verschiebung entlang der Feldlinien
+* Ein Perpetuum mobile aus Ladungen
+Wäre die Arbeit auf einem Weg größer als auf einem anderen, gäbe eine im Kreis laufende Ladung Energie aus dem Nichts. Deshalb ist die Arbeit auf einem geschlossenen Weg null.
+* Vogel auf der Leitung
+Beide Füße berühren die Leitung fast im selben Punkt, und die Spannung zwischen ihnen ist winzig. Gefährlich wird es, wenn ein Körper Punkte mit verschiedenem Potential verbindet, zum Beispiel Leitung und Erde.
+Deshalb erdet man Gerätegehäuse: Dann haben sie dasselbe Potential wie der Boden.
+* Höhenkarte
+Äquipotentiallinien ähneln Höhenlinien auf einer Karte. Wo sie enger liegen, ist der Hang steiler, also das Feld stärker.
+! Ein Volt ist ein Joule pro Coulomb. Spannung gibt es nur zwischen zwei Punkten.
+@ 102, 121 | 24
+& Arbeit
+| A = qU | über die Spannung
+| A = q(\varphi_1 - \varphi_2) | über die Potentiale
+| A = qEd | im homogenen Feld
+| A = W_1 - W_2 | Abnahme der potentiellen Energie
+& Potential
+| \varphi = \frac{W}{q} | Definition
+| \varphi = k\frac{q}{r} | Punktladung
+| \varphi = \varphi_1 + \varphi_2 | mit Vorzeichen addieren
+| W = k\frac{q_1 q_2}{r} | Energie zweier Ladungen
+& Feld und Spannung
+| E = \frac{\varphi_1 - \varphi_2}{d} | homogenes Feld
+& Beschleunigung eines Teilchens
+| \frac{mv^2}{2} = qU | die Anfangsgeschwindigkeit ist null
+| v = \sqrt{\frac{2qU}{m}} | Geschwindigkeit nach dem Beschleunigen
+~ Auf welche Geschwindigkeit bringen 100 V ein Elektron?
+: $v = \sqrt{\frac{2eU}{m}} = \sqrt{\frac{2 \cdot 1,6 \cdot 10^{-19} \cdot 100}{9,1 \cdot 10^{-31}}}$.
+: Unter der Wurzel steht $3,5 \cdot 10^{13}$, also $v \approx 5,9 \cdot 10^6\ \text{m}/\text{s}$. Das sind 2 % der Lichtgeschwindigkeit.
+~ Kann das Feld null sein, das Potential aber nicht?
+: Ja. In der Mitte zwischen zwei gleichen positiven Ladungen heben sich die Felder auf, die Potentiale addieren sich: $\varphi = \frac{2kq}{r}$.
+: Es geht auch umgekehrt: Bei den Ladungen $+q$ und $-q$ ist das Potential in der Mitte null, das Feld aber nicht.
+? Ein Feld bewegte eine Ladung von 3 µC zwischen Punkten mit 200 V Spannung. Finde die Arbeit in Millijoule.
+= 0,6 mJ
+> $A = qU = 3 \cdot 10^{-6} \cdot 200 = 0,0006\ \text{J}$
+> In Millijoule: $0,0006 \cdot 1000 = 0,6\ \text{mJ}$.
+? Die Platten haben 2 cm Abstand, die Spannung ist 100 V. Finde die Feldstärke.
+= 5000 V/m
+> $E = \frac{U}{d} = \frac{100}{0,02} = 5000\ \text{V}/\text{m}$
+? Ein Funke durchschlägt Luft bei 3 MV/m. Welche Spannung braucht ein 1 mm langer Funke? Gib die Antwort in Kilovolt an.
+= 3 kV
+> $U = Ed = 3 \cdot 10^6 \cdot 0,001 = 3000\ \text{V}$, also 3 kV.
+? Ein Vogel sitzt auf einer Leitung einer Hochspannungsleitung. Warum bekommt er keinen Schlag?
++ Zwischen seinen Füßen ist fast keine Spannung
+- Vögel haben keine Elektronen
+- Die Leitung ist isoliert
+> Beide Füße berühren Punkte mit fast gleichem Potential, daher fließt praktisch kein Strom durch den Vogel.
+? Finde das Potential einer Ladung von 5 nC im Abstand 30 cm.
+= 150 V
+> $\varphi = \frac{9 \cdot 10^9 \cdot 5 \cdot 10^{-9}}{0,3} = 150\ \text{V}$
+? Metallkugeln mit den Radien 2 und 6 cm und der Gesamtladung 8 nC verband man mit einem Draht. Welche Ladung in Nanocoulomb sitzt dann auf der großen?
+= 6 nC
+> Die Potentiale der Kugeln sind gleich, daher verhalten sich die Ladungen wie die Radien: 1 zu 3.
+> $q = \frac{8 \cdot 6}{2 + 6} = 6\ \text{nC}$
+
+# electrostatics/5 Kondensatoren
+Ein Kondensator besteht aus zwei leitenden Platten mit einer dünnen Isolierschicht dazwischen. Auf den Platten sammeln sich gleich große Ladungen mit verschiedenen Vorzeichen.
+$ C = \frac{q}{U} | $C$ ist die Kapazität, F; $q$ die Ladung einer Platte, C
+$ C = \frac{\varepsilon \varepsilon_0 S}{d} | $S$ ist die Plattenfläche, m²; $d$ der Plattenabstand, m; $\varepsilon_0 = 8,85 \cdot 10^{-12}\ \text{F}/\text{m}$
+Ein geladener Kondensator speichert Energie und kann sie fast augenblicklich abgeben. So arbeitet das Blitzgerät einer Kamera.
+$ W = \frac{C U^2}{2} | Energie eines Kondensators, J
+Bei Parallelschaltung addieren sich die Kapazitäten, bei Reihenschaltung ihre Kehrwerte.
+* Woher die Formel der Kapazität kommt
+Das Feld zwischen den Platten ist $E = \frac{q}{\varepsilon \varepsilon_0 S}$, die Spannung $U = Ed$. Teile die Ladung durch die Spannung: Die Ladung kürzt sich. Also hängt die Kapazität nur von den Maßen und dem Isolator ab.
+* Drei Formen der Energie
+Wähle die mit den bekannten Größen: Bei konstanter Spannung passt die erste Formel, bei konstanter Ladung die letzte.
+$ W = \frac{qU}{2} = \frac{q^2}{2C} | dieselbe Energie über die Ladung, J
+Die Hälfte kommt daher, dass die Spannung beim Laden von null an wächst und im Mittel halb so groß wie am Ende ist.
+* Wo die Energie steckt
+Sie ist im Feld selbst gespeichert. In jedem Kubikmeter steckt umso mehr Energie, je stärker das Feld ist.
+$ w = \frac{\varepsilon \varepsilon_0 E^2}{2} | Energiedichte des Feldes, J/m³
+* Welche Kondensatoren es gibt
+Papier-, Keramik-, Elektrolyt- und Drehkondensatoren. In Sensoren und Touchscreens ändert der Finger die Kapazität, und das Gerät bemerkt es.
+* Leidener Flasche
+1745 versuchte man in Leiden, Wasser in einer Glasflasche zu laden. Ein Gehilfe nahm die Flasche in die Hand, berührte den Draht und bekam einen starken Schlag. Hand und Wasser wurden zu zwei Platten, das Glas zum Isolator. So fand man den ersten Kondensator.
+* Kapazität eines einzelnen Körpers
+Auch eine einzelne Kugel hat eine Kapazität, sie ist aber klein. Eine Kugel von der Größe der Erde hat nur etwa 700 µF. Eine zweite Platte daneben zieht die Ladung der ersten an, und bei gleicher Spannung passt viel mehr darauf.
+$ C = 4\pi \varepsilon_0 R | Kapazität einer Kugel vom Radius $R$
+* Kraft zwischen den Platten
+Die Platten ziehen einander an. Jede befindet sich nur im Feld der anderen, und das ist das halbe Gesamtfeld. Um sie auseinanderzuziehen, muss man Arbeit verrichten, sie geht in die Feldenergie.
+$ F = \frac{qE}{2} = \frac{q^2}{2\varepsilon \varepsilon_0 S} | Anziehungskraft der Platten, N
+* Wie man eine große Kapazität herstellt
+Man nimmt zwei lange Folienstreifen mit einem dünnen Film dazwischen und rollt sie auf. Im Elektrolytkondensator ist der Isolator eine Oxidschicht, tausendmal dünner als ein Haar. Man darf ihn nicht verkehrt herum anschließen: Die Schicht wird zerstört.
+! Ist der Kondensator an eine Batterie angeschlossen, ist die Spannung konstant. Ist er getrennt, ist die Ladung konstant.
+@ 121, 156 | 25
+& Kapazität
+| C = \frac{q}{U} | Definition
+| C = \frac{\varepsilon \varepsilon_0 S}{d} | Plattenkondensator
+| C = 4\pi \varepsilon_0 R | Kugel
+& Feld im Inneren
+| E = \frac{U}{d} | über die Spannung
+| E = \frac{q}{\varepsilon \varepsilon_0 S} | über die Ladung
+| U_{max} = E_{\text{D}} d | größte Spannung; $E_{\text{D}}$ ist das Feld, das den Isolator durchschlägt
+& Energie
+| W = \frac{CU^2}{2} | Kapazität und Spannung sind bekannt
+| W = \frac{q^2}{2C} | Ladung und Kapazität sind bekannt
+| W = \frac{qU}{2} | Ladung und Spannung sind bekannt
+~ Was geschieht, wenn man den Plattenabstand verdoppelt?
+: Getrennter Kondensator: gleiche Ladung, halbe Kapazität, doppelte Spannung und Energie. Die Energie haben wir beim Auseinanderziehen der Platten zugeführt.
+: An der Batterie: gleiche Spannung, halbe Kapazität, Ladung und Energie. Ein Teil der Ladung floss in die Batterie zurück.
+~ Warum ist 1 Farad viel?
+: Nehmen wir einen Luftspalt von 1 mm. Nötig ist die Fläche $S = \frac{Cd}{\varepsilon_0} = \frac{1 \cdot 0,001}{8,85 \cdot 10^{-12}} \approx 1,1 \cdot 10^8\ \text{m}^2$.
+: Das ist ein Quadrat mit mehr als 10 km Seitenlänge. Deshalb verwendet man Mikro-, Nano- und Pikofarad.
+? Ein Kondensator von 100 µF wurde auf 300 V geladen. Finde seine Energie.
+= 4,5 J
+> $W = \frac{CU^2}{2} = \frac{100 \cdot 10^{-6} \cdot 300^2}{2} = 4,5\ \text{J}$
+? Ein Kondensator von 20 µF wurde an 50 V angeschlossen. Finde die Ladung in Millicoulomb.
+= 1 mC
+> $q = CU = 20 \cdot 10^{-6} \cdot 50 = 0,001\ \text{C}$, also 1 mC.
+? Zwei Kondensatoren mit 3 µF und 6 µF wurden in Reihe geschaltet. Finde die Gesamtkapazität.
+= 2 μF
+> $C = \frac{3 \cdot 6}{3 + 6} = 2\ \text{μF}$
+? Ein geladener Kondensator wurde von der Batterie getrennt, und man zog die Platten auseinander. Was geschah mit der Spannung?
++ Sie wuchs
+- Sie sank
+- Sie änderte sich nicht
+> Die Ladung blieb gleich, die Kapazität sank. $U = \frac{q}{C}$, daher wuchs die Spannung.
+? Ein Kondensator wurde von der Batterie getrennt und mit einem Isolator mit $\varepsilon = 4$ gefüllt. Wievielmal kleiner wurde seine Energie?
+= 4
+> Die Ladung ist gleich, die Kapazität wuchs auf das 4-Fache, und $W = \frac{q^2}{2C}$.
+> $\frac{4}{1} = 4$
+? Ein Kondensator von 100 µF wird mit 10 µA geladen. Nach wie vielen Sekunden ist die Spannung 6 V?
+= 60 s
+> Nötige Ladung: $q = 100 \cdot 10^{-6} \cdot 6 = 6 \cdot 10^{-4}\ \text{C}$.
+> $t = \frac{6 \cdot 10^{-4}}{10 \cdot 10^{-6}} = 60\ \text{s}$
+
+# electrostatics/6 Schaltung von Kondensatoren
+Fehlt die nötige Kapazität, schaltet man Kondensatoren zusammen. Parallelschaltung vergrößert die Kapazität, Reihenschaltung die zulässige Spannung.
+$ C = C_1 + C_2 | Parallelschaltung
+$ \frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2}, \qquad C = \frac{C_1 C_2}{C_1 + C_2} | Reihenschaltung
+* Parallelschaltung
+Die Spannung ist an allen gleich, die Ladungen addieren sich. Das ist dasselbe wie ein Kondensator mit größerer Plattenfläche.
+$ U = U_1 = U_2, \qquad q = q_1 + q_2 | bei Parallelschaltung
+* Reihenschaltung
+Die Ladung ist bei allen gleich: Auf den mittleren Platten trennt sie sich nur, von außen kommt nichts dazu. Die Spannungen addieren sich, und sie ist dort größer, wo die Kapazität kleiner ist.
+$ q = q_1 = q_2, \qquad U = U_1 + U_2 | bei Reihenschaltung
+* Komplizierte Schaltung
+Geh schrittweise vor: Finde eine einfache Gruppe, ersetze sie durch einen Kondensator, zeichne die Schaltung neu und wiederhole. Mit Draht verbundene Punkte haben ein Potential, man darf sie zu einem zusammenfassen.
+* Verbinden geladener Kondensatoren
+Die Gesamtladung bleibt erhalten, die Spannungen gleichen sich an. Ein Teil der Energie geht dabei als Wärme und Funken verloren.
+* Wozu man das braucht
+Im Laden gibt es nicht jede Kapazität, und jeder Kondensator hält seine eigene Spannung aus. Durch verschiedenes Zusammenschalten erhält man fast jede Kapazität und jede Arbeitsspannung.
+* Woher die Formel der Reihenschaltung kommt
+Die Spannungen addieren sich: $U = \frac{q}{C_1} + \frac{q}{C_2}$. Die Ladung ist überall gleich, man klammert sie aus und kürzt sie. Es bleiben die Kehrwerte der Kapazitäten.
+* Platte im Kondensator
+Schiebt man eine Metallplatte in den Spalt, teilt sie ihn in zwei Kondensatoren in Reihe. Die Dicke des Metalls zieht man einfach vom Spalt ab. Ein Isolator, der einen Teil der Fläche einnimmt, wirkt wie ein paralleler Kondensator.
+! Die Regeln sind umgekehrt wie bei Widerständen: Bei Parallelschaltung addieren sich die Kapazitäten, nicht die Kehrwerte.
+@ 144 | 25
+& Parallel
+| C = C_1 + C_2 + ... | die Kapazität wächst
+| C = nC_1 | $n$ gleiche
+| q_1 = C_1 U | Ladung jedes einzelnen
+| \frac{q_1}{q_2} = \frac{C_1}{C_2} | größere Kapazität, größere Ladung
+& In Reihe
+| \frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2} + ... | die Kapazität ist kleiner als die kleinste
+| C = \frac{C_1}{n} | $n$ gleiche
+| \frac{U_1}{U_2} = \frac{C_2}{C_1} | kleinere Kapazität, größere Spannung
+& Geladene wurden verbunden
+| U = \frac{C_1 U_1 + C_2 U_2}{C_1 + C_2} | mit gleichnamigen Platten
+| U = \frac{|C_1 U_1 - C_2 U_2|}{C_1 + C_2} | mit ungleichnamigen Platten
+~ Wie erhält man 100 µF für 50 V aus Kondensatoren mit 100 µF für 25 V?
+: Zwei in Reihe halten 50 V aus, geben aber nur 50 µF.
+: Wir nehmen zwei solche Paare und schalten sie parallel: $50 + 50 = 100\ \text{μF}$. Man braucht vier Kondensatoren.
+~ Wohin verschwindet die Energie beim Verbinden?
+: Ein geladener Kondensator $C$ mit der Spannung $U$ wurde mit einem gleichen leeren verbunden. Die Spannung wurde $\frac{U}{2}$.
+: Vorher waren es $\frac{CU^2}{2}$, nachher $2 \cdot \frac{C}{2} \cdot \frac{U^2}{4} = \frac{CU^2}{4}$. Genau die Hälfte ging in Wärme der Drähte und Funken, egal wie groß der Widerstand ist.
+? Zu einem Kondensator von 2 µF schaltete man 4 µF parallel und dazu 3 µF in Reihe. Finde die Gesamtkapazität in Mikrofarad.
+= 2 μF
+> Parallele Gruppe: $2 + 4 = 6\ \text{μF}$.
+> In Reihe mit dem dritten: $C = \frac{6 \cdot 3}{6 + 3} = 2\ \text{μF}$.
+? Fünf Kondensatoren von je 10 µF wurden in Reihe geschaltet. Finde die Gesamtkapazität.
+= 2 μF
+> $C = \frac{10}{5} = 2\ \text{μF}$
+? Kondensatoren von 3 und 6 µF liegen in Reihe an 90 V. Finde die Spannung am ersten.
+= 60 V
+> Gesamtkapazität $\frac{3 \cdot 6}{3 + 6} = 2\ \text{μF}$, Ladung von jedem $2 \cdot 90 = 180\ \text{μC}$.
+> $U_1 = \frac{180}{3} = 60\ \text{V}$
+? Auf Kondensatoren steht „1 µF, 6 V“ und „2 µF, 6 V“. Man schaltete sie in Reihe. Welche größte Spannung darf man anlegen?
+= 9 V
+> Die Ladung ist gleich, und der kleinere erreicht zuerst seine Grenze: $q = 1 \cdot 6 = 6\ \text{μC}$.
+> Am zweiten liegen $\frac{6}{2} = 3\ \text{V}$, insgesamt $6 + 3 = 9\ \text{V}$.
+? Ein Kondensator von 4 µF wurde auf 100 V geladen und mit einem leeren von 1 µF parallel verbunden. Wie groß wurde die Spannung?
+= 80 V
+> Die Ladung blieb erhalten: $4 \cdot 100 = 400\ \text{μC}$, die Kapazität ist jetzt $4 + 1 = 5\ \text{μF}$.
+> $U = \frac{400}{5} = 80\ \text{V}$
+? Wozu schaltet man Kondensatoren in Reihe?
++ Damit die Schaltung eine höhere Spannung aushält
+- Um die Kapazität zu vergrößern
+- Um die Ladung von jedem zu vergrößern
+> Die Spannung teilt sich auf die Kondensatoren auf, aber die Gesamtkapazität wird kleiner.
+
+# current/1 Stromstärke
+< electrodynamics/electrostatics/4
+Elektrischer Strom ist gerichtete Bewegung von Ladungen. Damit er fließt, braucht man freie Ladungen und ein Feld, das sie bewegt. Als Stromrichtung gilt die Bewegung positiver Ladungen.
+$ I = \frac{q}{t} | $I$ ist die Stromstärke, A; $q$ die geflossene Ladung, C; $t$ die Zeit, s
+In Metallen bewegen sich Elektronen, in Wirklichkeit laufen sie also gegen die Stromrichtung. Ihre mittlere Geschwindigkeit ist ein Bruchteil eines Millimeters pro Sekunde. Aber das Feld entsteht im ganzen Stromkreis fast sofort, und die Lampe leuchtet augenblicklich.
+$ I = e n v S | $n$ ist die Elektronendichte, m⁻³; $v$ ihre mittlere Geschwindigkeit, m/s; $S$ der Querschnitt, m²
+Die Stromstärke misst man mit einem Amperemeter. Man schaltet es mit dem Gerät in Reihe.
+* Was ein Strom braucht
+Freie Ladungen und ein Feld im Leiter. Das Feld hält eine Quelle aufrecht: In ihr trennen fremde Kräfte, chemische, magnetische oder die des Lichts, die Ladungen zu verschiedenen Polen.
+* Wirkungen des Stroms
+Strom erwärmt einen Leiter, erzeugt ein Magnetfeld, zersetzt Lösungen und bringt Gas zum Leuchten. Die magnetische Wirkung gibt es immer, die Wärmewirkung fehlt nur bei Supraleitern.
+* Woher $I = envS$ kommt
+In der Zeit $t$ gehen alle Elektronen aus einer Säule der Länge $vt$ durch den Querschnitt. Darin sind $n \cdot Svt$ Elektronen, jedes trägt die Ladung $e$. Teile die Ladung durch die Zeit.
+$ j = \frac{I}{S} | Stromdichte, A/m²
+* Ladung im Diagramm
+Ändert sich der Strom, ist die geflossene Ladung die Fläche unter der Kurve $I(t)$.
+* Frosch und Batterie
+In den 1780er-Jahren bemerkte Galvani, dass ein Froschschenkel zuckt, wenn man ihn mit zwei verschiedenen Metallen berührt. Er meinte, die Elektrizität lebe im Muskel. Volta verstand, dass es an den Metallen liegt, und baute 1800 aus Kupfer- und Zinkscheiben die erste Batterie.
+* Drei Bedingungen für Strom
+Man braucht freie Ladungen, einen Potentialunterschied und einen geschlossenen Stromkreis. Das elektrische Feld treibt die Ladung von selbst vom Plus- zum Minuspol. Zurückbringen kann sie nur eine fremde Kraft in der Quelle, so wie eine Pumpe Wasser hebt.
+* Welche Quellen es gibt
+Eine galvanische Zelle arbeitet mit einer chemischen Reaktion und dient nur einmal. Einen Akku kann man wieder laden. Ein Thermoelement liefert Strom aus einem Temperaturunterschied, eine Solarzelle aus Licht, ein Generator aus Drehung.
+* Neue Definition des Ampere
+Früher fand man das Ampere aus der Kraft zwischen zwei Drähten. Seit 2019 definiert man es über die Ladung des Elektrons: 1 A sind etwa $6,24 \cdot 10^{18}$ Elektronen pro Sekunde.
+* Schaltpläne
+Einen Stromkreis zeichnet man mit Symbolen. Bei der Batterie ist der lange Strich plus, der kurze minus. Drähte zeichnet man als gerade Linien im rechten Winkel. Nach so einem Plan baut ein Ingenieur in jedem Land das Gerät.
+! Strom wird in der Lampe nicht verbraucht: So viele Ladungen hineingehen, so viele kommen heraus. Verbraucht wird Energie.
+@ 163, 182 | 26
+& Stromstärke
+| I = \frac{q}{t} | Definition
+| I = envS | über die Geschwindigkeit der Elektronen
+| j = \frac{I}{S} = env | Stromdichte
+& Ladung
+| q = It | konstanter Strom
+| N = \frac{It}{e} | Zahl der Elektronen
+| q = \frac{I_1 + I_2}{2} t | der Strom ändert sich gleichmäßig
+& Elektronen im Draht
+| n = \frac{\rho N_A}{M} | Elektronendichte, wenn jedes Atom ein Elektron abgibt
+| v = \frac{I}{enS} | Driftgeschwindigkeit
+~ Wie schnell kriechen Elektronen im Draht?
+: In Kupfer $n \approx 8,5 \cdot 10^{28}\ \text{m}^{-3}$. Der Strom ist 1 A, der Querschnitt $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+: $v = \frac{1}{1,6 \cdot 10^{-19} \cdot 8,5 \cdot 10^{28} \cdot 10^{-6}} \approx 7 \cdot 10^{-5}\ \text{m}/\text{s}$. Für einen Meter braucht ein Elektron fast vier Stunden.
+~ Warum leuchtet die Lampe dann sofort?
+: Das Feld breitet sich fast mit Lichtgeschwindigkeit entlang des Drahts aus und verschiebt alle Elektronen zugleich.
+: Genauso fließt Wasser aus einem schon vollen Schlauch sofort, wenn man den Hahn öffnet: Man muss nicht warten, bis es vom Hahn kommt.
+? Durch eine Lampe floss in 2 Minuten die Ladung 60 C. Finde die Stromstärke.
+= 0,5 A
+> Zeit: $2 \cdot 60 = 120\ \text{s}$.
+> $I = \frac{q}{t} = \frac{60}{120} = 0,5\ \text{A}$
+? Welche Ladung fließt bei 3 A in 10 s durch einen Draht?
+= 30 C
+> $q = It = 3 \cdot 10 = 30\ \text{C}$
+? Ein Akku liefert 5 Stunden lang 2 A. Finde seine Ladung in Amperestunden.
+= 10 A·h
+> $q = 2 \cdot 5 = 10\ \text{A} \cdot \text{h}$
+? Zwei Lampen liegen in Reihe. Vor welcher ist der Strom größer?
++ Der Strom ist überall gleich
+- Vor der ersten
+- Vor der zweiten
+> In einer Reihenschaltung sammeln sich nirgends Ladungen, daher ist die Stromstärke überall gleich.
+? Der Strom wuchs in 10 s gleichmäßig von null auf 4 A. Welche Ladung floss?
+= 20 C
+> Fläche des Dreiecks: $q = \frac{4 \cdot 10}{2} = 20\ \text{C}$.
+? Der Strom in einem Draht ist 1,6 A. Wie viele Elektronen gehen pro Sekunde durch den Querschnitt? Gib die Antwort in Einheiten von $10^{19}$ an.
+= 1
+> $N = \frac{It}{e} = \frac{1,6 \cdot 1}{1,6 \cdot 10^{-19}} = 10^{19}$
+> $\frac{10^{19}}{10^{19}} = 1$
+
+# current/2 Ohmsches Gesetz für einen Leiter
+Die Stromstärke ist proportional zur Spannung und umgekehrt proportional zum Widerstand.
+$ I = \frac{U}{R} | $U$ ist die Spannung, V; $R$ der Widerstand, Ω
+Der Widerstand eines Drahts hängt von Material und Größe ab. Ein langer, dünner Draht hat mehr Widerstand.
+$ R = \rho \frac{l}{S} | $\rho$ ist der spezifische Widerstand; $l$ die Länge; $S$ die Querschnittsfläche
+Ist $\rho$ in Ω·mm²/m gegeben, nimmt man die Länge in Metern und den Querschnitt in Quadratmillimetern. Für Kupfer $\rho = 0,017$, daher macht man Leitungen daraus.
+* Strom-Spannungs-Kennlinie
+So nennt man das Diagramm des Stroms über der Spannung. Bei Metall mit konstanter Temperatur ist es eine Gerade: Je steiler sie ist, desto kleiner der Widerstand. Bei einer Lampe krümmt sich die Linie, weil der Glühfaden heiß wird.
+* Leitwert
+Der Kehrwert des Widerstands heißt Leitwert. Bei Parallelschaltung addieren sich gerade die Leitwerte.
+$ G = \frac{1}{R} | $G$ ist der Leitwert, S (Siemens)
+* Rheostat
+Ein Schieber ändert die Länge des Drahts, durch den der Strom fließt, und damit den Widerstand. So regelt man Lautstärke und Helligkeit.
+* Masse und Länge eines Drahts
+Oft ist nicht der Querschnitt, sondern die Masse gegeben. Dann drückt man den Querschnitt durch Volumen und Dichte des Metalls aus.
+$ R = \frac{\rho \, d \, l^2}{m} | $d$ ist die Dichte des Metalls, $\rho$ der spezifische Widerstand, $l$ die Länge, $m$ die Masse
+* Der einfachste Zusammenhang
+Georg Ohm änderte 1826 die Spannung und notierte den Strom. Die Punkte lagen auf einer Geraden. Das Gesetz scheint offensichtlich, aber Ohm rang lange um genaue Messungen und wurde nicht sofort anerkannt.
+* Warum Länge und Querschnitt
+Ein doppelt so langer Draht besteht aus zwei gleichen Stücken hintereinander: Jedes nimmt seine Spannung, und derselbe Strom braucht doppelt so viel. Zwei Drähte nebeneinander geben zwei Wege, und der Strom verdoppelt sich.
+* Spezifischer Widerstand
+Am besten leitet Silber, dann Kupfer, Gold und Aluminium. Nichrom hat den 60-fachen Widerstand von Kupfer, daher macht man Heizspiralen daraus. Bei Isolatoren ist er $10^{20}$-mal so groß und noch größer.
+! Der Widerstand hängt nicht von Strom und Spannung ab. Die Formel $R = \frac{U}{I}$ hilft nur, ihn zu finden.
+@ 188 | 26
+& Gesetz
+| I = \frac{U}{R} | Stromstärke
+| U = IR | Spannung an einem Abschnitt
+| R = \frac{U}{I} | Messung des Widerstands
+| I = GU | über den Leitwert
+& Draht
+| R = \rho\frac{l}{S} | über die Maße
+| R = \frac{4\rho l}{\pi d^2} | runder Draht vom Durchmesser $d$
+| \sigma = \frac{1}{\rho} | elektrische Leitfähigkeit
+& Vergleich
+| \frac{R_2}{R_1} = \left(\frac{d_1}{d_2}\right)^2 | gleiche Länge, verschiedener Durchmesser
+| \frac{R_2}{R_1} = n^2 | der Draht wurde auf das $n$-Fache gestreckt
+& Feld im Draht
+| E = \rho j | Feldstärke über die Stromdichte
+~ Warum wächst der Widerstand auf das Vierfache, wenn man einen Draht auf doppelte Länge streckt?
+: Das Volumen des Metalls ändert sich nicht. Die Länge verdoppelte sich, also halbierte sich der Querschnitt.
+: $R = \rho\frac{2l}{S/2} = 4\rho\frac{l}{S}$.
+~ Wie lang muss die Spirale einer Kochplatte mit 1 kW sein?
+: Bei 220 V ist der Widerstand $R = \frac{U^2}{P} = \frac{48400}{1000} \approx 48\ \text{Ω}$.
+: Nichrom: $\rho = 1,1\ \text{Ω} \cdot \text{mm}^2/\text{m}$, Querschnitt $0,2\ \text{mm}^2$. Länge $l = \frac{RS}{\rho} = \frac{48 \cdot 0,2}{1,1} \approx 8,8\ \text{m}$. Deshalb wickelt man sie zur Spirale.
+? Finde den Widerstand eines 100 m langen Kupferdrahts mit 1,7 mm² Querschnitt. Der spezifische Widerstand ist 0,017 Ω·mm²/m.
+= 1 Ω
+> $R = \rho \frac{l}{S} = 0,017 \cdot \frac{100}{1,7} = 1\ \text{Ω}$
+? Die Spannung ist 220 V, der Widerstand des Wasserkochers 22 Ω. Finde den Strom.
+= 10 A
+> $I = \frac{U}{R} = \frac{220}{22} = 10\ \text{A}$
+? Bei 6 V fließen durch einen Widerstand 0,3 A. Welcher Strom fließt bei 10 V?
+= 0,5 A
+> $R = \frac{6}{0,3} = 20\ \text{Ω}$
+> $I = \frac{10}{20} = 0,5\ \text{A}$
+? Ein Draht wurde auf die doppelte Länge gestreckt. Das Volumen des Metalls ist gleich. Was ist mit dem Widerstand?
++ Er wuchs auf das 4-Fache
+- Er wuchs auf das 2-Fache
+- Sie änderte sich nicht
+> Die Länge verdoppelte sich, der Querschnitt halbierte sich, daher wuchs der Widerstand auf das 4-Fache.
+? Ein Draht mit 36 Ω wurde dreifach gelegt und zu einem verdrillt. Wie groß wurde der Widerstand?
+= 4 Ω
+> Die Länge ist ein Drittel, der Querschnitt das Dreifache: $\frac{36}{3^2} = 4\ \text{Ω}$.
+? Zwei Drähte sind gleich lang und aus demselben Metall, der zweite hat den doppelten Durchmesser. Wievielmal kleiner ist sein Widerstand?
+= 4
+> Der Querschnitt wächst mit dem Quadrat des Durchmessers: $2^2 = 4$.
+
+# current/3 Schaltung von Leitern
+Bei Reihenschaltung ist der Strom überall gleich, die Spannungen addieren sich.
+$ R = R_1 + R_2 | Reihenschaltung
+Bei Parallelschaltung ist die Spannung an den Zweigen gleich, die Ströme addieren sich. Der Gesamtwiderstand ist kleiner als der kleinste von ihnen.
+$ \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}, \qquad R = \frac{R_1 R_2}{R_1 + R_2} | Parallelschaltung
+Geräte in der Wohnung sind parallel geschaltet: Jedes bekommt die volle Spannung und arbeitet unabhängig von den anderen.
+Eine komplizierte Schaltung vereinfacht man schrittweise: Man findet eine einfache Gruppe, ersetzt sie durch einen Widerstand und wiederholt das.
+* Woher die Formeln kommen
+Bei Reihenschaltung ist $U = U_1 + U_2$. Setze $U = IR$ ein und kürze den gemeinsamen Strom, und die Widerstände addieren sich. Bei Parallelschaltung ist $I = I_1 + I_2$. Setze $I = \frac{U}{R}$ ein und kürze die gemeinsame Spannung, und die Kehrwerte addieren sich.
+* Wie sich Strom und Spannung aufteilen
+In Reihe liegt die größere Spannung am größeren Widerstand. Parallel fließt der größere Strom durch den kleineren.
+$ \frac{U_1}{U_2} = \frac{R_1}{R_2}, \qquad \frac{I_1}{I_2} = \frac{R_2}{R_1} | das erste in Reihe, das zweite parallel
+* Gleiche Widerstände
+Für $n$ gleiche Widerstände ist die Rechnung ganz einfach.
+$ R = n R_1, \qquad R = \frac{R_1}{n} | in Reihe und parallel
+* Kurzgeschlossener Abschnitt
+Sind die Enden eines Widerstands durch einen Draht ohne Widerstand verbunden, fließt der Strom durch den Draht. Einen solchen Widerstand kann man aus dem Schaltplan entfernen.
+* Erhaltungssätze im Inneren
+In einer Reihenschaltung sammelt sich nirgends Ladung, daher gibt es nur einen Strom. Auch die Energie bleibt erhalten, daher addieren sich die Spannungen. In einem Knoten der Parallelschaltung fließt so viel Ladung ab, wie ankommt.
+* Lichterkette
+In alten Lichterketten waren die Lämpchen in Reihe: Brannte eines durch, gingen alle aus. Dafür bekam jedes eine kleine Spannung. Im Haus geht das nicht: Der Fernseher liefe nur zusammen mit dem Wasserkocher.
+* Kirchhoffsche Regeln
+Manche Schaltungen lassen sich nicht auf einfache Gruppen zurückführen. Für sie schreibt man Gleichungen: Die Summe der Ströme in einem Knoten ist null, und die Summe der Spannungen in einer Masche ist gleich der Summe der EMK. Dann löst man das System.
+$ I_1 = I_2 + I_3 | Knoten: So viel hineinfließt, so viel fließt heraus
+* Brücke
+Gibt es in einer Schaltung aus vier Widerständen zwischen den Zweigmitten keine Spannung, braucht man die Verbindung dazwischen nicht. Man kann sie entfernen, durch sie fließt kein Strom.
+$ \frac{R_1}{R_2} = \frac{R_3}{R_4} | Abgleichbedingung der Brücke
+! Die Formel mit Produkt und Summe gilt nur für zwei Widerstände. Bei drei und mehr addiere die Kehrwerte.
+@ 203 | 26
+& In Reihe
+| I = I_1 = I_2 | Strom
+| U = U_1 + U_2 | Spannung
+| R = R_1 + R_2 + ... | Widerstand
+| U_1 = U\frac{R_1}{R_1 + R_2} | Spannungsteiler
+& Parallel
+| U = U_1 = U_2 | Spannung
+| I = I_1 + I_2 | Strom
+| \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + ... | Widerstand
+| I_1 = I\frac{R_2}{R_1 + R_2} | Stromteiler
+& Gleiche
+| R = nR_1 | in Reihe
+| R = \frac{R_1}{n} | parallel
+~ Wie groß ist der Widerstand von vier parallelen Widerständen mit 30, 60, 120 und 240 Ω?
+: Wir bilden Paare. Das erste: $\frac{30 \cdot 60}{90} = 20\ \text{Ω}$. Das zweite: $\frac{120 \cdot 240}{360} = 80\ \text{Ω}$.
+: Zusammen: $\frac{20 \cdot 80}{100} = 16\ \text{Ω}$. Kleiner als der kleinste, wie es sein muss.
+~ Warum verringert Parallelschaltung den Widerstand?
+: Jeder neue Widerstand ist ein weiterer Weg für den Strom. Bei gleicher Spannung wächst der Gesamtstrom.
+: Mehr Strom bei gleicher Spannung, also ist der Gesamtwiderstand kleiner.
+? Widerstände von 6 und 3 Ω sind parallel, dazu liegt ein Widerstand von 4 Ω in Reihe. Finde den Gesamtwiderstand.
+= 6 Ω
+> Paralleler Teil: $R_{12} = \frac{6 \cdot 3}{6 + 3} = 2\ \text{Ω}$.
+> $R = 2 + 4 = 6\ \text{Ω}$
+? Lampen mit 10 und 20 Ω liegen in Reihe an 60 V. Finde den Strom.
+= 2 A
+> $I = \frac{60}{10 + 20} = 2\ \text{A}$
+? Vier gleiche Widerstände von je 20 Ω schaltete man parallel. Finde den Gesamtwiderstand.
+= 5 Ω
+> $R = \frac{20}{4} = 5\ \text{Ω}$
+? In einer Lichterkette liegen die Lampen in Reihe, und eine ist durchgebrannt. Was geschieht mit den anderen?
++ Sie gehen aus
+- Sie leuchten heller
+- Nichts ändert sich
+> Der Stromkreis ist unterbrochen, und in keiner Lampe fließt mehr Strom.
+? Zu einem Widerstand von 7 Ω liegt ein paralleles Paar mit 12 und 4 Ω in Reihe. Die Spannung ist 20 V. Finde den Strom durch den Widerstand von 7 Ω.
+= 2 A
+> Paar: $\frac{12 \cdot 4}{12 + 4} = 3\ \text{Ω}$. Ganze Schaltung: $7 + 3 = 10\ \text{Ω}$.
+> $I = \frac{20}{10} = 2\ \text{A}$
+? Durch parallele Widerstände von 12 und 4 Ω fließen zusammen 2 A. Welcher Strom fließt durch den Widerstand von 4 Ω?
+= 1,5 A
+> Spannung am Paar: $2 \cdot 3 = 6\ \text{V}$.
+> $I = \frac{6}{4} = 1,5\ \text{A}$
+
+# current/4 Messung von Strom und Spannung
+Ein Amperemeter schaltet man in Reihe in den Stromkreis, ein Voltmeter parallel zum Abschnitt. Ein Messgerät darf nicht verändern, was es misst, daher hat ein Amperemeter einen sehr kleinen und ein Voltmeter einen sehr großen Widerstand.
+$ I_A = I, \qquad U_V = U | ideale Messgeräte ändern Ströme und Spannungen im Stromkreis nicht
+* Nebenwiderstand
+Damit ein Amperemeter größere Ströme messen kann, schaltet man einen kleinen Widerstand parallel, den Nebenwiderstand oder Shunt. Der größte Teil des Stroms fließt durch ihn.
+$ R_\text{sh} = \frac{R_A}{n - 1} | $n$ zeigt, wievielmal der Messbereich erweitert wird; $R_A$ ist der Widerstand des Amperemeters
+* Woher die Formel des Nebenwiderstands kommt
+Durch das Gerät darf der Strom $I$ fließen, insgesamt braucht man $nI$. Also fließen $(n - 1)I$ durch den Nebenwiderstand. Die Spannungen sind gleich: $I R_A = (n - 1) I R_\text{sh}$. Der Strom kürzt sich.
+* Vorwiderstand
+Damit ein Voltmeter eine größere Spannung aushält, schaltet man einen großen Widerstand in Reihe: An ihm fällt die überschüssige Spannung ab.
+$ R_\text{V} = R_V (n - 1) | $R_V$ ist der Widerstand des Voltmeters
+* Skalenwert und Messfehler
+Den Skalenwert findet man so: Man teilt den Unterschied zweier benachbarter Zahlen durch die Zahl der Teile dazwischen. Genauer als auf einen halben Skalenteil kann das Gerät nicht anzeigen.
+$ C = \frac{x_1 - x_2}{N} | Skalenwert; $N$ ist die Zahl der Teile zwischen den Zahlen
+* Das Herz des Geräts ist ein Galvanometer
+Ein Galvanometer spürt sehr schwachen Strom. Der Zeiger geht bis zum Ende der Skala bei einem Strom, der Vollausschlagstrom heißt. Aus einem solchen Gerät macht man ein Voltmeter und ein Amperemeter, man braucht nur einen Widerstand.
+* Ein Voltmeter aus einem Galvanometer
+Man schaltet einen großen Widerstand in Reihe. Bei der größten Spannung muss gerade der Vollausschlagstrom durch das Gerät fließen. Daraus findet man den Widerstand.
+$ R_\text{V} = \frac{U_{max}}{I_0} - r | Vorwiderstand; $I_0$ ist der Vollausschlagstrom, $r$ der Widerstand des Galvanometers
+* Ein Amperemeter aus einem Galvanometer
+Fast den ganzen Strom leitet man durch einen Nebenwiderstand vorbei. Die Spannungen an ihm und am Gerät sind gleich.
+$ R_\text{sh} = \frac{I_0 r}{I_{max} - I_0} | Nebenwiderstand zum Messen von Strömen bis $I_{max}$
+* Multimeter
+Ein Schalter verbindet verschiedene Widerstände, und ein Gerät misst Strom, Spannung und Widerstand in verschiedenen Bereichen. Ein digitales hat statt des Zeigers einen Chip, aber Neben- und Vorwiderstände sind geblieben. Beginne immer mit dem gröbsten Bereich.
+! Ein Amperemeter darf man nicht direkt an eine Quelle anschließen: Wegen des kleinen Widerstands fließt ein riesiger Strom, und es brennt durch.
+@ 214 | 26
+& Voltmeter
+| R_\text{V} = r(n - 1) | den Messbereich auf das $n$-Fache erweitern
+| R_V = R_\text{V} + r | Gesamtwiderstand des Voltmeters
+| I_V = \frac{U}{R_V} | Strom, den es dem Stromkreis entnimmt
+& Amperemeter
+| R_\text{sh} = \frac{r}{n - 1} | den Messbereich auf das $n$-Fache erweitern
+| R_A = \frac{r}{n} | Widerstand des Geräts mit Nebenwiderstand
+& Widerstand mit zwei Messgeräten
+| R = \frac{U}{I} | die Geräte sind ideal
+| R = \frac{U}{I} - R_A | das Voltmeter misst auch das Amperemeter mit
+| R = \frac{U}{I - \frac{U}{R_V}} | das Amperemeter misst auch den Strom des Voltmeters
+~ Wie macht man aus einem Galvanometer für 1 mA ein Voltmeter für 10 V?
+: Der Gesamtwiderstand muss $\frac{10}{0,001} = 10000\ \text{Ω}$ sein.
+: Hat das Galvanometer 100 Ω, ist der Vorwiderstand $10000 - 100 = 9900\ \text{Ω}$.
+~ Warum zeigt ein Voltmeter weniger an, als ohne es da war?
+: Es ist selbst ein Leiter und liegt parallel. Der Gesamtwiderstand des Abschnitts sank etwas, auf ihn entfällt ein kleinerer Anteil der Spannung.
+: Je größer der Widerstand des Voltmeters gegenüber dem Abschnitt ist, desto kleiner der Fehler.
+? Ein Amperemeter mit Messbereich 0,5 A und Widerstand 0,19 Ω soll Ströme bis 10 A messen. Welchen Nebenwiderstand braucht man?
+= 0,01 Ω
+> Der Messbereich wird auf das $\frac{10}{0,5} = 20$-Fache erweitert.
+> $R_\text{sh} = \frac{0,19}{20 - 1} = 0,01\ \text{Ω}$
+? Ein Voltmeter mit 2 kΩ ist für 10 V gebaut. Welchen Vorwiderstand in Kiloohm braucht man, um bis 100 V zu messen?
+= 18 kΩ
+> $n = \frac{100}{10} = 10$
+> $R_\text{V} = 2 \cdot (10 - 1) = 18\ \text{kΩ}$
+? Zwischen den Zahlen 2 und 3 auf der Skala eines Amperemeters liegen 5 Teile. Finde den Skalenwert in Ampere.
+= 0,2 A
+> $C = \frac{3 - 2}{5} = 0,2\ \text{A}$
+? Ein Voltmeter zeigt 6 V, ein Amperemeter 0,3 A. Finde den Widerstand.
+= 20 Ω
+> $R = \frac{6}{0,3} = 20\ \text{Ω}$
+? Ein Nebenwiderstand ist 9-mal kleiner als der Widerstand des Amperemeters. Auf das Wievielfache wurde der Messbereich erweitert?
+= 10
+> Durch den Nebenwiderstand fließt 9-mal so viel Strom wie durch das Gerät: $9 + 1 = 10$.
+? Ein Schüler schaltete ein Amperemeter versehentlich parallel zur Lampe. Was geschieht?
++ Die Lampe geht aus, und das Gerät kann durchbrennen
+- Die Lampe leuchtet heller
+- Das Gerät zeigt die Spannung an
+> Ein Amperemeter hat fast keinen Widerstand. Es schließt die Lampe kurz, und der ganze Strom fließt durch das Gerät.
+
+# current/5 Arbeit und Leistung des Stroms
+Strom verrichtet Arbeit: Er heizt, leuchtet, dreht einen Motor. Die Leistung zeigt, wie viel Energie ein Gerät pro Sekunde aufnimmt.
+$ P = UI = I^2 R = \frac{U^2}{R} | $P$ ist die Leistung, W
+$ A = UIt = Pt | Arbeit des Stroms, J
+In einem Leiter wird alle Arbeit zu Wärme. Das ist das joulesche Gesetz. Deshalb glüht ein dünner Draht bei großem Strom.
+$ Q = I^2 R t | frei gewordene Wärme, J
+Der Zähler in der Wohnung zählt Kilowattstunden: 1 kWh sind 3,6 MJ.
+* Welche Formel man nimmt
+Liegen Geräte in Reihe, ist der Strom gemeinsam und $P = I^2 R$ bequem. Liegen sie parallel, ist die Spannung gemeinsam und $P = \frac{U^2}{R}$ bequem.
+* Zwei Lampen
+Auf einer Lampe steht ihre Leistung bei Betriebsspannung. Je stärker die Lampe, desto kleiner ihr Widerstand. Deshalb leuchtet in Reihe die schwächere heller.
+$ R = \frac{U^2}{P} | Widerstand eines Geräts nach der Aufschrift, Ω
+* Motor
+Beim Motor geht nicht alle Energie in Wärme: Ein Teil wird mechanische Arbeit. Für ihn ist $UI$ größer als $I^2 R$, und das ohmsche Gesetz in einfacher Form gilt nicht.
+$ UI = I^2 R + P_{\text{mech}} | Leistung eines Motors, W
+* Hochspannungsleitungen
+Verluste in Leitungen wachsen mit dem Quadrat des Stroms. Erhöht man die Spannung auf das 10-Fache, überträgt ein zehnmal kleinerer Strom dieselbe Leistung, und die Verluste sinken auf ein Hundertstel.
+* Zwei unabhängige Entdeckungen
+Joule tauchte einen Draht in Wasser und maß dessen Erwärmung. Unabhängig davon tat Lenz dasselbe. Beide fanden, dass die Wärme mit dem Quadrat des Stroms wächst und proportional zu Widerstand und Zeit ist.
+* Warum sich ein Leiter erwärmt
+Das Feld beschleunigt Elektronen, sie stoßen an die Ionen des Gitters und geben ihnen Energie. Die Ionen schwingen stärker, und genau das ist ein Anstieg der Temperatur.
+* Die Lampe ist heiß, der Draht kalt
+Der Strom ist derselbe, aber der Widerstand des Glühfadens ist hundertmal größer als der der Leitungen. Deshalb entsteht fast alle Wärme in ihm. Ein schlechter Kontakt in der Steckdose ist aus demselben Grund gefährlich: Er hat großen Widerstand und glüht.
+* Sicherung
+Ein dünner Draht schmilzt, bevor sich die Leitungen überhitzen. Ein Sicherungsautomat tut dasselbe, lässt sich aber wieder einschalten. Eine Sicherung darf man nicht durch dicken Draht ersetzen: Sonst brennt das Haus und nicht die Sicherung.
+! In Reihe erwärmt sich der größere Widerstand stärker, parallel der kleinere.
+@ 223, 248 | 28
+& Leistung
+| P = UI | immer
+| P = I^2 R | Abschnitte in Reihe
+| P = \frac{U^2}{R} | parallele Abschnitte
+& Energie
+| A = UIt | Arbeit des Stroms
+| Q = I^2 Rt | Wärme
+| 1\ \text{kW} \cdot \text{h} = 3,6 \cdot 10^6\ \text{J} | Einheit des Zählers
+& Heizgerät
+| \eta Pt = cm\Delta T | Wasser kochen
+| t = t_1 + t_2 | zwei Spiralen in Reihe: Die Zeiten addieren sich
+| t = \frac{t_1 t_2}{t_1 + t_2} | zwei Spiralen parallel
+& Energieübertragung
+| P_{\text{verl}} = \frac{P^2 r}{U^2} | Verluste in Leitungen mit dem Widerstand $r$
+~ Warum haben Fernleitungen eine so hohe Spannung?
+: Um die Leistung $P$ zu übertragen, braucht man den Strom $I = \frac{P}{U}$. Die Verluste sind $I^2 r = \frac{P^2 r}{U^2}$.
+: Dicker machen kann man eine Leitung auf das 2- bis 3-Fache, danach ist sie zu schwer. Die Spannung aber erhöht man von 10 auf 500 kV, also auf das 50-Fache, und die Verluste sinken 2500-fach.
+~ Was kostet eine vergessene Lampe?
+: 60 W in einem Monat: $0,06 \cdot 24 \cdot 30 = 43\ \text{kW} \cdot \text{h}$. Eine gleich helle LED-Lampe braucht 8 W, siebenmal weniger.
+? Ein Wasserkocher mit 2 kW lief 6 Minuten. Wie viele Kilowattstunden verbrauchte er?
+= 0,2 kW·h
+> Zeit in Stunden: $\frac{6}{60} = 0,1\ \text{h}$.
+> $A = Pt = 2 \cdot 0,1 = 0,2\ \text{kW} \cdot \text{h}$
+? Finde die Leistung einer Lampe, durch die bei 220 V 0,5 A fließen.
+= 110 W
+> $P = UI = 220 \cdot 0,5 = 110\ \text{W}$
+? Wie viel Wärme gibt ein Widerstand von 10 Ω bei 2 A in 30 s ab?
+= 1200 J
+> $Q = I^2 R t = 2^2 \cdot 10 \cdot 30 = 1200\ \text{J}$
+? Warum baut man Fernleitungen für Hochspannung?
++ Bei gleicher Leistung sind Strom und Verluste kleiner
+- Der Strom fließt schneller
+- Der Widerstand der Leitungen sinkt
+> $P = UI$: Je größer die Spannung, desto kleiner der Strom. Die Verluste $I^2 R$ sinken dabei stark.
+? Lampen „220 V, 60 W“ und „220 V, 120 W“ schaltete man in Reihe. Wievielmal größer ist die Leistung der ersten?
+= 2
+> Der Strom ist gemeinsam, daher verhalten sich die Leistungen wie die Widerstände, und diese sind umgekehrt zu den aufgedruckten Leistungen.
+> $\frac{120}{60} = 2$
+? Ein Motor mit einer Wicklung von 2 Ω läuft an 24 V mit 3 A. Welche Leistung geht in mechanische Arbeit?
+= 54 W
+> Er entnimmt dem Netz: $24 \cdot 3 = 72\ \text{W}$. Er heizt die Wicklung: $3^2 \cdot 2 = 18\ \text{W}$.
+> $72 - 18 = 54\ \text{W}$
+
+# current/6 Ohmsches Gesetz für den Stromkreis
+Eine Batterie hält den Strom aufrecht: In ihr trennen fremde Kräfte die Ladungen. Ihre Arbeit pro Ladungseinheit heißt elektromotorische Kraft, EMK.
+$ I = \frac{\mathcal{E}}{R + r} | $\mathcal{E}$ ist die EMK, V; $r$ der Innenwiderstand der Quelle, Ω
+Ein Teil der EMK geht in der Quelle verloren, daher ist die Spannung am äußeren Stromkreis kleiner.
+$ U = \mathcal{E} - I r | Klemmenspannung der Quelle, V
+Verbindet man die Pole einer Batterie mit einem Draht ohne Widerstand, entsteht ein Kurzschluss. Den Strom begrenzt nur der Innenwiderstand, er kann gefährlich groß sein.
+* Woher das Gesetz kommt
+Die Arbeit der fremden Kräfte in der Zeit $t$ ist $\mathcal{E}It$, und sie geht ganz in die Erwärmung des äußeren und inneren Teils: $I^2Rt + I^2rt$. Kürze $It$.
+$ \mathcal{E} = \frac{A_{\text{fremd}}}{q} | EMK, V; $A_{\text{fremd}}$ ist die Arbeit der fremden Kräfte, J
+* Wie man die EMK und $r$ misst
+Man braucht zwei Versuche mit verschiedenen äußeren Widerständen. Zwei Gleichungen $U = \mathcal{E} - Ir$ liefern beide Unbekannten.
+* Batterie aus Zellen
+In Reihe geschaltete Zellen addieren ihre EMK, aber auch ihre Innenwiderstände. Parallel bleibt die EMK gleich, und der Innenwiderstand sinkt.
+$ I = \frac{n \mathcal{E}}{R + n r} | $n$ gleiche Zellen in Reihe
+* Wann die Leistung am größten ist
+Der äußere Stromkreis erhält die meiste Leistung, wenn sein Widerstand gleich dem inneren ist. Der Wirkungsgrad ist dann aber nur 50 %, daher passt man so Funkgeräte an, nicht Kraftwerke.
+$ P_{max} = \frac{\mathcal{E}^2}{4r}, \qquad \eta = \frac{R}{R + r} | größte Nutzleistung und Wirkungsgrad der Quelle
+* Wie eine Batterie aufgebaut ist
+Zink löst sich in Säure oder Paste, seine Ionen gehen weg, die Elektronen bleiben auf der Platte, das ist der Minuspol. Ein Kohlestab dient als Pluspol. Die chemische Reaktion treibt Ladungen gegen das Feld, solange Zink da ist.
+* Zwei Grenzfälle
+Leerlauf: Nichts ist angeschlossen, es fließt kein Strom, die Spannung ist gleich der EMK. Kurzschluss: Der äußere Widerstand ist null, die Spannung null, der Strom am größten.
+$ I_{\text{K}} = \frac{\mathcal{E}}{r} | Kurzschlussstrom
+Eine Autobatterie hat einen Innenwiderstand von Tausendstel Ohm, der Kurzschlussstrom liegt über 2000 A. Ein auf die Pole gefallener Schraubenschlüssel schweißt fest und glüht.
+* Belastungsgerade
+Im Diagramm der Spannung über dem Strom ergibt sich eine Strecke. Sie beginnt mit der EMK auf der senkrechten Achse und endet mit dem Kurzschlussstrom auf der waagerechten. Die Neigung zeigt den Innenwiderstand.
+* Warum eine „leere“ Batterie noch 1,5 V anzeigt
+Mit einem Voltmeter fließt fast kein Strom, und man sieht die volle EMK. Aber der Innenwiderstand der alten Batterie ist gewachsen. Schließt man eine Lampe an, geht fast alle Spannung im Inneren verloren. Prüfen muss man unter Last.
+! Ein Voltmeter zeigt die EMK nur dann fast genau, wenn sonst nichts an der Quelle hängt.
+@ 163, 234, 248 | 27 и 28
+& Strom und Spannung
+| I = \frac{\mathcal{E}}{R + r} | Stromstärke
+| U = \mathcal{E} - Ir | Klemmenspannung
+| U = \mathcal{E}\frac{R}{R + r} | dasselbe über die Widerstände
+| I_{\text{K}} = \frac{\mathcal{E}}{r} | Kurzschluss
+& Zwei Versuche
+| r = \frac{U_1 - U_2}{I_2 - I_1} | Innenwiderstand
+| \mathcal{E} = U_1 + I_1 r | EMK
+& Leistung
+| P_{\text{ges}} = \mathcal{E}I | ganze Leistung der Quelle
+| P = I^2 R = \frac{\mathcal{E}^2 R}{(R + r)^2} | nützliche
+| P_{max} = \frac{\mathcal{E}^2}{4r} | bei $R = r$
+& Batterie
+| I = \frac{n\mathcal{E}}{R + nr} | $n$ in Reihe
+| I = \frac{\mathcal{E}}{R + \frac{r}{n}} | $n$ parallel
+~ Warum ist die Nutzleistung bei R = r am größten?
+: Wir schreiben $P = \frac{\mathcal{E}^2}{\frac{(R + r)^2}{R}}$. Der Nenner ist $R + 2r + \frac{r^2}{R}$.
+: Die Summe $R + \frac{r^2}{R}$ ist am kleinsten, wenn beide Teile gleich sind, also $R = r$. Dann ist der Nenner $4r$.
+~ Wann schaltet man Batterien parallel?
+: Ist $R$ viel größer als $r$, lohnt sich die Reihenschaltung: Der Strom wächst fast auf das $n$-Fache.
+: Ist $R$ viel kleiner als $r$, bringt die Reihenschaltung nichts: EMK und Widerstand wuchsen beide auf das $n$-Fache. Dann schaltet man parallel, und der Strom wächst auf das $n$-Fache.
+? Eine Batterie mit der EMK 12 V und dem Innenwiderstand 1 Ω speist eine Lampe von 5 Ω. Finde die Spannung an der Lampe.
+= 10 V
+> Strom: $I = \frac{12}{5 + 1} = 2\ \text{A}$.
+> $U = IR = 2 \cdot 5 = 10\ \text{V}$
+? Die EMK einer Batterie ist 4,5 V, der Innenwiderstand 0,5 Ω, der äußere 4 Ω. Finde den Strom.
+= 1 A
+> $I = \frac{4,5}{4 + 0,5} = 1\ \text{A}$
+? Die EMK eines Akkus ist 12 V, der Innenwiderstand 0,05 Ω. Finde den Kurzschlussstrom.
+= 240 A
+> $I = \frac{12}{0,05} = 240\ \text{A}$
+? Warum werden die Scheinwerfer dunkler, wenn man den Motor startet?
++ Der große Strom vergrößert die Verluste im Akku
+- Die EMK des Akkus verschwindet
+- Der Anlasser nimmt den Scheinwerfern den Strom für immer weg
+> Der Anlasser braucht einen riesigen Strom. Die Verluste $Ir$ wachsen, und die Klemmenspannung sinkt.
+? Bei 1 A ist die Spannung der Batterie 5 V, bei 3 A 3 V. Finde den Innenwiderstand.
+= 1 Ω
+> Die Spannung sank um $5 - 3 = 2\ \text{V}$, als der Strom um $3 - 1 = 2\ \text{A}$ wuchs.
+> $r = \frac{2}{2} = 1\ \text{Ω}$
+? Drei Zellen mit der EMK 1,5 V und dem Innenwiderstand 0,2 Ω schaltete man in Reihe. Der äußere Widerstand ist 3 Ω. Finde den Strom.
+= 1,25 A
+> $I = \frac{3 \cdot 1,5}{3 + 3 \cdot 0,2} = 1,25\ \text{A}$
+
+# media/1 Strom in Metallen
+< electrodynamics/current/2
+In einem Metall sind die äußeren Elektronen der Atome frei und bewegen sich im ganzen Stück. Man nennt sie Elektronengas. Gibt es ein Feld, verschieben sie sich langsam gegen das Feld.
+Widerstand entsteht, weil Elektronen mit den schwingenden Ionen des Gitters zusammenstoßen. Je heißer das Metall, desto stärker die Schwingungen und desto größer der Widerstand.
+$ R = R_0 (1 + \alpha t) | $R_0$ ist der Widerstand bei 0 °C; $\alpha$ der Temperaturkoeffizient, 1/°C; $t$ die Temperatur, °C
+Bei manchen Metallen verschwindet der Widerstand bei sehr tiefer Temperatur völlig. Das ist Supraleitung. In einem solchen Ring kann ein Strom jahrelang ohne Batterie fließen.
+* Was den Strom trägt
+Durch einen Kontakt von Kupfer und Aluminium leitete man jahrelang Strom, und die Metalle vermischten sich nicht. Also bleiben die Ionen am Ort. Eine plötzlich gestoppte Spule aber gab einen Stromstoß: Die Elektronen bewegten sich durch Trägheit weiter.
+* Warum das ohmsche Gesetz gilt
+Das Feld beschleunigt ein Elektron, der Stoß an ein Ion bremst es. Je stärker das Feld, desto größer die mittlere Geschwindigkeit, daher ist der Strom proportional zur Spannung.
+* Spezifischer Widerstand und Temperatur
+Er wächst nach demselben linearen Gesetz wie der Widerstand. Darauf beruht das Widerstandsthermometer: Ein Platindraht misst von –260 bis 1000 °C.
+$ \rho = \rho_0 (1 + \alpha t) | $\rho_0$ ist der spezifische Widerstand bei 0 °C
+* Supraleiter
+Man verwendet sie in starken Magneten für Tomographen und Beschleuniger. Schwierig ist, dass man das Metall fast am absoluten Nullpunkt halten muss, manchen Keramiken genügt aber flüssiger Stickstoff.
+* Versuch von Riecke
+1901 stapelte Riecke drei Zylinder: Kupfer, Aluminium, Kupfer. Ein Jahr lang floss Strom hindurch, Millionen Coulomb. Die Metalle änderten sich nicht und drangen nicht ineinander ein. Also tragen nicht Atome die Ladung.
+* Versuch von Tolman und Stewart
+Man drehte eine Spule mit langem Draht und stoppte sie plötzlich. Die Elektronen flogen durch Trägheit weiter, wie Fahrgäste in einer bremsenden Straßenbahn. Ein Galvanometer zeigte einen Stromstoß, und daraus fand man das Verhältnis von Ladung zu Masse, genau das des Elektrons.
+* Zwei Geschwindigkeiten
+Elektronen flitzen ungeordnet mit etwa 100 km/s umher, kommen im Mittel aber nicht voran. Das Feld fügt eine winzige gemeinsame Verschiebung hinzu, Bruchteile eines Millimeters pro Sekunde. Sie heißt Drift, und sie ist der Strom.
+* Wie man die Supraleitung entdeckte
+1911 kühlte Kamerlingh Onnes Quecksilber mit flüssigem Helium. Bei 4,1 K nahm der Widerstand nicht ab, er verschwand sprunghaft. Blei ist unter 7,2 K supraleitend, Niob bei etwa 9 K.
+Ein Supraleiter drängt das Magnetfeld hinaus, daher schwebt ein kleiner Magnet über ihm in der Luft.
+! Eine Glühlampe brennt meist beim Einschalten durch: Der kalte Glühfaden hat einen kleinen Widerstand, und der Strom ist im ersten Moment sehr groß.
+@ 395 | 29
+& Elektronen
+| I = envS | Strom über die Driftgeschwindigkeit
+| n = \frac{\rho_\text{M} N_A}{M} | Elektronendichte; $\rho_\text{M}$ ist die Dichte des Metalls
+| v_\text{th} = \sqrt{\frac{3kT}{m}} | thermische Geschwindigkeit nach klassischer Schätzung
+& Temperatur
+| R = R_0(1 + \alpha t) | Widerstand; $R_0$ ist der bei 0 °C
+| \alpha = \frac{R - R_0}{R_0 t} | Temperaturkoeffizient
+| \frac{R_2}{R_1} = \frac{1 + \alpha t_2}{1 + \alpha t_1} | zwei Temperaturen
+| t = \frac{R - R_0}{\alpha R_0} | Widerstandsthermometer
+~ Wie heiß ist der Glühfaden einer Lampe?
+: Kalter Faden: 40 Ω bei 20 °C. Heißer: An der Lampe liegen 220 V bei 0,45 A, also 490 Ω. Für Wolfram $\alpha \approx 0,0048 1/°C$.
+: $\frac{490}{40} = \frac{1 + 0,0048t}{1 + 0,0048 \cdot 20}$. Daraus $1 + 0,0048t \approx 13,4$ und $t \approx 2600 °C$.
+~ Warum leiten Metalle Strom und Wärme gut?
+: In beiden Fällen wirken freie Elektronen. Sie tragen unter dem Einfluss des Feldes Ladung und vom heißen zum kalten Ende Energie.
+: Deshalb ist die Reihenfolge fast gleich: Silber, Kupfer, Gold, Aluminium. Isolatoren leiten beides schlecht, es gibt aber eine Ausnahme, den Diamanten.
+? Der Widerstand eines Kupferdrahts ist bei 0 °C 50 Ω. Wie groß ist er bei 100 °C? Der Koeffizient ist 0,004 1/°C.
+= 70 Ω
+> $R = 50 \cdot (1 + 0,004 \cdot 100) = 70\ \text{Ω}$
+? Der Widerstand des Glühfadens ist bei kalter Lampe 40 Ω, bei heißer 480 Ω. Wievielmal größer als der Betriebsstrom ist der Einschaltstrom?
+= 12
+> Die Spannung ist dieselbe: $\frac{480}{40} = 12$.
+? Bei welcher Temperatur ist der Widerstand eines Drahts doppelt so groß wie bei 0 °C? Der Koeffizient ist 0,005 1/°C.
+= 200 °C
+> $1 + 0,005 t = 2$, daraus $t = \frac{1}{0,005} = 200$.
+? Was geschieht mit dem Widerstand eines Metalls beim Erwärmen?
++ Er wächst
+- Er sinkt
+- Er bleibt gleich
+> Die Ionen des Gitters schwingen stärker und stören die Elektronen öfter.
+? Der Widerstand eines Wolframfadens ist bei 0 °C 20 Ω, im Betrieb 230 Ω. Finde seine Temperatur. Der Koeffizient ist 0,005 1/°C.
+= 2100 °C
+> Aus $R = R_0(1 + \alpha t)$ finden wir die Temperatur.
+> $t = \frac{230 - 20}{20 \cdot 0,005} = 2100 °C$
+? Die Spannung an einem Draht ist konstant, der Draht wurde erwärmt. Was geschah mit dem Strom?
++ Er nahm ab
+- Er nahm zu
+- Er blieb gleich
+> Der Widerstand eines Metalls wächst beim Erwärmen, und der Strom wird kleiner.
+
+# media/2 Strom in Elektrolyten
+Lösungen und Schmelzen von Salzen, Säuren und Laugen leiten Strom. Man nennt sie Elektrolyte. In Wasser zerfallen die Moleküle in positive und negative Ionen.
+Positive Ionen gehen zur Kathode, negative zur Anode. An den Elektroden scheidet sich Stoff ab. Das ist Elektrolyse.
+$ m = k I t | faradaysches Gesetz: $k$ ist das elektrochemische Äquivalent, kg/C
+$ k = \frac{M}{n F} | $M$ ist die molare Masse; $n$ die Ladung des Ions; $F = 96500\ \text{C}/\text{mol}$
+So gewinnt man Aluminium und reines Kupfer und überzieht Metall mit Chrom oder Gold.
+* Warum Moleküle zerfallen
+Wassermoleküle gleichen selbst kleinen Dipolen. Sie umgeben ein Salzion und lösen es von seinem Nachbarn. Treffen sich Ionen, können sie sich wieder verbinden, und in der Lösung stellt sich ein Gleichgewicht ein.
+* Zusammengefasstes faradaysches Gesetz
+Setze eine Formel in die andere ein, und die Masse ergibt sich sofort aus molarer Masse und Ionenladung.
+$ m = \frac{M I t}{n F} | Masse des Stoffs an der Elektrode, kg
+* Bedeutung der Faraday-Konstante
+Sie ist die Ladung von einem Mol Elektronen: Avogadro-Konstante mal Elektronenladung. Aus der Elektrolyse schätzte man erstmals die Ladung des Elektrons.
+$ F = e N_A | Faraday-Konstante, C/mol
+* Anwendung
+Raffination ist das Reinigen von Kupfer. Galvanisieren ist ein dünner Überzug mit einem anderen Metall. Galvanoplastik ist eine genaue Metallkopie eines Gegenstands. Auch ein Akku arbeitet mit diesen Reaktionen, nur in beide Richtungen.
+* Trockenes Salz und Salzwasser
+Trockenes Salz leitet keinen Strom, reines Wasser fast keinen. Ihre Lösung leitet aber gut. Geschmolzenes Salz leitet auch ohne Wasser. Man braucht Ionen, die sich bewegen können.
+* Warum Wasser Salz auseinanderreißt
+Salz hält durch die Anziehung verschieden geladener Ionen zusammen. In Wasser wird diese Anziehung 81-mal schwächer. Die Wärmebewegung reicht nun, um sie zu trennen. Das nennt man elektrolytische Dissoziation.
+* Was an den Elektroden geschieht
+Ein Kupferion kommt ohne zwei Elektronen zur Kathode, erhält sie und setzt sich als Atom ab. Die rote Schicht wächst. An der Anode werden dagegen Elektronen abgegeben. Positive Ionen heißen Kationen, negative Anionen.
+* Ein Metall teurer als Gold
+Aluminium gewann man in den 1820er-Jahren, aber chemisch war das so schwer, dass Löffel daraus Ehrengästen gereicht wurden. 1886 lernte man, es durch Elektrolyse der Schmelze zu gewinnen, und es wurde billig. Die Werke baut man neben Kraftwerke: Eine Tonne braucht etwa 15 000 kWh.
+! Beim Erwärmen sinkt der Widerstand eines Elektrolyten, statt zu wachsen: Es gibt mehr Ionen, und sie bewegen sich leichter.
+@ 417 | 29
+& Masse
+| m = kIt | erstes faradaysches Gesetz
+| m = kq | über die geflossene Ladung
+| k = \frac{M}{nF} | zweites Gesetz; $n$ ist die Wertigkeit
+| m = \frac{MIt}{nF} | zusammengefasstes Gesetz
+& Teilchenzahl
+| N = \frac{It}{ne} | wie viele Atome sich abschieden
+| F = eN_A \approx 96500\ \text{C}/\text{mol} | Ladung von einem Mol Elektronen
+& Überzug
+| h = \frac{kIt}{\rho S} | Schichtdicke; $S$ ist die Fläche, $\rho$ die Dichte des Metalls
+| t = \frac{\rho S h}{kI} | Dauer des Beschichtens
+& Energie
+| A = Uq = \frac{Um}{k} | wie viel Energie die Masse $m$ braucht
+~ Wie viel Kupfer setzt sich bei 5 A in einer Stunde ab?
+: Kupfer: $M = 0,064\ \text{kg}/\text{mol}$, $n = 2$. Die Ladung ist $q = 5 \cdot 3600 = 18000\ \text{C}$.
+: $m = \frac{0,064 \cdot 18000}{2 \cdot 96500} \approx 0,006\ \text{kg}$, also 6 g.
+~ Wie fand man aus der Elektrolyse die Ladung des Elektrons?
+: Um ein Mol eines einwertigen Stoffs abzuscheiden, braucht man immer 96500 C. Ein Mol enthält $6,02 \cdot 10^{23}$ Ionen.
+: Auf jedes entfallen $\frac{96500}{6,02 \cdot 10^{23}} \approx 1,6 \cdot 10^{-19}\ \text{C}$. Ein zweiwertiges Ion trägt doppelt so viel. So sah man, dass Ladung in Portionen auftritt.
+? Wie viel Kupfer scheidet sich bei 5 A in 1000 s ab? Für Kupfer 0,33 mg/C, gib die Antwort in Gramm an.
+= 1,65 g
+> $m = kIt = 0,33 \cdot 5 \cdot 1000 = 1650\ \text{mg}$
+> Das sind $\frac{1650}{1000} = 1,65\ \text{g}$.
+? In welcher Zeit scheidet ein Strom von 2 A 2,24 g Silber ab? Für Silber 1,12 mg/C.
+= 1000 s
+> $t = \frac{m}{kI} = \frac{2240}{1,12 \cdot 2} = 1000\ \text{s}$
+? Der Strom wurde verdreifacht und die Zeit halbiert. Auf das Wievielfache wuchs die Masse des Stoffs?
+= 1,5
+> Die Masse ist proportional zu $It$: $\frac{3}{2} = 1,5$.
+? Reines Wasser leitet Strom kaum, Salzwasser aber schon. Warum?
++ Salzwasser enthält viele Ionen
+- Salz ist ein Metall
+- Salzwasser enthält freie Elektronen
+> Salz zerfällt in Ionen, und sie tragen die Ladung.
+? Welche Ladung braucht man, um 1 mol Wasserstoff $H_2$ abzuscheiden? Das Wasserstoffion ist einfach geladen, gib die Antwort in Kilocoulomb an.
+= 193 kC
+> Ein Molekül hat zwei Atome, jedes braucht ein Elektron: 2 mol Elektronen.
+> $q = 2 \cdot 96,5 = 193\ \text{kC}$
+? Wie viel Gramm Nickel scheidet ein Strom von 9,65 A in 1000 s ab? Die molare Masse ist 59 g/mol, das Ion ist zweifach geladen. Runde auf Hundertstel.
+= 2,95 g
+> $m = \frac{59 \cdot 9,65 \cdot 1000}{2 \cdot 96500} = 2,95\ \text{g}$
+
+# media/3 Strom in Gasen
+In einem gewöhnlichen Gas gibt es keine freien Ladungen, und es leitet keinen Strom. Damit Strom fließt, muss man Moleküle in Ionen und Elektronen spalten. Das tun Hitze, Ultraviolett oder Strahlung.
+Ist das Feld stark, wird ein Elektron schnell genug und schlägt selbst neue Elektronen aus Molekülen. Ihre Zahl wächst wie eine Lawine, und die Entladung wird selbstständig.
+$ e E \lambda \ge W_\text{i} | $\lambda$ ist der Weg des Elektrons zwischen Stößen, m; $W_\text{i}$ die Energie zum Abtrennen eines Elektrons
+Ein Blitz ist eine Funkenentladung, Schweißen eine Bogenentladung, das Licht von Leuchtröhren eine Glimmentladung. Ein Gas, in dem fast alle Moleküle in Ladungen zerfallen sind, heißt Plasma. Daraus bestehen Sterne.
+* Zwei Arten der Entladung
+Eine unselbstständige Entladung läuft nur, solange ein äußerer Ionisator wirkt, zum Beispiel eine Flamme. Eine selbstständige erhält sich selbst: Elektronen werden schnell und schlagen neue heraus.
+* Stromkurve
+Zuerst wächst der Strom mit der Spannung. Dann nicht mehr: Alle Ionen, die der Ionisator erzeugt, erreichen schon die Elektroden. Das ist der Sättigungsstrom. Bei noch höherer Spannung beginnt eine Lawine, und der Strom wächst stark.
+* Vier Arten der selbstständigen Entladung
+Funkenentladung: ein kurzer Blitz bei hoher Spannung. Bogenentladung: hell und heiß, bei großem Strom. Glimmentladung: in dünnem Gas. Koronaentladung: schwaches Leuchten an einer Spitze, man hört sie unter Hochspannungsleitungen.
+* Bedingung der Ionisation
+Zwischen den Stößen muss das Feld dem Elektron mindestens die Ionisierungsenergie geben. In dünnem Gas ist der Weg länger, daher lässt sich die Entladung leichter zünden.
+$ E \lambda = \varphi_\text{i} | $\varphi_\text{i}$ ist das Ionisierungspotential, V; $\lambda$ der Weg zwischen Stößen, m
+* Flamme zwischen Platten
+Ein geladenes Elektrometer ist mit zwei Platten in Luft verbunden. Der Zeiger steht. Halte ein Streichholz hin, und er fällt: Das heiße Gas wurde zum Leiter. Nimm die Flamme weg, und Ionen und Elektronen verbinden sich wieder. Das ist Rekombination.
+* Lawine
+Ein Elektron schlägt unterwegs ein zweites heraus, zwei dann noch zwei, danach sind es acht, sechzehn. Damit die Entladung nicht erlischt, braucht man neue Elektronen an der Kathode. Positive Ionen schlagen sie beim Aufprall heraus.
+* Entladungen um uns
+Glimmentladung: in Neonreklamen, die Farbe hängt vom Gas ab. Koronaentladung: an Spitzen und in Laserdruckern, wo sie das Papier auflädt. Bogenentladung: beim Schweißen, über 4000 °C, und das Licht ist gefährlich für die Augen.
+* Geiger hört Teilchen
+Im Geigerzähler liegt die Spannung knapp unter dem Durchschlag. Fliegt ein schnelles Teilchen durch, hinterlässt es einige Ionen, und sofort folgt eine Lawine, ein Knacken. So zählt man radioaktive Teilchen.
+* Plasma
+Im Plasma sind fast alle Atome ionisiert. Insgesamt ist es neutral, leitet Strom aber ausgezeichnet und gehorcht einem Magnetfeld. Daraus bestehen über 99 % der sichtbaren Materie des Universums.
+! Donner ist kein Zusammenstoß von Wolken, sondern die plötzliche Ausdehnung der Luft, die der Blitz auf Zehntausende Grad erhitzt hat.
+@ 471 | 29
+& Zünden der Entladung
+| eE\lambda \ge W_\text{i} | das Elektron hat genug Energie zum Ionisieren
+| U_\text{G} = \frac{W_\text{i} d}{e\lambda} | Zündspannung; $d$ ist der Abstand der Elektroden
+| W_\text{i} = \frac{mv^2}{2} | nötige Geschwindigkeit des Elektrons
+& Unselbstständige Entladung
+| I_\text{S} = eN_1 | Sättigungsstrom; $N_1$ ist die Zahl der Ionenpaare pro Sekunde
+& Lawine
+| N = 2^k | Elektronen nach $k$ Stufen
+& Blitz
+| U = Ed | Spannung zwischen Wolke und Erde
+| W = \frac{qU}{2} | Energie der Entladung
+~ Warum lässt sich eine Entladung in dünnem Gas leichter zünden?
+: Weniger Moleküle bedeuten einen längeren Weg $\lambda$ zwischen den Stößen. In dieser Zeit gewinnt das Elektron auch in einem schwachen Feld genug Energie.
+: Pumpt man aber fast alles ab, erreicht das Elektron die Anode, ohne auf etwas zu treffen. Es gibt nichts zu ionisieren, und wieder entsteht keine Entladung. Deshalb gibt es einen günstigsten Druck.
+~ Welche Energie hat ein Blitz?
+: Die Ladung 20 C werde bei 100 MV übertragen. $W = \frac{20 \cdot 10^8}{2} = 10^9\ \text{J}$.
+: Das sind etwa 280 kWh, der Monatsverbrauch einer Wohnung. Aber die Entladung dauert nur Tausendstelsekunden, daher ist die Leistung ungeheuer.
+? Zwischen Wolke und Erde liegen 100 MV, ein Blitz übertrug die Ladung 20 C. Welche Energie wurde frei, in Megajoule? Nimm die Spannung als konstant an.
+= 2000 MJ
+> $W = qU = 20 \cdot 100 = 2000\ \text{MJ}$
+? Den Donner hörte man 6 s nach dem Blitz. Wie weit entfernt schlug er ein? Die Schallgeschwindigkeit ist 340 m/s.
+= 2040 m
+> Licht kommt fast sofort an: $s = 340 \cdot 6 = 2040\ \text{m}$.
+? Jedes Elektron schlägt beim Stoß ein weiteres heraus. Wie viele Elektronen werden aus einem nach 10 solchen Schritten?
+= 1024
+> In jedem Schritt verdoppelt sich die Zahl: $2^{10} = 1024$.
+? Wie bringt man gewöhnliche Luft dazu, Strom zu leiten?
++ Eine Flamme hinhalten
+- Sie abkühlen
+- Den Staub entfernen
+> Die Flamme erhitzt die Luft und spaltet Moleküle in Ionen und Elektronen.
+? Das Ionisierungspotential von Quecksilber ist 10,4 V, der Weg des Elektrons zwischen Stößen 0,1 mm. Welche Feldstärke braucht man? Gib die Antwort in kV/m an.
+= 104 kV/m
+> $E = \frac{10,4}{10^{-4}} = 104000\ \text{V}/\text{m}$
+> $\frac{104000}{1000} = 104\ \text{kV}/\text{m}$
+? Man erhöht die Spannung an einer Röhre, aber der Strom wächst nicht. Warum?
++ Alle erzeugten Ionen erreichen schon die Elektroden
+- Das Gas leitet keinen Strom mehr
+- Die Elektronen blieben stehen
+> Das ist Sättigung. Mehr Ladungen, als der Ionisator liefert, können die Elektroden nicht erreichen.
+
+# media/4 Strom im Vakuum
+Im Vakuum gibt es keine Ladungen, daher leitet es von selbst keinen Strom. Aber glühendes Metall sendet Elektronen aus. Das ist Glühemission: Schnelle Elektronen verlassen das Metall, wie Moleküle aus Wasser verdunsten.
+Stellt man eine Platte mit positivem Potential daneben, fliegen die Elektronen zu ihr. In Gegenrichtung fließt kein Strom. So arbeitet eine Vakuumdiode.
+$ \frac{m v^2}{2} = e U | Geschwindigkeit eines Elektrons nach der Spannung $U$
+Einen Elektronenstrahl kann man leicht mit elektrischen und magnetischen Feldern lenken. Darauf beruhen Röntgenröhren und Elektronenmikroskope.
+* Austrittsarbeit
+Um ein Elektron aus einem Metall zu reißen, braucht man Energie. Sie kommt von Hitze, Licht, einem starken Feld oder Stößen anderer Teilchen.
+$ \frac{m v^2}{2} \ge A_{\text{A}} | Bedingung für den Austritt eines Elektrons; $A_{\text{A}}$ ist die Austrittsarbeit
+* Kennlinie der Diode
+Mit der Spannung wächst der Strom und erreicht dann die Sättigung: Die Anode sammelt alle Elektronen, die die Kathode aussendet. Für mehr Strom muss man die Kathode stärker heizen.
+* Elektronenstrahlröhre
+Elektronen werden beschleunigt, zu einem Strahl gebündelt und fliegen zwischen zwei Plattenpaaren hindurch. Die Spannung an den Platten lenkt den Strahl senkrecht und waagerecht ab, und er zeichnet eine leuchtende Linie auf den Schirm. So arbeiteten Oszilloskope und alte Fernseher.
+* Eigenschaften der Strahlen
+Ein Elektronenstrahl erhitzt das Ziel, bringt Leuchtstoff zum Leuchten und erzeugt bei plötzlichem Abbremsen Röntgenstrahlen.
+* Edison und die Lampe
+In den 1880er-Jahren suchte Edison, warum Lampen schnell schwarz werden und durchbrennen. Er schmolz ein Plättchen in den Kolben ein und bemerkte einen Strom zwischen ihm und dem Glühfaden. Die Erklärung fand man später: Der Faden sendet Elektronen aus.
+* Warum nicht jedes austritt
+Die mittlere thermische Energie eines Elektrons ist viele Male kleiner als die Austrittsarbeit. Einige wenige haben aber viel mehr als das Mittel, und sie reißen sich los. Beim Erhitzen werden es sehr viel mehr. Kathoden überzieht man mit Bariumoxiden: Deren Austrittsarbeit ist etwa 1 eV statt 4,5 eV bei Wolfram.
+* Wolke an der Kathode
+Ausgetretene Elektronen schweben an der Kathode und stoßen die nächsten ab. Bei kleiner Spannung erreichen nicht alle die Anode. Deshalb wächst die Stromkurve zuerst schneller als eine Gerade und flacht dann zur Sättigung ab.
+* Gleichrichter
+Eine Diode lässt Strom nur in eine Richtung durch. Aus Wechselstrom schneidet sie die Hälften eines Vorzeichens heraus. Bis in die 1960er-Jahre taten das Röhren, heute Halbleiter.
+* Oszilloskop
+An die waagerechten Platten legt man eine Sägezahnspannung: Der Strahl läuft gleichmäßig von links nach rechts und springt sofort zurück. An die senkrechten kommt das Signal. Der Strahl zeichnet die Spannung über der Zeit.
+! Die Energie von Teilchen misst man bequem in Elektronenvolt: 1 eV gewinnt ein Elektron beim Durchlaufen von 1 V.
+@ 434 | 29
+& Austritt
+| \frac{mv^2}{2} \ge A_{\text{A}} | ein Elektron verlässt das Metall
+| 1\ \text{eV} = 1,6 \cdot 10^{-19}\ \text{J} | Einheit der Austrittsarbeit
+& Beschleunigung
+| eU = \frac{mv^2}{2} | Energie an der Anode
+| v = \sqrt{\frac{2eU}{m}} | Geschwindigkeit an der Anode
+| I_\text{S} = eN_1 | Sättigung; $N_1$ ist die Zahl der Elektronen von der Kathode pro Sekunde
+& Ablenkung durch Platten
+| t = \frac{l}{v} | Flugzeit zwischen Platten der Länge $l$
+| y = \frac{eU_y l^2}{2md v^2} | Ablenkung; $U_y$ ist die Spannung, $d$ der Plattenabstand
+| y = \frac{U_y l^2}{4dU} | dasselbe über die Beschleunigungsspannung $U$
+& Strahlleistung
+| P = UI | Wärme an der Anode pro Sekunde
+~ Warum hängt die Ablenkung des Strahls nicht von der Masse des Teilchens ab?
+: Geschwindigkeit nach dem Beschleunigen: $v^2 = \frac{2eU}{m}$. Wir setzen in die Formel der Ablenkung ein: $y = \frac{eU_y l^2}{2md} \cdot \frac{m}{2eU} = \frac{U_y l^2}{4dU}$.
+: Masse und Ladung kürzten sich. Ein Proton würde bei gleicher Spannung ebenso abgelenkt, es flöge nur länger.
+~ Wie erzeugt man Röntgenstrahlen?
+: Man beschleunigt Elektronen mit Dutzenden Kilovolt und lässt sie auf Metall prallen. Beim plötzlichen Abbremsen geht ein Teil der Energie in Strahlung, der Rest in Wärme.
+: Über 98 % der Energie sind Wärme, daher macht man die Anode aus Wolfram und kühlt sie.
+? Welche Energie in Elektronenvolt gewinnt ein Elektron beim Durchlaufen von 5 kV?
+= 5000 eV
+> Ein Volt gibt dem Elektron 1 eV, daher ist die Energie 5000 eV.
+? Auf welche Geschwindigkeit beschleunigen 182 V ein Elektron? Das Verhältnis ist $\frac{e}{m} = 1,76 \cdot 10^{11}$ C/kg. Gib die Antwort in Tausend km/s an, runde auf Ganze.
+= 8 Tsd. km/s
+> $v = \sqrt{2 \cdot 1,76 \cdot 10^{11} \cdot 182} = 8 \cdot 10^6\ \text{m}/\text{s}$
+> Das sind $\frac{8 \cdot 10^6}{10^6} = 8$ Tausend km/s.
+? Die Spannung wurde auf das 4-Fache erhöht. Auf das Wievielfache wuchs die Geschwindigkeit der Elektronen?
+= 2
+> Die Geschwindigkeit ist proportional zur Wurzel der Spannung: $\sqrt{4} = 2$.
+? Wozu heizt man in einer Vakuumröhre die Kathode?
++ Damit Elektronen aus ihr austreten
+- Um ihren Widerstand zu verringern
+- Damit sie heller leuchtet
+> Beim Erhitzen erhält ein Teil der Elektronen genug Energie, um das Metall zu verlassen.
+? Die Geschwindigkeit der Elektronen in der Röhre ist $6 \cdot 10^7$ m/s, der Abstand von der Anode zum Schirm 30 cm. In wie vielen Nanosekunden kommen sie an?
+= 5 ns
+> $t = \frac{0,3}{6 \cdot 10^7} = 5 \cdot 10^{-9}\ \text{s}$
+> $\frac{5 \cdot 10^{-9}}{10^{-9}} = 5\ \text{ns}$
+? Man erhöht die Spannung an einer Vakuumdiode, aber der Strom wächst nicht mehr. Wie vergrößert man ihn?
++ Die Kathode stärker heizen
+- Die Anode stärker heizen
+- Die Pole vertauschen
+> Alle Elektronen erreichen schon die Anode. Die Kathode muss mehr davon aussenden.
+
+# media/5 Halbleiter
+Silizium und Germanium leiten Strom schlechter als Metalle, aber besser als Isolatoren. Beim Erwärmen und bei Licht sinkt ihr Widerstand stark: Es entstehen mehr freie Ladungen.
+Verlässt ein Elektron seinen Platz, bleibt ein Loch. Ein Nachbarelektron kann es besetzen, und das Loch wandert wie eine positive Ladung.
+Fremdatome ändern die Eigenschaften eines Kristalls. Arsen gibt überschüssige Elektronen, es entsteht ein Halbleiter vom $n$-Typ. Indium gibt Löcher, $p$-Typ.
+$ I = I_n + I_p | der Strom setzt sich aus der Bewegung von Elektronen und Löchern zusammen
+An der Grenze der beiden Typen entsteht ein $p$-$n$-Übergang. Er lässt Strom nur in eine Richtung durch. Darauf beruhen Dioden, Transistoren, Leuchtdioden und Solarzellen.
+* Wie ein Paar entsteht
+Ein Siliziumatom hat vier Außenelektronen, jedes mit einem Nachbarn verbunden. Wärme oder Licht löst eine Bindung: Es entstehen zugleich ein Elektron und ein Loch. Im reinen Kristall sind es gleich viele.
+* Donatoren und Akzeptoren
+Ein Atom mit fünf Außenelektronen gibt das überschüssige ab, es ist ein Donator. Ein Atom mit dreien nimmt dem Nachbarn ein Elektron, es ist ein Akzeptor. Der Kristall bleibt dabei neutral.
+* Wie der Übergang arbeitet
+An der Grenze treffen sich Elektronen und Löcher und verschwinden, es bleibt eine Schicht ohne freie Ladungen. Legt man den Pluspol der Batterie an das $p$-Gebiet, wird die Schicht schmaler, und Strom fließt. Umgekehrt wächst die Schicht, und der Strom ist fast null.
+$ I_{\text{D}} \gg I_{\text{S}} | der Durchlassstrom ist viel größer als der Sperrstrom
+* Geräte
+Ein Thermistor spürt Temperatur, ein Fotowiderstand Licht. Eine Diode richtet Wechselstrom gleich. Ein Transistor mit zwei Übergängen verstärkt ein Signal und dient als Schalter: In einem Prozessor gibt es Milliarden davon.
+* Warum gerade Silizium
+In einem Isolator braucht ein Elektron 5 eV und mehr, um sich vom Atom zu lösen, in Silizium etwa 1,1 eV, in Germanium 0,7 eV. Bei Zimmertemperatur hat ein Kubikmeter Silizium schon $10^{16}$ freie Elektronen. Für ein Metall ist das winzig, für einen Isolator viel.
+Silizium gewinnt man aus Sand, es ist billig und bildet eine feste Oxidschicht. Auf einem fingernagelgroßen Kristall finden Dutzende Milliarden Transistoren Platz.
+* Eine Prise Fremdatome
+Ein Phosphoratom auf eine Million Siliziumatome genügt, damit die Leitfähigkeit auf das Millionenfache wächst. Deshalb reinigt man den Kristall zuerst fast vollständig und gibt dann genau so viel zu, wie nötig ist.
+* Warum der Übergang sperrt
+Elektronen gingen aus dem $n$-Gebiet ins $p$-Gebiet, Löcher in die Gegenrichtung. An der Grenze blieben feste Ionen: plus in $n$, minus in $p$. Ihr Feld stoppt den weiteren Übergang. Eine äußere Batterie schwächt dieses Feld oder verstärkt es.
+* Licht in Strom und zurück
+Licht, das auf den Übergang trifft, erzeugt ein Paar, und das Feld trennt Elektron und Loch nach verschiedenen Seiten. Es entsteht Strom: Das ist eine Solarzelle. In einer Leuchtdiode ist es umgekehrt: Elektron und Loch verbinden sich und geben ihre Energie als Licht ab.
+! Beim Erwärmen sinkt der Widerstand eines Halbleiters, der eines Metalls wächst. Daran unterscheidet man sie.
+@ 451 | 29
+& Ladungsträger
+| n = p | reiner Kristall
+| n \gg p | $n$-Typ: Fremdatom mit fünf Elektronen
+| p \gg n | $p$-Typ: Fremdatom mit drei Elektronen
+| I = I_n + I_p | Gesamtstrom
+& Diode
+| U > U_0 | Durchlassrichtung: Strom fließt; für Silizium $U_0 \approx 0,6\ \text{V}$
+| I \approx 0 | Sperrrichtung
+| I = \frac{U - U_0}{R} | Strom durch Diode und Widerstand in Reihe
+& Licht
+| h\nu \ge \Delta E | Licht erzeugt ein Paar; $\Delta E$ ist die Energie zum Lösen der Bindung
+~ Warum sinkt der Widerstand beim Erwärmen auf einen Bruchteil?
+: Beim Metall ist die Zahl der Elektronen konstant, nur die Störungen wachsen. Beim Halbleiter wächst die Zahl der Träger selbst, und zwar sehr schnell.
+: Erwärme Silizium um 10 °C, und es gibt etwa doppelt so viele freie Elektronen. Auch die Störungen wachsen, aber viel weniger.
+~ Wie erhält man mit Dioden Gleichstrom aus der Steckdose?
+: Eine Diode lässt nur die halbe Welle durch. Eine Brücke aus vier Dioden lenkt beide Hälften in eine Richtung.
+: Ein Kondensator lädt sich an den Spitzen und gibt die Ladung in den Lücken ab. Die Spannung wird fast glatt. So ist jedes Ladegerät gebaut.
+? An einer Leuchtdiode liegen 2 V bei 20 mA, die Batterie hat 5 V. Welchen Widerstand schaltet man in Reihe?
+= 150 Ω
+> Für den Widerstand bleiben $5 - 2 = 3\ \text{V}$.
+> $R = \frac{3}{0,02} = 150\ \text{Ω}$
+? Ein Thermistor hat bei 20 °C 1000 Ω, und je 25 °C Erwärmung halbiert sich der Widerstand. Wie groß ist er bei 70 °C?
+= 250 Ω
+> Erwärmung um 50 °C sind zwei Schritte: $R = \frac{1000}{2^2} = 250\ \text{Ω}$.
+? Eine Solaranlage von 2 m² liefert 400 W bei Licht mit 1000 W je Quadratmeter. Finde ihren Wirkungsgrad.
+= 20 %
+> Auf die Anlage fallen $1000 \cdot 2 = 2000\ \text{W}$.
+> $\eta = \frac{400}{2000} \cdot 100 = 20 \%$
+? Was tut eine Diode?
++ Sie lässt Strom in eine Richtung durch
+- Sie verstärkt Strom
+- Sie speichert Ladung
+> Ein $p$-$n$-Übergang ist für Strom einer Richtung offen und für die andere gesperrt.
+? In reinem Germanium kommt auf $10^{9}$ Atome ein freies Elektron. Wie viele freie Elektronen hat ein Stück aus $4 \cdot 10^{22}$ Atomen? Gib die Antwort in Einheiten von $10^{13}$ an.
+= 4
+> $N = \frac{4 \cdot 10^{22}}{10^9} = 4 \cdot 10^{13}$
+> $\frac{4 \cdot 10^{13}}{10^{13}} = 4$
+? Silizium wurde mit Atomen mit fünf Außenelektronen versetzt. Welcher Leitungstyp entsteht?
++ $n$-Typ
+- $p$-Typ
+- Der Strom verschwindet
+> Vier Elektronen gehen in Bindungen, das fünfte wird frei. Die Hauptträger sind Elektronen.
+
+# magnetism/1 Magnetische Flussdichte
+< electrodynamics/current/1
+Ein Magnetfeld erzeugen bewegte Ladungen: Strom im Draht oder Elektronen im Magneten. Das Feld wirkt auf andere Ströme und Magnete. Seine Stärke beschreibt die magnetische Flussdichte.
+$ B = \frac{F_{max}}{I l} | $B$ ist die Flussdichte, T; $F_{max}$ die größte Kraft auf einen Draht der Länge $l$ mit dem Strom $I$
+Magnetische Feldlinien sind immer geschlossen: Sie haben weder Anfang noch Ende. Außerhalb eines Magneten laufen sie vom Nordpol zum Südpol.
+Die Richtung des Feldes eines geraden Stroms gibt die Rechte-Faust-Regel: Daumen in Stromrichtung, die übrigen Finger zeigen, wie die Linien verlaufen.
+$ B = \frac{\mu_0 I}{2 \pi r} | Feld eines geraden Drahts; $\mu_0 = 4 \pi \cdot 10^{-7}\ \text{N}/\text{A}^2$; $r$ ist der Abstand zu ihm, m
+* Geschichte der Entdeckung
+1820 bemerkte Ørsted, dass sich eine Kompassnadel neben einem Draht mit Strom dreht. So fand man den Zusammenhang von Elektrizität und Magnetismus. Ampère zeigte gleich darauf, dass auch zwei Ströme aufeinander wirken.
+* Feld einer Windung und einer Spule
+Umfasse eine Spule mit der rechten Hand, die Finger in Stromrichtung, und der Daumen zeigt zum Nordpol. In einer langen Spule ist das Feld homogen, außen ähnelt es dem eines Stabmagneten.
+$ B = \frac{\mu_0 I}{2R}, \qquad B = \mu_0 \frac{N I}{l} | im Mittelpunkt einer Windung vom Radius $R$ und in einer Spule der Länge $l$ mit $N$ Windungen
+* Addition der Felder
+Die Flussdichten mehrerer Ströme addiert man als Vektoren.
+$ \vec{B} = \vec{B}_1 + \vec{B}_2 | Superpositionsprinzip
+* Feld der Erde
+Die Erde ist ein großer Magnet. Ihr Feld lenkt Teilchen von der Sonne ab, und an den Polen erzeugen sie Polarlichter. Das Nordende der Nadel zeigt nach Norden, weil dort der magnetische Südpol liegt.
+* Ein Vorfall in der Vorlesung
+Man erzählt, dass Ørsteds Studenten die Nadel neben dem Draht bemerkten. Er zeigte, wie Strom einen Draht erhitzt, und daneben lag ein Kompass. Beim Einschalten zuckte die Nadel. Davor hielt man Elektrizität und Magnetismus für verschiedene Erscheinungen.
+* Wie man ein Feld misst
+Man dreht einen kurzen Draht mit Strom, bis die Kraft am größten ist. Die Kraft wächst mit Strom und Länge. Man teilt sie durch beide, und es bleibt eine Eigenschaft des Feldes selbst.
+Das Feld der Erde ist etwa $5 \cdot 10^{-5}\ \text{T}$, das eines Kühlschrankmagneten 0,01 T, das eines Tomographen 1,5–3 T.
+* Eisenspäne
+Eisenspäne werden magnetisch und ordnen sich zu Ketten entlang der Linien. Man sieht: Beim Draht sind die Linien Kreise, bei der Spule wie bei einem Stabmagneten.
+* Zwei Arten von Feldern
+Die Linien des elektrostatischen Feldes beginnen und enden auf Ladungen. Die des magnetischen sind geschlossen: Magnetische Ladungen hat niemand gefunden. Ein solches Feld nennt man Wirbelfeld.
+! Die Pole eines Magneten kann man nicht trennen. Zersägt man ihn, entstehen zwei Magnete, jeder mit zwei Polen.
+@ 261, 280 | 30
+& Feld von Strömen
+| B = \frac{\mu_0 I}{2\pi r} | langer gerader Draht
+| B = \frac{\mu_0 I}{2R} | Mittelpunkt einer Windung
+| B = \frac{\mu_0 NI}{2R} | Mittelpunkt einer flachen Spule mit $N$ Windungen
+| B = \mu_0 nI | in einer langen Spule; $n = \frac{N}{l}$ ist die Zahl der Windungen pro Meter
+& Definition
+| B = \frac{F_{max}}{Il} | über die Kraft auf einen Draht
+| B = \frac{M_{max}}{IS} | über das Drehmoment auf eine Leiterschleife
+& Addition
+| B = B_1 \pm B_2 | Felder entlang einer Geraden
+| B = \sqrt{B_1^2 + B_2^2} | Felder im rechten Winkel
+~ Wo zwischen zwei Drähten ist das Feld null?
+: Fließen die Ströme in dieselbe Richtung, sind die Felder zwischen den Drähten gegeneinander gerichtet: $\frac{I_1}{x} = \frac{I_2}{d - x}$.
+: Daraus $x = \frac{I_1 d}{I_1 + I_2}$. Bei gleichen Strömen genau in der Mitte. Bei entgegengesetzten Strömen addieren sich die Felder zwischen den Drähten, und dort gibt es keine Null.
+~ Warum gleicht eine Spule mit Strom einem Magneten?
+: Das Feld jeder Windung hat innen dieselbe Richtung, die Windungen helfen einander. Außen heben sich die Felder fast auf.
+: Im Magneten spielen winzige Ströme in den Atomen dieselbe Rolle. Wo sie aneinanderstoßen, heben sie sich auf, und am Rand bleibt gleichsam ein großer Strom, wie in einer Spule.
+? Auf einen 0,2 m langen Draht mit 5 A wirkt im Magnetfeld die größte Kraft 0,1 N. Finde die Flussdichte.
+= 0,1 T
+> $B = \frac{F}{Il} = \frac{0,1}{5 \cdot 0,2} = 0,1\ \text{T}$
+? Finde die Flussdichte im Abstand 10 cm von einem Draht mit 50 A. Gib die Antwort in Mikrotesla an.
+= 100 μT
+> $B = \frac{2 \cdot 10^{-7} \cdot 50}{0,1} = 10^{-4}\ \text{T}$, also 100 µT.
+? Im Abstand 2 cm von einem Draht ist die Flussdichte 60 µT. Wie groß ist sie im Abstand 6 cm?
+= 20 μT
+> Das Feld ist umgekehrt proportional zum Abstand: $B = 60 \cdot \frac{2}{6} = 20\ \text{μT}$.
+? Ein Magnet wurde in zwei Hälften zersägt. Was entstand?
++ Zwei Magnete, jeder mit beiden Polen
+- Ein einzelner Nord- und ein einzelner Südpol
+- Zwei Stücke ohne magnetische Eigenschaften
+> Einzelne Pole gibt es nicht: Die Feldlinien sind immer geschlossen.
+? Eine 20 cm lange Spule hat 500 Windungen, der Strom ist 2 A. Finde die Flussdichte innen in Millitesla. Nimm $\mu_0 = 1,26 \cdot 10^{-6}$ N/A².
+= 6,3 mT
+> $B = \frac{1,26 \cdot 10^{-6} \cdot 500 \cdot 2}{0,2} = 0,0063\ \text{T}$
+> $0,0063 \cdot 1000 = 6,3\ \text{mT}$
+? Durch zwei parallele Drähte fließen gleiche Ströme in dieselbe Richtung. Wie groß ist die Flussdichte genau in der Mitte?
++ Null
+- Das Doppelte der Flussdichte eines Drahts
+- Die Flussdichte eines Drahts
+> Nach der Rechte-Faust-Regel sind die Felder dort entgegengesetzt und gleich groß, daher heben sie sich auf.
+
+# magnetism/2 Ampere-Kraft
+Auf einen Draht mit Strom wirkt im Magnetfeld eine Kraft. Sie ist am größten, wenn der Draht senkrecht zum Feld steht, und null, wenn er entlang des Feldes liegt.
+$ F = B I l \sin \alpha | $\alpha$ ist der Winkel zwischen Strom und Feld
+Die Richtung gibt die Linke-Hand-Regel: Das Feld tritt in die Handfläche ein, vier Finger zeigen in Stromrichtung, der abgespreizte Daumen zeigt die Kraft.
+Zwei parallele Drähte mit gleichgerichteten Strömen ziehen sich an, mit entgegengesetzten stoßen sie sich ab. Auf der Ampère-Kraft beruhen Elektromotoren und Lautsprecher.
+* Wie Ampère-Kraft und Lorentzkraft zusammenhängen
+Auf jedes bewegte Elektron wirkt eine magnetische Kraft. Die Elektronen geben den Stoß an das Gitter weiter, und zusammen ergibt das die Kraft auf den ganzen Draht.
+* Wechselwirkung von Drähten
+Ein Draht erzeugt ein Feld, der andere befindet sich darin. Setze die Flussdichte des geraden Stroms in die Ampère-Kraft ein.
+$ F = \frac{\mu_0 I_1 I_2 l}{2 \pi r} | Kraft zwischen parallelen Drähten, N
+* Ein schwebender Draht
+Wirkt die Ampère-Kraft nach oben und ist gleich der Schwerkraft, schwebt der Draht in der Luft. So hebt man Magnetschwebebahnen, nur sind die Felder dort viel stärker.
+$ B I l = m g | Bedingung, unter der ein Draht im Feld schwebt
+* Nadel und Draht
+Im Versuch von Ørsted drehte ein Draht einen Magneten. Nach dem dritten newtonschen Gesetz muss auch der Magnet auf den Draht wirken. Ampère prüfte das noch 1820 und fand die Formel der Kraft.
+* Nur der querliegende Teil
+Ein Feld lässt sich in zwei Teile zerlegen: längs und quer zum Draht. Der erste gibt keine Kraft. Deshalb steht in der Formel ein Sinus: Er lässt nur den querliegenden Teil übrig.
+* Railgun
+Durch zwei Schienen schickt man einen riesigen Strom, ein Querstück dazwischen schließt den Kreis. Die Ampère-Kraft stößt es nach vorn. So beschleunigt man Geschosse auf einige Kilometer pro Sekunde.
+* Lautsprecher
+An einer Papiermembran klebt eine leichte Spule im Spalt eines Magneten. Der Strom ändert sich mit der Musik, und die Kraft bewegt die Spule hin und her. Die Membran bewegt die Luft, und es entsteht Schall. Spricht man in den Lautsprecher, wirkt er als Mikrofon.
+! Die Ampère-Kraft steht immer senkrecht auf Strom und Feld. Sie kann einen Draht nicht zum Pol eines Magneten ziehen, nur zur Seite schieben.
+@ 261 | 30
+& Kraft
+| F = BIl\sin\alpha | allgemeiner Fall
+| F = BIl | Draht quer zum Feld
+| F = 0 | Draht entlang des Feldes
+& Zwei Drähte
+| F = \frac{\mu_0 I_1 I_2 l}{2\pi r} | gleichgerichtete Ströme ziehen sich an
+& Draht im Gleichgewicht
+| BIl = mg | schwebt ohne Stütze
+| \tan\alpha = \frac{BIl}{mg} | an Fäden im senkrechten Feld ausgelenkt
+| BIl = \mu mg | kommt gerade auf Schienen ins Gleiten; $\mu$ ist die Reibung
+| BIl = mg\tan\alpha | liegt auf glatten geneigten Schienen, das Feld ist senkrecht
+& Arbeit
+| A = BIl s | der Draht bewegte sich um $s$ in Kraftrichtung
+| A = I\Delta\Phi | über die Änderung des Flusses
+~ Welcher Strom hebt einen Draht im Feld der Erde?
+: Ein Kupferdraht mit dem Querschnitt $1\ \text{mm}^2$ wiegt pro Meter etwa 0,09 N. Das Feld ist $5 \cdot 10^{-5}\ \text{T}$.
+: $I = \frac{mg}{Bl} = \frac{0,09}{5 \cdot 10^{-5}} \approx 1800\ \text{A}$. Der Draht schmilzt, bevor er abhebt.
+~ Warum ziehen sich parallele Ströme an, gleichnamige Ladungen aber stoßen sich ab?
+: Die Drähte sind insgesamt neutral, zwischen ihnen gibt es keine elektrische Kraft. Es bleibt nur die magnetische.
+: Das Feld des ersten Drahts ist beim zweiten zum Beispiel von uns weg gerichtet. Nach der Linke-Hand-Regel zeigt die Kraft zum ersten Draht. Kehre den Strom um, und die Kraft dreht sich um.
+? Ein 50 cm langer Draht mit 4 A liegt unter 30° zu einem Feld von 0,2 T. Finde die Kraft.
+= 0,2 N
+> $\sin 30^\circ = 0,5$
+> $F = 0,2 \cdot 4 \cdot 0,5 \cdot 0,5 = 0,2\ \text{N}$
+? Ein 0,4 m langer Draht mit 10 A steht senkrecht zu einem Feld von 0,5 T. Finde die Kraft.
+= 2 N
+> $F = 0,5 \cdot 10 \cdot 0,4 = 2\ \text{N}$
+? Ein 1 m langer Draht von 20 g schwebt in einem dazu senkrechten Feld von 0,1 T. Welcher Strom fließt darin? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 2 A
+> Die Ampère-Kraft hält der Schwerkraft das Gleichgewicht: $BIl = mg$.
+> $I = \frac{0,02 \cdot 10}{0,1 \cdot 1} = 2\ \text{A}$
+? Ein Draht mit Strom liegt entlang der Feldlinien. Welche Kraft wirkt auf ihn?
++ Keine
+- Die größte
+- Gleich $BIl$
+> Der Winkel ist null, daher $\sin \alpha = 0$, und es gibt keine Kraft.
+? Ein 0,5 m langer Draht von 20 g schwebt in einem waagerechten Feld von 0,1 T. Welcher Strom fließt darin? Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 4 A
+> $I = \frac{mg}{Bl} = \frac{0,02 \cdot 10}{0,1 \cdot 0,5} = 4\ \text{A}$
+? Zwei Drähte haben 10 cm Abstand, die Ströme sind je 100 A. Mit welcher Kraft in Millinewton wirkt einer auf jeden Meter des anderen? Nimm $\frac{\mu_0}{2\pi} = 2 \cdot 10^{-7}$ N/A².
+= 20 mN
+> $F = \frac{2 \cdot 10^{-7} \cdot 100 \cdot 100 \cdot 1}{0,1} = 0,02\ \text{N}$
+> $0,02 \cdot 1000 = 20\ \text{mN}$
+
+# magnetism/3 Leiterschleife mit Strom
+Auf gegenüberliegende Seiten einer Leiterschleife im Magnetfeld wirken Ampère-Kräfte in entgegengesetzte Richtungen. Sie bilden ein Paar und drehen die Schleife. Darauf beruhen Elektromotor und Zeigerinstrumente.
+$ M = B I S \sin \alpha | $M$ ist das Drehmoment, N·m; $S$ die Fläche der Schleife; $\alpha$ der Winkel zwischen Feld und Senkrechter zur Schleife
+* Woher die Formel kommt
+Die Seiten der Schleife seien $a$ und $b$. Auf die Seite $a$ wirkt die Kraft $BIa$, und der Abstand zweier solcher Kräfte ist $b \sin \alpha$. Multipliziere: $BIab \sin \alpha$, wobei $ab$ die Fläche ist. Für eine Schleife mit $N$ Windungen ist das Drehmoment $N$-mal so groß.
+$ M = N B I S \sin \alpha | Drehmoment einer Spule mit $N$ Windungen
+* Wo die Schleife stehen bleibt
+Das Drehmoment ist am größten, wenn die Schleifenebene parallel zum Feld liegt, und null, wenn sie senkrecht steht. In dieser Lage ist die Schleife stabil, wenn ihr eigenes Feld mit dem äußeren übereinstimmt.
+* Elektromotor
+Damit sich die Schleife ständig dreht, muss man den Strom alle halbe Umdrehung umkehren. Das tut der Kommutator, ein Ring aus zwei Hälften, auf denen Bürsten gleiten. Echte Motoren haben viele Schleifen, daher laufen sie gleichmäßig.
+* Zeigerinstrument
+Eine kleine Feder hält die Schleife. Je größer der Strom, desto weiter dreht sich der Zeiger, bis das Drehmoment der Feder gleich dem der Ampère-Kraft ist.
+* Aufbau eines Motors
+Der drehende Teil heißt Rotor, der feste Stator. Viele Windungen liegen auf einem Eisenkern: Eisen verstärkt das Feld etwa tausendfach. Die Bürsten macht man aus Graphit: Er leitet Strom und gleitet fast ohne Reibung.
+* Zwei Arten, den Stator anzuschließen
+Der Stator ist oft kein Magnet, sondern ein Elektromagnet. Schaltet man seine Wicklung mit dem Rotor in Reihe, zieht der Motor beim Anfahren kräftig an, so macht man es bei Straßenbahnen. Parallel hängt die Drehzahl kaum von der Last ab, das ist gut für Werkzeugmaschinen.
+* Zwei Arten von Messgeräten
+Ein Drehspulgerät ist eine Schleife zwischen den Polen eines Magneten. Es ist sehr empfindlich, die Skala ist gleichmäßig, es misst aber nur Gleichstrom. Beim Dreheisengerät wird ein Eisenplättchen bei jeder Stromrichtung in die Spule gezogen, daher taugt es auch für Wechselstrom.
+* Motor und Generator
+Ein Motor macht aus Strom Bewegung. Drehst du seine Welle von Hand, liefert er selbst Strom. So gibt ein Elektroauto beim Bremsen Energie an die Batterie zurück.
+! Den Winkel $\alpha$ misst man zur Senkrechten auf die Schleife, nicht zu ihrer Ebene.
+@ 295 | 30
+& Drehmoment einer Kraft
+| M = BIS\sin\alpha | eine Windung
+| M = NBIS\sin\alpha | $N$ Windungen
+| M_{max} = NBIS | Schleifenebene entlang des Feldes
+| p_\text{m} = IS | magnetisches Moment der Schleife, A·m²
+& Zeigerinstrument
+| NBIS = k\varphi | die Schleife hält eine Feder der Steifigkeit $k$
+| \varphi = \frac{NBS}{k} I | der Winkel ist proportional zum Strom
+& Arbeit beim Drehen
+| A = BIS | von der Ebene entlang des Feldes bis zur Gleichgewichtslage
+| A = 2BIS | von der labilen in die stabile Lage
+& Motor
+| P = M\omega | mechanische Leistung
+| \eta = \frac{UI - I^2 R}{UI} | Wirkungsgrad, wenn Verluste nur in der Wicklung auftreten
+~ Warum ist der Strom eines Motors beim Anlaufen am größten?
+: Dreht sich der Rotor, entsteht in ihm eine Gegenspannung durch Induktion: $I = \frac{U - \mathcal{E}_\text{ind}}{R}$.
+: Im ersten Moment ist die Geschwindigkeit null, es gibt keine Gegenspannung, und den Strom begrenzt nur der kleine Widerstand der Wicklung. Aus demselben Grund brennt ein blockierter Motor durch.
+~ Welche Schleife ergibt bei gegebener Drahtlänge das größte Drehmoment?
+: Das Drehmoment hängt von der Fläche ab, und bei gegebener Länge umschließt der Kreis die größte Fläche.
+: Für einen Draht der Länge $l$: $S = \frac{l^2}{4\pi}$. Ein Quadrat aus demselben Draht hat 21 % weniger Fläche.
+? Eine Schleife von 200 cm² mit 5 A steht in einem Feld von 0,4 T. Ihre Ebene ist parallel zum Feld. Finde das Drehmoment.
+= 0,04 N·m
+> Der Winkel zwischen Feld und Senkrechter ist 90°, der Sinus ist 1.
+> $M = 0,4 \cdot 5 \cdot 0,02 = 0,04\ \text{N} \cdot \text{m}$
+? Eine Spule mit 100 Windungen, 10 cm² Fläche und 2 A ist in einem Feld von 0,5 T. Finde das größte Drehmoment.
+= 0,1 N·m
+> $M = 100 \cdot 0,5 \cdot 2 \cdot 0,001 = 0,1\ \text{N} \cdot \text{m}$
+? Die Schleifenebene bildet mit dem Feld einen Winkel von 60°. Das größte Drehmoment ist 0,8 N·m. Wie groß ist es jetzt?
+= 0,4 N·m
+> Winkel zur Senkrechten $90^\circ - 60^\circ = 30^\circ$, $\sin 30^\circ = 0,5$.
+> $M = 0,8 \cdot 0,5 = 0,4\ \text{N} \cdot \text{m}$
+? Auf eine Schleife von 50 cm² mit 4 A wirkt das größte Drehmoment 0,01 N·m. Finde die Flussdichte.
+= 0,5 T
+> $B = \frac{0,01}{4 \cdot 0,005} = 0,5\ \text{T}$
+? Die Seite einer quadratischen Schleife wurde verdreifacht. Auf das Wievielfache wuchs das größte Drehmoment?
+= 9
+> Das Drehmoment ist proportional zur Fläche: $3^2 = 9$.
+? Wozu braucht ein Elektromotor einen Kommutator?
++ Um die Stromrichtung in der Schleife alle halbe Umdrehung zu wechseln
+- Um das Magnetfeld zu verstärken
+- Um die Reibung zu verringern
+> Ohne ihn würde sich die Schleife um eine halbe Umdrehung drehen und in der Gleichgewichtslage stehen bleiben.
+
+# magnetism/4 Lorentzkraft
+Ein Magnetfeld wirkt auf eine bewegte Ladung. Diese Kraft steht senkrecht zur Geschwindigkeit, daher macht sie das Teilchen nicht schneller, sie lenkt es nur ab.
+$ F = q v B \sin \alpha | $\alpha$ ist der Winkel zwischen Geschwindigkeit und Feld
+Fliegt ein Teilchen senkrecht zum Feld ein, bewegt es sich auf einem Kreis.
+$ R = \frac{m v}{q B} | Kreisradius, m
+$ T = \frac{2 \pi m}{q B} | die Umlaufzeit hängt nicht von der Geschwindigkeit ab
+Diese Kraft lenkt Teilchen von der Sonne zu den Polen der Erde. Dort erzeugen sie das Polarlicht. Man nutzt sie auch in Beschleunigern.
+* Wie sich ein Teilchen bewegt
+Ist die Geschwindigkeit senkrecht zum Feld, läuft das Teilchen im Kreis. Längs des Feldes geradeaus. Schräg dazu auf einer Schraubenlinie: Ein Teil der Geschwindigkeit dreht es, der andere trägt es am Feld entlang.
+$ h = v T \cos \alpha | Ganghöhe der Schraubenlinie; $\alpha$ ist der Winkel zwischen Geschwindigkeit und Feld
+* Woher Radius und Umlaufzeit kommen
+Die magnetische Kraft gibt die Beschleunigung zum Mittelpunkt: $qvB = \frac{mv^2}{R}$. Aus dem Radius findet man die Umlaufzeit, und die Geschwindigkeit kürzt sich: Schnelle und langsame Teilchen brauchen für einen Umlauf gleich lang.
+$ T = \frac{2 \pi m}{q B} | Umlaufzeit, s
+* Anwendung
+Ein Massenspektrograph trennt Teilchen nach ihrer Masse. Ein Zyklotron beschleunigt sie mit einem elektrischen Feld, und ein magnetisches führt sie auf einen neuen Kreis. Aus der Krümmung der Spur in einer Kammer erkennt man Ladungsvorzeichen und Impuls.
+* Zwei Felder zugleich
+Elektrische und magnetische Kraft können sich aufheben. Dann kommen nur Teilchen mit einer Geschwindigkeit geradeaus durch.
+$ v = \frac{E}{B} | Geschwindigkeit der Teilchen, die in gekreuzten Feldern nicht abgelenkt werden
+* Vom Draht zum Teilchen
+In einem Draht der Länge $l$ sind $N$ Ladungen, und auf jede entfällt ein Teil der Ampère-Kraft. Teile $BIl$ durch $N$ und drücke den Strom durch die Geschwindigkeit der Ladungen aus, dann kürzen sich Länge und Querschnitt.
+$ F = \frac{BIl}{N} = qvB | Kraft auf eine Ladung bei Bewegung quer zum Feld
+* Warum die Geschwindigkeit nicht wächst
+Die Kraft zeigt immer zur Seite, im rechten Winkel zur Bewegung. Die Arbeit einer solchen Kraft ist null. Es ändert sich nur die Richtung der Geschwindigkeit, die kinetische Energie bleibt gleich.
+* Massenspektrograph
+Man beschleunigt Ionen mit derselben Spannung und schickt sie in ein Magnetfeld. Schwere beschreiben einen größeren Bogen und landen an anderer Stelle. So entdeckte man Isotope, und heute sucht man damit Stoffspuren am Tatort.
+$ R = \frac{1}{B}\sqrt{\frac{2mU}{q}} | Bogenradius nach Beschleunigung mit der Spannung $U$
+* Zyklotron
+Lawrence baute es um 1930. Ein Teilchen fliegt in zwei hohlen Hälften, und im Spalt dazwischen treibt ein Feld es an. Die Umlaufzeit hängt nicht von der Geschwindigkeit ab, daher wechselt man das Feld mit konstanter Frequenz. Die Kreise werden immer weiter, bis das Teilchen hinausfliegt.
+* Schild der Erde
+Kosmische Teilchen winden sich um die Feldlinien der Erde und erreichen den Äquator nicht. Entlang der Linien gleiten sie zu den Polen, und dort leuchtet der Himmel. Ohne Magnetfeld würde die Sonne die Atmosphäre allmählich wegblasen.
+! Auf eine ruhende Ladung wirkt ein Magnetfeld nicht. Für ein negatives Teilchen zeigt die Kraft in die Gegenrichtung.
+@ 307 | 30
+& Kraft
+| F = |q|vB\sin\alpha | $\alpha$ ist der Winkel zwischen Geschwindigkeit und Feld
+| F = 0 | Geschwindigkeit entlang des Feldes, oder das Teilchen ruht
+& Kreisbewegung
+| R = \frac{mv}{|q|B} | Radius
+| T = \frac{2\pi m}{|q|B} | Umlaufzeit
+| \nu = \frac{|q|B}{2\pi m} | Umlauffrequenz
+| p = |q|BR | Impuls aus der Teilchenspur
+& Schraubenlinie
+| R = \frac{mv\sin\alpha}{|q|B} | Radius einer Windung
+| h = \frac{2\pi mv\cos\alpha}{|q|B} | Ganghöhe
+& Geräte
+| E_\text{kin} = \frac{q^2 B^2 R^2}{2m} | größte Energie in einem Zyklotron vom Radius $R$
+| v = \frac{E}{B} | Geschwindigkeitsfilter
+| \frac{m_1}{m_2} = \frac{R_1^2}{R_2^2} | Ionen gleicher Ladung im Massenspektrographen
+~ Welchen Radius hat ein Elektron im Feld der Erde?
+: Es sei $v = 10^7\ \text{m}/\text{s}$, $B = 5 \cdot 10^{-5}\ \text{T}$.
+: $R = \frac{9,1 \cdot 10^{-31} \cdot 10^7}{1,6 \cdot 10^{-19} \cdot 5 \cdot 10^{-5}} \approx 1,1\ \text{m}$. Verglichen mit der Erde ist das ein Punkt, daher ist das Elektron an seine Feldlinie „gebunden“.
+~ Warum fliegen ein Proton und ein Alphateilchen bei gleicher Energie verschieden?
+: $R = \frac{\sqrt{2mE_\text{kin}}}{qB}$. Ein Alphateilchen hat die 4-fache Masse und die 2-fache Ladung.
+: Die Wurzel gibt 2, die Ladung im Nenner auch 2. Die Radien sind gleich! Die Umlaufzeiten aber unterscheiden sich um den Faktor zwei.
+? Ein Proton fliegt mit $10^6$ m/s senkrecht in ein Feld von 0,1 T ein. Finde den Kreisradius in Zentimetern. Das Verhältnis von Masse zu Ladung ist beim Proton $1,04 \cdot 10^{-8}$ kg/C.
+= 10,4 cm
+> $R = \frac{mv}{qB} = \frac{1,04 \cdot 10^{-8} \cdot 10^6}{0,1} = 0,104\ \text{m}$
+> Das sind $0,104 \cdot 100 = 10,4\ \text{cm}$.
+? Eine Ladung von 2 µC fliegt mit 500 m/s senkrecht zu einem Feld von 0,4 T. Finde die Kraft in Millinewton.
+= 0,4 mN
+> $F = 2 \cdot 10^{-6} \cdot 500 \cdot 0,4 = 0,0004\ \text{N}$
+> Das sind $0,0004 \cdot 1000 = 0,4\ \text{mN}$.
+? Die Geschwindigkeit eines Teilchens wuchs auf das 2-Fache, das Feld auf das 4-Fache. Wievielmal kleiner wurde sein Kreisradius?
+= 2
+> $R \sim \frac{v}{B}$: Der Radius änderte sich um den Faktor $\frac{2}{4} = 0,5$, wurde also $\frac{4}{2} = 2$-mal kleiner.
+? Wie ändert sich die Energie eines Teilchens, während es in einem konstanten Magnetfeld kreist?
++ Er bleibt gleich
+- Er wächst
+- Sie nimmt ab
+> Die Kraft steht senkrecht zur Geschwindigkeit, daher verrichtet sie keine Arbeit.
+? Ein Teilchen fliegt geradeaus durch gekreuzte Felder von 60 kV/m und 0,2 T. Finde seine Geschwindigkeit in km/s.
+= 300 km/s
+> $v = \frac{60000}{0,2} = 300000\ \text{m}/\text{s}$
+> $\frac{300000}{1000} = 300\ \text{km}/\text{s}$
+? Die Geschwindigkeit eines Protons im Magnetfeld verdoppelte sich. Was geschah mit der Umlaufzeit?
++ Er blieb gleich
+- Sie wuchs auf das 2-Fache
+- Sie sank auf die Hälfte
+> Der Radius verdoppelte sich und damit auch der Weg, die Geschwindigkeit ist aber doppelt so groß. Die Umlaufzeit bleibt gleich.
+
+# magnetism/5 Magnetische Eigenschaften der Stoffe
+Elektronen in Atomen bewegen sich und gleichen selbst winzigen Magneten. Deshalb ändert jeder Stoff das Magnetfeld in seinem Inneren.
+$ \mu = \frac{B}{B_0} | magnetische Permeabilität: um welchen Faktor sich das Feld im Stoff von dem im Vakuum unterscheidet
+Diamagnetische Stoffe wie Wasser und Kupfer schwächen das Feld etwas. Paramagnetische wie Aluminium verstärken es etwas. Ferromagnetische, also Eisen, Nickel und Kobalt, verstärken es hundert- und tausendfach.
+Eisen besteht aus Bereichen, in denen alle Atommagnete in eine Richtung zeigen. Ein äußeres Feld dreht diese Bereiche, und das Eisen wird magnetisch. Starkes Erhitzen zerstört die Ordnung. Bei Eisen geschieht das bei 770 °C.
+* Ampères Hypothese
+Ampère vermutete, dass im Stoff winzige Kreisströme fließen. Heute weiß man, dass es die Bewegung und der eigene Magnetismus der Elektronen sind. Sind die Ströme gleich ausgerichtet, wird der Körper zum Magneten.
+* Drei Arten von Stoffen
+Diamagnetische Stoffe schwächen das Feld etwas und werden aus ihm verdrängt: Wasser, Kupfer, Gold. Paramagnetische verstärken es etwas: Aluminium, Sauerstoff. Ferromagnetische verstärken es hundert- und tausendfach: Eisen, Nickel, Kobalt.
+* Domänen
+Ein Ferromagnet ist in kleine Bereiche geteilt, jeder in seine Richtung magnetisiert. Ein äußeres Feld dreht sie und vergrößert die passenden. Nach dem Abschalten bleibt ein Teil der Ordnung, so erhält man einen Dauermagneten.
+* Weich und hart
+Weichmagnetischer Stahl lässt sich leicht ummagnetisieren, man macht daraus Transformatorkerne. Hartmagnetischer behält die Magnetisierung und dient für Dauermagnete.
+$ B = \mu \mu_0 \frac{N I}{l} | Spule mit Kern, T
+* Woher das Feld eines Stoffs kommt
+Ein Elektron auf seiner Bahn ist eine winzige Stromschleife. Außerdem hat es einen eigenen Magnetismus, den Spin. In den meisten Atomen heben sich diese Felder fast auf, bei Eisen bleiben sie.
+* Warum diamagnetische Stoffe abgestoßen werden
+Ein äußeres Feld ändert die Bewegung der Elektronen etwas, und nach der lenzschen Regel entsteht ein Gegenfeld. Es gibt es in allen Stoffen, meist aber geht es hinter stärkeren Effekten verloren. In einem Feld von 16 T schwebt sogar ein lebender Frosch: Er besteht fast nur aus Wasser.
+* Curie-Temperatur
+Wärmebewegung stört die Ordnung. Über einer bestimmten Temperatur verschwinden die Domänen, und Eisen haftet nicht mehr am Magneten. Bei Eisen sind das 770 °C, bei Nickel 358 °C, bei Kobalt 1130 °C.
+* Hystereseschleife
+Wir magnetisieren Eisen und schalten den Strom ab: Ein Teil des Feldes bleibt. Um ihn zu beseitigen, braucht man Strom in Gegenrichtung. Die Magnetisierungskurve wird zur Schleife. Je breiter sie ist, desto besser hält das Material die Magnetisierung.
+Die Fläche der Schleife ist die Energie, die in einem Zyklus zu Wärme wird. Deshalb nimmt man für Transformatoren Stahl mit schmaler Schleife.
+* Speicher
+In der Magnetschicht einer Festplatte sind winzige Stellen in die eine oder andere Richtung magnetisiert: Das sind Nullen und Einsen. Ein Elektromagnet schreibt, ein Sensor liest. Hitze und ein starker Magnet löschen die Daten.
+! Ein Magnet zieht nicht jedes Metall an. Kupfer, Aluminium und Gold haften nicht an ihm.
+@ 367 | 30
+& Permeabilität
+| \mu = \frac{B}{B_0} | Definition
+| \mu < 1 | diamagnetisch; Bismut hat 0,9998
+| \mu > 1 | paramagnetisch; Platin hat 1,00036
+| \mu \gg 1 | ferromagnetisch; Eisen hat Hunderte und Tausende
+& Feld mit Kern
+| B = \mu\mu_0 nI | lange Spule; $n$ ist die Zahl der Windungen pro Meter
+| L = \mu\mu_0 n^2 V | Induktivität; $V$ ist das Volumen der Spule
+& Feld des Stoffs
+| B = B_0 + B_1 | $B_1$ ist der Zusatz vom Stoff selbst
+| B_1 = (\mu - 1)B_0 | Größe des Zusatzes
+~ Warum hilft ein Kern bei großem Strom nicht mehr?
+: Haben sich alle Domänen in Feldrichtung gedreht, kann Eisen nichts mehr beitragen. Das ist die Sättigung, sie tritt bei etwa 2 T ein.
+: Danach wächst das Feld nur noch durch den Strom selbst. Deshalb baut man die stärksten Magnete ohne Eisen, aus Supraleitern.
+~ Wie entmagnetisiert man einen Schraubendreher?
+: Lege ihn in eine Spule mit Wechselstrom und ziehe ihn langsam heraus. Das Feld wechselt ständig die Richtung und wird schwächer.
+: Die Domänen drehen sich jedes Mal etwas weniger und liegen am Ende ungeordnet. Man kann ihn auch stark erhitzen oder schlagen, aber das verdirbt den Stahl.
+? Das Feld in einer Spule ohne Kern ist 2 mT. Wie groß wird es mit einem Eisenkern der Permeabilität 500? Gib die Antwort in Tesla an.
+= 1 T
+> $B = \mu B_0 = 500 \cdot 0,002 = 1\ \text{T}$
+? Mit Kern ist das Feld 0,9 T, ohne ihn 3 mT. Finde die magnetische Permeabilität.
+= 300
+> $\mu = \frac{0,9}{0,003} = 300$
+? Der Strom in einer Spule erzeugt ein Feld von 1,5 mT. Wievielmal muss ein Kern es verstärken, damit es 1,2 T wird?
+= 800
+> $\frac{1,2}{0,0015} = 800$
+? Ein magnetischer Nagel wurde bis zur Rotglut erhitzt und abgekühlt. Was geschah mit ihm?
++ Er ist kein Magnet mehr
+- Er zieht stärker an
+- Nichts änderte sich
+> Über der Curie-Temperatur wird die Ordnung der Atommagnete zerstört.
+? In eine Spule wurde ein Stahlkern geschoben, und die Flussdichte wuchs von 2 mT auf 1,2 T. Finde die magnetische Permeabilität des Stahls.
+= 600
+> $\mu = \frac{1,2}{0,002} = 600$
+? Aus welchem Stahl macht man den Kern eines Elektromagneten, der die Last loslassen soll?
++ Aus weichmagnetischem
+- Aus hartmagnetischem
+- Jeder passt
+> Weicher Stahl verliert die Magnetisierung beim Abschalten fast ganz, und die Last fällt.
+
+# induction/1 Magnetischer Fluss
+< electrodynamics/magnetism/1
+Der magnetische Fluss zeigt, wie viele Feldlinien durch eine Schleife gehen. Er ist am größten, wenn die Schleife senkrecht zum Feld steht.
+$ \Phi = B S \cos \alpha | $\Phi$ ist der Fluss, Wb; $S$ die Fläche, m²; $\alpha$ der Winkel zwischen Feld und Senkrechter zur Schleife
+Den Fluss kann man auf drei Arten ändern: das Feld ändern, die Fläche der Schleife ändern oder die Schleife drehen.
+Liegt das Feld in der Schleifenebene, gleiten die Linien an ihr entlang, und der Fluss ist null.
+* Anschauliche Bedeutung
+Der Fluss sagt, wie viele Feldlinien durch die Schleife gehen. Steht sie quer zu den Linien, ist er am größten, liegt sie längs, ist er null.
+* Vorzeichen des Flusses
+Für die Schleife wählt man eine Richtung der Senkrechten. Ist der Winkel zum Feld größer als 90°, ist der Fluss negativ. Deshalb ändert sich der Fluss beim Umdrehen der Schleife doppelt so stark, wie es scheint.
+$ \Delta \Phi = 2 B S | Flussänderung beim Drehen der Schleife um 180°, Wb
+* Wie man den Fluss ändert
+Es gibt drei Wege: die Flussdichte ändern, die Fläche ändern, die Schleife drehen. Jeder davon ruft in einem geschlossenen Leiter Strom hervor.
+* Reifen und Regen
+Stell dir vor, die Feldlinien sind Regenfäden und die Schleife ein Reifen. Hältst du ihn waagerecht, fallen die meisten Tropfen hinein. Senkrecht kein einziger. Schräg ein Teil, und den gibt der Kosinus.
+* Ein Weber
+Den Fluss 1 Wb erzeugt ein Feld von 1 T durch einen Quadratmeter. Sinkt er in einer Sekunde auf null, entsteht in einer Windung die EMK 1 V.
+$ 1\ \text{Wb} = 1\ \text{T} \cdot \text{m}^2 = 1\ \text{V} \cdot \text{s} | Einheit des magnetischen Flusses
+* Fluss durch eine Spule
+Durch jede Windung gehen dieselben Linien. Deshalb ist der gesamte Fluss durch $N$ Windungen $N$-mal so groß wie durch eine.
+$ \Psi = N\Phi | gesamter Fluss der Spule (Verkettungsfluss), Wb
+* Geschlossene Fläche
+Magnetische Feldlinien enden nirgends. So viele in eine Schachtel eintreten, so viele treten aus. Der Fluss durch jede geschlossene Fläche ist null.
+! Den Winkel misst man von der Senkrechten zur Ebene, nicht von der Ebene selbst.
+@ 326 | 31
+& Strömung
+| \Phi = BS\cos\alpha | homogenes Feld, ebene Schleife
+| \Phi = BS | Schleife quer zum Feld
+| \Phi = LI | Fluss des eigenen Stroms
+| \Psi = NBS\cos\alpha | Spule mit $N$ Windungen
+& Flussänderung
+| \Delta\Phi = \Delta B \cdot S\cos\alpha | das Feld ändert sich
+| \Delta\Phi = B\Delta S\cos\alpha | die Fläche ändert sich
+| \Delta\Phi = BS(\cos\alpha_2 - \cos\alpha_1) | die Schleife wird gedreht
+& Fläche der Schleife
+| S = \pi R^2 | Kreis
+| S = \frac{l^2}{4\pi} | Kreis aus einem Draht der Länge $l$
+| S = \frac{l^2}{16} | Quadrat aus demselben Draht
+~ Welcher Fluss des Erdfeldes geht unter dir hindurch?
+: Der senkrechte Teil des Erdfeldes ist etwa $4,5 \cdot 10^{-5}\ \text{T}$. Für ein Quadrat von 10 mal 10 m: $\Phi = 4,5 \cdot 10^{-5} \cdot 100 = 4,5 \cdot 10^{-3}\ \text{Wb}$.
+: Ebenso viel liefert ein Magnet mit 0,5 T durch eine Fläche von 9 mal 10 cm. Ein starkes Feld in kleiner Fläche ersetzt ein schwaches in großer.
+~ Ändert sich der Fluss, wenn man eine Schleife im homogenen Feld verschiebt?
+: Bewegt sie sich ohne Drehung und bleibt ganz im Feld, ist der Fluss konstant. Es entsteht kein Strom.
+: Der Fluss ändert sich, wenn die Schleife ins Feld eintritt, es verlässt, sich dreht oder an eine Stelle mit anderem Feld kommt.
+? Eine Schleife von 200 cm² steht in einem Feld von 0,5 T, der Winkel zwischen Feld und Senkrechter zur Schleife ist 60°. Finde den Fluss in Milliweber.
+= 5 mWb
+> Fläche: 0,02 m², $\cos 60^\circ = 0,5$.
+> $\Phi = 0,5 \cdot 0,02 \cdot 0,5 = 0,005\ \text{Wb}$, also 5 mWb.
+? Ein Feld von 0,3 T steht senkrecht zu einer Windung mit 0,1 m² Fläche. Finde den Fluss in Weber.
+= 0,03 Wb
+> $\Phi = 0,3 \cdot 0,1 = 0,03\ \text{Wb}$
+? Die Schleifenebene bildet 30° mit den Linien eines Feldes von 2 T, die Fläche ist 0,5 m². Finde den Fluss.
+= 0,5 Wb
+> Winkel zur Senkrechten: $90 - 30 = 60$ Grad.
+> $\Phi = 2 \cdot 0,5 \cdot 0,5 = 0,5\ \text{Wb}$
+? Eine Windung wurde so gedreht, dass das Feld in ihrer Ebene liegt. Wie groß wurde der Fluss?
++ Null
+- Am größten
+- Er blieb gleich
+> Die Feldlinien schneiden die Ebene der Windung nicht.
+? Eine Schleife von 0,05 m² steht quer zu einem Feld von 0,4 T. Man drehte sie um 180°. Um wie viele Milliweber änderte sich der Fluss?
+= 40 mWb
+> $\Delta \Phi = 2 \cdot 0,4 \cdot 0,05 = 0,04\ \text{Wb}$
+> $0,04 \cdot 1000 = 40\ \text{mWb}$
+? Ein Ring wurde so gedreht, dass seine Ebene parallel zu den Feldlinien ist. Wie groß ist der Fluss?
++ Null
+- Gleich dem größten Wert
+- Gleich der Hälfte des größten
+> Die Linien gleiten an der Ringebene entlang und gehen nicht hindurch.
+
+# induction/2 Faradaysches Gesetz
+Ändert sich der magnetische Fluss durch eine Schleife, entsteht in ihr Strom. Das ist elektromagnetische Induktion. Je schneller sich der Fluss ändert, desto größer die EMK.
+$ \mathcal{E} = \left| \frac{\Delta \Phi}{\Delta t} \right| N | $N$ ist die Zahl der Windungen; $\Delta \Phi$ die Flussänderung, Wb
+Eine EMK entsteht auch, wenn sich ein Draht quer zum Feld bewegt und dessen Linien schneidet.
+$ \mathcal{E} = B l v \sin \alpha | $l$ ist die Länge des Drahts, m; $v$ die Geschwindigkeit, m/s
+Auf diesem Gesetz ruht die ganze Stromerzeugung: In Generatoren dreht man eine Spule oder einen Magneten und erhält Strom. Ebenso arbeiten Induktionsherd und kabelloses Laden.
+* Faradays Versuche
+Schiebt man einen Magneten in eine Spule, zeigt das Galvanometer Strom. Ruht der Magnet, gibt es keinen Strom. Wichtig ist nicht das Feld selbst, sondern seine Änderung. Je schneller die Bewegung, desto größer der Strom.
+* Zwei Ursachen einer Erscheinung
+Bewegt sich der Leiter, schiebt die Lorentzkraft die Ladungen in ihm. Ruht der Leiter und ändert sich das Feld, schiebt ein elektrisches Wirbelfeld die Ladungen. Seine Linien sind geschlossen, und die Arbeit auf einem Umlauf ist nicht null.
+* Geflossene Ladung
+Die Ladung, die durch die Schleife fließt, hängt nur von der Flussänderung ab, nicht davon, wie schnell sie geschieht.
+$ q = \frac{\Delta \Phi}{R} | Ladung bei Flussänderung, C; $R$ ist der Widerstand der Schleife
+* Wirbelströme
+In einem massiven Metallstück erzeugt ein Wechselfeld geschlossene Ströme. Sie erhitzen Töpfe auf dem Induktionsherd, in Transformatoren schaden sie, daher schichtet man den Kern aus dünnen Blechen.
+* Ampère hätte es fast entdeckt
+Auch Ampère schob einen Magneten in eine Spule. Aber das Galvanometer stand im Nebenzimmer, und bis er dort war, war der Strom schon vorbei. Faraday half ein Assistent, der genau in diesem Moment auf den Zeiger sah.
+* Neun Jahre
+1822 schrieb Faraday eine Aufgabe in sein Tagebuch: Magnetismus in Elektrizität verwandeln. 1831 löste er sie. Heute gewinnt man nach diesem Gesetz fast allen Strom der Welt.
+* Bewegter Draht
+Ein Draht gleitet auf Schienen quer zum Feld. Die Elektronen bewegen sich mit, und die Lorentzkraft schiebt sie den Draht entlang. In einer Sekunde ändert sich die Fläche der Schleife um $lv$, der Fluss um $Blv$. Zwei verschiedene Ursachen ergeben eine Formel.
+* Generator
+Die Schleife dreht sich, der Fluss ändert sich wie ein Kosinus, die EMK wie ein Sinus. Es entsteht Wechselstrom. In Kraftwerken dreht man einen Magneten in festen Spulen: So lässt sich großer Strom leichter abnehmen.
+* Wer die Arbeit verrichtet
+Der Strom im bewegten Draht erzeugt eine Ampère-Kraft, und sie bremst die Bewegung. Damit die Geschwindigkeit nicht sinkt, muss man ziehen. Die Energie des Stroms ist die Arbeit dessen, der zieht.
+! Wichtig ist nicht der Fluss selbst, sondern seine Änderung. Ein starker, aber ruhender Magnet neben einer Spule erzeugt keinen Strom.
+@ 337 | 31
+& EMK
+| \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | eine Windung
+| \mathcal{E} = -N\frac{\Delta\Phi}{\Delta t} | Spule
+| \mathcal{E} = Blv\sin\alpha | bewegter Draht
+| \mathcal{E} = \frac{B\omega l^2}{2} | ein Stab dreht sich um sein Ende
+& Generator
+| \mathcal{E} = NBS\omega\sin\omega t | Drehung der Schleife
+| \mathcal{E}_{max} = NBS\omega | größte EMK
+& Strom und Ladung
+| I = \frac{\mathcal{E}}{R} | Induktionsstrom
+| q = \frac{N\Delta\Phi}{R} | geflossene Ladung
+& Querstab auf Schienen
+| F = \frac{B^2 l^2 v}{R} | Bremskraft
+| v = \frac{mgR}{B^2 l^2} | Fallgeschwindigkeit auf senkrechten Schienen
+~ Welche Spannung liegt an den Flügeln eines Flugzeugs?
+: Spannweite 60 m, Geschwindigkeit 250 m/s, senkrechter Teil des Erdfeldes $4,5 \cdot 10^{-5}\ \text{T}$.
+: $\mathcal{E} = 4,5 \cdot 10^{-5} \cdot 60 \cdot 250 \approx 0,7\ \text{V}$. Eine Lampe bringt sie nicht zum Leuchten: Die Leitungen zur Lampe bewegen sich mit dem Flugzeug, und in ihnen entsteht eine gleich große Gegen-EMK.
+~ Warum fällt ein Magnet in einem Kupferrohr langsam?
+: Der Fluss durch jeden Ring des Rohrs ändert sich, und in ihm entsteht Strom. Sein Feld bremst den Magneten.
+: Die Geschwindigkeit wächst, bis die Bremskraft gleich dem Gewicht ist. Danach sinkt der Magnet gleichmäßig, und seine Energie erwärmt das Rohr.
+? Der Fluss durch eine Spule mit 100 Windungen änderte sich in 0,03 s von 2 auf 8 mWb. Finde die EMK.
+= 20 V
+> Flussänderung: $\Delta \Phi = 0,008 - 0,002 = 0,006\ \text{Wb}$.
+> $\mathcal{E} = \frac{0,006}{0,03} \cdot 100 = 20\ \text{V}$
+? Der Fluss durch eine Windung wuchs in 0,2 s um 0,4 Wb. Finde die EMK.
+= 2 V
+> $\mathcal{E} = \frac{0,4}{0,2} = 2\ \text{V}$
+? Die Flügel eines Flugzeugs mit 30 m Spannweite durchqueren ein Feld von 50 µT mit 200 m/s. Welche EMK entsteht zwischen ihren Enden?
+= 0,3 V
+> $\mathcal{E} = 0,00005 \cdot 30 \cdot 200 = 0,3\ \text{V}$
+? Ein Magnet liegt ruhig in einer Spule. Welcher Strom fließt in der Spule?
++ Es fließt kein Strom
+- Ein schwacher konstanter
+- Ein starker konstanter
+> Der Fluss ändert sich nicht, daher ist die EMK null.
+? Der Fluss durch eine Schleife mit 2 Ω änderte sich um 0,1 Wb. Welche Ladung floss? Gib die Antwort in Millicoulomb an.
+= 50 mC
+> $q = \frac{0,1}{2} = 0,05\ \text{C}$
+> $0,05 \cdot 1000 = 50\ \text{mC}$
+? Eine Windung mit 10 cm Radius steht quer zum Feld, die Flussdichte wächst um 0,5 T pro Sekunde. Finde die EMK in Millivolt.
+= 15,7 mV
+> Fläche: $3,14 \cdot 0,1^2 = 0,0314\ \text{m}^2$.
+> $\mathcal{E} = 0,5 \cdot 0,0314 \cdot 1000 = 15,7\ \text{mV}$
+
+# induction/3 Lenzsche Regel
+Der Induktionsstrom ist immer so gerichtet, dass er seiner Ursache entgegenwirkt.
+$ \mathcal{E} = -\frac{\Delta \Phi}{\Delta t} | das Minuszeichen drückt die lenzsche Regel aus
+Nähert man einen Magneten einem Ring, stößt der Ring ihn ab. Entfernt man ihn, zieht der Ring ihn an. Das folgt aus der Energieerhaltung: Strom entsteht nicht umsonst, man muss Arbeit verrichten.
+Wie man die Stromrichtung findet. Bestimme, ob der Fluss wächst oder abnimmt. Das Feld des Induktionsstroms ist dem äußeren entgegengerichtet, wenn der Fluss wächst, und gleichgerichtet, wenn er abnimmt. Die Stromrichtung selbst gibt die Rechte-Faust-Regel.
+* Vorgehen
+Bestimme, wohin das äußere Feld zeigt und ob der Fluss wächst. Wächst er, ist das Feld des Induktionsstroms entgegengerichtet, nimmt er ab, zeigt es in dieselbe Richtung. Finde die Stromrichtung mit der Rechte-Faust-Regel.
+* Versuch mit Ringen
+An einem leichten Stab hängen zwei Aluminiumringe: ein ganzer und einer mit Schlitz. Schiebt man einen Magneten in den ganzen, wird dieser abgestoßen, der geschlitzte bleibt stehen: In ihm kann sich der Strom nicht schließen.
+* Zusammenhang mit der Energie
+Würde der Strom die Änderung fördern, wüchse der Fluss von selbst und der Strom auch, Energie käme aus dem Nichts. Deshalb muss man Arbeit verrichten, um den Magneten zu bewegen. Sie wird zur Energie des Stroms.
+$ \mathcal{E} = -\frac{\Delta \Phi}{\Delta t} | das Minus im faradayschen Gesetz ist die lenzsche Regel
+* Drei Fassungen eines Gesetzes
+Der Strom wirkt der Flussänderung entgegen. Der Strom wirkt der Bewegung entgegen, die ihn hervorrief. Der Strom erzeugt ein Gegenfeld. Wähle die Fassung, die zu deiner Aufgabe am besten passt.
+* Elektromagnetische Bremse
+Eine Scheibe dreht sich zwischen den Polen eines Magneten. In ihr entstehen Wirbelströme, und das Feld bremst sie. Ohne Reibung kein Verschleiß. So bremst man Züge und Achterbahnen, und die Zeiger von Messgeräten hören auf zu schwingen.
+* Springender Ring
+Man setzt einen Aluminiumring auf den Kern einer Spule und schaltet den Strom ein. Der Fluss wächst schlagartig, der Gegenstrom im Ring ist riesig, und der Ring springt. Kühlt man ihn mit flüssigem Stickstoff, sinkt der Widerstand, und der Sprung wird höher.
+* Supraleitender Ring
+Der Widerstand ist null, also muss auch die EMK null sein: Sonst würde der Strom unendlich. Deshalb ändert sich der Fluss durch einen solchen Ring gar nicht. Der Strom stellt sich selbst ein und gleicht jede Änderung genau aus.
+$ LI + \Phi_{\text{ext}} = const | Schleife ohne Widerstand
+! Der Strom wirkt nicht dem Fluss selbst entgegen, sondern seiner Änderung.
+@ 326 | 31
+& Richtung
+| \Delta\Phi > 0 | der Fluss wächst: Feld des Stroms gegen das äußere
+| \Delta\Phi < 0 | der Fluss nimmt ab: Feld des Stroms in Richtung des äußeren
+| \Delta\Phi = 0 | kein Strom
+& Vorzeichen
+| \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | das Minus ist die lenzsche Regel
+| I = -\frac{1}{R}\frac{\Delta\Phi}{\Delta t} | Strom in der Schleife
+& Energie
+| Fs = I^2 Rt | die Arbeit gegen die Bremskraft wird zu Wärme
+| mgh = Q | ein Magnet sinkt im Rohr mit konstanter Geschwindigkeit
+~ Wohin fließt der Strom, wenn man den Nordpol eines Magneten von einem Ring entfernt?
+: Der Magnet sei unter dem Ring, sein Nordpol zeige nach oben. Das Feld durch den Ring zeigt nach oben, der Magnet wird entfernt, der Fluss nimmt ab.
+: Der Strom stützt ihn: Sein eigenes Feld zeigt auch nach oben. Nach der Rechte-Faust-Regel fließt der Strom von oben gesehen gegen den Uhrzeigersinn. Der Ring wird vom Magneten angezogen.
+~ Was zeigt die Stromkurve, wenn ein Magnet durch eine Spule fliegt?
+: Der Magnet tritt ein, der Fluss wächst, der Strom hat ein Vorzeichen. Er tritt aus, der Fluss nimmt ab, das Vorzeichen ist umgekehrt.
+: Beim Fallen ist der zweite Ausschlag höher und kürzer: Der Magnet ist schon schneller. Die Flächen darunter sind aber gleich, weil dieselbe Ladung floss.
+? Der Fluss durch einen Ring mit 0,5 Ω sinkt in 0,2 s gleichmäßig von 0,06 Wb auf null. Finde den Induktionsstrom.
+= 0,6 A
+> $\mathcal{E} = \frac{0,06}{0,2} = 0,3\ \text{V}$
+> $I = \frac{0,3}{0,5} = 0,6\ \text{A}$
+? Um einen Draht gleichmäßig im Feld zu bewegen, zieht man mit 0,2 N bei 3 m/s. Welche Leistung wird im Stromkreis zu Wärme?
+= 0,6 W
+> Nach dem Energieerhaltungssatz wird alle Arbeit der Kraft zu Wärme: $P = Fv = 0,2 \cdot 3 = 0,6\ \text{W}$.
+? Ein Magnet wird in einen geschlossenen Kupferring geschoben. Wie verhält sich der Ring?
++ Er wird vom Magneten abgestoßen
+- Er wird vom Magneten angezogen
+- Gar nicht
+> Der Fluss wächst, und der Strom im Ring erzeugt ein Gegenfeld.
+? Ein Magnet fällt durch ein Kupferrohr. Warum fällt er langsam?
++ Ströme im Rohr bremsen ihn
+- Kupfer zieht den Magneten an
+- Der Magnet reibt an der Luft
+> In den Rohrwänden entstehen Induktionsströme. Ihr Feld hemmt die Bewegung des Magneten.
+? Um einen Leiter mit konstant 2 m/s im Feld zu bewegen, braucht man 0,3 N. Welche Leistung wird im Stromkreis frei, wenn es keine Reibung gibt?
+= 0,6 W
+> Die ganze mechanische Arbeit wird zur Energie des Stroms.
+> $P = Fv = 0,3 \cdot 2 = 0,6\ \text{W}$
+? Ein Magnet fällt in einem langen Kupferrohr. Wie bewegt er sich?
++ Langsam, fast mit konstanter Geschwindigkeit
+- Wie im freien Fall
+- Er bleibt in der Mitte stehen
+> In den Wänden entstehen Ströme, die die Bewegung hemmen. Stehen bleiben kann der Magnet nicht: Ohne Bewegung gibt es auch keine Ströme.
+
+# induction/4 Selbstinduktion
+Der Strom in einer Spule erzeugt einen Fluss durch sie selbst. Ändert sich der Strom, ändert sich auch dieser Fluss, und in der Spule entsteht eine eigene EMK. Sie hindert den Strom am Wachsen und am Abnehmen.
+$ \Phi = L I | $L$ ist die Induktivität, H
+$ \mathcal{E} = -L \frac{\Delta I}{\Delta t} | EMK der Selbstinduktion, V
+Induktivität ist wie Masse in der Mechanik: Je größer sie ist, desto schwerer ändert man den Strom. Sie hängt von Windungszahl, Größe der Spule und Kern ab.
+Deshalb leuchtet eine Lampe mit Spule nicht sofort auf, und beim Unterbrechen springt ein Funke über.
+* Ähnlich wie Trägheit
+Induktivität ist für den Strom, was Masse für die Geschwindigkeit ist: Sie lässt keine sofortige Änderung zu. Deshalb leuchtet eine Lampe in Reihe mit einer Spule verzögert auf.
+* Warum ein Schalter funkt
+Beim Unterbrechen sinkt der Strom sehr schnell, und die EMK der Selbstinduktion kann die Netzspannung um ein Vielfaches übertreffen. Sie durchschlägt die Luft zwischen den Kontakten. Ebenso entsteht der Funke in einer Zündkerze.
+* Induktivität einer Spule
+Sie wächst mit dem Quadrat der Windungszahl: Mehr Windungen geben ein stärkeres Feld, und dieses geht durch mehr Windungen.
+$ L = \mu \mu_0 \frac{N^2 S}{l} | $S$ ist der Querschnitt der Spule, $l$ ihre Länge, $N$ die Windungszahl
+* Versuch mit zwei Lampen
+Eine Lampe liegt an einem Widerstand, die andere an einer Spule mit gleichem Widerstand. Wir schließen den Schalter: Die erste leuchtet sofort auf, die zweite allmählich. Nach einer Sekunde leuchten sie gleich.
+* Glimmlampe an der Batterie
+Eine Glimmlampe braucht etwa 80 V, die Batterie gibt 12 V. Wir schalten die Lampe parallel zu einer Spule. Solange Strom fließt, bleibt sie dunkel. Öffnen wir den Schalter, blitzt sie hell auf: Die EMK der Selbstinduktion ist viel größer als die Batteriespannung.
+* Gefährliches Abschalten
+Je schneller man den Strom abschaltet, desto höher der Sprung. Er verbrennt Kontakte und zerstört Transistoren. Deshalb schaltet man zu Relaisspulen eine Diode parallel, in Staubsaugern und Bohrmaschinen einen Kondensator.
+* Wo man das nutzt
+Die Zündspule im Auto macht aus 12 V der Batterie 20–30 Tausend Volt für die Zündkerze. Spulen glätten den Strom in Netzteilen, und mit einem Kondensator stellen sie einen Empfänger auf den Sender ein.
+! Bei konstantem Strom verhält sich eine Spule wie ein gewöhnlicher Draht: Die EMK der Selbstinduktion ist null.
+@ 349 | 31
+& Induktivität
+| L = \frac{\Phi}{I} | Definition
+| L = \mu\mu_0\frac{N^2 S}{l} | lange Spule
+| L = \mu\mu_0 n^2 V | über Windungen pro Meter und Volumen
+| 1\ \text{H} = 1 \frac{\text{V} \cdot \text{s}}{\text{A}} | Einheit
+& EMK der Selbstinduktion
+| \mathcal{E} = -L\frac{\Delta I}{\Delta t} | der Strom ändert sich
+| L = \frac{|\mathcal{E}|\Delta t}{|\Delta I|} | Induktivität aus dem Versuch finden
+& Stromkreis mit Spule
+| I = \frac{\mathcal{E}_0 + \mathcal{E}_{\text{si}}}{R} | Strom zu jedem Zeitpunkt; $\mathcal{E}_0$ ist die EMK der Quelle
+| I = \frac{\mathcal{E}_0}{R} | der Strom hat sich eingestellt
+| I = \frac{\mathcal{E}_0}{L}t | kein Widerstand: Der Strom wächst geradlinig
+~ Welche EMK liefert eine Spule beim Abschalten?
+: Ein Strom von 2 A in einer Spule von 0,5 H verschwindet in 0,01 s.
+: $\mathcal{E} = L\frac{\Delta I}{\Delta t} = 0,5 \cdot \frac{2}{0,01} = 100\ \text{V}$. Die Batterie konnte nur 6 V haben.
+~ Warum kann sich der Strom in einer Spule nicht sprunghaft ändern?
+: Ein Sprung ist eine Änderung in der Zeit null. Dann wären $\frac{\Delta I}{\Delta t}$ und die EMK unendlich.
+: Gleich nach dem Unterbrechen ist der Strom so groß wie zuvor. Er sucht irgendeinen Weg: durch eine parallele Lampe oder als Funke durch die Luft.
+? Der Strom in einer Spule mit 0,5 H sank in 0,01 s gleichmäßig von 4 A auf null. Finde die EMK der Selbstinduktion.
+= 200 V
+> $\mathcal{E} = 0,5 \cdot \frac{4}{0,01} = 200\ \text{V}$
+? Ein Strom von 3 A erzeugt in einer Spule den Fluss 0,6 Wb. Finde ihre Induktivität.
+= 0,2 H
+> $L = \frac{\Phi}{I} = \frac{0,6}{3} = 0,2\ \text{H}$
+? Bei welcher Änderungsrate des Stroms entsteht in einer Spule von 2 H die EMK 10 V?
+= 5 A/s
+> $\frac{\Delta I}{\Delta t} = \frac{10}{2} = 5\ \text{A}/\text{s}$
+? Warum funkt ein Schalter, wenn man einen starken Motor abschaltet?
++ Die Motorspulen halten den Strom durch Selbstinduktion aufrecht
+- Der Schalter ist überhitzt
+- Die Netzspannung ist gestiegen
+> Beim Unterbrechen sinkt der Strom schlagartig, es entsteht eine große EMK, und sie durchschlägt die Luft.
+? Die Enden einer Spule von 0,7 H mit 2 A wurden kurzgeschlossen. Die EMK der Selbstinduktion bleibt bei 0,35 V, der Strom sinkt gleichmäßig. Nach wie vielen Sekunden verschwindet er?
+= 4 s
+> $t = \frac{L I}{\mathcal{E}} = \frac{0,7 \cdot 2}{0,35} = 4\ \text{s}$
+? Die Windungszahl einer Spule wurde bei gleicher Größe verdreifacht. Auf das Wievielfache wuchs die Induktivität?
+= 9
+> $3^2 = 9$
+
+# induction/5 Energie des Magnetfeldes
+Um in einer Spule Strom zu erzeugen, muss man Arbeit gegen die Selbstinduktion verrichten. Diese Arbeit wird im Magnetfeld gespeichert.
+$ W = \frac{L I^2}{2} | $W$ ist die Energie, J; $L$ die Induktivität, H; $I$ der Strom, A
+Die Formel ähnelt der kinetischen Energie: Induktivität statt Masse, Strom statt Geschwindigkeit.
+$ \frac{L I^2}{2} \leftrightarrow \frac{m v^2}{2} | Ähnlichkeit von Spule und bewegtem Körper
+Schaltet man den Strom ab, kommt die Energie des Feldes zurück: Sie wird zu Wärme, zu einem Funken oder lädt einen Kondensator.
+* Woher die Formel kommt
+Solange der Strom wächst, arbeitet die Quelle gegen die EMK der Selbstinduktion. Der Fluss wächst von null auf $LI$, im Mittel ist er halb so groß, daher ist die Arbeit $\frac{LI \cdot I}{2}$.
+$ W = \frac{\Phi I}{2} = \frac{\Phi^2}{2L} | dieselbe Energie über den Fluss $\Phi$, J
+* Wohin sie geht
+Schaltet man den Strom ab, wird die Energie des Feldes frei: als Funke, als Wärme oder als Aufblitzen einer Lampe parallel zur Spule.
+* Ähnliche Formeln
+Die Energien einer Spule $\frac{LI^2}{2}$, eines Kondensators $\frac{CU^2}{2}$, eines bewegten Körpers $\frac{mv^2}{2}$ und einer Feder $\frac{kx^2}{2}$ sind gleich gebaut. Das ist kein Zufall: Jede wurde allmählich von null an gesammelt.
+* Energiedichte
+Die Energie steckt im Feld selbst, und je stärker das Feld, desto mehr davon enthält jeder Kubikmeter.
+$ w = \frac{B^2}{2 \mu \mu_0} | Energie pro Volumeneinheit, J/m³
+* Fläche unter dem Diagramm
+Eine ideale Spule ist an eine Quelle angeschlossen: Der Strom wächst geradlinig. Die geflossene Ladung ist die Dreiecksfläche $\frac{It}{2}$. Die Arbeit der Quelle ist $\mathcal{E}q$, und sie ging ganz ins Feld. Setze $\mathcal{E}t = LI$ ein, und du erhältst die Formel.
+$ A = \mathcal{E}\frac{It}{2} = \frac{LI^2}{2} | die Arbeit der Quelle ist gleich der Energie des Feldes
+* Speicher mit Supraleitern
+In einem supraleitenden Ring klingt der Strom nicht ab, und die Energie des Feldes bleibt fast ohne Verluste erhalten. Solche Speicher geben sie in Sekundenbruchteilen ab und schützen Fabriken vor Spannungseinbrüchen. Die Magnete des Großen Hadronen-Speicherrings speichern etwa 10 GJ, so viel wie zwei Tonnen TNT.
+* Funke aus einer Batterie
+Nimm eine Spule mit großem Kern und schließe sie kurz an eine Batterie an. Beim Unterbrechen wird die ganze Energie in Tausendstelsekunden frei. Die Leistung ist in diesem Moment hundertmal größer, als die Batterie selbst liefern kann.
+* Hin zu elektromagnetischen Wellen
+Ein elektrisches Feld kann seine Energie an ein magnetisches abgeben und das magnetische sie zurück. In einem Stromkreis mit Spule und Kondensator ergibt das Schwingungen. Im leeren Raum entsteht so eine Welle: Licht, Radio, die Wärme der Sonne.
+! Der Strom steht im Quadrat: Doppelter Strom bedeutet 4-fache Energie.
+@ 386 | 31
+& Energie einer Spule
+| W = \frac{LI^2}{2} | über den Strom
+| W = \frac{\Phi I}{2} | über Fluss und Strom
+| W = \frac{\Phi^2}{2L} | über den Fluss
+& Energiedichte
+| w = \frac{B^2}{2\mu\mu_0} | Magnetfeld
+| w = \frac{\varepsilon\varepsilon_0 E^2}{2} | elektrisches Feld
+| W = wV | Energie im Volumen $V$
+& Umwandlungen
+| Q = \frac{LI^2}{2} | Wärme nach dem Abschalten der Quelle
+| \frac{LI^2}{2} = \frac{CU^2}{2} | die ganze Energie ging in den Kondensator
+| U = I\sqrt{\frac{L}{C}} | Spannung an ihm
+~ Welches Feld speichert mehr Energie?
+: In Luft kann ein elektrisches Feld nicht größer sein als $3 \cdot 10^6\ \text{V}/\text{m}$: $w = \frac{8,85 \cdot 10^{-12} \cdot 9 \cdot 10^{12}}{2} \approx 40\ \text{J}/\text{m}^3$.
+: Ein gewöhnliches Magnetfeld von 1 T: $w = \frac{1}{2 \cdot 4\pi \cdot 10^{-7}} \approx 400000\ \text{J}/\text{m}^3$. Zehntausendmal mehr. Deshalb baut man Motoren magnetisch und nicht elektrostatisch.
+~ Wie viel Wärme wird nach dem Abschalten einer Spule im Widerstand frei?
+: Parallel zu einer Spule von 2 H mit 3 A liege ein Widerstand. Die Quelle wurde abgeschaltet.
+: Der Strom klingt über den Widerstand ab, und die ganze Energie wird Wärme: $Q = \frac{2 \cdot 9}{2} = 9\ \text{J}$. Der Widerstand beeinflusst nur die Zeit, nicht die Wärme.
+? Durch eine Spule von 0,2 H fließen 10 A. Welche Energie wird beim Unterbrechen des Stromkreises frei?
+= 10 J
+> $W = \frac{0,2 \cdot 10^2}{2} = 10\ \text{J}$
+? Finde die Energie des Feldes einer Spule von 0,4 H bei 5 A.
+= 5 J
+> $W = \frac{0,4 \cdot 5^2}{2} = 5\ \text{J}$
+? Bei welchem Strom speichert eine Spule von 0,5 H 4 J?
+= 4 A
+> $I = \sqrt{\frac{2W}{L}} = \sqrt{\frac{2 \cdot 4}{0,5}} = 4\ \text{A}$
+? Der Strom in einer Spule sank auf ein Drittel. Wie änderte sich die Energie des Feldes?
++ Sie sank auf ein Neuntel
+- Sie sank auf ein Drittel
+- Sie blieb gleich
+> Die Energie ist proportional zum Quadrat des Stroms: $3^2 = 9$.
+? Der Strom in einer Spule von 0,5 H wuchs auf das 3-Fache, und die Energie nahm um 16 J zu. Wie groß war der Strom am Anfang? Runde auf Hundertstel.
+= 2,83 A
+> Die Energie wurde 9-mal so groß, der Zuwachs sind 8 Anfangsenergien: $W_1 = \frac{16}{8} = 2\ \text{J}$.
+> $I = \sqrt{\frac{2 \cdot 2}{0,5}} = 2,83\ \text{A}$
+? Der Fluss durch eine Spule ist 0,2 Wb bei 5 A. Finde die Energie des Feldes.
+= 0,5 J
+> $W = \frac{0,2 \cdot 5}{2} = 0,5\ \text{J}$

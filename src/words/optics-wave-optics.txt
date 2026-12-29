@@ -1,0 +1,589 @@
+Длина волны
+Довжина хвилі
+Wavelength
+Die Wellenlänge
+
+нм
+нм
+nm
+nm
+
+Из двух щелей расходятся одинаковые волны. Где гребень встретил гребень, свет усилился. Где гребень встретил впадину, свет плюс свет дал темноту! На экране это полосы. Закрой одну щель, и полосы исчезнут.
+Із двох щілин розходяться однакові хвилі. Де гребінь зустрів гребінь, світло підсилилося. Де гребінь зустрів западину, світло плюс світло дало темряву! На екрані це смуги. Закрий одну щілину, і смуги зникнуть.
+Equal waves spread from two slits. Where crest met crest, the light grew stronger. Where crest met trough, light plus light gave darkness! On the screen these are fringes. Close one slit, and the fringes will vanish.
+Aus zwei Spalten laufen gleiche Wellen. Wo Berg auf Berg traf, wurde das Licht stärker. Wo Berg auf Tal traf, ergab Licht plus Licht Dunkelheit! Auf dem Schirm sind das Streifen. Schließe einen Spalt, und die Streifen verschwinden.
+
+Этим опытом Юнг доказал в 1801 году, что свет – волна. По сдвигу таких полос поймали гравитационные волны.
+Цим дослідом Юнг довів у 1801 році, що світло – хвиля. За зсувом таких смуг упіймали гравітаційні хвилі.
+With this experiment Young proved in 1801 that light is a wave. A shift of such fringes revealed gravitational waves.
+Mit diesem Versuch bewies Young 1801, dass Licht eine Welle ist. An der Verschiebung solcher Streifen fing man Gravitationswellen.
+
+Красный шире
+Червоне ширше
+Red is wider
+Rot ist breiter
+
+Волна длиннее, и полосы разошлись: 7 мм вместо 5,5.
+Хвиля довша, і смуги розійшлися: 7 мм замість 5,5.
+The wave is longer, and the fringes moved apart: 7 mm instead of 5.5.
+Die Welle ist länger, und die Streifen rückten auseinander: 7 mm statt 5,5.
+
+Щели ближе
+Щілини ближче
+Slits closer
+Spalte näher
+
+Щели вдвое ближе, полосы вдвое шире.
+Щілини вдвічі ближче, смуги вдвічі ширші.
+The slits are twice as close, the fringes twice as wide.
+Die Spalte sind doppelt so nah, die Streifen doppelt so breit.
+
+Закрыть щель
+Закрити щілину
+Close a slit
+Spalt schließen
+
+Мешать волнам некому, экран освещён ровно.
+Заважати хвилям нікому, екран освітлений рівномірно.
+There is nothing to interfere with the waves, the screen is lit evenly.
+Nichts stört die Wellen, der Schirm ist gleichmäßig beleuchtet.
+
+Между щелями
+Між щілинами
+Between the slits
+Zwischen den Spalten
+
+мм
+мм
+mm
+mm
+
+До экрана
+До екрана
+To the screen
+Bis zum Schirm
+
+м
+м
+m
+m
+
+Щели
+Щілини
+Slits
+Spalte
+
+Обе
+Обидві
+Both
+Beide
+
+Одна
+Одна
+One
+Einer
+
+экран
+екран
+screen
+Schirm
+
+яркость
+яскравість
+brightness
+Helligkeit
+
+Между полосами
+Між смугами
+Between fringes
+Zwischen den Streifen
+
+полос нет
+смуг немає
+no fringes
+keine Streifen
+
+В середине
+У середині
+In the middle
+In der Mitte
+
+ровный свет
+рівне світло
+even light
+gleichmäßiges Licht
+
+ярче в 4 раза, чем от одной щели
+яскравіше в 4 рази, ніж від однієї щілини
+4 times brighter than from one slit
+4-mal heller als von einem Spalt
+
+На рисунке
+На малюнку
+In the picture
+Im Bild
+
+волны сильно увеличены
+хвилі сильно збільшені
+the waves are greatly enlarged
+Wellen stark vergrößert
+
+Свет отражается от верха плёнки и от её низа. Второй луч прошёл чуть больше и отстал. Для одних цветов волны сложились, для других погасились, и прозрачная плёнка стала цветной. Меняй толщину и следи за цветом.
+Світло відбивається від верху плівки і від її низу. Другий промінь пройшов трохи більше і відстав. Для одних кольорів хвилі додалися, для інших погасилися, і прозора плівка стала кольоровою. Змінюй товщину і стеж за кольором.
+Light is reflected from the top of the film and from its bottom. The second ray went a little farther and fell behind. For some colours the waves added up, for others they cancelled, and the clear film became coloured. Change the thickness and watch the colour.
+Licht wird an der Oberseite der Haut und an ihrer Unterseite reflektiert. Der zweite Strahl lief etwas weiter und blieb zurück. Für manche Farben addierten sich die Wellen, für andere löschten sie sich aus, und die klare Haut wurde bunt. Ändere die Dicke und achte auf die Farbe.
+
+Так светятся пузыри, бензин в луже и крылья бабочек. А плёнка на объективе гасит блики.
+Так світяться бульбашки, бензин у калюжі й крила метеликів. А плівка на об’єктиві гасить відблиски.
+This is how bubbles, petrol in a puddle and butterfly wings shine. And a film on a camera lens removes glare.
+So schimmern Seifenblasen, Benzin in einer Pfütze und Schmetterlingsflügel. Und eine Schicht auf dem Objektiv löscht Spiegelungen.
+
+Почти лопнул
+Майже лопнула
+About to burst
+Kurz vor dem Platzen
+
+Плёнка намного тоньше волны. Все цвета погасились, и пузырь наверху чёрный: сейчас лопнет.
+Плівка набагато тонша за хвилю. Усі кольори погасилися, і бульбашка вгорі чорна: зараз лопне.
+The film is much thinner than the wave. All colours cancelled, and the top of the bubble is black: it will burst now.
+Die Haut ist viel dünner als die Welle. Alle Farben löschten sich aus, und die Blase ist oben schwarz: Gleich platzt sie.
+
+Золотой
+Золота
+Golden
+Golden
+
+Погасился синий, остались жёлтые цвета.
+Погасився синій, залишилися жовті кольори.
+Blue cancelled, and yellow colours are left.
+Blau löschte sich aus, gelbe Farben blieben.
+
+Без бликов
+Без відблисків
+No glare
+Ohne Spiegelung
+
+Плёнка в четверть волны гасит отражение от линзы, и бликов почти нет.
+Плівка в чверть хвилі гасить відбивання від лінзи, і відблисків майже немає.
+A film of a quarter of a wave cancels the reflection from the lens, and there is almost no glare.
+Eine Schicht von einer Viertelwelle löscht die Reflexion der Linse, und es gibt fast keine Spiegelung.
+
+Толщина плёнки
+Товщина плівки
+Thickness of the film
+Schichtdicke
+
+Плёнка
+Плівка
+Film
+Schicht
+
+Мыльный пузырь
+Мильна бульбашка
+Soap bubble
+Seifenblase
+
+Бензин на луже
+Бензин на калюжі
+Petrol on a puddle
+Benzin auf der Pfütze
+
+Линза с покрытием
+Лінза з покриттям
+Coated lens
+Beschichtete Linse
+
+{0} нм
+{0} нм
+{0} nm
+{0} nm
+
+Второй луч прошёл больше на
+Другий промінь пройшов більше на
+The second ray went farther by
+Der zweite Strahl lief weiter um
+
+Сильнее всего отражается
+Найсильніше відбивається
+Reflected most
+Am stärksten reflektiert
+
+ничего
+нічого
+nothing
+nichts
+
+Показатель плёнки
+Показник плівки
+Index of the film
+Brechzahl der Schicht
+
+Свет проходит сквозь узкую щель. Пока щель намного шире волны, получается ровный луч. Сузь её до нескольких волн, и свет разойдётся веером, даже туда, где должна быть тень. Чем уже щель, тем шире веер!
+Світло проходить крізь вузьку щілину. Поки щілина набагато ширша за хвилю, виходить рівний промінь. Звузь її до кількох хвиль, і світло розійдеться віялом, навіть туди, де мала б бути тінь. Чим вужча щілина, тим ширше віяло!
+Light passes through a narrow slit. While the slit is much wider than the wave, an even beam comes out. Narrow it to a few waves, and the light spreads like a fan, even to where there should be shadow. The narrower the slit, the wider the fan!
+Licht geht durch einen schmalen Spalt. Solange der Spalt viel breiter als die Welle ist, entsteht ein gleichmäßiges Bündel. Verenge ihn auf wenige Wellen, und das Licht fächert sich auf, sogar dorthin, wo Schatten sein sollte. Je schmaler der Spalt, desto breiter der Fächer!
+
+Из-за дифракции звезда в телескопе – не точка, а кружок. Поэтому строят огромные зеркала, и поэтому в обычный микроскоп не видно атомов.
+Через дифракцію зоря в телескопі – не точка, а кружок. Тому будують величезні дзеркала, і тому у звичайний мікроскоп не видно атомів.
+Because of diffraction a star in a telescope is not a point but a small disc. That is why huge mirrors are built, and why atoms cannot be seen in an ordinary microscope.
+Wegen der Beugung ist ein Stern im Teleskop kein Punkt, sondern ein Scheibchen. Deshalb baut man riesige Spiegel, und deshalb sieht man im gewöhnlichen Mikroskop keine Atome.
+
+Широкая щель
+Широка щілина
+Wide slit
+Breiter Spalt
+
+Щель в 9 волн: виден почти ровный луч с размытыми краями.
+Щілина в 9 хвиль: видно майже рівний промінь із розмитими краями.
+A slit of 9 waves: an almost even beam with blurred edges.
+Ein Spalt von 9 Wellen: ein fast gleichmäßiges Bündel mit unscharfen Rändern.
+
+Узкая
+Вузька
+Narrow
+Schmaler
+
+Щель чуть шире волны: свет расходится во все стороны.
+Щілина трохи ширша за хвилю: світло розходиться в усі боки.
+The slit is slightly wider than the wave: light spreads in all directions.
+Der Spalt ist etwas breiter als die Welle: Licht läuft nach allen Seiten.
+
+Круглое отверстие
+Круглий отвір
+Round hole
+Rundes Loch
+
+Светлый кружок и кольца вокруг. Так выглядит звезда в телескопе.
+Світлий кружок і кільця навколо. Так виглядає зоря в телескопі.
+A bright disc with rings around it. This is how a star looks in a telescope.
+Ein helles Scheibchen mit Ringen. So sieht ein Stern im Teleskop aus.
+
+Ширина отверстия
+Ширина отвору
+Width of the opening
+Breite der Öffnung
+
+мкм
+мкм
+μm
+μm
+
+Отверстие
+Отвір
+Opening
+Öffnung
+
+Щель
+Щілина
+Slit
+Spalt
+
+Круглое
+Круглий
+Round
+Rund
+
+Щель шире волны
+Щілина ширша за хвилю
+The slit is wider than the wave
+Der Spalt ist breiter als die Welle
+
+в {0} раза
+у {0} раза
+{0} times
+{0}-mal
+
+Первая темнота под углом
+Перша темрява під кутом
+First darkness at the angle
+Erste Dunkelheit unter dem Winkel
+
+темноты нет
+темряви немає
+no darkness
+keine Dunkelheit
+
+Центральное пятно
+Центральна пляма
+Central spot
+Mittlerer Fleck
+
+на весь экран
+на весь екран
+over the whole screen
+über den ganzen Schirm
+
+Решётка – это тысячи одинаковых щелей. Волны от всех щелей складываются только в нескольких точных направлениях, а везде ещё гасятся. У каждого цвета направление своё, поэтому белый свет расходится в радуги.
+Ґратка – це тисячі однакових щілин. Хвилі від усіх щілин додаються тільки в кількох точних напрямках, а скрізь іще гасяться. У кожного кольору напрямок свій, тому біле світло розходиться у веселки.
+A grating is thousands of equal slits. Waves from all the slits add up only in a few exact directions, and everywhere else they cancel. Each colour has its own direction, so white light spreads into rainbows.
+Ein Gitter besteht aus Tausenden gleicher Spalte. Wellen aus allen Spalten addieren sich nur in einigen genauen Richtungen, sonst löschen sie sich aus. Jede Farbe hat ihre eigene Richtung, daher wird weißes Licht zu Regenbögen.
+
+Дорожки на компакт-диске – решётка с шагом 1,6 мкм, поэтому он переливается. Решётками изучают свет звёзд.
+Доріжки на компакт-диску – ґратка з кроком 1,6 мкм, тому він переливається. Ґратками вивчають світло зір.
+The tracks on a compact disc are a grating with a spacing of 1.6 μm, so it shimmers. Gratings are used to study the light of stars.
+Die Spuren einer CD sind ein Gitter mit 1,6 μm Abstand, daher schillert sie. Mit Gittern untersucht man das Licht der Sterne.
+
+Редкая
+Рідка
+Sparse
+Grobes
+
+Шаг 10 мкм: радуги узкие, зато их много.
+Крок 10 мкм: веселки вузькі, зате їх багато.
+A spacing of 10 μm: the rainbows are narrow, but there are many.
+Abstand 10 μm: Die Regenbögen sind schmal, dafür gibt es viele.
+
+Диск CD
+Диск CD
+CD
+CD
+
+Шаг 1,6 мкм: радуги широкие, вторая уже дальше 40°.
+Крок 1,6 мкм: веселки широкі, друга вже далі за 40°.
+A spacing of 1.6 μm: the rainbows are wide, the second is already beyond 40°.
+Abstand 1,6 μm: Die Regenbögen sind breit, der zweite liegt schon hinter 40°.
+
+Лазер
+Лазер
+Laser
+Laser
+
+Одна длина волны, поэтому вместо радуг отдельные точки.
+Одна довжина хвилі, тому замість веселок окремі точки.
+There is one wavelength, so there are separate points instead of rainbows.
+Es ist eine Wellenlänge, daher gibt es statt Regenbögen einzelne Punkte.
+
+Штрихов на миллиметр
+Штрихів на міліметр
+Lines per millimetre
+Striche pro Millimeter
+
+Свет
+Світло
+Light
+Licht
+
+Белый
+Біле
+White
+Weiß
+
+Волна лазера
+Хвиля лазера
+Laser wavelength
+Wellenlänge des Lasers
+
+Шаг решётки
+Крок ґратки
+Grating spacing
+Gitterabstand
+
+Первый максимум
+Перший максимум
+First maximum
+Erstes Maximum
+
+Зелёный в первой радуге
+Зелений у першій веселці
+Green in the first rainbow
+Grün im ersten Regenbogen
+
+не помещается
+не вміщується
+does not fit
+passt nicht hinein
+
+Максимумов с каждой стороны
+Максимумів із кожного боку
+Maxima on each side
+Maxima auf jeder Seite
+
+В обычном свете волны качаются во все стороны. Поляроид пропускает только те, что качаются вдоль его щелей. Второй поляроид пропустит часть, а если повернуть его поперёк, свет исчезнет. Вставь между ними третий, и свет вернётся!
+У звичайному світлі хвилі гойдаються в усі боки. Поляроїд пропускає тільки ті, що гойдаються вздовж його щілин. Другий поляроїд пропустить частину, а якщо повернути його впоперек, світло зникне. Встав між ними третій, і світло повернеться!
+In ordinary light waves swing in all directions. A polariser lets through only those that swing along its slits. A second one lets through a part, and if you turn it across, the light vanishes. Put a third between them, and the light comes back!
+In gewöhnlichem Licht schwingen die Wellen nach allen Seiten. Ein Polfilter lässt nur die durch, die längs seiner Spalte schwingen. Ein zweiter lässt einen Teil durch, und dreht man ihn quer, verschwindet das Licht. Setze einen dritten dazwischen, und das Licht kehrt zurück!
+
+Экраны телефонов работают на поляроидах: посмотри на телефон в поляризационных очках и поверни его. Очки водителя гасят блик от дороги.
+Екрани телефонів працюють на поляроїдах: подивися на телефон у поляризаційних окулярах і поверни його. Окуляри для водіння гасять відблиск від дороги.
+Phone screens work on polarisers: look at a phone through polarising glasses and turn it. Driving glasses remove the glare of the road.
+Handybildschirme arbeiten mit Polfiltern: Sieh ein Handy durch eine Polarisationsbrille an und drehe es. Eine Autofahrerbrille löscht die Spiegelung der Straße.
+
+Скрестить
+Схрестити
+Cross them
+Kreuzen
+
+Щели поперёк друг друга: темнота.
+Щілини впоперек одна одної: темрява.
+The slits are across each other: darkness.
+Die Spalte stehen quer zueinander: Dunkelheit.
+
+Третий между ними
+Третій між ними
+A third between them
+Ein dritter dazwischen
+
+Поляроид посередине повернул колебания, и восьмая часть света прошла.
+Поляроїд посередині повернув коливання, і восьма частина світла пройшла.
+The polariser in the middle turned the vibrations, and an eighth of the light passed.
+Der Polfilter in der Mitte drehte die Schwingungen, und ein Achtel des Lichts kam durch.
+
+Под 45°
+Під 45°
+At 45°
+Unter 45°
+
+Прошла половина от половины.
+Пройшла половина від половини.
+Half of a half passed.
+Die Hälfte der Hälfte kam durch.
+
+Угол поворота
+Кут повороту
+Angle of turn
+Drehwinkel
+
+Ещё один между ними
+Ще один між ними
+One more between them
+Noch einer dazwischen
+
+Нет
+Немає
+No
+Nein
+
+Есть
+Є
+Yes
+Ja
+
+прошло, %
+пройшло, %
+passed, %
+durchgelassen, %
+
+Прошло света
+Пройшло світла
+Light passed
+Durchgelassenes Licht
+
+После первого
+Після першого
+After the first
+Nach dem ersten
+
+Темнота
+Темрява
+Darkness
+Dunkelheit
+
+только при 180°
+тільки за 180°
+only at 180°
+nur bei 180°
+
+при 90°
+за 90°
+at 90°
+bei 90°
+
+\tan\alpha_Б = n
+\tan\alpha_Б = n
+\tan\alpha_{B} = n
+\tan\alpha_{B} = n
+
+Свет падает на воду. Чёрточки – колебания в плоскости рисунка, точки – колебания поперёк. Отражаются они по-разному. Под углом Брюстера чёрточки не отражаются совсем, и блик становится полностью поляризованным. Лучи при этом расходятся ровно под 90°.
+Світло падає на воду. Рисочки – коливання у площині малюнка, точки – коливання впоперек. Відбиваються вони по-різному. Під кутом Брюстера рисочки не відбиваються зовсім, і відблиск стає повністю поляризованим. Промені при цьому розходяться рівно під 90°.
+Light falls on water. Dashes are vibrations in the plane of the picture, dots are vibrations across it. They are reflected differently. At Brewster’s angle dashes are not reflected at all, and the glare becomes fully polarised. The rays then part at exactly 90°.
+Licht fällt auf Wasser. Striche sind Schwingungen in der Bildebene, Punkte Schwingungen quer dazu. Sie werden verschieden reflektiert. Unter dem Brewster-Winkel werden Striche gar nicht reflektiert, und die Spiegelung ist völlig polarisiert. Die Strahlen laufen dabei genau unter 90° auseinander.
+
+Поэтому очки рыбака с поляроидом убирают блик, и в воде видно рыбу. Тот же приём есть у фотографов.
+Тому окуляри рибалки з поляроїдом прибирають відблиск, і у воді видно рибу. Той самий прийом є у фотографів.
+So polarising fishing glasses remove the glare, and fish are seen in the water. Photographers use the same trick.
+Deshalb nimmt eine Anglerbrille mit Polfilter die Spiegelung weg, und man sieht Fische im Wasser. Denselben Trick nutzt man beim Fotografieren.
+
+Угол Брюстера
+Кут Брюстера
+Brewster’s angle
+Brewster-Winkel
+
+Для воды это 53°. В отражённом луче остались только точки.
+Для води це 53°. У відбитому промені залишилися тільки точки.
+For water this is 53°. Only dots are left in the reflected ray.
+Für Wasser sind es 53°. Im reflektierten Strahl blieben nur Punkte.
+
+Надеть очки
+Надягти окуляри
+Put on the glasses
+Brille aufsetzen
+
+Поляроид не пропускает точки. Блик погас, и видно рыбу.
+Поляроїд не пропускає точки. Відблиск погас, і видно рибу.
+The polariser does not let the dots through. The glare is gone, and the fish is seen.
+Der Polfilter lässt die Punkte nicht durch. Die Spiegelung erlosch, und man sieht den Fisch.
+
+Прямо вниз
+Просто вниз
+Straight down
+Gerade nach unten
+
+При прямом падении обе доли отражаются одинаково, очки блик не уберут.
+За прямого падіння обидві частки відбиваються однаково, окуляри відблиск не приберуть.
+When light falls straight, both parts are reflected equally, and glasses will not remove the glare.
+Bei senkrechtem Einfall werden beide Anteile gleich reflektiert, die Brille nimmt die Spiegelung nicht weg.
+
+Угол падения
+Кут падіння
+Angle of incidence
+Einfallswinkel
+
+Поверхность
+Поверхня
+Surface
+Oberfläche
+
+Вода
+Вода
+Water
+Wasser
+
+Стекло
+Скло
+Glass
+Glas
+
+Поляризационные очки
+Поляризаційні окуляри
+Polarising glasses
+Polarisationsbrille
+
+отражение
+відбиття
+reflection
+Spiegelung
+
+товар
+товар
+goods
+Ware
+
+через очки
+крізь окуляри
+through the glasses
+durch die Brille
+
+без очков
+без окулярів
+without glasses
+ohne Brille
+
+Отразилось точек
+Відбилося точок
+Dots reflected
+Reflektierte Punkte
+
+Отразилось чёрточек
+Відбилося рисочок
+Dashes reflected
+Reflektierte Striche

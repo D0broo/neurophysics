@@ -1,0 +1,744 @@
+Альфа-частицы летят в тонкую золотую фольгу. Почти все проходят насквозь, но изредка одна отскакивает назад! Резерфорд сказал: это как если бы снаряд отскочил от папиросной бумаги. Значит, весь заряд атома собран в крошечном ядре. Здесь видно только место у самого ядра, весь атом в тысячи раз больше.
+Альфа-частинки летять у тонку золоту фольгу. Майже всі проходять наскрізь, але зрідка одна відскакує назад! Резерфорд сказав: це ніби снаряд відскочив від цигаркового паперу. Отже, весь заряд атома зібраний у крихітному ядрі. Тут видно тільки місце біля самого ядра, весь атом у тисячі разів більший.
+Alpha particles fly at thin gold foil. Almost all go right through, but now and then one bounces back! Rutherford said it was as if a shell had bounced off tissue paper. So all the charge of the atom is gathered in a tiny nucleus. Only the place next to the nucleus is seen here, the whole atom is thousands of times larger.
+Alphateilchen fliegen auf dünne Goldfolie. Fast alle gehen hindurch, aber ab und zu prallt eines zurück! Rutherford sagte: Es ist, als wäre ein Geschoss von Seidenpapier abgeprallt. Also ist die ganze Ladung des Atoms in einem winzigen Kern gesammelt. Hier sieht man nur die Umgebung des Kerns, das ganze Atom ist tausendfach größer.
+
+Так в 1911 году открыли атомное ядро. А отскок частиц и сейчас показывает состав марсианских камней.
+Так у 1911 році відкрили атомне ядро. А відскакування частинок і зараз показує склад марсіанського каміння.
+This is how the atomic nucleus was discovered in 1911. And particles bouncing back still show what Martian rocks are made of.
+So entdeckte man 1911 den Atomkern. Und zurückprallende Teilchen zeigen noch heute, woraus Steine auf dem Mars bestehen.
+
+Золото
+Золото
+Gold
+Gold
+
+Сильный заряд ядра, поэтому отклонения большие, некоторые частицы летят назад.
+Сильний заряд ядра, тому відхилення великі, деякі частинки летять назад.
+The charge of the nucleus is strong, so the deflections are large, and some particles fly back.
+Die Kernladung ist stark, daher sind die Ablenkungen groß, manche Teilchen fliegen zurück.
+
+Быстрые
+Швидкі
+Fast ones
+Schnelle
+
+Быстрые частицы успевают проскочить, и отклоняются слабее.
+Швидкі частинки встигають проскочити і відхиляються слабше.
+Fast particles have time to slip past and are deflected less.
+Schnelle Teilchen schlüpfen vorbei und werden schwächer abgelenkt.
+
+Пудинг Томсона
+Пудинг Томсона
+Thomson’s pudding
+Thomsons Pudding
+
+Если бы заряд был размазан по всему атому, все частицы шли бы почти прямо. Опыт показал другое.
+Якби заряд був розмазаний по всьому атому, усі частинки йшли б майже прямо. Дослід показав інше.
+If the charge were spread over the whole atom, all the particles would go almost straight. The experiment showed something else.
+Wäre die Ladung über das ganze Atom verschmiert, flögen alle Teilchen fast geradeaus. Der Versuch zeigte etwas anderes.
+
+Фольга
+Фольга
+Foil
+Folie
+
+Алюминий
+Алюміній
+Aluminium
+Aluminium
+
+Серебро
+Срібло
+Silver
+Silber
+
+Энергия частиц
+Енергія частинок
+Particle energy
+Energie der Teilchen
+
+МэВ
+МеВ
+MeV
+MeV
+
+Модель атома
+Модель атома
+Model of the atom
+Atommodell
+
+С ядром
+З ядром
+With a nucleus
+Mit Kern
+
+Пудинг
+Пудинг
+Pudding
+Pudding
+
+алюминий
+алюміній
+aluminium
+Aluminium
+
+серебро
+срібло
+silver
+Silber
+
+золото
+золото
+gold
+Gold
+
+прямо
+прямо
+straight
+durch
+
+вбок
+убік
+aside
+seitlich
+
+назад
+назад
+back
+zurück
+
+атом Томсона
+атом Томсона
+Thomson’s atom
+Thomsons Atom
+
+ядро: {0}
+ядро: {0}
+nucleus: {0}
+Kern: {0}
+
+Заряд ядра
+Заряд ядра
+Nuclear charge
+Kernladung
+
+Ближе не подойти
+Ближче не підійти
+Closest approach
+Kleinster Abstand
+
+отталкивания почти нет
+відштовхування майже немає
+almost no repulsion
+fast keine Abstoßung
+
+фм
+фм
+fm
+fm
+
+Отскочило назад
+Відскочило назад
+Bounced back
+Zurückgeprallt
+
+{0} из {1}
+{0} із {1}
+{0} of {1}
+{0} von {1}
+
+Электрон живёт только на разрешённых орбитах и на них не светит. Чтобы подняться, ему нужен фотон точно подходящей энергии. Чуть больше или чуть меньше – и фотон пролетит мимо. Падая назад, электрон сам отдаёт фотон.
+Електрон живе тільки на дозволених орбітах і на них не світить. Щоб піднятися, йому потрібен фотон точно відповідної енергії. Трохи більше або трохи менше – і фотон пролетить повз. Падаючи назад, електрон сам віддає фотон.
+An electron lives only in allowed orbits and does not shine in them. To rise it needs a photon of exactly the right energy. Slightly more or slightly less, and the photon flies past. Falling back, the electron gives off a photon itself.
+Ein Elektron lebt nur auf erlaubten Bahnen und leuchtet dort nicht. Um aufzusteigen, braucht es ein Photon genau passender Energie. Etwas mehr oder weniger, und das Photon fliegt vorbei. Fällt das Elektron zurück, gibt es selbst ein Photon ab.
+
+Так устроены неон, полярное сияние и люминесцентная лампа: электроны поднимаются и падают со светом.
+Так працюють неон, полярне сяйво і люмінесцентна лампа: електрони піднімаються і падають зі світлом.
+This is how neon, the aurora and a fluorescent lamp work: electrons rise and fall with light.
+So funktionieren Neon, Polarlicht und Leuchtstofflampe: Elektronen steigen auf und fallen mit Licht.
+
+Точно на вторую
+Точно на другу
+Exactly to the second
+Genau auf die zweite
+
+10,2 эВ – ровно разница первой и второй орбиты. Электрон прыгнул.
+10,2 еВ – рівно різниця першої і другої орбіти. Електрон стрибнув.
+10.2 eV is exactly the difference between the first and second orbits. The electron jumped.
+10,2 eV sind genau der Unterschied zwischen erster und zweiter Bahn. Das Elektron ist gesprungen.
+
+Не подходит
+Не підходить
+Does not fit
+Passt nicht
+
+11 эВ больше, чем 10,2, но до третьей не хватает. Фотон пролетел насквозь.
+11 еВ більше, ніж 10,2, але до третьої бракує. Фотон пролетів наскрізь.
+11 eV is more than 10.2 but not enough for the third. The photon flew right through.
+11 eV sind mehr als 10,2, reichen aber nicht bis zur dritten. Das Photon flog hindurch.
+
+Оторвать
+Відірвати
+Tear off
+Ablösen
+
+14 эВ больше 13,6: электрон улетел совсем. Это ионизация.
+14 еВ більше за 13,6: електрон полетів зовсім. Це йонізація.
+14 eV is more than 13.6: the electron flew away for good. This is ionisation.
+14 eV sind mehr als 13,6: Das Elektron flog ganz weg. Das ist Ionisierung.
+
+Энергия фотона
+Енергія фотона
+Energy of a photon
+Energie eines Photons
+
+10,2 эВ
+10,2 еВ
+10.2 eV
+10,2 eV
+
+11 эВ
+11 еВ
+11 eV
+11 eV
+
+12,09 эВ
+12,09 еВ
+12.09 eV
+12,09 eV
+
+12,75 эВ
+12,75 еВ
+12.75 eV
+12,75 eV
+
+14 эВ
+14 еВ
+14 eV
+14 eV
+
+свободен
+вільний
+free
+frei
+
+эВ
+еВ
+eV
+eV
+
+Подходит
+Підходить
+Fits
+Passt
+
+отрывает электрон
+відриває електрон
+tears off the electron
+löst das Elektron ab
+
+да, на орбиту {0}
+так, на орбіту {0}
+yes, to orbit {0}
+ja, auf Bahn {0}
+
+нет, пролетает мимо
+ні, пролітає повз
+no, flies past
+nein, fliegt vorbei
+
+Электрон
+Електрон
+Electron
+Das Elektron
+
+улетел
+полетів
+flew away
+weggeflogen
+
+на орбите {0}
+на орбіті {0}
+in orbit {0}
+auf Bahn {0}
+
+Радиус орбиты
+Радіус орбіти
+Radius of the orbit
+Bahnradius
+
+нм
+нм
+nm
+nm
+
+E_n = -\frac{13{,}6 Z^2}{n^2}\ \text{эВ}
+E_n = -\frac{13{,}6 Z^2}{n^2}\ \text{еВ}
+E_n = -\frac{13.6 Z^2}{n^2}\ \text{eV}
+E_n = -\frac{13{,}6 Z^2}{n^2}\ \text{eV}
+
+Каждая орбита – это этаж со своей энергией. Чем выше, тем этажи ближе друг к другу. Прыжок вниз рождает фотон, и его цвет зависит только от высоты прыжка. Выбери, откуда и куда падает электрон.
+Кожна орбіта – це поверх зі своєю енергією. Чим вище, тим поверхи ближче один до одного. Стрибок униз народжує фотон, і його колір залежить тільки від висоти стрибка. Вибери, звідки і куди падає електрон.
+Every orbit is a floor with its own energy. The higher the floors, the closer they are to each other. A jump down gives birth to a photon, and its colour depends only on the height of the jump. Choose where the electron falls from and to.
+Jede Bahn ist ein Stockwerk mit eigener Energie. Je höher, desto näher liegen die Stockwerke beieinander. Ein Sprung nach unten erzeugt ein Photon, und seine Farbe hängt nur von der Sprunghöhe ab. Wähle, von wo wohin das Elektron fällt.
+
+У каждого атома свои этажи, поэтому у каждого вещества свой цвет пламени и свои линии в спектре.
+У кожного атома свої поверхи, тому в кожної речовини свій колір полум’я і свої лінії у спектрі.
+Every atom has its own floors, so every substance has its own flame colour and its own lines in the spectrum.
+Jedes Atom hat eigene Stockwerke, daher hat jeder Stoff seine Flammenfarbe und seine Linien im Spektrum.
+
+Красный
+Червоний
+Red
+Rot
+
+Прыжок 3 → 2 даёт 656 нм: главный красный цвет космических туманностей.
+Стрибок 3 → 2 дає 656 нм: головний червоний колір космічних туманностей.
+The jump 3 → 2 gives 656 nm: the main red colour of nebulae in space.
+Der Sprung 3 → 2 gibt 656 nm: das wichtigste Rot der Nebel im Weltall.
+
+Голубой
+Блакитний
+Light blue
+Hellblau
+
+Прыжок 4 → 2 чуть выше, и свет уже голубой.
+Стрибок 4 → 2 трохи вищий, і світло вже блакитне.
+The jump 4 → 2 is slightly higher, and the light is already blue.
+Der Sprung 4 → 2 ist etwas höher, und das Licht ist schon hellblau.
+
+Ион гелия
+Йон гелію
+Helium ion
+Heliumion
+
+Заряд ядра вдвое больше, этажи вчетверо глубже. Тот же прыжок даёт ультрафиолет.
+Заряд ядра вдвічі більший, поверхи вчетверо глибші. Той самий стрибок дає ультрафіолет.
+The nuclear charge is twice as great, the floors are four times deeper. The same jump gives ultraviolet.
+Die Kernladung ist doppelt so groß, die Stockwerke viermal so tief. Derselbe Sprung gibt Ultraviolett.
+
+С этажа
+З поверху
+From floor
+Vom Stockwerk
+
+На этаж
+На поверх
+To floor
+Zum Stockwerk
+
+Атом
+Атом
+Atom
+Atom
+
+Водород
+Водень
+Hydrogen
+Wasserstoff
+
+Ион лития
+Йон літію
+Lithium ion
+Lithiumion
+
+{0} эВ
+{0} еВ
+{0} eV
+{0} eV
+
+Прыжок
+Стрибок
+Jump
+Sprung
+
+на тот же этаж
+на той самий поверх
+to the same floor
+auf dasselbe Stockwerk
+
+Фотон
+Фотон
+Photon
+Photon
+
+не рождается
+не народжується
+is not born
+entsteht nicht
+
+Энергия этажа
+Енергія поверху
+Energy of the floor
+Energie des Stockwerks
+
+Длина волны
+Довжина хвилі
+Wavelength
+Die Wellenlänge
+
+Атом энергию
+Атом енергію
+The atom’s energy was
+Energie hat das Atom
+
+поглотил
+поглинув
+absorbed
+absorbiert
+
+излучил
+випромінив
+radiated
+abgestrahlt
+
+В трубке миллиарды атомов водорода. Электроны падают с разных этажей на разные, и каждое падение добавляет чёрточку в спектр. Все падения на второй этаж дают видимые линии, на первый – ультрафиолет, на третий – инфракрасные.
+У трубці мільярди атомів водню. Електрони падають із різних поверхів на різні, і кожне падіння додає рисочку у спектр. Усі падіння на другий поверх дають видимі лінії, на перший – ультрафіолет, на третій – інфрачервоні.
+There are billions of hydrogen atoms in the tube. Electrons fall from different floors to different floors, and every fall adds a dash to the spectrum. All falls to the second floor give visible lines, to the first ultraviolet, to the third infrared.
+In der Röhre sind Milliarden Wasserstoffatome. Elektronen fallen von verschiedenen Stockwerken auf verschiedene, und jeder Fall fügt dem Spektrum einen Strich hinzu. Alle Fälle auf das zweite Stockwerk geben sichtbare Linien, auf das erste Ultraviolett, auf das dritte Infrarot.
+
+По линиям водорода измеряют, как быстро улетают галактики. Так узнали, что Вселенная расширяется.
+За лініями водню вимірюють, як швидко відлітають галактики. Так дізналися, що Всесвіт розширюється.
+Hydrogen lines show how fast galaxies are flying away. This is how it was learnt that the Universe is expanding.
+An Wasserstofflinien misst man, wie schnell Galaxien wegfliegen. So erfuhr man, dass sich das Universum ausdehnt.
+
+Бальмер
+Бальмер
+Balmer
+Balmer
+
+Падения на второй этаж: красная, голубая и фиолетовые линии, их видно глазом.
+Падіння на другий поверх: червона, блакитна і фіолетові лінії, їх видно оком.
+Falls to the second floor: red, light blue and violet lines, seen by the eye.
+Fälle auf das zweite Stockwerk: rote, hellblaue und violette Linien, das Auge sieht sie.
+
+Лайман
+Лайман
+Lyman
+Lyman
+
+Падения на первый этаж. Прыжки самые большие, весь свет ультрафиолетовый.
+Падіння на перший поверх. Стрибки найбільші, усе світло ультрафіолетове.
+Falls to the first floor. The jumps are the largest, all the light is ultraviolet.
+Fälle auf das erste Stockwerk. Die Sprünge sind am größten, alles Licht ist ultraviolett.
+
+Слабый разряд
+Слабкий розряд
+Weak discharge
+Schwache Entladung
+
+Выше третьего этажа никто не забрался, и осталась одна красная линия.
+Вище за третій поверх ніхто не забрався, і залишилася одна червона лінія.
+Nothing climbed above the third floor, and only the red line was left.
+Über das dritte Stockwerk kam keines, und es blieb nur die rote Linie.
+
+Серия
+Серія
+Series
+Serie
+
+Лаймана
+Лаймана
+Lyman
+Lyman
+
+Бальмера
+Бальмера
+Balmer
+Balmer
+
+Пашена
+Пашена
+Paschen
+Paschen
+
+Все
+Усі
+All
+Alle
+
+Самый высокий этаж
+Найвищий поверх
+Highest floor
+Höchstes Stockwerk
+
+УФ
+УФ
+UV
+UV
+
+видно глазом
+видно оком
+seen by the eye
+fürs Auge sichtbar
+
+инфракрасные
+інфрачервоні
+infrared
+Infrarot
+
+Линий в спектре
+Ліній у спектрі
+Lines in the spectrum
+Linien im Spektrum
+
+Фотонов поймано
+Фотонів спіймано
+Photons caught
+Photonen gefangen
+
+Граница серии
+Межа серії
+Limit of a series
+Seriengrenze
+
+у каждой своя
+у кожної своя
+each has its own
+jede hat ihre eigene
+
+Не только свет, но и любая частица – волна. Пропусти электроны через графит, и на экране появятся кольца, как от волны. Чем быстрее электрон, тем короче волна и меньше кольца. А в атоме живут только те орбиты, где волна замкнулась сама на себя.
+Не тільки світло, а й будь-яка частинка – хвиля. Пропусти електрони крізь графіт, і на екрані з’являться кільця, як від хвилі. Чим швидший електрон, тим коротша хвиля і менші кільця. А в атомі живуть тільки ті орбіти, де хвиля замкнулася сама на себе.
+Not only light but any particle is a wave. Send electrons through graphite, and rings appear on the screen, as from a wave. The faster the electron, the shorter the wave and the smaller the rings. And in an atom only those orbits live where the wave has closed on itself.
+Nicht nur Licht, sondern jedes Teilchen ist eine Welle. Schicke Elektronen durch Grafit, und auf dem Schirm erscheinen Ringe wie bei einer Welle. Je schneller das Elektron, desto kürzer die Welle und desto kleiner die Ringe. Und im Atom leben nur Bahnen, auf denen sich die Welle in sich schließt.
+
+Волна электрона в тысячи раз короче света, поэтому электронный микроскоп видит отдельные атомы.
+Хвиля електрона в тисячі разів коротша за світло, тому електронний мікроскоп бачить окремі атоми.
+The wave of an electron is thousands of times shorter than light, so an electron microscope sees single atoms.
+Die Welle eines Elektrons ist tausendfach kürzer als Licht, daher sieht ein Elektronenmikroskop einzelne Atome.
+
+Быстрые электроны
+Швидкі електрони
+Fast electrons
+Schnelle Elektronen
+
+Волна короче, кольца сжались.
+Хвиля коротша, кільця стиснулися.
+The wave is shorter, the rings have shrunk.
+Die Welle ist kürzer, die Ringe sind geschrumpft.
+
+Целая орбита
+Ціла орбіта
+Whole orbit
+Ganze Bahn
+
+На орбите ровно 4 волны. Гребень попал в гребень, такая орбита живёт.
+На орбіті рівно 4 хвилі. Гребінь потрапив у гребінь, така орбіта живе.
+There are exactly 4 waves in the orbit. Crest met crest, such an orbit lives.
+Auf der Bahn sind genau 4 Wellen. Berg traf auf Berg, eine solche Bahn lebt.
+
+Не сошлось
+Не зійшлося
+Does not close
+Geht nicht auf
+
+Четыре с половиной волны: на втором круге волна гасит сама себя. Такой орбиты нет.
+Чотири з половиною хвилі: на другому колі хвиля гасить сама себе. Такої орбіти немає.
+Four and a half waves: on the second round the wave cancels itself. There is no such orbit.
+Viereinhalb Wellen: Beim zweiten Umlauf löscht sich die Welle aus. Eine solche Bahn gibt es nicht.
+
+Напряжение разгона
+Напруга розгону
+Accelerating voltage
+Beschleunigungsspannung
+
+В
+В
+V
+V
+
+Опыт
+Дослід
+Experiment
+Experiment
+
+Кольца
+Кільця
+Rings
+Ringe
+
+Орбита
+Орбіта
+Orbit
+Bahn
+
+Волн на орбите
+Хвиль на орбіті
+Waves in the orbit
+Wellen auf der Bahn
+
+волн на орбите
+хвиль на орбіті
+waves in the orbit
+Wellen auf der Bahn
+
+что осталось
+що залишилося
+what is left
+was übrig bleibt
+
+волна замкнулась
+хвиля замкнулася
+the wave has closed
+die Welle schließt sich
+
+волна гасит себя
+хвиля гасить себе
+the wave cancels itself
+die Welle löscht sich aus
+
+орбита номер {0}
+орбіта номер {0}
+orbit number {0}
+Bahn Nummer {0}
+
+такой орбиты нет
+такої орбіти немає
+no such orbit
+keine solche Bahn
+
+Волн на круге
+Хвиль на колі
+Waves on the circle
+Wellen auf dem Kreis
+
+разрешена
+дозволена
+allowed
+erlaubt
+
+запрещена
+заборонена
+forbidden
+verboten
+
+Её радиус
+Її радіус
+Its radius
+Ihr Radius
+
+нет
+немає
+none
+keiner
+
+графит
+графіт
+graphite
+Grafit
+
+пм
+пм
+pm
+pm
+
+Скорость электрона
+Швидкість електрона
+Speed of an electron
+Geschwindigkeit des Elektrons
+
+км/с
+км/с
+km/s
+km/s
+
+Короче зелёного света
+Коротша за зелене світло
+Shorter than green light
+Kürzer als grünes Licht
+
+в {0} раз
+у {0} разів
+{0} times
+{0}-mal
+
+Накачка поднимает атомы наверх. Пролетающий фотон заставляет такой атом сбросить свой фотон, точно такой же и в ту же сторону. Один превратился в два, два в четыре. Зеркала гоняют их туда и обратно, а сквозь одно, полупрозрачное, выходит луч.
+Накачування піднімає атоми нагору. Фотон, що пролітає, змушує такий атом скинути свій фотон, точно такий самий і в той самий бік. Один перетворився на два, два на чотири. Дзеркала ганяють їх туди й назад, а крізь одне, напівпрозоре, виходить промінь.
+Pumping lifts atoms up. A photon flying past makes such an atom drop its own photon, exactly the same and in the same direction. One has become two, two have become four. Mirrors drive them to and fro, and through one of them, half-transparent, the beam comes out.
+Das Pumpen hebt Atome nach oben. Ein vorbeifliegendes Photon bringt ein solches Atom dazu, sein eigenes Photon abzugeben, genau gleich und in dieselbe Richtung. Aus einem wurden zwei, aus zwei vier. Spiegel jagen sie hin und her, und durch einen halbdurchlässigen tritt der Strahl aus.
+
+Лазеры читают диски, режут сталь, исправляют зрение и несут интернет по стекловолокну.
+Лазери читають диски, ріжуть сталь, виправляють зір і несуть інтернет скловолокном.
+Lasers read discs, cut steel, correct eyesight and carry the internet along glass fibre.
+Laser lesen CDs, schneiden Stahl, korrigieren das Sehen und tragen das Internet durch Glasfasern.
+
+Мало накачки
+Мало накачування
+Little pumping
+Zu wenig gepumpt
+
+Наверху меньше половины атомов. Фотоны чаще поглощаются, чем рождаются, и луча нет.
+Нагорі менше половини атомів. Фотони частіше поглинаються, ніж народжуються, і променя немає.
+Fewer than half of the atoms are up. Photons are absorbed more often than born, and there is no beam.
+Oben ist weniger als die Hälfte der Atome. Photonen werden öfter absorbiert als erzeugt, und es gibt keinen Strahl.
+
+Лазер работает
+Лазер працює
+The laser works
+Der Laser arbeitet
+
+Наверху большинство, началась лавина. Все фотоны одинаковые.
+Нагорі більшість, почалася лавина. Усі фотони однакові.
+Most atoms are up, an avalanche has begun. All the photons are the same.
+Oben ist die Mehrheit, die Lawine hat begonnen. Alle Photonen sind gleich.
+
+Без зеркал
+Без дзеркал
+Without mirrors
+Ohne Spiegel
+
+Фотоны уходят после первого пролёта, лавина не успевает вырасти.
+Фотони йдуть після першого прольоту, лавина не встигає вирости.
+Photons leave after the first pass, the avalanche has no time to grow.
+Photonen gehen nach dem ersten Durchgang weg, die Lawine kann nicht wachsen.
+
+Накачка
+Накачування
+Pumping
+Pumpen
+
+Зеркала
+Дзеркала
+Mirrors
+Spiegel
+
+Нет
+Немає
+No
+Nein
+
+Есть
+Є
+Yes
+Ja
+
+яркость луча
+яскравість променя
+brightness of the beam
+Helligkeit des Strahls
+
+Атомов наверху
+Атомів нагорі
+Atoms up
+Atome oben
+
+Фотонов в кристалле
+Фотонів у кристалі
+Photons in the crystal
+Photonen im Kristall
+
+Луч
+Промінь
+Beam
+Strahl
+
+горит
+горить
+on
+an
+
+слабый
+слабкий
+weak
+schwach

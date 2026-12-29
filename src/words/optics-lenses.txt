@@ -1,0 +1,619 @@
+Ж
+Ж
+Y
+G
+
+Если середина линзы толще краёв, она собирает лучи, если тоньше – рассеивает. Но это в воздухе. Опусти линзу в жидкость, где свет идёт ещё медленнее, чем в стекле, и всё станет наоборот!
+Якщо середина лінзи товща за краї, вона збирає промені, якщо тонша – розсіює. Але це в повітрі. Опусти лінзу в рідину, де світло йде ще повільніше, ніж у склі, і все стане навпаки!
+If the middle of a lens is thicker than its edges, it gathers rays, if thinner, it spreads them. But this is so in air. Put the lens into a liquid where light goes even slower than in glass, and everything is the other way round!
+Ist eine Linse in der Mitte dicker als am Rand, sammelt sie Strahlen, ist sie dünner, zerstreut sie sie. Das gilt aber in Luft. Tauche die Linse in eine Flüssigkeit, in der Licht noch langsamer ist als in Glas, und alles ist umgekehrt!
+
+Собирающие линзы стоят в лупе и фотоаппарате, рассеивающие – в очках для близоруких и в дверном глазке.
+Збиральні лінзи стоять у лупі й фотоапараті, розсіювальні – в окулярах для короткозорих і у дверному вічку.
+Converging lenses are in magnifiers and cameras, diverging ones in glasses for short-sighted people and in a door viewer.
+Sammellinsen sind in Lupe und Kamera, Zerstreuungslinsen in Brillen für Kurzsichtige und im Türspion.
+
+Собирающая
+Збиральна
+Converging
+Sammelnd
+
+Параллельные лучи сошлись в фокусе.
+Паралельні промені зійшлися у фокусі.
+Parallel rays met at the focus.
+Parallele Strahlen trafen sich im Brennpunkt.
+
+Рассеивающая
+Розсіювальна
+Diverging
+Zerstreuend
+
+Лучи разошлись, будто вышли из точки слева.
+Промені розійшлися, ніби вийшли з точки ліворуч.
+The rays spread as if they came from a point on the left.
+Die Strahlen liefen auseinander, als kämen sie aus einem Punkt links.
+
+В сероуглероде
+У сірковуглеці
+In carbon disulfide
+In Schwefelkohlenstoff
+
+Показатель жидкости 1,63 больше, чем у стекла. Выпуклая линза стала рассеивать.
+Показник рідини 1,63 більший, ніж у скла. Опукла лінза стала розсіювати.
+The index of the liquid, 1.63, is greater than that of glass. The convex lens now spreads rays.
+Die Brechzahl der Flüssigkeit, 1,63, ist größer als die von Glas. Die konvexe Linse zerstreut jetzt.
+
+Форма
+Форма
+Shape
+Form
+
+Двояковыпуклая
+Двоопукла
+Biconvex
+Bikonvex
+
+Плоско-выпуклая
+Плоско-опукла
+Plano-convex
+Plankonvex
+
+Выпукло-вогнутая
+Опукло-увігнута
+Convexo-concave
+Konvexkonkav
+
+Двояковогнутая
+Двоувігнута
+Biconcave
+Bikonkav
+
+Плоско-вогнутая
+Плоско-увігнута
+Plano-concave
+Plankonkav
+
+Вокруг
+Навколо
+Around it
+Ringsum
+
+Воздух
+Повітря
+Air
+Luft
+
+Вода
+Вода
+Water
+Wasser
+
+Сероуглерод
+Сірковуглець
+Carbon disulfide
+Schwefelkohlenstoff
+
+Линза
+Лінза
+Lens
+Linse
+
+собирает
+збирає
+gathers
+sammelt
+
+рассеивает
+розсіює
+spreads
+zerstreut
+
+Фокусное расстояние
+Фокусна відстань
+Focal length
+Brennweite
+
+см
+см
+cm
+cm
+
+Оптическая сила
+Оптична сила
+Optical power
+Brechkraft
+
+дптр
+дптр
+D
+dpt
+
+Чтобы найти изображение, хватает двух лучей от верхушки свечи. Первый идёт параллельно оси и после линзы проходит через фокус. Второй идёт через центр и не поворачивает. Где они встретятся, там изображение. Подвигай свечу.
+Щоб знайти зображення, вистачає двох променів від верхівки свічки. Перший іде паралельно осі й після лінзи проходить через фокус. Другий іде через центр і не повертає. Де вони зустрінуться, там зображення. Посунь свічку.
+Two rays from the top of the candle are enough to find the image. The first goes parallel to the axis and passes through the focus after the lens. The second goes through the centre and does not turn. Where they meet, there is the image. Move the candle.
+Um das Bild zu finden, genügen zwei Strahlen von der Kerzenspitze. Der erste läuft parallel zur Achse und hinter der Linse durch den Brennpunkt. Der zweite läuft durch die Mitte und wird nicht abgelenkt. Wo sie sich treffen, ist das Bild. Verschiebe die Kerze.
+
+Дальше двойного фокуса – фотоаппарат. Между F и 2F – проектор. Ближе фокуса – лупа.
+Далі за подвійний фокус – фотоапарат. Між F і 2F – проєктор. Ближче за фокус – лупа.
+Beyond the double focus it is a camera. Between F and 2F, a projector. Nearer than the focus, a magnifier.
+Weiter als der doppelte Brennpunkt: Kamera. Zwischen F und 2F: Projektor. Näher als der Brennpunkt: Lupe.
+
+Фотоаппарат
+Фотоапарат
+Camera
+Fotoapparat
+
+Дальше 2F: изображение перевёрнутое, уменьшенное, настоящее.
+Далі за 2F: зображення перевернуте, зменшене, дійсне.
+Beyond 2F the image is inverted, smaller and real.
+Weiter als 2F ist das Bild umgekehrt, verkleinert und reell.
+
+Проектор
+Проектор
+Projector
+Projektor
+
+Между F и 2F: изображение перевёрнутое и увеличенное.
+Між F і 2F: зображення перевернуте і збільшене.
+Between F and 2F the image is inverted and larger.
+Zwischen F und 2F ist das Bild umgekehrt und vergrößert.
+
+Лупа
+Лупа
+Magnifying glass
+Lupe
+
+Ближе фокуса лучи не встречаются, но глаз продолжает их назад и видит большую прямую свечу.
+Ближче за фокус промені не зустрічаються, але око продовжує їх назад і бачить велику пряму свічку.
+Nearer than the focus the rays do not meet, but the eye continues them back and sees a large upright candle.
+Näher als der Brennpunkt treffen sich die Strahlen nicht, aber das Auge verlängert sie zurück und sieht eine große aufrechte Kerze.
+
+До линзы
+До лінзи
+To the lens
+Bis zur Linse
+
+До изображения
+До зображення
+To the image
+Bis zum Bild
+
+лучи параллельны
+промені паралельні
+the rays are parallel
+die Strahlen sind parallel
+
+Увеличение
+Збільшення
+Magnification
+Vergrößerung
+
+нет
+немає
+none
+keiner
+
+Изображение
+Зображення
+Image
+Bild
+
+настоящее, перевёрнутое
+дійсне, перевернуте
+real, inverted
+reell, umgekehrt
+
+мнимое, прямое
+уявне, пряме
+virtual, upright
+virtuell, aufrecht
+
+Линза показывает на экране букву. Резко она видна только на одном расстоянии, которое даёт формула. Сдвинь экран, и каждая точка превратится в пятно. Поймай резкость ползунком «До экрана».
+Лінза показує на екрані букву. Різко її видно тільки на одній відстані, яку дає формула. Зсунь екран, і кожна точка перетвориться на пляму. Упіймай різкість повзунком «До екрана».
+A lens shows a letter on a screen. It is sharp only at one distance, which the formula gives. Shift the screen, and each point turns into a spot. Catch the sharpness with the slider “To the screen”.
+Eine Linse zeigt auf einem Schirm einen Buchstaben. Scharf ist er nur in einem Abstand, den die Formel angibt. Verschiebe den Schirm, und jeder Punkt wird zum Fleck. Finde die Schärfe mit dem Regler „Bis zum Schirm“.
+
+Именно это делает автофокус камеры: двигает линзу, пока картинка не станет резкой.
+Саме це робить автофокус камери: рухає лінзу, поки картинка не стане різкою.
+This is what the autofocus of a camera does: it moves the lens until the picture is sharp.
+Genau das macht der Autofokus einer Kamera: Er bewegt die Linse, bis das Bild scharf ist.
+
+Поймано
+Упіймано
+Caught
+Gefunden
+
+1/30 + 1/15 = 1/10. Экран стоит на нужном месте.
+1/30 + 1/15 = 1/10. Екран стоїть на потрібному місці.
+1/30 + 1/15 = 1/10. The screen stands in the right place.
+1/30 + 1/15 = 1/10. Der Schirm steht an der richtigen Stelle.
+
+Экран не там
+Екран не там
+Screen in the wrong place
+Schirm falsch
+
+Лучи встретились раньше экрана и снова разошлись: размытое пятно.
+Промені зустрілися раніше за екран і знову розійшлися: розмита пляма.
+The rays met before the screen and spread again: a blurred spot.
+Die Strahlen trafen sich vor dem Schirm und liefen wieder auseinander: ein unscharfer Fleck.
+
+Предмет и изображение одинаковы, расстояния тоже.
+Предмет і зображення однакові, відстані теж.
+The object and the image are equal, and so are the distances.
+Gegenstand und Bild sind gleich groß, die Abstände auch.
+
+До предмета
+До предмета
+To the object
+Bis zum Gegenstand
+
+До экрана
+До екрана
+To the screen
+Bis zum Schirm
+
+здесь резко
+тут різко
+sharp here
+hier scharf
+
+d, см
+d, см
+d, cm
+d, cm
+
+f, см
+f, см
+f, cm
+f, cm
+
+Нужно до экрана
+Потрібно до екрана
+Needed to the screen
+Nötig bis zum Schirm
+
+изображения нет
+зображення немає
+no image
+kein Bild
+
+Картинка
+Картинка
+Picture
+Bild
+
+резкая
+різка
+sharp
+scharf
+
+немного размыта
+трохи розмита
+slightly blurred
+etwas unscharf
+
+размыта
+розмита
+blurred
+unscharf
+
+\Delta F_{сф} \sim h^2, \qquad F_{син} < F_{кр}
+\Delta F_{сф} \sim h^2, \qquad F_{син} < F_{черв}
+\Delta F_{sph} \sim h^2, \qquad F_{blue} < F_{red}
+\Delta F_{sph} \sim h^2, \qquad F_{blau} < F_{rot}
+
+Настоящая линза не идеальна. Крайние лучи она гнёт слишком сильно, и вместо точки выходит пятно: это сферическая аберрация. А ещё синий свет преломляется сильнее красного, и у каждого цвета свой фокус. Здесь лучи посчитаны через настоящие поверхности стекла.
+Справжня лінза не ідеальна. Крайні промені вона гне надто сильно, і замість точки виходить пляма: це сферична аберація. А ще синє світло заломлюється сильніше за червоне, і в кожного кольору свій фокус. Тут промені пораховано через справжні поверхні скла.
+A real lens is not ideal. It bends the outer rays too much, and a spot comes out instead of a point: this is spherical aberration. Besides, blue light refracts more than red, and each colour has its own focus. The rays here are calculated through real surfaces of glass.
+Eine echte Linse ist nicht ideal. Randstrahlen bricht sie zu stark, und statt eines Punkts entsteht ein Fleck: Das ist sphärische Aberration. Außerdem wird blaues Licht stärker gebrochen als rotes, und jede Farbe hat ihren eigenen Brennpunkt. Hier sind die Strahlen durch echte Glasflächen berechnet.
+
+Поэтому объектив камеры собирают из 5–15 линз, которые исправляют друг друга. А диафрагма отрезает крайние лучи.
+Тому об’єктив камери складають із 5–15 лінз, які виправляють одна одну. А діафрагма відрізає крайні промені.
+So a camera lens is built of 5–15 lenses that correct each other. And the aperture cuts off the outer rays.
+Deshalb baut man ein Kameraobjektiv aus 5–15 Linsen, die einander korrigieren. Und die Blende schneidet die Randstrahlen ab.
+
+Сферическая
+Сферична
+Spherical
+Sphärische
+
+Крайние лучи встретились раньше средних. В фокусе размытое пятно.
+Крайні промені зустрілися раніше за середні. У фокусі розмита пляма.
+The outer rays met earlier than the middle ones. There is a blurred spot at the focus.
+Die Randstrahlen trafen sich früher als die mittleren. Im Brennpunkt ist ein unscharfer Fleck.
+
+Закрыть диафрагму
+Закрити діафрагму
+Close the aperture
+Blende schließen
+
+Остались только лучи около оси, и пятно сжалось. Но и света стало вдевятеро меньше.
+Залишилися тільки промені біля осі, і пляма стиснулася. Але й світла стало вдев’ятеро менше.
+Only the rays near the axis are left, and the spot has shrunk. But there is nine times less light too.
+Nur Strahlen nahe der Achse blieben, und der Fleck schrumpfte. Es kommt aber auch neunmal weniger Licht.
+
+Цветная
+Кольорова
+Chromatic
+Farbige
+
+Синий фокус ближе красного, поэтому у дешёвых биноклей видна радужная кайма.
+Синій фокус ближчий за червоний, тому в дешевих біноклів видно райдужну облямівку.
+The blue focus is nearer than the red one, so cheap binoculars show a rainbow edge.
+Der blaue Brennpunkt liegt näher als der rote, daher zeigen billige Ferngläser einen bunten Saum.
+
+Открытие линзы
+Отвір лінзи
+Opening of the lens
+Öffnung der Linse
+
+Искажение
+Спотворення
+Aberration
+Abbildungsfehler
+
+Сферическое
+Сферичне
+Spherical
+Sphärischer
+
+Цветное
+Кольорове
+Chromatic
+Farbiger
+
+разброс фокуса
+розкид фокуса
+spread of the focus
+Streuung des Brennpunkts
+
+точка на экране
+точка на екрані
+point on the screen
+Punkt auf dem Schirm
+
+Разброс фокуса
+Розкид фокуса
+Spread of the focus
+Streuung des Brennpunkts
+
+Света проходит
+Світла проходить
+Light passing
+Durchgelassenes Licht
+
+Причина
+Причина
+Cause
+Ursache
+
+у каждого цвета свой n
+у кожного кольору свій n
+each colour has its own n
+jede Farbe hat ihr eigenes n
+
+края гнут сильнее
+краї гнуть сильніше
+the edges bend more
+der Rand bricht stärker
+
+D_{очков} = \frac{1}{d} - \frac{1}{d_{дальней}}
+D_{окулярів} = \frac{1}{d} - \frac{1}{d_{дальньої}}
+D_{glasses} = \frac{1}{d} - \frac{1}{d_{far}}
+D_{Brille} = \frac{1}{d} - \frac{1}{d_{fern}}
+
+Глаз – это линза и экран-сетчатка. У близорукого глаза лучи сходятся раньше сетчатки, у дальнозоркого – за ней. На сетчатке вместо точки пятно, и буква размыта. Очки заранее чуть разводят или сводят лучи.
+Око – це лінза й екран-сітківка. У короткозорого ока промені сходяться раніше за сітківку, у далекозорого – за нею. На сітківці замість точки пляма, і буква розмита. Окуляри заздалегідь трохи розводять або зводять промені.
+The eye is a lens and a screen, the retina. In a short-sighted eye rays meet before the retina, in a long-sighted one behind it. There is a spot on the retina instead of a point, and the letter is blurred. Glasses spread or gather the rays a little beforehand.
+Das Auge ist eine Linse und ein Schirm, die Netzhaut. Beim kurzsichtigen Auge treffen sich die Strahlen vor der Netzhaut, beim weitsichtigen dahinter. Auf der Netzhaut ist statt eines Punkts ein Fleck, und der Buchstabe ist unscharf. Eine Brille spreizt oder sammelt die Strahlen vorher ein wenig.
+
+Рецепт −3 значит: рассеивающие линзы силой 3 диоптрии. Без них такой человек видит резко только до 33 сантиметров.
+Рецепт −3 означає: розсіювальні лінзи силою 3 діоптрії. Без них така людина бачить різко тільки до 33 сантиметрів.
+A prescription of −3 means diverging lenses of 3 dioptres. Without them such a person sees sharply only up to 33 centimetres.
+Ein Rezept von −3 heißt: Zerstreuungslinsen mit 3 Dioptrien. Ohne sie sieht man nur bis 33 Zentimeter scharf.
+
+Близорукий без очков
+Короткозорий без окулярів
+Short-sighted, no glasses
+Kurzsichtig ohne Brille
+
+Лучи встретились перед сетчаткой, вдаль всё размыто.
+Промені зустрілися перед сітківкою, удалині все розмите.
+The rays met before the retina, everything far away is blurred.
+Die Strahlen trafen sich vor der Netzhaut, in der Ferne ist alles unscharf.
+
+Надеть −3
+Надягти −3
+Put on −3
+−3 aufsetzen
+
+Рассеивающая линза отодвинула фокус точно на сетчатку.
+Розсіювальна лінза відсунула фокус точно на сітківку.
+The diverging lens moved the focus back exactly to the retina.
+Die Zerstreuungslinse schob den Brennpunkt genau auf die Netzhaut.
+
+Дальнозоркий с +3
+Далекозорий із +3
+Long-sighted with +3
+Weitsichtig mit +3
+
+Глаз слишком короткий, собирающая линза ему помогает.
+Око надто коротке, збиральна лінза йому допомагає.
+The eye is too short, a converging lens helps it.
+Das Auge ist zu kurz, eine Sammellinse hilft ihm.
+
+Глаз
+Око
+Eye
+Auge
+
+Здоровый
+Здоровий
+Healthy
+Gesund
+
+Близорукий
+Короткозорий
+Short-sighted
+Kurzsichtig
+
+Дальнозоркий
+Далекозорий
+Long-sighted
+Weitsichtig
+
+Очки
+Окуляри
+Glasses
+Brille
+
+Ш Б М
+Ш Б М
+E F P
+E F P
+
+Н К И Ы Б
+Н К И І Б
+T O Z L P
+T O Z L P
+
+Ш И М К Н Б Ы
+Ш И М К Н Б І
+E D F C Z P T
+E D F C Z P T
+
+Лучи сходятся
+Промені сходяться
+Rays meet
+Strahlen treffen sich
+
+на сетчатке
+на сітківці
+on the retina
+auf der Netzhaut
+
+за сетчаткой
+за сітківкою
+behind the retina
+hinter der Netzhaut
+
+перед сетчаткой
+перед сітківкою
+before the retina
+vor der Netzhaut
+
+Нужны очки
+Потрібні окуляри
+Glasses needed
+Nötige Brille
+
+{0}3 дптр
+{0}3 дптр
+{0}3 D
+{0}3 dpt
+
+не нужны
+не потрібні
+not needed
+keine
+
+Резкость
+Різкість
+Sharpness
+Schärfe
+
+\Gamma_{лупы} = \frac{25\ \text{см}}{F}, \qquad \Gamma_{тел} = \frac{F_1}{F_2}
+\Gamma_{лупи} = \frac{25\ \text{см}}{F}, \qquad \Gamma_{тел} = \frac{F_1}{F_2}
+\Gamma_{mag} = \frac{25\ \text{cm}}{F}, \qquad \Gamma_{tel} = \frac{F_1}{F_2}
+\Gamma_{Lupe} = \frac{25\ \text{cm}}{F}, \qquad \Gamma_{Tel} = \frac{F_1}{F_2}
+
+Лупа поворачивает лучи так, что предмет виден под большим углом. Микроскоп делает это дважды: первая линза строит увеличенное изображение, вторая рассматривает его как лупа. Телескоп собирает параллельные лучи звезды и тоже отдаёт их окуляру.
+Лупа повертає промені так, що предмет видно під великим кутом. Мікроскоп робить це двічі: перша лінза будує збільшене зображення, друга розглядає його як лупа. Телескоп збирає паралельні промені зорі й теж віддає їх окуляру.
+A magnifier turns rays so that an object is seen at a large angle. A microscope does this twice: the first lens makes an enlarged image, the second looks at it like a magnifier. A telescope gathers the parallel rays of a star and gives them to an eyepiece too.
+Eine Lupe lenkt die Strahlen so, dass man den Gegenstand unter großem Winkel sieht. Ein Mikroskop macht das zweimal: Die erste Linse erzeugt ein vergrößertes Bild, die zweite betrachtet es wie eine Lupe. Ein Teleskop sammelt die parallelen Strahlen eines Sterns und gibt sie auch an ein Okular.
+
+Микроскоп показал бактерии, а телескоп Галилея – горы на Луне и спутники Юпитера.
+Мікроскоп показав бактерії, а телескоп Галілея – гори на Місяці й супутники Юпітера.
+The microscope showed bacteria, and Galileo’s telescope showed mountains on the Moon and the moons of Jupiter.
+Das Mikroskop zeigte Bakterien, und Galileis Teleskop zeigte Berge auf dem Mond und die Jupitermonde.
+
+Фокус 5 см: увеличение в 5 раз.
+Фокус 5 см: збільшення в 5 разів.
+A focus of 5 cm: magnified 5 times.
+Brennweite 5 cm: 5-fache Vergrößerung.
+
+Микроскоп
+Мікроскоп
+Microscope
+Mikroskop
+
+Объектив увеличил в 16 раз, окуляр ещё в 12,5. Вместе 200.
+Об’єктив збільшив у 16 разів, окуляр ще у 12,5. Разом 200.
+The objective magnified 16 times, the eyepiece another 12.5. Together 200.
+Das Objektiv vergrößerte 16-fach, das Okular noch 12,5-fach. Zusammen 200.
+
+Телескоп
+Телескоп
+Telescope
+Teleskop
+
+Длинный объектив и короткий окуляр: увеличение 20 раз. Картинка перевёрнута, но для звёзд это неважно.
+Довгий об’єктив і короткий окуляр: збільшення 20 разів. Картинка перевернута, але для зір це неважливо.
+A long objective and a short eyepiece: magnified 20 times. The picture is upside down, but this does not matter for stars.
+Langes Objektiv und kurzes Okular: 20-fache Vergrößerung. Das Bild steht kopf, aber bei Sternen ist das egal.
+
+Прибор
+Прилад
+Instrument
+Gerät
+
+Фокус объектива
+Фокус об’єктива
+Focus of the objective
+Brennweite des Objektivs
+
+Фокус окуляра
+Фокус окуляра
+Focus of the eyepiece
+Brennweite des Okulars
+
+изображение
+зображення
+image
+Bild
+
+объектив
+об’єктив
+objective
+Objektiv
+
+окуляр
+окуляр
+eyepiece
+Okular
+
+книга
+книга
+book
+Buch
+
+глазом
+оком
+by eye
+mit dem Auge
+
+в прибор
+у прилад
+in the instrument
+im Gerät
+
+Объектив
+Об’єктив
+Objective
+Objektiv
+
+Окуляр
+Окуляр
+Eyepiece
+Okular

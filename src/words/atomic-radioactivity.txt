@@ -1,0 +1,804 @@
+таллий
+талій
+thallium
+Thallium
+
+свинец
+свинець
+lead
+Blei
+
+висмут
+бісмут
+bismuth
+Bismut
+
+полоний
+полоній
+polonium
+Polonium
+
+астат
+астат
+astatine
+Astat
+
+радон
+радон
+radon
+Radon
+
+франций
+францій
+francium
+Francium
+
+радий
+радій
+radium
+Radium
+
+актиний
+актиній
+actinium
+Actinium
+
+торий
+торій
+thorium
+Thorium
+
+протактиний
+протактиній
+protactinium
+Protactinium
+
+уран
+уран
+uranium
+Uran
+
+Уран-238
+Уран-238
+Uranium-238
+Uran-238
+
+4,5 млрд лет
+4,5 млрд років
+4.5 billion years
+4,5 Mrd. Jahre
+
+24 дня
+24 дні
+24 days
+24 Tage
+
+1,2 минуты
+1,2 хвилини
+1.2 minutes
+1,2 Minuten
+
+245 тысяч лет
+245 тисяч років
+245 thousand years
+245 Tausend Jahre
+
+75 тысяч лет
+75 тисяч років
+75 thousand years
+75 Tausend Jahre
+
+1600 лет
+1600 років
+1600 years
+1600 Jahre
+
+3,8 дня
+3,8 дня
+3.8 days
+3,8 Tage
+
+3 минуты
+3 хвилини
+3 minutes
+3 Minuten
+
+27 минут
+27 хвилин
+27 minutes
+27 Minuten
+
+20 минут
+20 хвилин
+20 minutes
+20 Minuten
+
+0,16 мс
+0,16 мс
+0.16 ms
+0,16 ms
+
+22 года
+22 роки
+22 years
+22 Jahre
+
+5 дней
+5 днів
+5 days
+5 Tage
+
+138 дней
+138 днів
+138 days
+138 Tage
+
+вечно
+вічно
+for ever
+ewig
+
+Уран-235
+Уран-235
+Uranium-235
+Uran-235
+
+704 млн лет
+704 млн років
+704 million years
+704 Mio. Jahre
+
+25 часов
+25 годин
+25 hours
+25 Stunden
+
+33 тысячи лет
+33 тисячі років
+33 thousand years
+33 Tausend Jahre
+
+19 дней
+19 днів
+19 days
+19 Tage
+
+11 дней
+11 днів
+11 days
+11 Tage
+
+4 секунды
+4 секунди
+4 seconds
+4 Sekunden
+
+1,8 мс
+1,8 мс
+1.8 ms
+1,8 ms
+
+36 минут
+36 хвилин
+36 minutes
+36 Minuten
+
+2 минуты
+2 хвилини
+2 minutes
+2 Minuten
+
+4,8 минуты
+4,8 хвилини
+4.8 minutes
+4,8 Minuten
+
+Торий-232
+Торій-232
+Thorium-232
+Thorium-232
+
+14 млрд лет
+14 млрд років
+14 billion years
+14 Mrd. Jahre
+
+5,7 года
+5,7 року
+5.7 years
+5,7 Jahre
+
+6 часов
+6 годин
+6 hours
+6 Stunden
+
+1,9 года
+1,9 року
+1.9 years
+1,9 Jahre
+
+3,6 дня
+3,6 дня
+3.6 days
+3,6 Tage
+
+56 секунд
+56 секунд
+56 seconds
+56 Sekunden
+
+0,15 с
+0,15 с
+0.15 s
+0,15 s
+
+10,6 часа
+10,6 години
+10.6 hours
+10,6 Stunden
+
+1 час
+1 година
+1 hour
+1 Stunde
+
+0,3 мкс
+0,3 мкс
+0.3 μs
+0,3 μs
+
+Радий испускает три вида лучей. Магнит их разделяет: тяжёлые альфа почти не гнутся, лёгкие бета сворачивают резко и в другую сторону, гамма летит прямо, у неё нет заряда. Поставь преграду и посмотри, кто пройдёт.
+Радій випускає три види променів. Магніт їх розділяє: важкі альфа майже не гнуться, легкі бета завертають різко і в інший бік, гамма летить прямо, у неї немає заряду. Постав перешкоду і подивися, хто пройде.
+Radium gives off three kinds of rays. A magnet separates them: heavy alpha hardly bends, light beta turns sharply the other way, gamma flies straight, it has no charge. Put up a barrier and see which will pass.
+Radium sendet drei Arten von Strahlen aus. Ein Magnet trennt sie: Schweres Alpha biegt sich kaum, leichtes Beta biegt scharf zur anderen Seite ab, Gamma fliegt gerade, es hat keine Ladung. Stelle ein Hindernis auf und sieh, wer hindurchkommt.
+
+Альфа опасна, только если попала внутрь. От бета спасает стекло или алюминий, от гаммы – толстый свинец или бетон.
+Альфа небезпечна, тільки якщо потрапила всередину. Від бета рятує скло або алюміній, від гамми – товстий свинець або бетон.
+Alpha is dangerous only if it gets inside. Glass or aluminium saves from beta, thick lead or concrete from gamma.
+Alpha ist nur gefährlich, wenn es in den Körper gelangt. Vor Beta schützt Glas oder Aluminium, vor Gamma dickes Blei oder Beton.
+
+Без магнита
+Без магніту
+Without a magnet
+Ohne Magnet
+
+Все три луча летят вместе, их не отличить.
+Усі три промені летять разом, їх не відрізнити.
+All three rays fly together, they cannot be told apart.
+Alle drei Strahlen fliegen zusammen, man kann sie nicht unterscheiden.
+
+Лист бумаги
+Аркуш паперу
+Sheet of paper
+Blatt Papier
+
+Альфа-частицы застряли в бумаге. Остальные её не заметили.
+Альфа-частинки застрягли в папері. Решта його не помітили.
+Alpha particles got stuck in the paper. The others did not notice it.
+Die Alphateilchen blieben im Papier stecken. Die übrigen bemerkten es nicht.
+
+Свинец
+Свинець
+Lead
+Blei
+
+Бета остановлены, гамма ослаблена во много раз, но не до нуля.
+Бета зупинено, гамма ослаблена в багато разів, але не до нуля.
+Beta is stopped, gamma is weakened many times but not to zero.
+Beta ist aufgehalten, Gamma vielfach geschwächt, aber nicht auf null.
+
+Магнитное поле
+Магнітне поле
+Magnetic field
+Magnetfeld
+
+Преграда
+Перешкода
+Barrier
+Hindernis
+
+Нет
+Немає
+No
+Nein
+
+Бумага
+Папір
+Paper
+Papier
+
+Алюминий
+Алюміній
+Aluminium
+Aluminium
+
+Дошли
+Дійшли
+Reached the end
+Angekommen
+
+альфа
+альфа
+alpha
+Alpha
+
+бета
+бета
+beta
+Beta
+
+гамма
+гамма
+gamma
+Gamma
+
+Альфа отклонилась на
+Альфа відхилилася на
+Alpha was deflected by
+Alpha wurde abgelenkt um
+
+Бета
+Бета
+Beta
+Beta
+
+{0} в другую сторону
+{0} в інший бік
+{0} the other way
+{0} zur anderen Seite
+
+Альфа-распад уносит два протона и два нейтрона: вещество сдвигается на две клетки назад. При бета-распаде нейтрон превращается в протон, и вещество сдвигается на клетку вперёд. Шаг за шагом уран превращается в свинец.
+Альфа-розпад забирає два протони і два нейтрони: речовина зсувається на дві клітинки назад. Під час бета-розпаду нейтрон перетворюється на протон, і речовина зсувається на клітинку вперед. Крок за кроком уран перетворюється на свинець.
+Alpha decay carries off two protons and two neutrons: the substance shifts two squares back. In beta decay a neutron turns into a proton, and the substance shifts one square forward. Step by step uranium turns into lead.
+Ein Alphazerfall nimmt zwei Protonen und zwei Neutronen mit: Der Stoff rückt zwei Felder zurück. Beim Betazerfall wird ein Neutron zum Proton, und der Stoff rückt ein Feld vor. Schritt für Schritt wird Uran zu Blei.
+
+По тому, сколько урана в камне успело стать свинцом, узнали возраст Земли: 4,5 миллиарда лет.
+За тим, скільки урану в камені встигло стати свинцем, дізналися вік Землі: 4,5 мільярда років.
+The amount of uranium in a stone that has become lead showed the age of the Earth: 4.5 billion years.
+Daran, wie viel Uran im Gestein schon zu Blei wurde, erkannte man das Alter der Erde: 4,5 Milliarden Jahre.
+
+Первый шаг
+Перший крок
+First step
+Erster Schritt
+
+Альфа-распад: уран-238 стал торием-234.
+Альфа-розпад: уран-238 став торієм-234.
+Alpha decay: uranium-238 became thorium-234.
+Alphazerfall: Uran-238 wurde zu Thorium-234.
+
+Радон
+Радон
+Radon
+Radon
+
+Шестой шаг – газ радон. Он выходит из земли и копится в подвалах.
+Шостий крок – газ радон. Він виходить із землі і накопичується в підвалах.
+The sixth step is the gas radon. It comes out of the ground and gathers in basements.
+Der sechste Schritt ist das Gas Radon. Es kommt aus dem Boden und sammelt sich in Kellern.
+
+До конца
+До кінця
+To the end
+Bis zum Ende
+
+Четырнадцать распадов, и получился свинец-206. Он уже не распадётся.
+Чотирнадцять розпадів, і вийшов свинець-206. Він уже не розпадеться.
+Fourteen decays, and lead-206 came out. It will not decay any more.
+Vierzehn Zerfälle, und es entstand Blei-206. Es zerfällt nicht mehr.
+
+Ряд
+Ряд
+Series
+Reihe
+
+Шаг
+Крок
+Step
+Schritt
+
+дальше {0}-распад
+далі {0}-розпад
+next, {0} decay
+danach {0}-Zerfall
+
+конец ряда
+кінець ряду
+end of the series
+Ende der Reihe
+
+число протонов
+число протонів
+number of protons
+Zahl der Protonen
+
+Живёт половина ядер
+Живе половина ядер
+Half of the nuclei live
+Halbwertszeit
+
+Было распадов
+Було розпадів
+Decays so far
+Zerfälle bisher
+
+Ядро
+Ядро
+Nucleus
+Kern
+
+{0} протона, {1} нейтронов
+{0} протони, {1} нейтронів
+{0} protons, {1} neutrons
+{0} Protonen, {1} Neutronen
+
+{0} протона
+{0} протони
+{0} protons
+{0} Protonen
+
+протонов {0}
+протонів {0}
+protons {0}
+Protonen {0}
+
+{0} нейтронов
+{0} нейтронів
+{0} neutrons
+{0} Neutronen
+
+нейтронов {0}
+нейтронів {0}
+neutrons {0}
+Neutronen {0}
+
+Когда распадётся одно ядро, не знает никто. Но из тысячи за период полураспада распадётся половина. Потом половина остатка, и снова половина. Смотри, как случайность складывается в ровную кривую. И как она дрожит, если ядер мало.
+Коли розпадеться одне ядро, не знає ніхто. Але з тисячі за період піврозпаду розпадеться половина. Потім половина решти, і знову половина. Дивися, як випадковість складається в рівну криву. І як вона тремтить, якщо ядер мало.
+Nobody knows when a single nucleus will decay. But half of a thousand will decay in a half-life. Then half of the rest, and half again. See how chance adds up to a smooth curve. And how it trembles if there are few nuclei.
+Wann ein einzelner Kern zerfällt, weiß niemand. Von tausend zerfällt aber in einer Halbwertszeit die Hälfte. Dann die Hälfte vom Rest und wieder die Hälfte. Sieh, wie aus Zufall eine glatte Kurve wird. Und wie sie zittert, wenn es wenige Kerne sind.
+
+По углероду-14 узнают возраст мумий и древних костров, по йоду-131 – сколько ждать после аварии.
+За вуглецем-14 дізнаються вік мумій і давніх вогнищ, за йодом-131 – скільки чекати після аварії.
+Carbon-14 shows the age of mummies and ancient fires, iodine-131 how long to wait after an accident.
+Mit Kohlenstoff-14 bestimmt man das Alter von Mumien und alten Feuerstellen, mit Iod-131, wie lange man nach einem Unfall warten muss.
+
+Много ядер
+Багато ядер
+Many nuclei
+Viele Kerne
+
+Точки ложатся на кривую почти идеально.
+Точки лягають на криву майже ідеально.
+The points lie on the curve almost perfectly.
+Die Punkte liegen fast perfekt auf der Kurve.
+
+Мало ядер
+Мало ядер
+Few nuclei
+Wenige Kerne
+
+Закон тот же, но случай заметен: ступеньки прыгают.
+Закон той самий, але випадок помітний: сходинки стрибають.
+The law is the same, but chance is noticeable: the steps jump.
+Das Gesetz ist dasselbe, aber der Zufall ist sichtbar: Die Stufen springen.
+
+Долгий период
+Довгий період
+Long half-life
+Lange Halbwertszeit
+
+Период больше, и за то же время распалось меньше.
+Період більший, і за той самий час розпалося менше.
+The half-life is longer, and fewer have decayed in the same time.
+Die Halbwertszeit ist länger, und in derselben Zeit zerfiel weniger.
+
+Период полураспада
+Період піврозпаду
+Half-life
+Halbwertszeit
+
+с
+с
+s
+s
+
+Ядер вначале
+Ядер спочатку
+Nuclei at the start
+Kerne am Anfang
+
+t, с
+t, с
+t, s
+t, s
+
+осталось
+залишилося
+left
+übrig
+
+распалось
+розпалося
+decayed
+zerfallen
+
+Осталось
+Залишилося
+Left
+Übrig
+
+{0} из {1}
+{0} із {1}
+{0} of {1}
+{0} von {1}
+
+По формуле
+За формулою
+By the formula
+Nach der Formel
+
+Прошло периодов
+Минуло періодів
+Half-lives passed
+Vergangene Halbwertszeiten
+
+Гамма-лучи рвут молекулы в клетках. Защититься можно тремя способами: отойти подальше, поставить свинец и быстрее уйти. Вдвое дальше – вчетверо меньше. Каждые 6,5 мм свинца убирают половину лучей.
+Гамма-промені рвуть молекули в клітинах. Захиститися можна трьома способами: відійти подалі, поставити свинець і швидше піти. Удвічі далі – учетверо менше. Кожні 6,5 мм свинцю прибирають половину променів.
+Gamma rays tear molecules in cells. There are three ways to protect yourself: move farther away, put up lead and leave sooner. Twice as far means four times less. Every 6.5 mm of lead takes away half of the rays.
+Gammastrahlen zerreißen Moleküle in Zellen. Man kann sich auf drei Arten schützen: weiter weggehen, Blei aufstellen und schneller weggehen. Doppelt so weit heißt viermal weniger. Je 6,5 mm Blei nehmen die Hälfte der Strahlen weg.
+
+Поэтому врач выходит за дверь, пока тебе делают снимок. А опухоли, наоборот, облучают нарочно, со всех сторон.
+Тому лікар виходить за двері, поки тобі роблять знімок. А пухлини, навпаки, опромінюють навмисно, з усіх боків.
+So a doctor goes out of the door while your X-ray is taken. But tumours are irradiated on purpose, from all sides.
+Deshalb geht das Personal vor die Tür, während man dich röntgt. Tumore dagegen bestrahlt man absichtlich, von allen Seiten.
+
+Вплотную
+Упритул
+Close up
+Ganz nah
+
+За час набирается годовая норма, и не одна.
+За годину набирається річна норма, і не одна.
+In an hour you get a year’s limit, and more than one.
+In einer Stunde sammelt sich mehr als der Grenzwert eines Jahres an.
+
+Отойти
+Відійти
+Move away
+Weggehen
+
+В двадцать раз дальше, в четыреста раз меньше.
+У двадцять разів далі, у чотириста разів менше.
+Twenty times farther, four hundred times less.
+Zwanzigmal weiter, vierhundertmal weniger.
+
+Свинец 5 см
+Свинець 5 см
+Lead 5 cm
+Blei 5 cm
+
+Из двухсот лучей проходит один. Теперь почти как в самолёте.
+Із двохсот променів проходить один. Тепер майже як у літаку.
+One ray in two hundred passes. Now it is almost like in a plane.
+Von zweihundert Strahlen kommt einer durch. Jetzt ist es fast wie im Flugzeug.
+
+Активность
+Активність
+Activity
+Aktivität
+
+ГБк
+ГБк
+GBq
+GBq
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+м
+м
+m
+m
+
+см
+см
+cm
+cm
+
+ДНК в клетке
+ДНК у клітині
+DNA in a cell
+DNA in der Zelle
+
+фон
+фон
+background
+natürlich
+
+самолёт
+літак
+plane
+Flugzeug
+
+снимок
+знімок
+X-ray
+Röntgenbild
+
+за год
+за рік
+per year
+pro Jahr
+
+болезнь
+хвороба
+illness
+Krankheit
+
+Доза за час
+Доза за годину
+Dose per hour
+Dosis pro Stunde
+
+мЗв
+мЗв
+mSv
+mSv
+
+мкЗв
+мкЗв
+μSv
+μSv
+
+Сквозь свинец прошло
+Крізь свинець пройшло
+Passed through the lead
+Durch das Blei kam
+
+Годовая норма наберётся за
+Річна норма набереться за
+A year’s limit is reached in
+Der Jahresgrenzwert ist erreicht in
+
+больше года
+більше року
+over a year
+über einem Jahr
+
+дн.
+дн.
+days
+Tg.
+
+ч
+год
+h
+h
+
+никогда
+ніколи
+never
+nie
+
+\text{частица} \to \text{ионы} \to \text{щелчок или след}
+\text{частинка} \to \text{йони} \to \text{клацання або слід}
+\text{particle} \to \text{ions} \to \text{click or track}
+\text{Teilchen} \to \text{Ionen} \to \text{Knacken oder Spur}
+
+Сами частицы не увидеть, но видно, что они натворили. В счётчике Гейгера одна частица выбивает электрон, тот выбивает другие, и лавина даёт щелчок. В камере Вильсона на ионах оседает туман, и видно весь путь.
+Самих частинок не побачити, але видно, що вони накоїли. У лічильнику Гейгера одна частинка вибиває електрон, той вибиває інші, і лавина дає клацання. У камері Вільсона на йонах осідає туман, і видно весь шлях.
+The particles themselves cannot be seen, but what they have done can. In a Geiger counter one particle knocks out an electron, that knocks out others, and the avalanche gives a click. In a cloud chamber fog settles on ions, and the whole path is seen.
+Die Teilchen selbst sieht man nicht, wohl aber, was sie angerichtet haben. Im Geigerzähler schlägt ein Teilchen ein Elektron heraus, dieses schlägt weitere heraus, und die Lawine gibt ein Knacken. In der Nebelkammer setzt sich Nebel auf Ionen, und man sieht den ganzen Weg.
+
+Счётчики стоят на границах и заводах. А по следам в камере Вильсона открыли позитрон, первую частицу антивещества.
+Лічильники стоять на кордонах і заводах. А за слідами в камері Вільсона відкрили позитрон, першу частинку антиречовини.
+Counters stand at borders and in factories. And tracks in a cloud chamber revealed the positron, the first particle of antimatter.
+Zähler stehen an Grenzen und in Fabriken. Und an Spuren in der Nebelkammer entdeckte man das Positron, das erste Teilchen der Antimaterie.
+
+Щёлкает
+Клацає
+Clicks
+Es knackt
+
+Каждый щелчок – одна частица. Включи звук.
+Кожне клацання – одна частинка. Увімкни звук.
+Each click is one particle. Switch on the sound.
+Jedes Knacken ist ein Teilchen. Schalte den Ton ein.
+
+Камера Вильсона
+Камера Вільсона
+Cloud chamber
+Nebelkammer
+
+Толстые короткие следы – альфа, тонкие длинные – бета.
+Товсті короткі сліди – альфа, тонкі довгі – бета.
+Thick short tracks are alpha, thin long ones are beta.
+Dicke kurze Spuren sind Alpha, dünne lange Beta.
+
+С магнитом
+З магнітом
+With a magnet
+Mit Magnet
+
+Лёгкие бета закрутились, тяжёлые альфа почти не заметили поля.
+Легкі бета закрутилися, важкі альфа майже не помітили поля.
+Light beta particles curled, heavy alpha hardly noticed the field.
+Leichte Betateilchen krümmten sich, schwere Alphateilchen bemerkten das Feld kaum.
+
+Прибор
+Прилад
+Instrument
+Gerät
+
+Счётчик Гейгера
+Лічильник Гейгера
+Geiger counter
+Geigerzähler
+
+Магнит
+Магніт
+Magnet
+Magnet
+
+следов: {0}
+слідів: {0}
+tracks: {0}
+Spuren: {0}
+
+Поймано частиц
+Спіймано частинок
+Particles caught
+Gefangene Teilchen
+
+Что видно
+Що видно
+What is seen
+Was man sieht
+
+капли тумана на ионах
+краплі туману на йонах
+fog droplets on ions
+Nebeltröpfchen auf Ionen
+
+Закручивает
+Закручує
+Curls
+Krümmt
+
+лёгкие сильнее
+легкі сильніше
+light ones more
+leichte stärker
+
+магнит выключен
+магніт вимкнено
+magnet is off
+Magnet ist aus
+
+400 В
+400 В
+400 V
+400 V
+
+Щелчков
+Клацань
+Clicks
+Knacken
+
+В минуту примерно
+За хвилину приблизно
+Per minute, about
+Pro Minute etwa
+
+Одна частица даёт
+Одна частинка дає
+One particle gives
+Ein Teilchen gibt
+
+миллионы электронов
+мільйони електронів
+millions of electrons
+Millionen Elektronen

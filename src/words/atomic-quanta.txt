@@ -1,0 +1,594 @@
+Любое тело светится. Холодное – невидимым теплом, нагретое – красным, потом жёлтым, потом белым. Чем горячее, тем больше света и тем короче его волны. Старая физика обещала бесконечно много ультрафиолета. Включи её и посмотри, как она ошиблась.
+Будь-яке тіло світиться. Холодне – невидимим теплом, нагріте – червоним, потім жовтим, потім білим. Чим гарячіше, тим більше світла і тим коротші його хвилі. Стара фізика обіцяла нескінченно багато ультрафіолету. Увімкни її та подивися, як вона помилилася.
+Any body glows. A cold one with invisible heat, a heated one red, then yellow, then white. The hotter it is, the more light there is and the shorter its waves. Old physics promised endlessly much ultraviolet. Switch it on and see how it was wrong.
+Jeder Körper leuchtet. Ein kalter mit unsichtbarer Wärme, ein erhitzter rot, dann gelb, dann weiß. Je heißer, desto mehr Licht und desto kürzer seine Wellen. Die alte Physik versprach unendlich viel Ultraviolett. Schalte sie ein und sieh, wie sie sich irrte.
+
+По цвету узнают температуру звёзд и расплавленной стали, не прикасаясь к ним.
+За кольором дізнаються температуру зір і розплавленої сталі, не торкаючись до них.
+Colour tells the temperature of stars and molten steel without touching them.
+An der Farbe erkennt man die Temperatur von Sternen und geschmolzenem Stahl, ohne sie zu berühren.
+
+Нить лампы
+Нитка лампи
+Lamp filament
+Glühfaden
+
+Почти всё излучение невидимое, поэтому лампа накаливания больше греет, чем светит.
+Майже все випромінювання невидиме, тому лампа розжарення більше гріє, ніж світить.
+Almost all the radiation is invisible, so an incandescent lamp heats more than it shines.
+Fast die ganze Strahlung ist unsichtbar, daher heizt eine Glühlampe mehr, als sie leuchtet.
+
+Солнце
+Сонце
+The Sun
+Sonne
+
+Вершина попала точно в видимый свет. Глаза приспособились именно к нему.
+Вершина потрапила точно у видиме світло. Очі пристосувалися саме до нього.
+The peak falls exactly into visible light. Our eyes have adapted to precisely this light.
+Der Gipfel liegt genau im sichtbaren Licht. Die Augen haben sich gerade daran angepasst.
+
+Старая теория
+Стара теорія
+Old theory
+Alte Theorie
+
+Формула Рэлея уходит в бесконечность. Это назвали ультрафиолетовой катастрофой, и из неё родились кванты.
+Формула Релея йде в нескінченність. Це назвали ультрафіолетовою катастрофою, і з неї народилися кванти.
+Rayleigh’s formula goes to infinity. This was called the ultraviolet catastrophe, and quanta were born from it.
+Rayleighs Formel geht ins Unendliche. Das nannte man Ultraviolettkatastrophe, und aus ihr entstanden die Quanten.
+
+Температура
+Температура
+Temperature
+Temperatur
+
+К
+К
+K
+K
+
+Нет
+Немає
+No
+Nein
+
+Показать
+Показати
+Show
+Zeigen
+
+λ, нм
+λ, нм
+λ, nm
+λ, nm
+
+{0} нм
+{0} нм
+{0} nm
+{0} nm
+
+катастрофа
+катастрофа
+catastrophe
+Katastrophe
+
+видимый свет: {0} %
+видиме світло: {0} %
+visible light: {0} %
+sichtbares Licht: {0} %
+
+Сильнее всего волна
+Найсильніша хвиля
+Strongest wave
+Stärkste Welle
+
+нм
+нм
+nm
+nm
+
+Мощность с 1 м²
+Потужність з 1 м²
+Power from 1 m²
+Leistung von 1 m²
+
+кВт
+кВт
+kW
+kW
+
+Цвет
+Колір
+Colour
+Farbe
+
+не видно
+не видно
+not visible
+nicht sichtbar
+
+тёмно-красный
+темно-червоний
+dark red
+dunkelrot
+
+оранжевый
+оранжевий
+orange
+orange
+
+жёлтый
+жовтий
+yellow
+gelb
+
+белый
+білий
+white
+weiß
+
+голубоватый
+блакитнуватий
+bluish
+bläulich
+
+E = nh\nu, \qquad h = 6{,}63 \cdot 10^{-34}\ \text{Дж·с}
+E = nh\nu, \qquad h = 6{,}63 \cdot 10^{-34}\ \text{Дж·с}
+E = nh\nu, \qquad h = 6.63 \cdot 10^{-34}\ \text{J·s}
+E = nh\nu, \qquad h = 6{,}63 \cdot 10^{-34}\ \text{J·s}
+
+Планк предположил, что колеблющийся атом берёт и отдаёт энергию только целыми порциями, hν. Как лестница вместо горки. Чем выше частота, тем выше ступеньки. Тепла хватает на низкие ступени, а на высокую атом залезть не может, поэтому синего и ультрафиолета мало.
+Планк припустив, що атом, який коливається, бере і віддає енергію тільки цілими порціями, hν. Як сходи замість гірки. Чим вища частота, тим вищі сходинки. Тепла вистачає на низькі сходинки, а на високу атом залізти не може, тому синього й ультрафіолету мало.
+Planck supposed that a vibrating atom takes and gives energy only in whole portions, hν. Like stairs instead of a slide. The higher the frequency, the higher the steps. There is enough heat for low steps, but the atom cannot climb a high one, so there is little blue and ultraviolet.
+Planck nahm an, dass ein schwingendes Atom Energie nur in ganzen Portionen hν aufnimmt und abgibt. Wie eine Treppe statt einer Rutsche. Je höher die Frequenz, desto höher die Stufen. Für niedrige Stufen reicht die Wärme, auf eine hohe kommt das Atom nicht, daher gibt es wenig Blau und Ultraviolett.
+
+Из этой догадки в 1900 году выросла вся квантовая физика: лазеры, процессоры, светодиоды.
+Із цієї здогадки в 1900 році виросла вся квантова фізика: лазери, процесори, світлодіоди.
+All quantum physics grew out of this guess of 1900: lasers, processors, LEDs.
+Aus dieser Vermutung von 1900 wuchs die ganze Quantenphysik: Laser, Prozessoren, Leuchtdioden.
+
+Низкие ступени
+Низькі сходинки
+Low steps
+Niedrige Stufen
+
+Порция маленькая: атомы легко прыгают, и лестница похожа на горку.
+Порція маленька: атоми легко стрибають, і сходи схожі на гірку.
+The portion is small: atoms jump easily, and the stairs look like a slide.
+Die Portion ist klein: Atome springen leicht, und die Treppe gleicht einer Rutsche.
+
+Высокие
+Високі
+High ones
+Hohe
+
+Порция 2,9 эВ, а тепла всего 0,26. Почти все атомы стоят внизу.
+Порція 2,9 еВ, а тепла всього 0,26. Майже всі атоми стоять унизу.
+The portion is 2.9 eV, but there is only 0.26 of heat. Almost all the atoms stand at the bottom.
+Die Portion ist 2,9 eV, die Wärme nur 0,26. Fast alle Atome stehen unten.
+
+Нагреть
+Нагріти
+Heat it
+Erhitzen
+
+Теперь тепла хватает и на высокие ступени. Появился синий свет.
+Тепер тепла вистачає і на високі сходинки. З’явилося синє світло.
+Now there is enough heat for high steps too. Blue light has appeared.
+Jetzt reicht die Wärme auch für hohe Stufen. Blaues Licht ist erschienen.
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+ТГц
+ТГц
+THz
+THz
+
+тепло
+тепло
+heat
+Wärme
+
+ν, ТГц
+ν, ТГц
+ν, THz
+ν, THz
+
+эВ
+еВ
+eV
+eV
+
+Одна порция hν
+Одна порція hν
+One portion hν
+Eine Portion hν
+
+Тепло kT
+Тепло kT
+Heat kT
+Wärme kT
+
+Средняя энергия атома
+Середня енергія атома
+Mean energy of an atom
+Mittlere Energie eines Atoms
+
+eU_з = \frac{mv^2}{2}, \qquad I_{нас} \sim \Phi
+eU_з = \frac{mv^2}{2}, \qquad I_{нас} \sim \Phi
+eU_s = \frac{mv^2}{2}, \qquad I_{sat} \sim \Phi
+eU_G = \frac{mv^2}{2}, \qquad I_{S} \sim \Phi
+
+Свет выбивает электроны из металла. Попробуй красный: сколько ни добавляй яркости, ничего нет. А слабый фиолетовый сразу выбивает. Яркость меняет число электронов, а цвет – их скорость. Минусом на втором электроде можно остановить самые быстрые.
+Світло вибиває електрони з металу. Спробуй червоне: скільки не додавай яскравості, нічого немає. А слабке фіолетове відразу вибиває. Яскравість змінює число електронів, а колір – їхню швидкість. Мінусом на другому електроді можна зупинити найшвидші.
+Light knocks electrons out of a metal. Try red: however much brightness you add, there is nothing. But weak violet knocks them out at once. Brightness changes the number of electrons, colour their speed. A minus on the second electrode can stop the fastest ones.
+Licht schlägt Elektronen aus einem Metall. Probiere Rot: So viel Helligkeit du auch hinzufügst, es kommt nichts. Schwaches Violett schlägt sie sofort heraus. Die Helligkeit ändert die Zahl der Elektronen, die Farbe ihre Geschwindigkeit. Mit Minus an der zweiten Elektrode kann man die schnellsten stoppen.
+
+Так работают солнечные батареи, матрица в камере телефона и датчики, которые открывают двери.
+Так працюють сонячні батареї, матриця в камері телефону і датчики, які відчиняють двері.
+This is how solar panels, the sensor in a phone camera and the detectors that open doors work.
+So arbeiten Solarzellen, der Sensor der Handykamera und Melder, die Türen öffnen.
+
+Красный и яркий
+Червоне і яскраве
+Red and bright
+Rot und hell
+
+Света много, но каждый фотон слабый. Электронов нет.
+Світла багато, але кожен фотон слабкий. Електронів немає.
+There is much light, but each photon is weak. No electrons.
+Es gibt viel Licht, aber jedes Photon ist schwach. Keine Elektronen.
+
+Ультрафиолет слабый
+Ультрафіолет слабкий
+Weak ultraviolet
+Schwaches Ultraviolett
+
+Света мало, но электроны вылетают быстрые.
+Світла мало, але електрони вилітають швидкі.
+There is little light, but the electrons fly out fast.
+Es gibt wenig Licht, aber die Elektronen fliegen schnell heraus.
+
+Запереть
+Замкнути
+Block
+Sperren
+
+Напряжение −2 В развернуло все электроны назад. Ток исчез.
+Напруга −2 В розвернула всі електрони назад. Струм зник.
+A voltage of −2 V turned all the electrons back. The current vanished.
+Die Spannung −2 V drehte alle Elektronen um. Der Strom verschwand.
+
+Длина волны
+Довжина хвилі
+Wavelength
+Die Wellenlänge
+
+Яркость
+Яскравість
+Brightness
+Helligkeit
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+В
+В
+V
+V
+
+Металл
+Метал
+Metal
+Metall
+
+мкА
+мкА
+μA
+μA
+
+U, В
+U, В
+U, V
+U, V
+
+I, мкА
+I, мкА
+I, μA
+I, μA
+
+фотон слишком слабый
+фотон надто слабкий
+the photon is too weak
+das Photon ist zu schwach
+
+Энергия фотона
+Енергія фотона
+Energy of a photon
+Energie eines Photons
+
+Нужно на выход
+Потрібно на вихід
+Needed to get out
+Nötig zum Austritt
+
+Запирающее напряжение
+Затримувальна напруга
+Stopping voltage
+Gegenspannung
+
+электронов нет
+електронів немає
+no electrons
+keine Elektronen
+
+Электроны сидят в металле, как в яме. Один фотон отдаёт одному электрону всю энергию. Часть уходит на то, чтобы вылезти из ямы, остаток становится движением. Если фотон слабее глубины ямы, электрон только подпрыгнет и упадёт назад.
+Електрони сидять у металі, як у ямі. Один фотон віддає одному електрону всю енергію. Частина йде на те, щоб вилізти з ями, решта стає рухом. Якщо фотон слабший за глибину ями, електрон тільки підстрибне і впаде назад.
+Electrons sit in a metal as in a pit. One photon gives one electron all its energy. Part goes on climbing out of the pit, the rest becomes motion. If the photon is weaker than the depth of the pit, the electron only jumps up and falls back.
+Elektronen sitzen im Metall wie in einer Grube. Ein Photon gibt einem Elektron seine ganze Energie. Ein Teil geht für das Herausklettern drauf, der Rest wird zu Bewegung. Ist das Photon schwächer als die Tiefe der Grube, hüpft das Elektron nur hoch und fällt zurück.
+
+За эту формулу, а не за теорию относительности, Эйнштейн получил Нобелевскую премию.
+За цю формулу, а не за теорію відносності, Ейнштейн отримав Нобелівську премію.
+Einstein received the Nobel Prize for this formula and not for the theory of relativity.
+Für diese Formel und nicht für die Relativitätstheorie erhielt Einstein den Nobelpreis.
+
+Не хватило
+Не вистачило
+Not enough
+Reichte nicht
+
+Два электронвольта, а яма 2,3. Электрон не вышел.
+Два електронвольти, а яма 2,3. Електрон не вийшов.
+Two electronvolts, and the pit is 2.3. The electron did not get out.
+Zwei Elektronenvolt, die Grube hat 2,3. Das Elektron kam nicht heraus.
+
+Ровно красная граница
+Рівно червона межа
+Exactly at the threshold
+Genau an der Grenze
+
+Электрон вылез, но на движение ничего не осталось.
+Електрон виліз, але на рух нічого не залишилося.
+The electron climbed out, but nothing was left for motion.
+Das Elektron kletterte heraus, aber für Bewegung blieb nichts.
+
+Глубокая яма
+Глибока яма
+Deep pit
+Tiefe Grube
+
+У цинка яма 4,3 эВ, на движение осталось всего 0,7.
+У цинку яма 4,3 еВ, на рух залишилося всього 0,7.
+In zinc the pit is 4.3 eV, only 0.7 was left for motion.
+Bei Zink hat die Grube 4,3 eV, für Bewegung blieben nur 0,7.
+
+A = {0} эВ
+A = {0} еВ
+A = {0} eV
+A = {0} eV
+
+{0} эВ
+{0} еВ
+{0} eV
+{0} eV
+
+фотон
+фотон
+photon
+Photon
+
+куда ушло
+куди пішло
+where it went
+wohin sie ging
+
+Eк, эВ
+Eк, еВ
+Ek, eV
+Ekin, eV
+
+Энергия движения
+Енергія руху
+Energy of motion
+Bewegungsenergie
+
+не вылетел
+не вилетів
+did not fly out
+flog nicht heraus
+
+Скорость электрона
+Швидкість електрона
+Speed of an electron
+Geschwindigkeit des Elektrons
+
+км/с
+км/с
+km/s
+km/s
+
+Красная граница
+Червона межа
+Threshold
+Grenzfrequenz und Grenzwellenlänge
+
+Свет прилетает поштучно. Каждый фотон оставляет на экране одну точку, и угадать место нельзя. Но подожди: из случайных точек сами собой складываются полосы, как у волны. Свет – сразу и частица, и волна.
+Світло прилітає поштучно. Кожен фотон залишає на екрані одну точку, і вгадати місце не можна. Але зачекай: із випадкових точок самі собою складаються смуги, як у хвилі. Світло – водночас і частинка, і хвиля.
+Light arrives piece by piece. Each photon leaves one point on the screen, and its place cannot be guessed. But wait: fringes build up by themselves out of random points, as with a wave. Light is both a particle and a wave.
+Licht kommt stückweise an. Jedes Photon hinterlässt auf dem Schirm einen Punkt, und den Ort kann man nicht erraten. Aber warte: Aus zufälligen Punkten entstehen von selbst Streifen wie bei einer Welle. Licht ist Teilchen und Welle zugleich.
+
+Ночная камера телефона считает фотоны почти поштучно. А квантовая связь передаёт ключ одиночными фотонами.
+Нічна камера телефону рахує фотони майже поштучно. А квантовий зв’язок передає ключ поодинокими фотонами.
+The night camera of a phone counts photons almost one by one. And quantum communication sends a key with single photons.
+Die Nachtkamera des Handys zählt Photonen fast einzeln. Und Quantenkommunikation überträgt einen Schlüssel mit einzelnen Photonen.
+
+По одному
+По одному
+One by one
+Einzeln
+
+Точки падают будто наугад. Подожди минуту.
+Точки падають ніби навмання. Зачекай хвилину.
+The points fall as if at random. Wait a minute.
+Die Punkte fallen wie zufällig. Warte eine Minute.
+
+Поток
+Потік
+Flow
+Strömung
+
+Полосы выросли на глазах. Каждая точка всё ещё случайна.
+Смуги виросли на очах. Кожна точка все ще випадкова.
+The fringes grew before your eyes. Each point is still random.
+Die Streifen sind vor deinen Augen gewachsen. Jeder Punkt ist immer noch zufällig.
+
+Красные
+Червоні
+Red ones
+Rote
+
+У красных фотонов энергия меньше, а полосы шире.
+У червоних фотонів енергія менша, а смуги ширші.
+Red photons have less energy, and their fringes are wider.
+Rote Photonen haben weniger Energie, ihre Streifen sind breiter.
+
+Фотонов в секунду
+Фотонів за секунду
+Photons per second
+Photonen pro Sekunde
+
+сколько точек
+скільки точок
+how many points
+wie viele Punkte
+
+Импульс
+Імпульс
+Momentum
+Impuls
+
+{0}·10⁻²⁷ кг·м/с
+{0}·10⁻²⁷ кг·м/с
+{0}·10⁻²⁷ kg·m/s
+{0}·10⁻²⁷ kg·m/s
+
+Точек на экране
+Точок на екрані
+Points on the screen
+Punkte auf dem Schirm
+
+Лампа 1 Вт даёт в секунду
+Лампа 1 Вт дає за секунду
+A 1 W lamp gives per second
+Eine 1-W-Lampe gibt pro Sekunde
+
+У фотона есть импульс, и он толкает то, во что попал. От зеркала он отскакивает и толкает вдвое сильнее, чем чёрную поверхность. Сила крошечная, но в космосе ничто не мешает, и парус разгоняется всё время.
+У фотона є імпульс, і він штовхає те, у що влучив. Від дзеркала він відскакує і штовхає вдвічі сильніше, ніж чорну поверхню. Сила крихітна, але в космосі ніщо не заважає, і вітрило розганяється весь час.
+A photon has momentum, and it pushes what it hits. It bounces off a mirror and pushes it twice as hard as a black surface. The force is tiny, but in space nothing hinders, and the sail speeds up all the time.
+Ein Photon hat Impuls und stößt das an, was es trifft. Von einem Spiegel prallt es ab und stößt doppelt so stark wie auf eine schwarze Fläche. Die Kraft ist winzig, aber im Weltall stört nichts, und das Segel wird ständig schneller.
+
+Парус IKAROS в 2010 году летел к Венере только на свете. Давление света отклоняет хвосты комет от Солнца.
+Вітрило IKAROS у 2010 році летіло до Венери тільки на світлі. Тиск світла відхиляє хвости комет від Сонця.
+In 2010 the sail IKAROS flew to Venus on light alone. The pressure of light turns the tails of comets away from the Sun.
+Das Segel IKAROS flog 2010 nur mit Licht zur Venus. Der Lichtdruck lenkt die Schweife der Kometen von der Sonne weg.
+
+Зеркальный
+Дзеркальне
+Mirror
+Spiegelnd
+
+Рядом с Землёй на парус 100 на 100 метров давит всего 0,09 Н, как несколько монет.
+Поруч із Землею на вітрило 100 на 100 метрів тисне всього 0,09 Н, як кілька монет.
+Near the Earth only 0.09 N press on a sail of 100 by 100 metres, like a few coins.
+Nahe der Erde drücken auf ein Segel von 100 mal 100 Metern nur 0,09 N, wie einige Münzen.
+
+Чёрный
+Чорне
+Black
+Schwarz
+
+Фотоны поглотились и не отскочили: сила вдвое меньше.
+Фотони поглинулися і не відскочили: сила вдвічі менша.
+The photons were absorbed and did not bounce: the force is half as great.
+Die Photonen wurden geschluckt und prallten nicht ab: Die Kraft ist halb so groß.
+
+Ближе к Солнцу
+Ближче до Сонця
+Nearer the Sun
+Näher an der Sonne
+
+Света в 11 раз больше, и сила в 11 раз больше.
+Світла в 11 разів більше, і сила в 11 разів більша.
+There is 11 times more light, and the force is 11 times greater.
+Es gibt 11-mal mehr Licht, und die Kraft ist 11-mal größer.
+
+До Солнца
+До Сонця
+To the Sun
+Zur Sonne
+
+а. е.
+а. о.
+AU
+AE
+
+Сторона паруса
+Сторона вітрила
+Side of the sail
+Seite des Segels
+
+м
+м
+m
+m
+
+Отражает
+Відбиває
+Reflects
+Reflektiert
+
+до Солнца, а. е.
+до Сонця, а. о.
+to the Sun, AU
+zur Sonne, AE
+
+мкПа
+мкПа
+μPa
+μPa
+
+Давление
+Тиск
+Pressure
+Druck
+
+Сила на парус
+Сила на вітрило
+Force on the sail
+Kraft auf das Segel
+
+мН
+мН
+mN
+mN
+
+Набрал скорость
+Набрало швидкість
+Speed gained
+Gewonnene Geschwindigkeit
+
+м/с
+м/с
+m/s
+m/s
+
+Прошло дней
+Минуло днів
+Days passed
+Vergangene Tage

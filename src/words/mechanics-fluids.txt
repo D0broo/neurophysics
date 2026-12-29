@@ -1,0 +1,594 @@
+Человек стоит на снегу. Вес не меняется, меняется площадь, на которую он приходится. Чем меньше площадь, тем больше давление и тем глубже след.
+Людина стоїть на снігу. Вага не змінюється, змінюється площа, на яку вона припадає. Чим менша площа, тим більший тиск і тим глибший слід.
+A person stands on snow. The weight does not change, the area that carries it does. The smaller the area, the greater the pressure and the deeper the footprint.
+Ein Mensch steht auf Schnee. Das Gewicht ändert sich nicht, wohl aber die Fläche, die es trägt. Je kleiner die Fläche, desto größer der Druck und desto tiefer die Spur.
+
+Нож затачивают, чтобы уменьшить площадь лезвия, а под рельсы кладут шпалы, чтобы её увеличить.
+Ніж гострять, щоб зменшити площу леза, а під рейки кладуть шпали, щоб її збільшити.
+A knife is sharpened to make the area of its edge smaller, and sleepers are put under rails to make the area larger.
+Ein Messer schärft man, um die Fläche der Schneide zu verkleinern, und unter Schienen legt man Schwellen, um sie zu vergrößern.
+
+На каблуках
+На підборах
+In high heels
+Auf Absätzen
+
+Два каблука по 4 см²: давление больше, чем под слоном. Поэтому каблуки портят паркет.
+Два підбори по 4 см²: тиск більший, ніж під слоном. Тому підбори псують паркет.
+Two heels of 4 cm² each: the pressure is greater than under an elephant. That is why heels spoil parquet.
+Zwei Absätze zu je 4 cm²: Der Druck ist größer als unter einem Elefanten. Deshalb verderben Absätze Parkett.
+
+В ботинках
+У черевиках
+In boots
+In Stiefeln
+
+Площадь в 50 раз больше, и давление в 50 раз меньше, но в рыхлый снег ещё проваливаешься.
+Площа в 50 разів більша, і тиск у 50 разів менший, але в пухкий сніг ще провалюєшся.
+The area is 50 times greater and the pressure 50 times smaller, but you still sink into loose snow.
+Die Fläche ist 50-mal größer und der Druck 50-mal kleiner, aber in lockeren Schnee sinkt man noch ein.
+
+На лыжах
+На лижах
+On skis
+Auf Skiern
+
+Площадь 3000 см² держит человека на поверхности снега.
+Площа 3000 см² тримає людину на поверхні снігу.
+An area of 3000 cm² keeps a person on the surface of the snow.
+Eine Fläche von 3000 cm² hält einen Menschen auf dem Schnee.
+
+Масса
+Маса
+Mass
+Masse
+
+кг
+кг
+kg
+kg
+
+Обувь
+Взуття
+Footwear
+Schuhe
+
+Каблуки
+Підбори
+Heels
+Absätze
+
+Ботинки
+Черевики
+Boots
+Stiefel
+
+Лыжи
+Лижі
+Skis
+Ski
+
+{0} Н
+{0} Н
+{0} N
+{0} N
+
+{0} кПа
+{0} кПа
+{0} kPa
+{0} kPa
+
+Сила
+Сила
+Force
+Kraft
+
+Н
+Н
+N
+N
+
+Площадь
+Площа
+Area
+Fläche
+
+см²
+см²
+cm²
+cm²
+
+Давление
+Тиск
+Pressure
+Druck
+
+кПа
+кПа
+kPa
+kPa
+
+В сравнении с атмосферным
+Порівняно з атмосферним
+Compared with atmospheric pressure
+Verglichen mit dem Luftdruck
+
+Рука давит на маленький поршень. Жидкость передаёт это давление во все стороны одинаково, и на большой поршень оно действует по всей его площади. Поэтому сила вырастает.
+Рука тисне на маленький поршень. Рідина передає цей тиск в усі боки однаково, і на великий поршень він діє по всій його площі. Тому сила зростає.
+A hand presses on a small piston. The liquid passes this pressure on equally in all directions, and it acts on the large piston over its whole area. So the force grows.
+Die Hand drückt auf einen kleinen Kolben. Die Flüssigkeit gibt diesen Druck nach allen Seiten gleich weiter, und auf den großen Kolben wirkt er auf der ganzen Fläche. Deshalb wächst die Kraft.
+
+Так работают тормоза автомобиля, домкрат и кресло у стоматолога.
+Так працюють гальма автомобіля, домкрат і крісло у стоматолога.
+Car brakes, a jack and a dentist’s chair work like this.
+So arbeiten Autobremsen, ein Wagenheber und der Zahnarztstuhl.
+
+Поршни равны
+Поршні рівні
+Equal pistons
+Gleiche Kolben
+
+Площади одинаковы, выигрыша нет: сколько приложил, столько и получил.
+Площі однакові, виграшу немає: скільки доклав, стільки й отримав.
+The areas are the same, there is no gain: you get as much as you put in.
+Die Flächen sind gleich, es gibt keinen Gewinn: Du bekommst so viel, wie du hineinsteckst.
+
+Домкрат
+Домкрат
+Jack
+Wagenheber
+
+Площадь в 40 раз больше, и сила в 40 раз больше: 200 Н поднимают 8 кН, то есть 800 кг.
+Площа в 40 разів більша, і сила в 40 разів більша: 200 Н піднімають 8 кН, тобто 800 кг.
+The area is 40 times greater, and so is the force: 200 N lift 8 kN, that is 800 kg.
+Die Fläche ist 40-mal größer und die Kraft auch: 200 N heben 8 kN, also 800 kg.
+
+Цена выигрыша
+Ціна виграшу
+Price of the gain
+Preis des Gewinns
+
+Смотри на ход поршней: маленький проходит много, большой едва поднимается. Объём жидкости один и тот же.
+Дивися на хід поршнів: маленький проходить багато, великий ледь піднімається. Об’єм рідини той самий.
+Look at the travel of the pistons: the small one goes far, the large one hardly rises. The volume of liquid is the same.
+Sieh auf den Weg der Kolben: Der kleine legt viel zurück, der große steigt kaum. Das Flüssigkeitsvolumen ist dasselbe.
+
+Сила руки
+Сила руки
+Force of the hand
+Kraft der Hand
+
+Малый поршень
+Малий поршень
+Small piston
+Kleiner Kolben
+
+Большой поршень
+Великий поршень
+Large piston
+Großer Kolben
+
+{0} кг
+{0} кг
+{0} kg
+{0} kg
+
+Сила на большом
+Сила на великому
+Force on the large one
+Kraft am großen
+
+Выигрыш в силе
+Виграш у силі
+Gain in force
+Kraftgewinn
+
+Малый опустится на 10 см
+Малий опуститься на 10 см
+The small one goes down by 10 cm
+Der kleine sinkt um 10 cm
+
+большой поднимется на {0} см
+великий підніметься на {0} см
+the large one rises by {0} cm
+der große steigt um {0} cm
+
+Сосуды соединены внизу. Одинаковая жидкость стоит в них на одном уровне, какой бы ширины они ни были. Если в правый сосуд налить масло, оно легче воды, поэтому его столб окажется выше.
+Посудини з’єднані внизу. Однакова рідина стоїть у них на одному рівні, хоч би якої ширини вони були. Якщо в праву посудину налити олію, вона легша за воду, тому її стовп виявиться вищим.
+The vessels are joined at the bottom. The same liquid stands in them at one level, however wide they are. If oil is poured into the right vessel, it is lighter than water, so its column will be higher.
+Die Gefäße sind unten verbunden. Dieselbe Flüssigkeit steht in ihnen gleich hoch, egal wie breit sie sind. Gießt man rechts Öl ein, ist es leichter als Wasser, daher steht seine Säule höher.
+
+По этому закону устроены водопровод с башней, шлюзы, чайник с носиком и строительный уровень.
+За цим законом працюють водогін із вежею, шлюзи, чайник із носиком і будівельний рівень.
+A water supply with a tower, locks, a teapot with a spout and a water level work by this law.
+Nach diesem Gesetz arbeiten die Wasserleitung mit Turm, Schleusen, die Teekanne mit Tülle und die Schlauchwaage.
+
+Только вода
+Тільки вода
+Water only
+Nur Wasser
+
+Уровни равны даже в узкой и кривой трубке: давление зависит только от глубины.
+Рівні однакові навіть у вузькій і кривій трубці: тиск залежить тільки від глибини.
+The levels are equal even in a narrow and crooked tube: the pressure depends only on depth.
+Der Stand ist selbst im engen, krummen Rohr gleich: Der Druck hängt nur von der Tiefe ab.
+
+Налить масло
+Налити олію
+Pour in oil
+Öl eingießen
+
+Столб масла 24 см давит как 19,2 см воды. Поэтому разница уровней воды равна 19,2 см.
+Стовп олії 24 см тисне як 19,2 см води. Тому різниця рівнів води дорівнює 19,2 см.
+A column of oil of 24 cm presses like 19.2 cm of water. So the difference of the water levels is 19.2 cm.
+Eine Ölsäule von 24 cm drückt wie 19,2 cm Wasser. Deshalb beträgt der Unterschied der Wasserstände 19,2 cm.
+
+Почти как вода
+Майже як вода
+Almost like water
+Fast wie Wasser
+
+Плотности равны, и уровни снова сравнялись.
+Густини рівні, і рівні знову зрівнялися.
+The densities are equal, and the levels are equal again.
+Die Dichten sind gleich, und die Stände glichen sich wieder aus.
+
+Слой справа
+Шар праворуч
+Layer on the right
+Schicht rechts
+
+см
+см
+cm
+cm
+
+Его плотность
+Його густина
+Its density
+Ihre Dichte
+
+кг/м³
+кг/м³
+kg/m³
+kg/m³
+
+{0} см
+{0} см
+{0} cm
+{0} cm
+
+Вода выше границы на
+Вода вище від межі на
+Water above the border by
+Wasser über der Grenze um
+
+Давление слоя
+Тиск шару
+Pressure of the layer
+Druck der Schicht
+
+Па
+Па
+Pa
+Pa
+
+Давление столба воды
+Тиск стовпа води
+Pressure of the water column
+Druck der Wassersäule
+
+Верх справа выше на
+Верх праворуч вище на
+Top on the right is higher by
+Rechts oben höher um
+
+Трубку заполнили ртутью и перевернули в чашку. Вытекло не всё: столб держит воздух, который давит на ртуть в чашке. Наклони трубку: ртуть займёт больше места, но высота столба останется прежней.
+Трубку заповнили ртуттю і перевернули в чашку. Витекло не все: стовп тримає повітря, яке тисне на ртуть у чашці. Нахили трубку: ртуть займе більше місця, але висота стовпа залишиться такою самою.
+A tube was filled with mercury and turned over into a cup. Not all of it ran out: the column is held by air, which presses on the mercury in the cup. Tilt the tube: the mercury takes up more room, but the height of the column stays the same.
+Man füllte ein Rohr mit Quecksilber und drehte es in eine Schale um. Nicht alles floss aus: Die Säule hält die Luft, die auf das Quecksilber in der Schale drückt. Neige das Rohr: Das Quecksilber nimmt mehr Platz ein, aber die Höhe der Säule bleibt gleich.
+
+Это ртутный барометр. По давлению предсказывают погоду и измеряют высоту полёта.
+Це ртутний барометр. За тиском передбачають погоду і вимірюють висоту польоту.
+This is a mercury barometer. Pressure is used to forecast the weather and to measure the height of flight.
+Das ist ein Quecksilberbarometer. Mit dem Druck sagt man das Wetter voraus und misst die Flughöhe.
+
+У моря
+Біля моря
+By the sea
+Am Meer
+
+Столб 760 мм: это и есть нормальное атмосферное давление.
+Стовп 760 мм: це і є нормальний атмосферний тиск.
+A column of 760 mm: this is normal atmospheric pressure.
+Eine Säule von 760 mm: Das ist der normale Luftdruck.
+
+Наклонить
+Нахилити
+Tilt
+Neigen
+
+В трубке стало больше ртути, но высота по вертикали та же, ведь давление воздуха не изменилось.
+У трубці стало більше ртуті, але висота по вертикалі та сама, адже тиск повітря не змінився.
+There is more mercury in the tube, but the vertical height is the same, for the air pressure has not changed.
+Im Rohr ist mehr Quecksilber, aber die senkrechte Höhe ist dieselbe, denn der Luftdruck änderte sich nicht.
+
+На Эвересте
+На Евересті
+On Everest
+Auf dem Everest
+
+Воздуха над головой втрое меньше, и столб втрое короче.
+Повітря над головою втричі менше, і стовп утричі коротший.
+There is three times less air overhead, and the column is three times shorter.
+Über dem Kopf ist dreimal weniger Luft, und die Säule ist dreimal kürzer.
+
+Высота над морем
+Висота над морем
+Height above the sea
+Höhe über dem Meer
+
+км
+км
+km
+km
+
+Наклон трубки
+Нахил трубки
+Tilt of the tube
+Neigung des Rohrs
+
+пустота
+порожнеча
+empty space
+Vakuum
+
+{0} мм
+{0} мм
+{0} mm
+{0} mm
+
+p, кПа
+p, кПа
+p, kPa
+p, kPa
+
+Давление воздуха
+Тиск повітря
+Air pressure
+Luftdruck
+
+Высота столба
+Висота стовпа
+Height of the column
+Höhe der Säule
+
+мм рт. ст.
+мм рт. ст.
+mm Hg
+mm Hg
+
+Столб воды был бы
+Стовп води був би
+A water column would be
+Eine Wassersäule wäre
+
+м
+м
+m
+m
+
+F_А = \rho_ж g V
+F_А = \rho_р g V
+F_{A} = \rho_{l} g V
+F_{A} = \rho_{Fl} g V
+
+Жидкость выталкивает тело с силой, равной весу вытесненной жидкости. Тело тонет, пока эта сила не сравняется с его весом. Если не сравнялась даже при полном погружении, оно ложится на дно.
+Рідина виштовхує тіло із силою, що дорівнює вазі витісненої рідини. Тіло тоне, поки ця сила не зрівняється з його вагою. Якщо не зрівнялася навіть за повного занурення, воно лягає на дно.
+A liquid pushes a body up with a force equal to the weight of the displaced liquid. The body sinks until this force equals its weight. If it is not equal even when fully immersed, the body lies on the bottom.
+Eine Flüssigkeit drückt einen Körper mit einer Kraft nach oben, die gleich dem Gewicht der verdrängten Flüssigkeit ist. Der Körper sinkt, bis diese Kraft gleich seinem Gewicht ist. Reicht sie selbst ganz untergetaucht nicht, legt er sich auf den Grund.
+
+Стальной корабль плавает, потому что внутри него воздух: средняя плотность меньше, чем у воды.
+Сталевий корабель плаває, бо всередині нього повітря: середня густина менша, ніж у води.
+A steel ship floats because there is air inside it: its mean density is less than that of water.
+Ein Stahlschiff schwimmt, weil Luft darin ist: Die mittlere Dichte ist kleiner als die von Wasser.
+
+Дерево в воде
+Дерево у воді
+Wood in water
+Holz in Wasser
+
+Плотность 0,6 от воды, поэтому под водой ровно 60 % объёма.
+Густина 0,6 від води, тому під водою рівно 60 % об’єму.
+The density is 0.6 of water, so exactly 60 % of the volume is under water.
+Die Dichte ist 0,6 der von Wasser, daher sind genau 60 % des Volumens unter Wasser.
+
+Лёд
+Лід
+Ice
+Eis
+
+Под водой 9/10 айсберга. Поэтому видна только его вершина.
+Під водою 9/10 айсберга. Тому видно тільки його вершину.
+9/10 of an iceberg is under water. That is why only its top is seen.
+9/10 eines Eisbergs sind unter Wasser. Deshalb sieht man nur seine Spitze.
+
+Сталь в ртути
+Сталь у ртуті
+Steel in mercury
+Stahl in Quecksilber
+
+Даже сталь плавает, если жидкость ещё плотнее: у ртути 13 600 кг/м³.
+Навіть сталь плаває, якщо рідина ще густіша: у ртуті 13 600 кг/м³.
+Even steel floats if the liquid is denser still: mercury has 13 600 kg/m³.
+Selbst Stahl schwimmt, wenn die Flüssigkeit noch dichter ist: Quecksilber hat 13 600 kg/m³.
+
+Плотность тела
+Густина тіла
+Density of the body
+Dichte des Körpers
+
+Объём тела
+Об’єм тіла
+Volume of the body
+Volumen des Körpers
+
+л
+л
+L
+l
+
+Жидкость
+Рідина
+Liquid
+Flüssigkeit
+
+Масло
+Олія
+Oil
+Öl
+
+Вода
+Вода
+Water
+Wasser
+
+Ртуть
+Ртуть
+Mercury
+Quecksilber
+
+mg = {0} Н
+mg = {0} Н
+mg = {0} N
+mg = {0} N
+
+Fа = {0} Н
+Fа = {0} Н
+Fa = {0} N
+Fa = {0} N
+
+вытеснено
+витіснено
+displaced
+verdrängt
+
+{0} л
+{0} л
+{0} L
+{0} l
+
+тонет
+тоне
+sinks
+sinkt
+
+висит в любом месте
+висить у будь-якому місці
+hangs at any place
+schwebt an jeder Stelle
+
+плавает
+плаває
+floats
+schwimmt
+
+Вес тела
+Вага тіла
+Weight of the body
+Gewicht des Körpers
+
+Сила Архимеда
+Сила Архімеда
+Buoyant force
+Auftriebskraft
+
+Под жидкостью
+Під рідиною
+Under the liquid
+Unter der Flüssigkeit
+
+Тело
+Тіло
+Body
+Körper
+
+Вода течёт по трубе с узким местом. Воды проходит всюду поровну, поэтому в узком месте она бежит быстрее. А давление там меньше: это видно по высоте столбиков.
+Вода тече трубою з вузьким місцем. Води проходить усюди порівну, тому у вузькому місці вона біжить швидше. А тиск там менший: це видно за висотою стовпчиків.
+Water flows along a pipe with a narrow place. The same amount passes everywhere, so in the narrow place it runs faster. But the pressure there is smaller: the height of the columns shows it.
+Wasser fließt durch ein Rohr mit einer Engstelle. Überall fließt gleich viel, daher läuft es in der Engstelle schneller. Der Druck ist dort aber kleiner: Das sieht man an der Höhe der Säulen.
+
+На этом работают пульверизатор и карбюратор, а у крыла самолёта воздух сверху движется быстрее и давит слабее.
+На цьому працюють пульверизатор і карбюратор, а біля крила літака повітря зверху рухається швидше і тисне слабше.
+A spray bottle and a carburettor work on this, and above an aeroplane wing air moves faster and presses less.
+Darauf beruhen Zerstäuber und Vergaser, und über einem Flugzeugflügel bewegt sich die Luft schneller und drückt schwächer.
+
+Ровная труба
+Рівна труба
+Even pipe
+Gleichmäßiges Rohr
+
+Скорость везде одна, и столбики одинаковой высоты.
+Швидкість усюди одна, і стовпчики однакової висоти.
+The speed is the same everywhere, and the columns are of equal height.
+Die Geschwindigkeit ist überall gleich, und die Säulen sind gleich hoch.
+
+Сужение вдвое
+Звуження вдвічі
+Half as wide
+Halb so weit
+
+Площадь вчетверо меньше, скорость вчетверо больше: 6 м/с. Средний столбик резко упал.
+Площа вчетверо менша, швидкість учетверо більша: 6 м/с. Середній стовпчик різко впав.
+The area is four times smaller, the speed four times greater: 6 m/s. The middle column fell sharply.
+Die Fläche ist viermal kleiner, die Geschwindigkeit viermal größer: 6 m/s. Die mittlere Säule fiel stark.
+
+Медленная вода
+Повільна вода
+Slow water
+Langsames Wasser
+
+Давление падает как квадрат скорости, и при медленном потоке разницы почти не видно.
+Тиск падає як квадрат швидкості, і за повільного потоку різниці майже не видно.
+The pressure falls as the square of the speed, and in a slow flow the difference is hardly seen.
+Der Druck sinkt mit dem Quadrat der Geschwindigkeit, und bei langsamer Strömung sieht man kaum einen Unterschied.
+
+Скорость в широкой части
+Швидкість у широкій частині
+Speed in the wide part
+Geschwindigkeit im weiten Teil
+
+м/с
+м/с
+m/s
+m/s
+
+Диаметр узкого места
+Діаметр вузького місця
+Diameter of the narrow place
+Durchmesser der Engstelle
+
+{0} м/с
+{0} м/с
+{0} m/s
+{0} m/s
+
+Скорость в узком месте
+Швидкість у вузькому місці
+Speed in the narrow place
+Geschwindigkeit in der Engstelle
+
+Давление падает на
+Тиск падає на
+Pressure falls by
+Der Druck sinkt um
+
+Расход воды
+Витрата води
+Flow of water
+Wasserdurchfluss
+
+л/с
+л/с
+L/s
+l/s

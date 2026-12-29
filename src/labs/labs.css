@@ -1,0 +1,176 @@
+/* An experiment: the picture on the left, the knobs and the numbers on the right. */
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 23em;
+  gap: 1.2em 1.6em;
+  min-height: 0;
+  height: 100%;
+}
+
+.stage :is(h3, p) {
+  margin: 0;
+}
+
+.stage h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  color: color-mix(in srgb, var(--hue) 65%, #fff);
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.picture {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden auto;
+  scrollbar-color: var(--hue) #0000;
+  scrollbar-width: thin;
+}
+
+.picture canvas {
+  flex: none;
+  align-self: center;
+  width: min(100%, (100dvh - 21em) / 0.6);
+  aspect-ratio: 5 / 3;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: #020805;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--hue) 45%, #0000);
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.picture canvas[data-solid="true"] {
+  cursor: grab;
+}
+
+.picture .tools {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.picture .tools small {
+  flex: 1 1 10em;
+  color: #a9b8ae;
+  text-align: right;
+}
+
+.tries {
+  display: grid;
+  flex: none;
+  gap: 0.6em;
+}
+
+.tries > div:nth-child(2),
+.choice > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}
+
+.tries > [role="status"] {
+  min-height: 3em;
+}
+
+.tries > [role="status"]:not(:empty) {
+  padding: 0.7em 1em;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 18%, #0004);
+}
+
+.stage .key {
+  padding: 0.5em 0.9em;
+  font-size: 0.9em;
+}
+
+.stage .desk {
+  gap: 0.9em;
+  min-height: 0;
+  padding-right: 0.5em;
+}
+
+.stage .big {
+  flex: none;
+  padding: 0.1em 0.8em;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 20%, #0005);
+}
+
+.choice {
+  display: grid;
+  gap: 0.4em;
+}
+
+.desk .slider {
+  display: block;
+}
+
+.desk p {
+  font-size: 0.94em;
+}
+
+.panel.trial {
+  width: min(96vw, 84em);
+  height: 94dvh;
+  max-height: none;
+}
+
+.stage-box {
+  height: 100%;
+}
+
+.trial .inside {
+  overflow: hidden;
+}
+
+@media (max-width: 860px), (max-aspect-ratio: 1) {
+  /* The arrows and the way to the lesson stand under the title. */
+  .trial > header {
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+  }
+
+  .trial h2 {
+    grid-column: 1 / 4;
+  }
+
+  .trial .dismiss {
+    grid-area: 1 / 4;
+    align-self: start;
+  }
+
+  .panel.trial > header .key:not(.dismiss) {
+    justify-self: start;
+    width: auto;
+    margin-top: 0;
+    padding-inline: 0.9em;
+  }
+
+  .panel.trial > header .key span {
+    display: inline;
+  }
+
+  .stage {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .picture {
+    overflow: visible;
+  }
+
+  .picture canvas {
+    width: 100%;
+  }
+
+  .trial .inside {
+    overflow: hidden auto;
+  }
+}

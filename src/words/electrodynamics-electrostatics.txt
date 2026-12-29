@@ -1,0 +1,569 @@
+q = N e, \quad e = 1{,}6 \cdot 10^{-19}\ \text{Кл}
+q = N e, \quad e = 1{,}6 \cdot 10^{-19}\ \text{Кл}
+q = N e, \quad e = 1.6 \cdot 10^{-19}\ \text{C}
+q = N e, \quad e = 1{,}6 \cdot 10^{-19}\ \text{C}
+
+Поднеси заряженную палочку к шару. Электроны внутри металла сбегутся к ней или убегут от неё, и листочки внизу оттолкнутся друг от друга. Убери палочку без касания, и всё вернётся. А если коснуться, часть заряда останется на приборе.
+Піднеси заряджену паличку до кулі. Електрони всередині металу збіжаться до неї або втечуть від неї, і листочки внизу відштовхнуться один від одного. Прибери паличку без дотику, і все повернеться. А якщо торкнутися, частина заряду залишиться на приладі.
+Bring a charged rod near the ball. Electrons inside the metal run to it or away from it, and the leaves at the bottom repel each other. Take the rod away without touching, and everything comes back. But if you touch, part of the charge stays on the instrument.
+Halte einen geladenen Stab an die Kugel. Die Elektronen im Metall laufen zu ihm hin oder von ihm weg, und die Blättchen unten stoßen sich ab. Nimm den Stab ohne Berührung weg, und alles kehrt zurück. Berührst du aber, bleibt ein Teil der Ladung auf dem Gerät.
+
+Так электризуются волосы от расчёски и копится заряд в грозовом облаке. Прибор называется электроскоп.
+Так електризується волосся від гребінця і накопичується заряд у грозовій хмарі. Прилад називається електроскоп.
+This is how a comb electrifies hair and how charge gathers in a storm cloud. The instrument is called an electroscope.
+So laden sich Haare durch einen Kamm auf, und so sammelt sich Ladung in einer Gewitterwolke. Das Gerät heißt Elektroskop.
+
+Поднести
+Піднести
+Bring near
+Annähern
+
+Стекло заряжено плюсом и притянуло электроны вверх. Листочкам их не хватает, оба стали положительными и разошлись.
+Скло заряджене плюсом і притягнуло електрони вгору. Листочкам їх бракує, обидва стали позитивними і розійшлися.
+The glass has a plus charge and drew electrons up. The leaves lack them, both became positive and parted.
+Glas ist positiv geladen und zog Elektronen nach oben. Den Blättchen fehlen sie, beide wurden positiv und spreizten sich.
+
+Коснуться
+Торкнутися
+Touch
+Berühren
+
+Часть электронов перешла на палочку. Убери её ползунком: листочки останутся разведёнными.
+Частина електронів перейшла на паличку. Прибери її повзунком: листочки залишаться розведеними.
+Some of the electrons went over to the rod. Move it away with the slider: the leaves stay apart.
+Ein Teil der Elektronen ging auf den Stab über. Nimm ihn mit dem Regler weg: Die Blättchen bleiben gespreizt.
+
+Эбонит
+Ебоніт
+Ebonite
+Hartgummi
+
+Эбонит отдаёт лишние электроны. Листочки снова расходятся, хотя знак заряда другой.
+Ебоніт віддає зайві електрони. Листочки знову розходяться, хоча знак заряду інший.
+Ebonite gives away extra electrons. The leaves part again, though the sign of the charge is different.
+Hartgummi gibt überzählige Elektronen ab. Die Blättchen spreizen sich wieder, obwohl das Vorzeichen anders ist.
+
+Палочка
+Паличка
+Rod
+Stab
+
+Стекло (+)
+Скло (+)
+Glass (+)
+Glas (+)
+
+Эбонит (−)
+Ебоніт (−)
+Ebonite (−)
+Hartgummi (−)
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+см
+см
+cm
+cm
+
+Заряд прибора
+Заряд приладу
+Charge of the instrument
+Ladung des Geräts
+
+нКл
+нКл
+nC
+nC
+
+Не хватает электронов
+Бракує електронів
+Electrons lacking
+Fehlende Elektronen
+
+Лишних электронов
+Зайвих електронів
+Extra electrons
+Überzählige Elektronen
+
+Листочки
+Листочки
+Leaves
+Blättchen
+
+разошлись на {0}
+розійшлися на {0}
+parted by {0}
+gespreizt um {0}
+
+висят прямо
+висять прямо
+hang straight
+hängen gerade
+
+Заряды одного знака отталкиваются, разных знаков – притягиваются. Силы всегда равны и направлены навстречу или в разные стороны. Подвинь заряд ближе вдвое, и сила вырастет вчетверо.
+Заряди одного знака відштовхуються, різних знаків – притягуються. Сили завжди рівні й напрямлені назустріч або в різні боки. Посунь заряд удвічі ближче, і сила зросте вчетверо.
+Charges of the same sign repel, of different signs attract. The forces are always equal and point towards each other or apart. Move a charge twice as near, and the force grows four times.
+Ladungen gleichen Vorzeichens stoßen sich ab, verschiedenen Vorzeichens ziehen sich an. Die Kräfte sind immer gleich groß und zeigen zueinander oder voneinander weg. Rücke eine Ladung doppelt so nah, und die Kraft wächst auf das Vierfache.
+
+Этой силой держатся атомы и молекулы, а порошок в принтере прилипает к бумаге.
+Цією силою тримаються атоми і молекули, а порошок у принтері прилипає до паперу.
+This force holds atoms and molecules together, and makes the powder in a printer stick to paper.
+Diese Kraft hält Atome und Moleküle zusammen, und das Pulver im Drucker haftet durch sie am Papier.
+
+10 см
+10 см
+10 cm
+10 cm
+
+Заряды по 3 мкКл на расстоянии 10 см тянутся с силой 8 Н, как груз 800 г.
+Заряди по 3 мкКл на відстані 10 см тягнуться із силою 8 Н, як вантаж 800 г.
+Charges of 3 μC at a distance of 10 cm pull with a force of 8 N, like a load of 800 g.
+Ladungen von je 3 μC ziehen sich in 10 cm Abstand mit 8 N an, wie eine Last von 800 g.
+
+Вдвое ближе
+Удвічі ближче
+Twice as near
+Doppelt so nah
+
+Расстояние вдвое меньше, сила вчетверо больше: 32 Н.
+Відстань удвічі менша, сила вчетверо більша: 32 Н.
+The distance is half as great, the force four times greater: 32 N.
+Der Abstand ist halb so groß, die Kraft viermal so groß: 32 N.
+
+Опустить в воду
+Опустити у воду
+Put into water
+In Wasser tauchen
+
+Молекулы воды заслоняют заряды, и сила падает в 81 раз. Поэтому соль в воде распадается на ионы.
+Молекули води заступають заряди, і сила падає у 81 раз. Тому сіль у воді розпадається на йони.
+Water molecules screen the charges, and the force falls 81 times. So salt breaks up into ions in water.
+Wassermoleküle schirmen die Ladungen ab, und die Kraft sinkt auf ein 81stel. Deshalb zerfällt Salz in Wasser in Ionen.
+
+Левый заряд
+Лівий заряд
+Left charge
+Linke Ladung
+
+мкКл
+мкКл
+μC
+μC
+
+Правый заряд
+Правий заряд
+Right charge
+Rechte Ladung
+
+Среда
+Середовище
+Medium
+Medium
+
+Воздух
+Повітря
+Air
+Luft
+
+Масло
+Олія
+Oil
+Öl
+
+Вода
+Вода
+Water
+Wasser
+
+Н
+Н
+N
+N
+
+{0} см
+{0} см
+{0} cm
+{0} cm
+
+r, см
+r, см
+r, cm
+r, cm
+
+F, Н
+F, Н
+F, N
+F, N
+
+Сила
+Сила
+Force
+Kraft
+
+Заряды
+Заряди
+Charges
+Ladungen
+
+отталкиваются
+відштовхуються
+repel
+stoßen sich ab
+
+притягиваются
+притягуються
+attract
+ziehen sich an
+
+не действуют
+не діють
+do not act
+wirken nicht
+
+Среда ослабляет
+Середовище послаблює
+The medium weakens it
+Das Medium schwächt
+
+Заряд меняет пространство вокруг себя: в каждой точке появляется поле. Линии показывают, куда оно толкнёт положительный заряд, а их густота – насколько сильно. Перетащи маленький пробный заряд и посмотри на стрелку.
+Заряд змінює простір навколо себе: у кожній точці з’являється поле. Лінії показують, куди воно штовхне позитивний заряд, а їхня густота – наскільки сильно. Перетягни маленький пробний заряд і подивися на стрілку.
+A charge changes the space around it: a field appears at every point. The lines show where it pushes a positive charge, and their density shows how hard. Drag the small test charge and look at the arrow.
+Eine Ladung verändert den Raum um sich: In jedem Punkt entsteht ein Feld. Die Linien zeigen, wohin es eine positive Ladung schiebt, ihre Dichte, wie stark. Ziehe die kleine Probeladung und sieh auf den Pfeil.
+
+По картине поля проектируют молниеотводы, конденсаторы и кардиографы: сердце тоже создаёт поле.
+За картиною поля проєктують блискавковідводи, конденсатори і кардіографи: серце теж створює поле.
+Pictures of fields are used to design lightning rods, capacitors and cardiographs: the heart makes a field too.
+Mit Feldbildern entwirft man Blitzableiter, Kondensatoren und EKG-Geräte: Auch das Herz erzeugt ein Feld.
+
+Диполь
+Диполь
+Dipole
+Dipol
+
+Линии выходят из плюса и входят в минус. Между зарядами поле самое сильное.
+Лінії виходять із плюса і входять у мінус. Між зарядами поле найсильніше.
+The lines leave the plus and enter the minus. The field is strongest between the charges.
+Die Linien treten aus dem Plus aus und in das Minus ein. Zwischen den Ladungen ist das Feld am stärksten.
+
+Два плюса
+Два плюси
+Two pluses
+Zwei Plus
+
+Ровно посередине поля двух зарядов гасят друг друга: на пробный заряд сила не действует.
+Рівно посередині поля двох зарядів гасять одне одного: на пробний заряд сила не діє.
+Exactly in the middle the fields of the two charges cancel: no force acts on the test charge.
+Genau in der Mitte löschen sich die Felder beider Ladungen aus: Auf die Probeladung wirkt keine Kraft.
+
+Неравные
+Нерівні
+Unequal
+Ungleiche
+
+Из большого плюса линий выходит вчетверо больше, чем входит в минус. Остальные уходят вдаль.
+Із великого плюса ліній виходить учетверо більше, ніж входить у мінус. Решта йдуть удалечінь.
+Four times more lines leave the large plus than enter the minus. The others go off into the distance.
+Aus dem großen Plus treten viermal mehr Linien aus, als in das Minus eintreten. Die übrigen gehen in die Ferne.
+
+Проба вправо
+Проба праворуч
+Test charge right
+Probe rechts
+
+Проба вверх
+Проба вгору
+Test charge up
+Probe hoch
+
+Напряжённость
+Напруженість
+Field strength
+Feldstärke
+
+В/м
+В/м
+V/m
+V/m
+
+Сила на 1 нКл
+Сила на 1 нКл
+Force on 1 nC
+Kraft auf 1 nC
+
+нН
+нН
+nN
+nN
+
+Потенциал в точке
+Потенціал у точці
+Potential at the point
+Potential im Punkt
+
+В
+В
+V
+V
+
+Здесь высота – это потенциал. Плюс поднимает гору, минус продавливает яму. Положительный заряд скатывается с горы в яму, как шарик, и перепад высот между двумя точками – это напряжение. Картинку можно вращать.
+Тут висота – це потенціал. Плюс піднімає гору, мінус продавлює яму. Позитивний заряд скочується з гори в яму, як кулька, і перепад висот між двома точками – це напруга. Картинку можна обертати.
+Height here is potential. A plus raises a hill, a minus presses a pit. A positive charge rolls down from the hill into the pit like a ball, and the difference in height between two points is the voltage. The picture can be turned.
+Hier ist die Höhe das Potential. Plus hebt einen Berg, Minus drückt eine Grube ein. Eine positive Ladung rollt wie eine Kugel vom Berg in die Grube, und der Höhenunterschied zweier Punkte ist die Spannung. Das Bild kann man drehen.
+
+Батарейка создаёт такой перепад и гонит по нему заряды. Поэтому говорят о напряжении между двумя точками.
+Батарейка створює такий перепад і жене ним заряди. Тому говорять про напругу між двома точками.
+A battery makes such a difference and drives charges along it. That is why people speak of the voltage between two points.
+Eine Batterie schafft einen solchen Unterschied und treibt Ladungen daran entlang. Deshalb spricht man von der Spannung zwischen zwei Punkten.
+
+Гора и яма
+Гора і яма
+Hill and pit
+Berg und Grube
+
+Шарик скатывается с плюса прямо в минус. Поле делает над ним работу.
+Кулька скочується з плюса просто в мінус. Поле виконує над нею роботу.
+The ball rolls from the plus straight into the minus. The field does work on it.
+Die Kugel rollt vom Plus direkt ins Minus. Das Feld verrichtet an ihr Arbeit.
+
+Две горы
+Дві гори
+Two hills
+Zwei Berge
+
+Между горами перевал: туда можно закатиться, но удержаться трудно.
+Між горами перевал: туди можна закотитися, але втриматися важко.
+There is a pass between the hills: one can roll there, but it is hard to stay.
+Zwischen den Bergen ist ein Pass: Man kann hinrollen, aber sich schwer halten.
+
+Одна яма
+Одна яма
+One pit
+Eine Grube
+
+Шарик падает в яму со всех сторон. Так ядро удерживало бы заряд другого знака.
+Кулька падає в яму з усіх боків. Так ядро утримувало б заряд іншого знака.
+The ball falls into the pit from all sides. In this way a nucleus would hold a charge of the other sign.
+Die Kugel fällt von allen Seiten in die Grube. So hielte ein Kern eine Ladung anderen Vorzeichens.
+
+Потенциал под шариком
+Потенціал під кулькою
+Potential under the ball
+Potential unter der Kugel
+
+Гора
+Гора
+Hill
+Berg
+
+Справа
+Праворуч
+On the right
+Rechts
+
+Напряжение между зарядами
+Напруга між зарядами
+Voltage between the charges
+Spannung zwischen den Ladungen
+
+Батарея перегоняет электроны с одной пластины на другую. Заряды притягиваются через зазор и не могут уйти. Чем больше пластины, чем ближе они и чем лучше прокладка, тем больше заряда помещается.
+Батарея переганяє електрони з однієї пластини на іншу. Заряди притягуються через проміжок і не можуть піти. Чим більші пластини, чим ближче вони і чим краща прокладка, тим більше заряду вміщується.
+A battery drives electrons from one plate to the other. The charges attract each other across the gap and cannot leave. The larger the plates, the nearer they are and the better the layer between them, the more charge fits in.
+Die Batterie pumpt Elektronen von einer Platte auf die andere. Die Ladungen ziehen sich über den Spalt an und können nicht weg. Je größer die Platten, je näher sie sind und je besser die Zwischenschicht, desto mehr Ladung passt hinein.
+
+Конденсатор мгновенно отдаёт запас: на нём работают вспышка фотоаппарата, дефибриллятор и сенсорный экран.
+Конденсатор миттєво віддає запас: на ньому працюють спалах фотоапарата, дефібрилятор і сенсорний екран.
+A capacitor gives up its store in an instant: a camera flash, a defibrillator and a touch screen work on it.
+Ein Kondensator gibt seinen Vorrat sofort ab: Damit arbeiten Fotoblitz, Defibrillator und Touchscreen.
+
+Ёмкость всего 44 пФ. Между пластинами только воздух.
+Ємність усього 44 пФ. Між пластинами тільки повітря.
+The capacitance is only 44 pF. There is only air between the plates.
+Die Kapazität ist nur 44 pF. Zwischen den Platten ist nur Luft.
+
+Вставить стекло
+Вставити скло
+Put in glass
+Glas einsetzen
+
+Молекулы стекла поворачиваются и частично гасят поле. Батарея досылает ещё заряд: ёмкость в 7 раз больше.
+Молекули скла повертаються і частково гасять поле. Батарея досилає ще заряд: ємність у 7 разів більша.
+The molecules of glass turn and partly cancel the field. The battery sends more charge: the capacitance is 7 times greater.
+Die Glasmoleküle drehen sich und löschen das Feld teilweise aus. Die Batterie schickt Ladung nach: Die Kapazität ist 7-mal größer.
+
+Сблизить
+Зблизити
+Bring closer
+Annähern
+
+Зазор вчетверо меньше, ёмкость вчетверо больше.
+Проміжок учетверо менший, ємність учетверо більша.
+The gap is four times smaller, the capacitance four times greater.
+Der Spalt ist viermal kleiner, die Kapazität viermal größer.
+
+Площадь пластин
+Площа пластин
+Area of the plates
+Plattenfläche
+
+см²
+см²
+cm²
+cm²
+
+мм
+мм
+mm
+mm
+
+Между ними
+Між ними
+Between them
+Dazwischen
+
+Бумага
+Папір
+Paper
+Papier
+
+Стекло
+Скло
+Glass
+Glas
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+{0} В
+{0} В
+{0} V
+{0} V
+
+{0} мм
+{0} мм
+{0} mm
+{0} mm
+
+Ёмкость
+Ємність
+Capacitance
+Kapazität
+
+пФ
+пФ
+pF
+pF
+
+Заряд
+Заряд
+Charge
+Ladung
+
+Энергия
+Енергія
+Energy
+Energie
+
+мкДж
+мкДж
+μJ
+μJ
+
+Поле внутри
+Поле всередині
+Field inside
+Feld im Inneren
+
+кВ/м
+кВ/м
+kV/m
+kV/m
+
+Уровень жидкости – это напряжение, ширина сосуда – ёмкость, а количество жидкости – заряд. Параллельно напряжение одинаковое, и заряды складываются. Последовательно заряды одинаковы, а напряжение делится.
+Рівень рідини – це напруга, ширина посудини – ємність, а кількість рідини – заряд. Паралельно напруга однакова, і заряди додаються. Послідовно заряди однакові, а напруга ділиться.
+The level of the liquid is the voltage, the width of the vessel is the capacitance, and the amount of liquid is the charge. In parallel the voltage is the same, and the charges add up. In series the charges are the same, and the voltage is shared.
+Der Flüssigkeitsstand ist die Spannung, die Breite des Gefäßes die Kapazität und die Flüssigkeitsmenge die Ladung. Parallel ist die Spannung gleich, und die Ladungen addieren sich. In Reihe sind die Ladungen gleich, und die Spannung teilt sich.
+
+Параллельно соединяют, чтобы запасти больше заряда, последовательно – чтобы выдержать большее напряжение.
+Паралельно з’єднують, щоб запасти більше заряду, послідовно – щоб витримати більшу напругу.
+Capacitors are joined in parallel to store more charge, in series to withstand a higher voltage.
+Parallel schaltet man, um mehr Ladung zu speichern, in Reihe, um höhere Spannung auszuhalten.
+
+Параллельно
+Паралельно
+In parallel
+Parallel
+
+Напряжение у обоих 12 В, общая ёмкость 6 мкФ: как один большой конденсатор.
+Напруга в обох 12 В, загальна ємність 6 мкФ: як один великий конденсатор.
+Both have a voltage of 12 V, the total capacitance is 6 μF: like one large capacitor.
+Beide haben 12 V, die Gesamtkapazität ist 6 μF: wie ein großer Kondensator.
+
+Последовательно
+Послідовно
+In series
+In Reihe
+
+Ёмкость меньше самой маленькой: 1,33 мкФ. На меньшем конденсаторе напряжение больше, 8 В против 4.
+Ємність менша за найменшу: 1,33 мкФ. На меншому конденсаторі напруга більша, 8 В проти 4.
+The capacitance is less than the smallest one: 1.33 μF. The smaller capacitor has the greater voltage, 8 V against 4.
+Die Kapazität ist kleiner als die kleinste: 1,33 μF. Am kleineren Kondensator ist die Spannung größer, 8 V gegen 4.
+
+Одинаковые
+Однакові
+Equal ones
+Gleiche
+
+Два одинаковых подряд: ёмкость вдвое меньше, и напряжение делится поровну.
+Два однакові поспіль: ємність удвічі менша, і напруга ділиться порівну.
+Two equal ones in a row: the capacitance is half as great, and the voltage is shared equally.
+Zwei gleiche hintereinander: Die Kapazität ist halb so groß, und die Spannung teilt sich gleich auf.
+
+мкФ
+мкФ
+μF
+μF
+
+Соединение
+З’єднання
+Connection
+Schaltung
+
+{0} мкФ
+{0} мкФ
+{0} μF
+{0} μF
+
+высота = напряжение, площадь = заряд
+висота = напруга, площа = заряд
+height = voltage, area = charge
+Höhe = Spannung, Fläche = Ladung
+
+Общая ёмкость
+Загальна ємність
+Total capacitance
+Gesamtkapazität
+
+Общий заряд
+Загальний заряд
+Total charge
+Gesamtladung
+
+{0} и {1} мкКл
+{0} і {1} мкКл
+{0} and {1} μC
+{0} und {1} μC
+
+Напряжения
+Напруги
+Voltages
+Spannungen
+
+{0} и {1} В
+{0} і {1} В
+{0} and {1} V
+{0} und {1} V

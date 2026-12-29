@@ -1,0 +1,419 @@
+Газ давит на стенки потому, что молекулы в них бьют. Каждый удар вспыхивает. Прибор справа считает настоящие удары на картинке: добавь молекул, нагрей газ или сожми сосуд, и ударов станет больше.
+Газ тисне на стінки тому, що молекули в них б’ють. Кожен удар спалахує. Прилад праворуч рахує справжні удари на картинці: додай молекул, нагрій газ або стисни посудину, і ударів стане більше.
+A gas presses on the walls because molecules hit them. Every hit flashes. The gauge on the right counts the real hits in the picture: add molecules, heat the gas or squeeze the vessel, and there will be more hits.
+Ein Gas drückt auf die Wände, weil Moleküle gegen sie stoßen. Jeder Stoß blitzt auf. Das Gerät rechts zählt die echten Stöße im Bild: Füge Moleküle hinzu, erhitze das Gas oder drücke das Gefäß zusammen, und es werden mehr Stöße.
+
+Так формула для невидимых молекул объясняет давление, которое мы измеряем обычным манометром.
+Так формула для невидимих молекул пояснює тиск, який ми вимірюємо звичайним манометром.
+So a formula for invisible molecules explains the pressure that we measure with an ordinary gauge.
+So erklärt eine Formel für unsichtbare Moleküle den Druck, den wir mit einem gewöhnlichen Manometer messen.
+
+Вдвое больше молекул
+Удвічі більше молекул
+Twice the molecules
+Doppelt so viele Moleküle
+
+Ударов вдвое больше, и давление тоже вдвое больше.
+Ударів удвічі більше, і тиск теж удвічі більший.
+There are twice as many hits, and the pressure is twice as great too.
+Es gibt doppelt so viele Stöße, und der Druck ist auch doppelt so groß.
+
+Вдвое горячее
+Удвічі гарячіше
+Twice as hot
+Doppelt so heiß
+
+Молекулы быстрее: они и бьют сильнее, и прилетают чаще. Поэтому давление растёт как квадрат скорости.
+Молекули швидші: вони і б’ють сильніше, і прилітають частіше. Тому тиск зростає як квадрат швидкості.
+The molecules are faster: they hit harder and come more often. So the pressure grows as the square of the speed.
+Die Moleküle sind schneller: Sie stoßen stärker und kommen öfter an. Deshalb wächst der Druck mit dem Quadrat der Geschwindigkeit.
+
+Сжать вдвое
+Стиснути вдвічі
+Squeeze to half
+Auf die Hälfte pressen
+
+Молекул столько же, но места меньше, до стенки ближе, и удары чаще.
+Молекул стільки ж, але місця менше, до стінки ближче, і удари частіші.
+There are as many molecules, but less room, the wall is nearer, and hits are more frequent.
+Es sind gleich viele Moleküle, aber weniger Platz, die Wand ist näher, und Stöße sind häufiger.
+
+Число молекул
+Кількість молекул
+Number of molecules
+Zahl der Moleküle
+
+Температура
+Температура
+Temperature
+Temperatur
+
+К
+К
+K
+K
+
+Объём
+Об’єм
+Volume
+Volumen
+
+кПа
+кПа
+kPa
+kPa
+
+по ударам
+за ударами
+by the hits
+nach Stößen
+
+по формуле
+за формулою
+by the formula
+nach Formel
+
+Давление по формуле
+Тиск за формулою
+Pressure by the formula
+Druck nach Formel
+
+Молекул в объёме
+Молекул в об’ємі
+Molecules in the volume
+Moleküle im Volumen
+
+{0} от начального
+{0} від початкового
+{0} of the initial
+{0} vom Anfangswert
+
+Средняя скорость
+Середня швидкість
+Average speed
+Mittlere Geschwindigkeit
+
+{0} от начальной
+{0} від початкової
+{0} of the initial
+{0} vom Anfangswert
+
+В газе есть и медленные, и быстрые молекулы. График показывает, сколько каких. При нагреве горб сдвигается вправо и расползается: быстрых становится больше. Лёгкие молекулы летают быстрее тяжёлых.
+У газі є і повільні, і швидкі молекули. Графік показує, скільки яких. Під час нагрівання горб зсувається вправо і розповзається: швидких стає більше. Легкі молекули літають швидше за важкі.
+A gas has both slow and fast molecules. The graph shows how many of each. On heating the hump moves right and spreads out: there are more fast ones. Light molecules fly faster than heavy ones.
+In einem Gas gibt es langsame und schnelle Moleküle. Der Graph zeigt, wie viele von welchen. Beim Erhitzen rückt der Buckel nach rechts und wird breiter: Es gibt mehr schnelle. Leichte Moleküle fliegen schneller als schwere.
+
+Водород улетел из атмосферы Земли именно потому, что его самые быстрые молекулы обгоняют притяжение.
+Водень полетів з атмосфери Землі саме тому, що його найшвидші молекули долають притягання.
+Hydrogen has left the Earth’s atmosphere just because its fastest molecules overcome the attraction.
+Wasserstoff entwich aus der Erdatmosphäre gerade deshalb, weil seine schnellsten Moleküle die Anziehung überwinden.
+
+Водород
+Водень
+Hydrogen
+Wasserstoff
+
+Самые лёгкие молекулы: почти 2 км/с при комнатной температуре.
+Найлегші молекули: майже 2 км/с за кімнатної температури.
+The lightest molecules: almost 2 km/s at room temperature.
+Die leichtesten Moleküle: fast 2 km/s bei Zimmertemperatur.
+
+Углекислый газ
+Вуглекислий газ
+Carbon dioxide
+Kohlendioxid
+
+Молекула в 22 раза тяжелее водорода, поэтому медленнее в √22 ≈ 4,7 раза.
+Молекула у 22 рази важча за водень, тому повільніша в √22 ≈ 4,7 раза.
+The molecule is 22 times heavier than hydrogen, so it is √22 ≈ 4.7 times slower.
+Das Molekül ist 22-mal schwerer als Wasserstoff, daher √22 ≈ 4,7-mal langsamer.
+
+Горячий кислород
+Гарячий кисень
+Hot oxygen
+Heißer Sauerstoff
+
+Температура вчетверо выше, скорость вдвое больше.
+Температура вчетверо вища, швидкість удвічі більша.
+The temperature is four times higher, the speed twice as great.
+Die Temperatur ist viermal höher, die Geschwindigkeit doppelt so groß.
+
+Газ
+Газ
+Gas
+Gas
+
+v, м/с
+v, м/с
+v, m/s
+v, m/s
+
+доля молекул
+частка молекул
+share of molecules
+Anteil der Moleküle
+
+средняя {0} м/с
+середня {0} м/с
+mean {0} m/s
+Mittel {0} m/s
+
+м/с
+м/с
+m/s
+m/s
+
+Больше всего молекул со скоростью
+Найбільше молекул зі швидкістю
+Most molecules have the speed
+Die meisten Moleküle haben
+
+Молярная масса
+Молярна маса
+Molar mass
+Molare Masse
+
+г/моль
+г/моль
+g/mol
+g/mol
+
+Три величины газа связаны одной формулой. Меняй температуру, объём и количество газа, а давление подстроится само. Поршень можно тянуть мышкой.
+Три величини газу пов’язані однією формулою. Змінюй температуру, об’єм і кількість газу, а тиск підлаштується сам. Поршень можна тягнути мишкою.
+Three quantities of a gas are linked by one formula. Change the temperature, volume and amount of gas, and the pressure adjusts itself. The piston can be pulled with the mouse.
+Drei Größen eines Gases sind durch eine Formel verbunden. Ändere Temperatur, Volumen und Gasmenge, und der Druck stellt sich selbst ein. Den Kolben kann man mit der Maus ziehen.
+
+По этому уравнению считают, сколько газа в баллоне и насколько поднимется давление в шине на жаре.
+За цим рівнянням рахують, скільки газу в балоні і наскільки підніметься тиск у шині на спеці.
+This equation shows how much gas is in a cylinder and how much the pressure in a tyre rises in the heat.
+Mit dieser Gleichung berechnet man, wie viel Gas in einer Flasche ist und wie stark der Reifendruck bei Hitze steigt.
+
+Нормальные условия
+Нормальні умови
+Standard conditions
+Normbedingungen
+
+Один моль любого газа при 0 °C и обычном давлении занимает 22,4 литра.
+Один моль будь-якого газу за 0 °C і звичайного тиску займає 22,4 літра.
+One mole of any gas at 0 °C and ordinary pressure takes up 22.4 litres.
+Ein Mol eines beliebigen Gases nimmt bei 0 °C und gewöhnlichem Druck 22,4 Liter ein.
+
+Сжать
+Стиснути
+Compress
+Zusammendrücken
+
+Объём вдвое меньше, давление вдвое больше.
+Об’єм удвічі менший, тиск удвічі більший.
+The volume is half as great, the pressure twice as great.
+Das Volumen ist halb so groß, der Druck doppelt so groß.
+
+Накачать
+Накачати
+Pump up
+Aufpumpen
+
+Газа вдвое больше в том же объёме, и давление удвоилось. Так накачивают колесо.
+Газу вдвічі більше в тому самому об’ємі, і тиск подвоївся. Так накачують колесо.
+There is twice as much gas in the same volume, and the pressure doubled. This is how a tyre is pumped up.
+Im selben Volumen ist doppelt so viel Gas, und der Druck verdoppelte sich. So pumpt man einen Reifen auf.
+
+л
+л
+L
+l
+
+Количество
+Кількість
+Amount
+Menge
+
+моль
+моль
+mole
+Mol
+
+V, л
+V, л
+V, L
+V, l
+
+p, кПа
+p, кПа
+p, kPa
+p, kPa
+
+Давление
+Тиск
+Pressure
+Druck
+
+Дж
+Дж
+J
+J
+
+Газ медленно сжимают, и он успевает отдавать тепло, поэтому температура не меняется. Молекулы летают с прежней скоростью, но до стенок им ближе, и давление растёт.
+Газ повільно стискають, і він устигає віддавати тепло, тому температура не змінюється. Молекули літають із тією самою швидкістю, але до стінок їм ближче, і тиск зростає.
+The gas is compressed slowly and has time to give off heat, so the temperature does not change. The molecules fly at the same speed, but the walls are nearer, and the pressure grows.
+Das Gas wird langsam zusammengedrückt und kann Wärme abgeben, daher ändert sich die Temperatur nicht. Die Moleküle fliegen gleich schnell, aber die Wände sind näher, und der Druck wächst.
+
+По закону Бойля – Мариотта работают насос, шприц и наши лёгкие.
+За законом Бойля – Маріотта працюють насос, шприц і наші легені.
+A pump, a syringe and our lungs work by Boyle’s law.
+Nach dem Gesetz von Boyle und Mariotte arbeiten Pumpe, Spritze und unsere Lunge.
+
+Вдвое меньше
+Удвічі меншою
+Half as great
+Halb so groß
+
+Объём уменьшился вдвое, давление ровно вдвое выросло: произведение то же.
+Об’єм зменшився вдвічі, тиск рівно вдвічі зріс: добуток той самий.
+The volume became half as great, the pressure grew exactly twice: the product is the same.
+Das Volumen halbierte sich, der Druck verdoppelte sich genau: Das Produkt ist dasselbe.
+
+Расширить
+Розширити
+Expand
+Ausdehnen
+
+Втрое больше места, чем при 12 литрах: давление втрое меньше.
+Утричі більше місця, ніж за 12 літрів: тиск утричі менший.
+Three times more room than at 12 litres: the pressure is three times smaller.
+Dreimal mehr Platz als bei 12 Litern: Der Druck ist dreimal kleiner.
+
+Горячая изотерма
+Гаряча ізотерма
+Hot isotherm
+Heiße Isotherme
+
+При большей температуре кривая проходит выше: каждое произведение pV вдвое больше.
+За більшої температури крива проходить вище: кожен добуток pV удвічі більший.
+At a higher temperature the curve goes higher: each product pV is twice as great.
+Bei höherer Temperatur verläuft die Kurve höher: Jedes Produkt pV ist doppelt so groß.
+
+Произведение pV
+Добуток pV
+Product pV
+Produkt pV
+
+Поршень свободно ходит вверх и вниз, а сверху на нём всегда один и тот же груз. Газ нагревают, молекулы бьют сильнее и поднимают поршень, пока давление снова не сравняется с внешним.
+Поршень вільно ходить угору і вниз, а зверху на ньому завжди той самий вантаж. Газ нагрівають, молекули б’ють сильніше і піднімають поршень, поки тиск знову не зрівняється із зовнішнім.
+The piston moves freely up and down, and the load on top of it is always the same. The gas is heated, the molecules hit harder and lift the piston until the pressure equals the external one again.
+Der Kolben bewegt sich frei auf und ab, und die Last auf ihm ist immer dieselbe. Das Gas wird erhitzt, die Moleküle stoßen stärker und heben den Kolben, bis der Druck wieder gleich dem äußeren ist.
+
+Нагретый воздух занимает больше места и становится легче. Поэтому летает воздушный шар.
+Нагріте повітря займає більше місця і стає легшим. Тому літає повітряна куля.
+Heated air takes up more room and becomes lighter. That is why a hot-air balloon flies.
+Erwärmte Luft nimmt mehr Platz ein und wird leichter. Deshalb fliegt ein Heißluftballon.
+
+Нагреть вдвое
+Нагріти вдвічі
+Heat to twice
+Doppelt so heiß
+
+Было 300 К, стало 600 К: объём тоже удвоился. На графике это прямая через ноль.
+Було 300 К, стало 600 К: об’єм теж подвоївся. На графіку це пряма через нуль.
+It was 300 K and became 600 K: the volume doubled too. On the graph this is a straight line through zero.
+Es waren 300 K, jetzt sind es 600 K: Auch das Volumen verdoppelte sich. Im Graphen ist das eine Gerade durch null.
+
+Охладить
+Охолодити
+Cool
+Abkühlen
+
+Вдвое холоднее – вдвое меньше места.
+Удвічі холодніше – удвічі менше місця.
+Twice as cold means half the room.
+Halb so warm heißt halb so viel Platz.
+
+Больше груза
+Більше вантажу
+More load
+Mehr Last
+
+Давление больше, прямая идёт ниже, но всё равно выходит из нуля.
+Тиск більший, пряма йде нижче, але все одно виходить із нуля.
+The pressure is greater, the line goes lower, but it still starts from zero.
+Der Druck ist größer, die Gerade verläuft tiefer, beginnt aber immer noch bei null.
+
+Грузов на поршне
+Вантажів на поршні
+Loads on the piston
+Lasten auf dem Kolben
+
+охлаждение
+охолодження
+cooling
+Abkühlung
+
+T, К
+T, К
+T, K
+T, K
+
+мл/К
+мл/К
+mL/K
+ml/K
+
+Давление не меняется
+Тиск не змінюється
+The pressure does not change
+Der Druck ändert sich nicht
+
+Крышка заперта, объём измениться не может. При нагреве молекулы бьют чаще и сильнее, и всё уходит в рост давления. Стрелка ползёт вверх ровно пропорционально кельвинам.
+Кришка замкнена, об’єм змінитися не може. Під час нагрівання молекули б’ють частіше і сильніше, і все йде в зростання тиску. Стрілка повзе вгору точно пропорційно кельвінам.
+The lid is locked, the volume cannot change. On heating the molecules hit more often and harder, and everything goes into a rise of pressure. The needle creeps up exactly in proportion to kelvins.
+Der Deckel ist verriegelt, das Volumen kann sich nicht ändern. Beim Erhitzen stoßen die Moleküle öfter und stärker, und alles geht in den Druck. Der Zeiger steigt genau proportional zu den Kelvin.
+
+Поэтому баллончики нельзя греть, а давление в шинах проверяют на холодных колёсах.
+Тому балончики не можна гріти, а тиск у шинах перевіряють на холодних колесах.
+So spray cans must not be heated, and tyre pressure is checked on cold wheels.
+Deshalb darf man Spraydosen nicht erhitzen, und den Reifendruck prüft man an kalten Rädern.
+
+Баллончик у костра
+Балончик біля багаття
+Spray can by a fire
+Spraydose am Feuer
+
+Температура вдвое выше комнатной в кельвинах, и давление вдвое больше. Стенки могут не выдержать.
+Температура вдвічі вища за кімнатну в кельвінах, і тиск удвічі більший. Стінки можуть не витримати.
+The temperature in kelvins is twice that of the room, and the pressure is twice as great. The walls may not hold.
+Die Temperatur in Kelvin ist doppelt so hoch wie im Zimmer und der Druck doppelt so groß. Die Wände halten vielleicht nicht.
+
+На морозе
+На морозі
+In the frost
+Im Frost
+
+При −33 °C давление упало на пятую часть. Зимой шины приходится подкачивать.
+За −33 °C тиск упав на п’яту частину. Узимку шини доводиться підкачувати.
+At −33 °C the pressure fell by a fifth. In winter tyres have to be pumped up.
+Bei −33 °C sank der Druck um ein Fünftel. Im Winter muss man Reifen nachpumpen.
+
+Тесный сосуд
+Тісна посудина
+Tight vessel
+Enges Gefäß
+
+Того же газа в меньшем объёме: прямая круче, давление растёт быстрее.
+Того самого газу в меншому об’ємі: пряма крутіша, тиск зростає швидше.
+The same gas in a smaller volume: the line is steeper, the pressure grows faster.
+Dasselbe Gas in kleinerem Volumen: Die Gerade ist steiler, der Druck wächst schneller.
+
+Объём сосуда
+Об’єм посудини
+Volume of the vessel
+Volumen des Gefäßes
+
+Па/К
+Па/К
+Pa/K
+Pa/K
+
+Объём не меняется
+Об’єм не змінюється
+The volume does not change
+Das Volumen ändert sich nicht

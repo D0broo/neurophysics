@@ -1,0 +1,554 @@
+Луна
+Місяць
+Moon
+Mond
+
+Марс
+Марс
+Mars
+Mars
+
+Земля
+Земля
+Earth
+Erde
+
+Юпитер
+Юпітер
+Jupiter
+Jupiter
+
+Турист идёт по маршруту. Зелёный след – это путь, он только растёт. Золотая стрелка – перемещение: она всегда соединяет начало прямо с тем местом, где турист сейчас.
+Турист іде за маршрутом. Зелений слід – це шлях, він тільки зростає. Золота стрілка – переміщення: вона завжди з’єднує початок просто з тим місцем, де турист зараз.
+A hiker follows a route. The green trail is the path, it only grows. The golden arrow is the displacement: it always joins the start straight to the place where the hiker is now.
+Jemand wandert eine Route entlang. Die grüne Spur ist der Weg, sie wächst nur. Der goldene Pfeil ist die Verschiebung: Er verbindet den Anfang immer direkt mit dem jetzigen Ort.
+
+Счётчик в машине меряет путь, а навигатор показывает расстояние по прямой, то есть длину перемещения.
+Лічильник у машині міряє шлях, а навігатор показує відстань по прямій, тобто довжину переміщення.
+The counter in a car measures the path, and a navigator shows the straight-line distance, that is the length of the displacement.
+Der Zähler im Auto misst den Weg, das Navi zeigt die Luftlinie, also die Länge der Verschiebung.
+
+Пройди круг
+Пройди коло
+Walk a circle
+Geh im Kreis
+
+Круг замкнулся: путь равен длине всей окружности, а перемещение равно нулю. Турист вернулся туда, откуда вышел.
+Коло замкнулося: шлях дорівнює довжині всього кола, а переміщення дорівнює нулю. Турист повернувся туди, звідки вийшов.
+The circle closed: the path equals the whole circumference, and the displacement is zero. The hiker came back to the start.
+Der Kreis hat sich geschlossen: Der Weg ist gleich dem ganzen Umfang, die Verschiebung ist null. Man ist wieder am Ausgangspunkt.
+
+Иди прямо
+Іди прямо
+Go straight
+Geh geradeaus
+
+По прямой в одну сторону путь и перемещение одинаковы. Это единственный случай, когда они равны.
+По прямій в один бік шлях і переміщення однакові. Це єдиний випадок, коли вони рівні.
+Along a straight line one way, the path and the displacement are the same. This is the only case when they are equal.
+Geradeaus in eine Richtung sind Weg und Verschiebung gleich. Das ist der einzige solche Fall.
+
+Обойди холм
+Обійди пагорб
+Go round the hill
+Umgeh den Hügel
+
+Дуга длиннее отрезка между её концами, поэтому путь больше перемещения.
+Дуга довша за відрізок між її кінцями, тому шлях більший за переміщення.
+An arc is longer than the segment between its ends, so the path is greater than the displacement.
+Ein Bogen ist länger als die Strecke zwischen seinen Enden, daher ist der Weg größer als die Verschiebung.
+
+Маршрут
+Маршрут
+Route
+Route
+
+Прямая
+Пряма
+Straight line
+Gerade
+
+Дуга
+Дуга
+Arc
+Bogen
+
+Круг
+Коло
+Circle
+Kreis
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+м/с
+м/с
+m/s
+m/s
+
+старт
+старт
+start
+Start
+
+путь {0} м
+шлях {0} м
+path {0} m
+Weg {0} m
+
+перемещение {0} м
+переміщення {0} м
+displacement {0} m
+Verschiebung {0} m
+
+Путь
+Шлях
+Path
+Weg
+
+м
+м
+m
+m
+
+Модуль перемещения
+Модуль переміщення
+Size of the displacement
+Betrag der Verschiebung
+
+Время
+Час
+Time
+Zeit
+
+с
+с
+s
+s
+
+Две машины едут каждая со своей постоянной скоростью. На графике координаты равномерное движение – прямая, и чем быстрее машина, тем круче линия.
+Дві машини їдуть кожна зі своєю сталою швидкістю. На графіку координати рівномірний рух – пряма, і чим швидша машина, тим крутіша лінія.
+Two cars each go at their own constant speed. On a position graph steady motion is a straight line, and the faster the car, the steeper the line.
+Zwei Autos fahren jeweils mit konstanter Geschwindigkeit. Im Ortsdiagramm ist gleichförmige Bewegung eine Gerade, und je schneller das Auto, desto steiler die Linie.
+
+Точка пересечения графиков отвечает на вопрос, где и когда машины встретятся. Так составляют расписание поездов.
+Точка перетину графіків відповідає на питання, де і коли машини зустрінуться. Так складають розклад поїздів.
+The point where the graphs cross tells where and when the cars will meet. Train timetables are made like this.
+Der Schnittpunkt der Graphen sagt, wo und wann sich die Autos treffen. So stellt man Zugfahrpläne auf.
+
+Навстречу
+Назустріч
+Towards each other
+Aufeinander zu
+
+Скорости направлены навстречу, поэтому расстояние убывает на 25 м каждую секунду. 100 м исчезнут за 4 с.
+Швидкості напрямлені назустріч, тому відстань зменшується на 25 м щосекунди. 100 м зникнуть за 4 с.
+The velocities point towards each other, so the distance falls by 25 m every second. 100 m will vanish in 4 s.
+Die Geschwindigkeiten zeigen aufeinander zu, daher sinkt der Abstand jede Sekunde um 25 m. 100 m verschwinden in 4 s.
+
+Догнать
+Наздогнати
+Catch up
+Einholen
+
+Вторая машина уезжает, поэтому первая приближается к ней только на 12 м за секунду и догонит через 5 с.
+Друга машина від’їжджає, тому перша наближається до неї тільки на 12 м за секунду і наздожене через 5 с.
+The second car is moving away, so the first comes nearer by only 12 m a second and will catch it in 5 s.
+Das zweite Auto fährt weg, daher kommt das erste nur 12 m pro Sekunde näher und holt es in 5 s ein.
+
+Никогда не догонит
+Ніколи не наздожене
+Never catches up
+Holt nie ein
+
+Скорости равны, прямые на графике параллельны и не пересекаются.
+Швидкості рівні, прямі на графіку паралельні й не перетинаються.
+The speeds are equal, the lines on the graph are parallel and do not cross.
+Die Geschwindigkeiten sind gleich, die Geraden im Diagramm sind parallel und schneiden sich nicht.
+
+Скорость синей
+Швидкість синього
+Velocity of the blue one
+Geschwindigkeit des blauen
+
+Скорость красной
+Швидкість червоного
+Velocity of the red one
+Geschwindigkeit des roten
+
+Расстояние вначале
+Відстань спочатку
+Distance at the start
+Abstand am Anfang
+
+t, с
+t, с
+t, s
+t, s
+
+x, м
+x, м
+x, m
+x, m
+
+встреча: {0} с, {1} м
+зустріч: {0} с, {1} м
+meeting: {0} s, {1} m
+Treffen: {0} s, {1} m
+
+Между машинами
+Між машинами
+Between the cars
+Zwischen den Autos
+
+Скорость сближения
+Швидкість зближення
+Speed of approach
+Annäherungsgeschwindigkeit
+
+Встреча
+Зустріч
+Meeting
+Treffen
+
+через {0}
+через {0}
+in {0}
+in {0}
+
+не будет
+не буде
+none
+keines
+
+Каждую секунду машина оставляет метку. При разгоне метки расходятся, при торможении сближаются. Закрашенная площадь под графиком скорости и есть пройденное расстояние.
+Щосекунди машина залишає мітку. Під час розгону мітки розходяться, під час гальмування зближуються. Зафарбована площа під графіком швидкості і є пройденою відстанню.
+Every second the car leaves a mark. When it speeds up, the marks spread out, when it brakes, they come closer. The shaded area under the speed graph is the distance covered.
+Jede Sekunde hinterlässt das Auto eine Marke. Beim Beschleunigen rücken die Marken auseinander, beim Bremsen zusammen. Die gefärbte Fläche unter dem Geschwindigkeitsgraphen ist der zurückgelegte Weg.
+
+По следу торможения на асфальте эксперты узнают, с какой скоростью ехала машина.
+За слідом гальмування на асфальті експерти дізнаються, з якою швидкістю їхала машина.
+From braking marks on asphalt experts find out how fast a car was going.
+An der Bremsspur auf dem Asphalt erkennen Fachleute, wie schnell ein Auto fuhr.
+
+Разгон с места
+Розгін із місця
+Start from rest
+Start aus dem Stand
+
+За равные секунды машина проходит отрезки 1,5; 4,5; 7,5 м. Они относятся как 1 : 3 : 5.
+За рівні секунди машина проходить відрізки 1,5; 4,5; 7,5 м. Вони відносяться як 1 : 3 : 5.
+In equal seconds the car covers 1.5; 4.5; 7.5 m. They are in the ratio 1 : 3 : 5.
+In gleichen Sekunden legt das Auto 1,5; 4,5; 7,5 m zurück. Sie verhalten sich wie 1 : 3 : 5.
+
+Торможение
+Гальмування
+Braking
+Bremsen
+
+Скорость падает на 4 м/с за секунду, машина встанет через 5 с. На графике это место, где линия дошла до нуля.
+Швидкість падає на 4 м/с за секунду, машина зупиниться через 5 с. На графіку це місце, де лінія дійшла до нуля.
+The speed falls by 4 m/s each second, the car will stop in 5 s. On the graph this is where the line reaches zero.
+Die Geschwindigkeit sinkt jede Sekunde um 4 m/s, das Auto steht nach 5 s. Im Diagramm ist das die Stelle, wo die Linie null erreicht.
+
+Вдвое быстрее
+Удвічі швидше
+Twice as fast
+Doppelt so schnell
+
+Скорость вдвое меньше прошлой, а тормозной путь меньше вчетверо: 12,5 м вместо 50. Он растёт как квадрат скорости.
+Швидкість удвічі менша за попередню, а гальмівний шлях менший учетверо: 12,5 м замість 50. Він зростає як квадрат швидкості.
+The speed is half the previous one, but the braking distance is four times smaller: 12.5 m instead of 50. It grows as the square of the speed.
+Die Geschwindigkeit ist halb so groß wie zuvor, der Bremsweg aber viermal kleiner: 12,5 m statt 50. Er wächst mit dem Quadrat der Geschwindigkeit.
+
+Начальная скорость
+Початкова швидкість
+Initial speed
+Anfangstempo
+
+Ускорение
+Прискорення
+Acceleration
+Beschleunigung
+
+м/с²
+м/с²
+m/s²
+m/s²
+
+{0} с
+{0} с
+{0} s
+{0} s
+
+v, м/с
+v, м/с
+v, m/s
+v, m/s
+
+Пройдено
+Пройдено
+Covered
+Zurückgelegt
+
+Железный шар и пёрышко отпускают одновременно. Без воздуха оба падают с одним ускорением. В воздухе лёгкое пёрышко быстро перестаёт разгоняться, а тяжёлый шар сопротивления почти не замечает.
+Залізну кулю і пір’їнку відпускають одночасно. Без повітря обидві падають з одним прискоренням. У повітрі легка пір’їнка швидко перестає розганятися, а важка куля опору майже не помічає.
+An iron ball and a feather are let go together. Without air both fall with the same acceleration. In air the light feather soon stops speeding up, and the heavy ball hardly notices the drag.
+Eine Eisenkugel und eine Feder werden gleichzeitig losgelassen. Ohne Luft fallen beide mit derselben Beschleunigung. In Luft wird die leichte Feder bald nicht mehr schneller, und die schwere Kugel bemerkt den Widerstand kaum.
+
+Так проверили законы Галилея на Луне: в 1971 году астронавт Дэвид Скотт уронил молоток и перо, и они упали вместе.
+Так перевірили закони Галілея на Місяці: у 1971 році астронавт Девід Скотт упустив молоток і перо, і вони впали разом.
+Galileo’s laws were tested like this on the Moon: in 1971 the astronaut David Scott dropped a hammer and a feather, and they fell together.
+So prüfte man Galileis Gesetze auf dem Mond: 1971 ließ der Astronaut David Scott einen Hammer und eine Feder fallen, und sie fielen zusammen.
+
+Без воздуха
+Без повітря
+Without air
+Ohne Luft
+
+Шар и перо летят рядом. Тяжёлый шар Земля тянет сильнее, но его и труднее разогнать, поэтому ускорение у всех одно.
+Куля і перо летять поруч. Важку кулю Земля тягне сильніше, але її і важче розігнати, тому прискорення в усіх одне.
+The ball and the feather fly side by side. The Earth pulls the heavy ball harder, but it is also harder to speed up, so all have the same acceleration.
+Kugel und Feder fliegen nebeneinander. Die schwere Kugel zieht die Erde stärker an, aber sie ist auch schwerer zu beschleunigen, daher haben alle dieselbe Beschleunigung.
+
+С воздухом
+З повітрям
+With air
+Mit Luft
+
+Сопротивление воздуха быстро уравнивает вес пёрышка, и дальше оно опускается ровно.
+Опір повітря швидко зрівноважує вагу пір’їнки, і далі вона опускається рівномірно.
+Air drag soon balances the weight of the feather, and after that it comes down steadily.
+Der Luftwiderstand gleicht das Gewicht der Feder bald aus, und dann sinkt sie gleichmäßig.
+
+На Луне
+На Місяці
+On the Moon
+Auf dem Mond
+
+Притяжение в шесть раз слабее. Время растёт не в шесть раз, а в корень из шести, то есть примерно в 2,5 раза.
+Притягання в шість разів слабше. Час зростає не в шість разів, а в корінь із шести, тобто приблизно у 2,5 раза.
+The attraction is six times weaker. The time grows not six times but by the root of six, that is about 2.5 times.
+Die Anziehung ist sechsmal schwächer. Die Zeit wächst nicht auf das Sechsfache, sondern um die Wurzel aus sechs, also etwa auf das 2,5-Fache.
+
+Высота
+Висота
+Pitch
+Tonhöhe
+
+Планета
+Планета
+Planet
+Planet
+
+Воздух
+Повітря
+Air
+Luft
+
+Нет
+Немає
+No
+Nein
+
+Есть
+Є
+Yes
+Ja
+
+{0} м
+{0} м
+{0} m
+{0} m
+
+s, м
+s, м
+s, m
+s, m
+
+Время падения шара
+Час падіння кулі
+Fall time of the ball
+Fallzeit der Kugel
+
+Скорость шара
+Швидкість кулі
+Speed of the ball
+Geschwindigkeit der Kugel
+
+Скорость у земли
+Швидкість біля землі
+Speed at the ground
+Geschwindigkeit am Boden
+
+воздуха нет, трубка пустая
+повітря немає, трубка порожня
+no air, the tube is empty
+keine Luft, das Rohr ist leer
+
+Мяч летит сразу в двух движениях: по горизонтали равномерно, по вертикали как брошенный вверх камень. Синяя стрелка не меняется, а красная уменьшается, исчезает в верхней точке и растёт вниз. Потяни за кружок и задай бросок сам.
+М’яч летить одразу у двох рухах: по горизонталі рівномірно, по вертикалі як кинутий угору камінь. Синя стрілка не змінюється, а червона зменшується, зникає у верхній точці і зростає вниз. Потягни за кружок і задай кидок сам.
+The ball makes two motions at once: steady along the horizontal, and like a stone thrown up along the vertical. The blue arrow does not change, but the red one gets shorter, vanishes at the top and grows downwards. Pull the small circle and set the throw yourself.
+Der Ball macht zwei Bewegungen zugleich: waagerecht gleichförmig, senkrecht wie ein hochgeworfener Stein. Der blaue Pfeil ändert sich nicht, der rote wird kürzer, verschwindet im höchsten Punkt und wächst nach unten. Zieh am kleinen Kreis und stelle den Wurf selbst ein.
+
+По этим формулам рассчитывают прыжки с трамплина, струи фонтанов и броски в баскетболе.
+За цими формулами розраховують стрибки з трампліна, струмені фонтанів і кидки в баскетболі.
+These formulas are used to calculate ski jumps, jets of fountains and shots in basketball.
+Mit diesen Formeln berechnet man Skisprünge, Wasserstrahlen von Brunnen und Würfe im Basketball.
+
+Дальше всего
+Найдалі
+Farthest
+Am weitesten
+
+При 45° сомножитель sin 2α равен единице, больше он быть не может.
+За 45° множник sin 2α дорівнює одиниці, більшим він бути не може.
+At 45° the factor sin 2α is one, it cannot be greater.
+Bei 45° ist der Faktor sin 2α gleich eins, größer kann er nicht sein.
+
+30° и 60°
+30° і 60°
+30° and 60°
+30° und 60°
+
+Сравни с 30°: дальность та же, ведь sin 120° = sin 60°. Но крутой бросок летит дольше и выше.
+Порівняй із 30°: дальність та сама, адже sin 120° = sin 60°. Але крутий кидок летить довше і вище.
+Compare with 30°: the range is the same, for sin 120° = sin 60°. But a steep throw flies longer and higher.
+Vergleiche mit 30°: Die Weite ist dieselbe, denn sin 120° = sin 60°. Ein steiler Wurf fliegt aber länger und höher.
+
+Настильно
+Полого
+Flat
+Flach
+
+Скорость почти вся горизонтальная, но мяч слишком мало времени в воздухе и падает близко.
+Швидкість майже вся горизонтальна, але м’яч надто мало часу в повітрі і падає близько.
+Almost all the speed is horizontal, but the ball is in the air too short a time and falls near.
+Die Geschwindigkeit ist fast ganz waagerecht, aber der Ball ist zu kurz in der Luft und fällt in der Nähe.
+
+Угол
+Кут
+Angle
+Winkel
+
+Дальность
+Дальність
+Range
+Reichweite
+
+Высота подъёма
+Висота підйому
+Height of rise
+Steighöhe
+
+Время полёта
+Час польоту
+Flight time
+Flugzeit
+
+Скорость сейчас
+Швидкість зараз
+Speed now
+Geschwindigkeit jetzt
+
+Скорость шарика всё время направлена по касательной, а ускорение – к центру. Оно не меняет величину скорости, оно только поворачивает её. Перережь нить: ускорения не станет, и шарик улетит по прямой.
+Швидкість кульки весь час напрямлена по дотичній, а прискорення – до центра. Воно не змінює величину швидкості, воно тільки повертає її. Переріж нитку: прискорення не стане, і кулька полетить по прямій.
+The velocity of the ball always points along the tangent, and the acceleration to the centre. It does not change the size of the velocity, it only turns it. Cut the thread: the acceleration will be gone, and the ball will fly off in a straight line.
+Die Geschwindigkeit der Kugel zeigt immer längs der Tangente, die Beschleunigung zum Mittelpunkt. Sie ändert nicht den Betrag der Geschwindigkeit, sie dreht sie nur. Schneide den Faden durch: Die Beschleunigung ist weg, und die Kugel fliegt geradeaus.
+
+На этом работают центрифуги, стиральные машины и повороты дорог: чем круче поворот, тем больше нужна сила.
+На цьому працюють центрифуги, пральні машини і повороти доріг: чим крутіший поворот, тим більша потрібна сила.
+Centrifuges, washing machines and bends in roads work on this: the sharper the bend, the greater the force needed.
+Darauf beruhen Zentrifugen, Waschmaschinen und Straßenkurven: Je enger die Kurve, desto größer die nötige Kraft.
+
+Перережь нить
+Переріж нитку
+Cut the thread
+Faden durchschneiden
+
+Без нити шарик летит по касательной, а не от центра. Никакой силы, которая толкала бы его наружу, нет.
+Без нитки кулька летить по дотичній, а не від центра. Жодної сили, яка штовхала б її назовні, немає.
+Without the thread the ball flies along the tangent and not away from the centre. There is no force that would push it outwards.
+Ohne Faden fliegt die Kugel längs der Tangente und nicht vom Mittelpunkt weg. Es gibt keine Kraft, die sie nach außen drückt.
+
+Частота выросла вдвое, а ускорение вчетверо: в формуле ω стоит в квадрате.
+Частота зросла вдвічі, а прискорення вчетверо: у формулі ω стоїть у квадраті.
+The frequency grew twice, but the acceleration four times: ω is squared in the formula.
+Die Frequenz verdoppelte sich, die Beschleunigung vervierfachte sich: ω steht in der Formel im Quadrat.
+
+Большой круг
+Велике коло
+Large circle
+Großer Kreis
+
+За тот же оборот шарик проходит больше, поэтому и скорость, и ускорение растут вместе с радиусом.
+За той самий оберт кулька проходить більше, тому і швидкість, і прискорення зростають разом із радіусом.
+In the same turn the ball covers more, so both speed and acceleration grow with the radius.
+Bei derselben Umdrehung legt die Kugel mehr zurück, daher wachsen Geschwindigkeit und Beschleunigung mit dem Radius.
+
+Радиус
+Радіус
+Radius
+Radius
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+об/с
+об/с
+rev/s
+U/s
+
+Нить
+Нитка
+Thread
+Faden
+
+Цела
+Ціла
+Whole
+Ganz
+
+Перерезана
+Перерізана
+Cut
+Durchgeschnitten
+
+n, об/с
+n, об/с
+n, rev/s
+n, U/s
+
+a, м/с²
+a, м/с²
+a, m/s²
+a, m/s²
+
+Линейная скорость
+Лінійна швидкість
+Linear speed
+Bahngeschwindigkeit
+
+Угловая скорость
+Кутова швидкість
+Angular velocity
+Winkelgeschwindigkeit
+
+рад/с
+рад/с
+rad/s
+rad/s
+
+Период
+Період
+Period
+Periode
+
+0, нить не тянет
+0, нитка не тягне
+0, the thread does not pull
+0, der Faden zieht nicht

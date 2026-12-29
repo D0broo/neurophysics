@@ -1,0 +1,759 @@
+Если у гамма-кванта хватает энергии, рядом с ядром он превращается в пару: частицу и античастицу. Масса у них одинаковая, а заряды разные, и магнит закручивает их в разные стороны. Встретившись с веществом, античастица исчезает вместе с ним во вспышке.
+Якщо в гамма-кванта вистачає енергії, поруч із ядром він перетворюється на пару: частинку й античастинку. Маса в них однакова, а заряди різні, і магніт закручує їх у різні боки. Зустрівшись із речовиною, античастинка зникає разом із нею у спалаху.
+If a gamma quantum has enough energy, near a nucleus it turns into a pair: a particle and an antiparticle. Their masses are the same, but the charges are different, and a magnet curls them opposite ways. On meeting matter, the antiparticle vanishes together with it in a flash.
+Hat ein Gammaquant genug Energie, wird es neben einem Kern zu einem Paar: Teilchen und Antiteilchen. Ihre Massen sind gleich, die Ladungen verschieden, und ein Magnet krümmt sie in verschiedene Richtungen. Trifft das Antiteilchen auf Materie, verschwindet es mit ihr in einem Blitz.
+
+Позитроны ищут опухоли: в томографе ПЭТ они гибнут в теле, а две вспышки точно показывают место.
+Позитрони шукають пухлини: у томографі ПЕТ вони гинуть у тілі, а два спалахи точно показують місце.
+Positrons find tumours: in a PET scanner they perish in the body, and two flashes show the exact place.
+Positronen finden Tumore: Im PET-Gerät vergehen sie im Körper, und zwei Blitze zeigen genau den Ort.
+
+Не хватает
+Бракує
+Not enough
+Reicht nicht
+
+Квант несёт 0,82 МэВ, а нужно хотя бы 1,02. Он пролетел мимо.
+Квант несе 0,82 МеВ, а потрібно хоча б 1,02. Він пролетів повз.
+The quantum carries 0.82 MeV, and at least 1.02 is needed. It flew past.
+Das Quant trägt 0,82 MeV, nötig sind mindestens 1,02. Es flog vorbei.
+
+Электрон и позитрон
+Електрон і позитрон
+Electron and positron
+Elektron und Positron
+
+Родились двое. Дорожки закрутились в разные стороны.
+Народилися двоє. Доріжки закрутилися в різні боки.
+Two were born. Their tracks curled opposite ways.
+Zwei sind entstanden. Ihre Spuren krümmen sich in verschiedene Richtungen.
+
+Протон и антипротон
+Протон і антипротон
+Proton and antiproton
+Proton und Antiproton
+
+Протон тяжелее в 1836 раз, и энергии нужно почти две тысячи МэВ.
+Протон важчий у 1836 разів, і енергії потрібно майже дві тисячі МеВ.
+A proton is 1836 times heavier, and almost two thousand MeV are needed.
+Ein Proton ist 1836-mal schwerer, und man braucht fast zweitausend MeV.
+
+Энергия кванта
+Енергія кванта
+Energy of a quantum
+Energie eines Quants
+
+порогов
+порогів
+thresholds
+Schwellen
+
+Пара
+Пара
+Pair
+Paar
+
+Магнитное поле
+Магнітне поле
+Magnetic field
+Magnetfeld
+
+энергия кванта
+енергія кванта
+energy of a quantum
+Energie des Quants
+
+хватает
+вистачає
+enough
+reicht
+
+мало
+мало
+too little
+zu wenig
+
+МэВ
+МеВ
+MeV
+MeV
+
+Нужно на пару
+Потрібно на пару
+Needed for a pair
+Nötig für ein Paar
+
+Осталось на движение
+Залишилося на рух
+Left for motion
+Übrig für die Bewegung
+
+пара не родится
+пара не народиться
+no pair will be born
+es entsteht kein Paar
+
+Заряд до и после
+Заряд до і після
+Charge before and after
+Ladung vorher und nachher
+
+Нейтрино почти ни с чем не сталкивается. Сквозь твой ноготь каждую секунду их пролетает 60 миллиардов, и ничего не происходит. Чтобы поймать хоть несколько, строят бак с тысячами тонн чистой воды и ждут слабое кольцо синего света.
+Нейтрино майже ні з чим не стикається. Крізь твій ніготь щосекунди їх пролітає 60 мільярдів, і нічого не відбувається. Щоб спіймати хоч кілька, будують бак із тисячами тонн чистої води і чекають слабкого кільця синього світла.
+A neutrino collides with almost nothing. 60 billion of them fly through your fingernail every second, and nothing happens. To catch at least a few, people build a tank with thousands of tons of pure water and wait for a faint ring of blue light.
+Ein Neutrino stößt fast mit nichts zusammen. Durch deinen Fingernagel fliegen jede Sekunde 60 Milliarden, und nichts geschieht. Um wenigstens einige zu fangen, baut man einen Tank mit Tausenden Tonnen reinem Wasser und wartet auf einen schwachen Ring aus blauem Licht.
+
+Нейтрино приходят прямо из центра Солнца и рассказывают, что там сейчас. А от взрыва сверхновой они прилетают раньше света.
+Нейтрино приходять просто із центра Сонця і розповідають, що там зараз. А від вибуху наднової вони прилітають раніше за світло.
+Neutrinos come straight from the centre of the Sun and tell what is there now. And from the explosion of a supernova they arrive before the light.
+Neutrinos kommen direkt aus dem Zentrum der Sonne und erzählen, was dort gerade geschieht. Und von einer Supernova treffen sie vor dem Licht ein.
+
+Солнце
+Сонце
+The Sun
+Sonne
+
+Миллиарды миллиардов насквозь, и всего несколько вспышек в день.
+Мільярди мільярдів наскрізь, і всього кілька спалахів на день.
+Billions of billions go through, and only a few flashes a day.
+Milliarden Milliarden gehen hindurch, und nur einige Blitze am Tag.
+
+Маленький бак
+Маленький бак
+Small tank
+Kleiner Tank
+
+Тысяча тонн воды, и поймать не удаётся почти никого.
+Тисяча тонн води, і спіймати не вдається майже нікого.
+A thousand tons of water, and almost none can be caught.
+Tausend Tonnen Wasser, und fast keines lässt sich fangen.
+
+Сверхновая
+Наднова
+Supernova
+Supernova
+
+Звезда взорвалась в нашей галактике, и за секунды тысячи вспышек.
+Зоря вибухнула в нашій галактиці, і за секунди тисячі спалахів.
+A star exploded in our galaxy, and in seconds there are thousands of flashes.
+Ein Stern explodierte in unserer Galaxis, und in Sekunden gibt es Tausende Blitze.
+
+Откуда
+Звідки
+Where from
+Woher
+
+Воды в баке
+Води в баку
+Water in the tank
+Wasser im Tank
+
+тыс. тонн
+тис. тонн
+thousand tons
+Tsd. Tonnen
+
+сверхновая
+наднова
+supernova
+Supernova
+
+поймано
+спіймано
+caught
+gefangen
+
+идёт обычное время
+іде звичайний час
+ordinary time is running
+es läuft normale Zeit
+
+здесь час идёт секунду
+тут година йде за секунду
+here an hour takes a second
+hier ist 1 Stunde 1 Sekunde
+
+Сквозь 1 см² в секунду
+Крізь 1 см² за секунду
+Through 1 cm² a second
+Durch 1 cm² pro Sekunde
+
+до 1000 миллиардов
+до 1000 мільярдів
+up to 1000 billion
+bis 1000 Milliarden
+
+60 миллиардов
+60 мільярдів
+60 billion
+60 Milliarden
+
+Ловится
+Ловиться
+Caught
+Gefangen
+
+за взрыв
+за вибух
+per explosion
+pro Explosion
+
+в день
+на день
+a day
+am Tag
+
+Чтобы остановить половину
+Щоб зупинити половину
+To stop half of them
+Um die Hälfte aufzuhalten
+
+свинец толщиной в световой год
+свинець завтовшки у світловий рік
+lead a light year thick
+Blei, ein Lichtjahr dick
+
+\text{сильное} : \text{эл.-магн.} : \text{слабое} : \text{гравитация} = 1 : 10^{-2} : 10^{-6} : 10^{-39}
+\text{сильна} : \text{ел.-магн.} : \text{слабка} : \text{гравітація} = 1 : 10^{-2} : 10^{-6} : 10^{-39}
+\text{strong} : \text{el.-magn.} : \text{weak} : \text{gravity} = 1 : 10^{-2} : 10^{-6} : 10^{-39}
+\text{starke} : \text{el.-magn.} : \text{schwache} : \text{Gravitation} = 1 : 10^{-2} : 10^{-6} : 10^{-39}
+
+Все силы в мире сводятся к четырём. Частицы действуют друг на друга, перебрасываясь переносчиками. Кварки держит глюон, заряды – фотон, слабое взаимодействие меняет сорт частиц, а гравитация притягивает всё, но слабее всех.
+Усі сили у світі зводяться до чотирьох. Частинки діють одна на одну, перекидаючись переносниками. Кварки тримає глюон, заряди – фотон, слабка взаємодія змінює сорт частинок, а гравітація притягує все, але найслабше.
+All forces in the world come down to four. Particles act on one another by tossing carriers. The gluon holds quarks, the photon holds charges, the weak interaction changes the kind of particles, and gravity attracts everything but is the weakest of all.
+Alle Kräfte der Welt lassen sich auf vier zurückführen. Teilchen wirken aufeinander, indem sie sich Träger zuwerfen. Quarks hält das Gluon, Ladungen das Photon, die schwache Wechselwirkung ändert die Art der Teilchen, und die Gravitation zieht alles an, ist aber am schwächsten.
+
+Трение, упругость, химия и свет – это всё электромагнетизм. Без слабого не горело бы Солнце, без сильного не было бы ядер.
+Тертя, пружність, хімія і світло – це все електромагнетизм. Без слабкої не горіло б Сонце, без сильної не було б ядер.
+Friction, elasticity, chemistry and light are all electromagnetism. Without the weak one the Sun would not burn, without the strong one there would be no nuclei.
+Reibung, Elastizität, Chemie und Licht sind alles Elektromagnetismus. Ohne die schwache würde die Sonne nicht brennen, ohne die starke gäbe es keine Kerne.
+
+Сильное
+Сильна
+Strong
+Starke
+
+Растяни кварки: сила не слабеет, как у резинки. Поэтому одиночный кварк не найти.
+Розтягни кварки: сила не слабшає, як у гумки. Тому самотнього кварка не знайти.
+Stretch the quarks: the force does not weaken, as in a rubber band. So a single quark cannot be found.
+Zieh die Quarks auseinander: Die Kraft wird nicht schwächer, wie bei einem Gummiband. Deshalb findet man kein einzelnes Quark.
+
+Слабое
+Слабка
+Weak
+Die schwache
+
+Нейтрон превратился в протон: один кварк сменил сорт.
+Нейтрон перетворився на протон: один кварк змінив сорт.
+A neutron turned into a proton: one quark changed its kind.
+Ein Neutron wurde zum Proton: Ein Quark wechselte die Art.
+
+Гравитация
+Гравітація
+Gravity
+Gravitation
+
+Самая слабая, но её не заслонить, и она правит планетами.
+Найслабша, але її не заступити, і вона керує планетами.
+The weakest, but it cannot be screened, and it rules the planets.
+Die schwächste, aber man kann sie nicht abschirmen, und sie lenkt die Planeten.
+
+Взаимодействие
+Взаємодія
+Interaction
+Wechselwirkung
+
+Электромагнитное
+Електромагнітна
+Electromagnetic
+Die elektromagnetische
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+глюон
+глюон
+gluon
+Gluon
+
+фотон
+фотон
+photon
+Photon
+
+W-бозон
+W-бозон
+W boson
+W-Boson
+
+гравитон (не найден)
+гравітон (не знайдено)
+graviton (not found)
+Graviton (nicht gefunden)
+
+протон
+протон
+proton
+Proton
+
+нейтрон
+нейтрон
+neutron
+Neutron
+
+переносчик: {0}
+переносник: {0}
+carrier: {0}
+Träger: {0}
+
+сильное
+сильна
+strong
+starke
+
+эл.-магн.
+ел.-магн.
+el.-magn.
+el.-magn.
+
+слабое
+слабка
+weak
+schwache
+
+гравитация
+гравітація
+gravity
+Gravitation
+
+расстояние
+відстань
+distance
+Abstand
+
+сила
+сила
+force
+Kraft
+
+Переносчик
+Переносник
+The carrier
+Der Überträger
+
+Как далеко действует
+Як далеко діє
+How far it acts
+Wie weit sie wirkt
+
+внутри ядра, 10⁻¹⁵ м
+усередині ядра, 10⁻¹⁵ м
+inside a nucleus, 10⁻¹⁵ m
+im Kern, 10⁻¹⁵ m
+
+без предела
+без межі
+without limit
+ohne Grenze
+
+10⁻¹⁸ м
+10⁻¹⁸ м
+10⁻¹⁸ m
+10⁻¹⁸ m
+
+На кого
+На кого
+Acts on
+Worauf
+
+на кварки
+на кварки
+quarks
+auf Quarks
+
+на всё с зарядом
+на все із зарядом
+everything with a charge
+auf alles mit Ladung
+
+на все частицы
+на всі частинки
+all particles
+auf alle Teilchen
+
+на всё, что есть
+на все, що є
+everything there is
+auf alles, was es gibt
+
+Протон и нейтрон – не последние кирпичики, внутри них по три кварка. У кварков дробный заряд: у u плюс две трети, у d минус одна треть. Собери свою частицу и посмотри, какой у неё получится заряд.
+Протон і нейтрон – не останні цеглинки, усередині них по три кварки. У кварків дробовий заряд: в u плюс дві третини, у d мінус одна третина. Збери свою частинку і подивися, який у неї вийде заряд.
+The proton and the neutron are not the last bricks, there are three quarks inside each. Quarks have a fractional charge: u has plus two thirds, d has minus one third. Build your own particle and see what charge it gets.
+Proton und Neutron sind nicht die letzten Bausteine, in jedem sind drei Quarks. Quarks haben gebrochene Ladungen: u plus zwei Drittel, d minus ein Drittel. Baue dein eigenes Teilchen und sieh, welche Ladung es bekommt.
+
+Всё вокруг собрано из трёх деталей: кварков u и d и электрона. Остальные рождаются только в ускорителях и космосе.
+Усе навколо зібрано з трьох деталей: кварків u і d та електрона. Решта народжуються тільки у прискорювачах і космосі.
+Everything around is put together from three parts: the quarks u and d and the electron. The others are born only in accelerators and in space.
+Alles um uns besteht aus drei Teilen: den Quarks u und d und dem Elektron. Die übrigen entstehen nur in Beschleunigern und im Weltall.
+
+Протон
+Протон
+Proton
+Das Proton
+
+Две трети, ещё две трети минус одна треть: заряд +1.
+Дві третини, ще дві третини мінус одна третина: заряд +1.
+Two thirds, two thirds more, minus one third: the charge is +1.
+Zwei Drittel, noch zwei Drittel, minus ein Drittel: Ladung +1.
+
+Нейтрон
+Нейтрон
+Neutron
+Das Neutron
+
+Две трети минус две трети: ноль.
+Дві третини мінус дві третини: нуль.
+Two thirds minus two thirds: zero.
+Zwei Drittel minus zwei Drittel: null.
+
+Странная
+Дивна
+Strange
+Seltsames
+
+Со странным кварком s получается лямбда-частица. Она живёт доли миллиардной секунды.
+З дивним кварком s виходить лямбда-частинка. Вона живе частки мільярдної секунди.
+With the strange quark s you get a lambda particle. It lives fractions of a billionth of a second.
+Mit dem Strange-Quark s entsteht ein Lambda-Teilchen. Es lebt Bruchteile einer Milliardstelsekunde.
+
+Первый кварк
+Перший кварк
+First quark
+Erstes Quark
+
+Второй
+Другий
+Second
+Zweites
+
+Третий
+Третій
+Third
+Drittes
+
+дельта Δ⁺⁺
+дельта Δ⁺⁺
+delta Δ⁺⁺
+Delta Δ⁺⁺
+
+10⁻²³ с
+10⁻²³ с
+10⁻²³ s
+10⁻²³ s
+
+вечно
+вічно
+for ever
+ewig
+
+15 минут вне ядра
+15 хвилин поза ядром
+15 minutes outside a nucleus
+15 Minuten außerhalb des Kerns
+
+дельта Δ⁻
+дельта Δ⁻
+delta Δ⁻
+Delta Δ⁻
+
+сигма Σ⁺
+сигма Σ⁺
+sigma Σ⁺
+Sigma Σ⁺
+
+10⁻¹⁰ с
+10⁻¹⁰ с
+10⁻¹⁰ s
+10⁻¹⁰ s
+
+лямбда Λ
+лямбда Λ
+lambda Λ
+Lambda Λ
+
+сигма Σ⁻
+сигма Σ⁻
+sigma Σ⁻
+Sigma Σ⁻
+
+кси Ξ⁰
+ксі Ξ⁰
+xi Ξ⁰
+Xi Ξ⁰
+
+кси Ξ⁻
+ксі Ξ⁻
+xi Ξ⁻
+Xi Ξ⁻
+
+омега Ω⁻
+омега Ω⁻
+omega Ω⁻
+Omega Ω⁻
+
+заряд {0}
+заряд {0}
+charge {0}
+Ladung {0}
+
+верхний
+верхній
+up
+Up
+
+очаров.
+чарівний
+charm
+Charm
+
+истинный
+істинний
+top
+Top
+
+нижний
+нижній
+down
+Down
+
+странный
+дивний
+strange
+Strange
+
+прелест.
+красивий
+bottom
+Bottom
+
+электрон
+електрон
+electron
+Elektron
+
+мюон
+мюон
+muon
+Myon
+
+тау
+тау
+tau
+Tau
+
+нейтрино
+нейтрино
+neutrino
+Neutrino
+
+мюонное
+мюонне
+muon
+Myon
+
+кварки
+кварки
+quarks
+Quarks
+
+лептоны
+лептони
+leptons
+Leptonen
+
+наш мир
+наш світ
+our world
+unsere Welt
+
+живут миг
+живуть мить
+live a moment
+leben einen Moment
+
+Частица
+Частинка
+Particle
+Teilchen
+
+Заряд
+Заряд
+Charge
+Ladung
+
+Масса
+Маса
+Mass
+Masse
+
+Живёт
+Живе
+Lives
+Lebt
+
+В циклотроне магнит водит протон по кругу, а электрическое поле подталкивает его в щели дважды за оборот. Круги растут, а время оборота нет. В коллайдере два пучка летят навстречу, и из энергии удара рождаются новые частицы.
+У циклотроні магніт водить протон по колу, а електричне поле підштовхує його у щілині двічі за оберт. Кола зростають, а час оберту ні. У колайдері два пучки летять назустріч, і з енергії удару народжуються нові частинки.
+In a cyclotron a magnet leads a proton in a circle, and an electric field pushes it in the gap twice a turn. The circles grow, but the time of a turn does not. In a collider two beams fly towards each other, and new particles are born from the energy of the blow.
+Im Zyklotron führt ein Magnet ein Proton im Kreis, und ein elektrisches Feld stößt es im Spalt zweimal pro Umlauf an. Die Kreise wachsen, die Umlaufzeit nicht. Im Speicherring fliegen zwei Strahlen aufeinander zu, und aus der Stoßenergie entstehen neue Teilchen.
+
+Циклотроны в больницах делают лекарства для томографов. А Большой адронный коллайдер в 2012 году нашёл бозон Хиггса.
+Циклотрони в лікарнях роблять ліки для томографів. А Великий адронний колайдер у 2012 році знайшов бозон Гіггса.
+Cyclotrons in hospitals make medicines for scanners. And the Large Hadron Collider found the Higgs boson in 2012.
+Zyklotrone in Krankenhäusern erzeugen Mittel für Tomographen. Und der Große Hadronen-Speicherring fand 2012 das Higgs-Boson.
+
+Сильнее толчок
+Сильніший поштовх
+Stronger push
+Stärkerer Stoß
+
+За каждый проход щели энергии больше, витков до выхода меньше.
+За кожен прохід щілини енергії більше, витків до виходу менше.
+Every pass of the gap gives more energy, there are fewer turns before the exit.
+Jeder Durchgang durch den Spalt gibt mehr Energie, bis zum Austritt sind es weniger Umläufe.
+
+Сильнее магнит
+Сильніший магніт
+Stronger magnet
+Stärkerer Magnet
+
+Магнит держит крепче, и на том же радиусе энергия больше.
+Магніт тримає міцніше, і на тому самому радіусі енергія більша.
+The magnet holds more firmly, and at the same radius the energy is greater.
+Der Magnet hält fester, und beim selben Radius ist die Energie größer.
+
+Коллайдер
+Колайдер
+Collider
+Speicherring
+
+Два протона столкнулись, и во все стороны брызнули новые частицы.
+Два протони зіткнулися, і на всі боки бризнули нові частинки.
+Two protons collided, and new particles splashed in all directions.
+Zwei Protonen stießen zusammen, und nach allen Seiten spritzten neue Teilchen.
+
+Ускоритель
+Прискорювач
+Accelerator
+Beschleuniger
+
+Циклотрон
+Циклотрон
+Cyclotron
+Zyklotron
+
+Тл
+Тл
+T
+T
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+кВ
+кВ
+kV
+kV
+
+6,8 ТэВ
+6,8 ТеВ
+6.8 TeV
+6,8 TeV
+
+на каждый протон
+на кожен протон
+per proton
+je Proton
+
+столкновений
+зіткнень
+collisions
+Zusammenstöße
+
+на самом деле – миллиард в секунду
+насправді – мільярд за секунду
+in reality, a billion a second
+in Wirklichkeit eine Milliarde pro Sekunde
+
+Энергия удара
+Енергія удару
+Energy of the blow
+Energie des Stoßes
+
+13 600 000 МэВ
+13 600 000 МеВ
+13 600 000 MeV
+13 600 000 MeV
+
+Скорость протонов
+Швидкість протонів
+Speed of the protons
+Geschwindigkeit der Protonen
+
+0,99999999 скорости света
+0,99999999 швидкості світла
+0.99999999 of the speed of light
+0,99999999 der Lichtgeschwindigkeit
+
+Откуда новые частицы
+Звідки нові частинки
+Where new particles come from
+Woher neue Teilchen kommen
+
+энергия стала массой
+енергія стала масою
+energy became mass
+Energie wurde zu Masse
+
+B, Тл
+B, Тл
+B, T
+B, T
+
+МэВ на выходе
+МеВ на виході
+MeV at the exit
+MeV am Ausgang
+
+Энергия на выходе
+Енергія на виході
+Energy at the exit
+Energie am Ausgang
+
+Скорость сейчас
+Швидкість зараз
+Speed now
+Geschwindigkeit jetzt
+
+км/с
+км/с
+km/s
+km/s
+
+Оборотов нужно
+Обертів потрібно
+Turns needed
+Nötige Umläufe
+
+Оборотов в секунду
+Обертів за секунду
+Turns per second
+Umläufe pro Sekunde
+
+млн
+млн
+million
+Mio.

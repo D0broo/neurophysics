@@ -1,0 +1,834 @@
+n = n(\lambda), \qquad n_{фиол} > n_{кр}
+n = n(\lambda), \qquad n_{фіол} > n_{черв}
+n = n(\lambda), \qquad n_{violet} > n_{red}
+n = n(\lambda), \qquad n_{violett} > n_{rot}
+
+Белый свет – это смесь всех цветов. В стекле фиолетовый идёт медленнее красного и поворачивает сильнее, поэтому призма разводит их веером. Один цвет, например лазер, она уже не разложит.
+Біле світло – це суміш усіх кольорів. У склі фіолетове йде повільніше за червоне і повертає сильніше, тому призма розводить їх віялом. Один колір, наприклад лазер, вона вже не розкладе.
+White light is a mixture of all colours. In glass violet goes slower than red and turns more, so a prism spreads them into a fan. A single colour, such as a laser, it can split no further.
+Weißes Licht ist ein Gemisch aller Farben. Im Glas läuft Violett langsamer als Rot und wird stärker abgelenkt, daher fächert ein Prisma sie auf. Eine einzelne Farbe wie die eines Lasers kann es nicht weiter zerlegen.
+
+Так Ньютон доказал, что цвета прячутся в самом свете. На этом построены спектроскопы и работает радуга.
+Так Ньютон довів, що кольори ховаються в самому світлі. На цьому побудовані спектроскопи і працює веселка.
+This is how Newton proved that the colours hide in light itself. Spectroscopes are built on this, and so is the rainbow.
+So bewies Newton, dass die Farben im Licht selbst stecken. Darauf beruhen Spektroskope und der Regenbogen.
+
+Тяжёлое стекло
+Важке скло
+Heavy glass
+Schweres Glas
+
+Флинт сильнее различает цвета: веер шире.
+Флінт сильніше розрізняє кольори: віяло ширше.
+Flint glass tells colours apart more strongly: the fan is wider.
+Flintglas unterscheidet Farben stärker: Der Fächer ist breiter.
+
+Красный лазер
+Червоний лазер
+Red laser
+Roter Laser
+
+Цвет один, раскладывать нечего. Луч просто повернул.
+Колір один, розкладати нічого. Промінь просто повернув.
+There is one colour and nothing to split. The ray simply turned.
+Es ist nur eine Farbe, nichts zu zerlegen. Der Strahl wurde einfach abgelenkt.
+
+Вторая призма
+Друга призма
+Second prism
+Zweites Prisma
+
+Перевёрнутая призма собрала веер обратно, и снова белый свет.
+Перевернута призма зібрала віяло назад, і знову біле світло.
+An upside-down prism gathered the fan again, and the light is white once more.
+Ein umgedrehtes Prisma sammelte den Fächer wieder, und das Licht ist wieder weiß.
+
+Свет
+Світло
+Light
+Licht
+
+Белый
+Біле
+White
+Weiß
+
+Красный
+Червоний
+Red
+Rot
+
+Зелёный
+Зелений
+Green
+Grün
+
+Стекло
+Скло
+Glass
+Glas
+
+Лёгкое
+Легке
+Light
+Leicht
+
+Обычное
+Звичайне
+Ordinary
+Gewöhnlich
+
+Тяжёлое
+Важке
+Heavy
+Schwer
+
+Нет
+Немає
+No
+Nein
+
+Есть
+Є
+Yes
+Ja
+
+Показатель для красного
+Показник для червоного
+Index for red
+Brechzahl für Rot
+
+Для фиолетового
+Для фіолетового
+For violet
+Für Violett
+
+Веер
+Віяло
+Fan
+Fächer
+
+один цвет
+один колір
+one colour
+eine Farbe
+
+собран обратно
+зібране назад
+gathered again
+wieder gesammelt
+
+узкий
+вузьке
+narrow
+schmal
+
+средний
+середнє
+medium
+mittel
+
+широкий
+широке
+wide
+breit
+
+\theta_{кр} \approx 42^\circ, \qquad \theta_{фиол} \approx 40^\circ
+\theta_{черв} \approx 42^\circ, \qquad \theta_{фіол} \approx 40^\circ
+\theta_{red} \approx 42^\circ, \qquad \theta_{violet} \approx 40^\circ
+\theta_{rot} \approx 42^\circ, \qquad \theta_{violett} \approx 40^\circ
+
+Луч Солнца входит в каплю, преломляется, отражается от задней стенки и выходит. Веди его от середины к краю: сначала угол растёт, а потом поворачивает назад. Около 42° лучи скапливаются, и там капля светит ярче всего. У каждого цвета этот угол свой. На рисунке цвета разведены сильнее, чем на самом деле.
+Промінь Сонця входить у краплю, заломлюється, відбивається від задньої стінки і виходить. Веди його від середини до краю: спочатку кут зростає, а потім повертає назад. Біля 42° промені скупчуються, і там крапля світить найяскравіше. У кожного кольору цей кут свій. На малюнку кольори розведені сильніше, ніж насправді.
+A ray of the Sun enters a drop, refracts, reflects off the back wall and comes out. Lead it from the middle to the edge: at first the angle grows, then it turns back. Near 42° the rays crowd together, and there the drop shines brightest. Each colour has its own angle. In the picture the colours are spread more than in reality.
+Ein Sonnenstrahl tritt in den Tropfen ein, wird gebrochen, an der Rückwand reflektiert und tritt aus. Führe ihn von der Mitte zum Rand: Zuerst wächst der Winkel, dann kehrt er um. Bei etwa 42° drängen sich die Strahlen, und dort leuchtet der Tropfen am hellsten. Jede Farbe hat ihren eigenen Winkel. Im Bild sind die Farben stärker gespreizt als in Wirklichkeit.
+
+Радугу всегда ищи, встав к Солнцу спиной. Если Солнце выше 42°, радуги на земле не увидеть.
+Веселку завжди шукай, ставши до Сонця спиною. Якщо Сонце вище за 42°, веселки на землі не побачити.
+Always look for a rainbow with your back to the Sun. If the Sun is higher than 42°, no rainbow can be seen from the ground.
+Suche einen Regenbogen immer mit der Sonne im Rücken. Steht die Sonne höher als 42°, sieht man vom Boden aus keinen.
+
+Через середину
+Через середину
+Through the middle
+Durch die Mitte
+
+Луч возвращается почти назад.
+Промінь повертається майже назад.
+The ray comes almost straight back.
+Der Strahl kehrt fast gerade zurück.
+
+Самый яркий
+Найяскравіший
+The brightest
+Der hellste
+
+Угол 42° для красного, лучи идут плотным пучком: это и есть радуга.
+Кут 42° для червоного, промені йдуть щільним пучком: це і є веселка.
+The angle is 42° for red, the rays go in a dense beam: this is the rainbow.
+Der Winkel ist 42° für Rot, die Strahlen laufen als dichtes Bündel: Das ist der Regenbogen.
+
+Вторая радуга
+Друга веселка
+The second rainbow
+Der zweite Regenbogen
+
+Два отражения внутри: угол около 51°, порядок цветов обратный, и она бледнее.
+Два відбивання всередині: кут близько 51°, порядок кольорів зворотний, і вона блідіша.
+Two reflections inside: the angle is about 51°, the order of colours is reversed, and it is paler.
+Zwei Reflexionen innen: Der Winkel ist etwa 51°, die Farbfolge umgekehrt, und er ist blasser.
+
+Место удара луча
+Місце удару променя
+Where the ray hits
+Auftreffpunkt des Strahls
+
+Отражений внутри
+Відбивань усередині
+Reflections inside
+Reflexionen innen
+
+Одно
+Одне
+One
+Eine
+
+Два
+Два
+Two
+Zwei
+
+место удара
+місце удару
+where it hits
+Auftreffpunkt
+
+угол, °
+кут, °
+angle, °
+Winkel, °
+
+Угол для красного
+Кут для червоного
+Angle for red
+Winkel für Rot
+
+Радуга
+Веселка
+Rainbow
+Regenbogen
+
+здесь ярче всего
+тут найяскравіше
+brightest here
+hier am hellsten
+
+лучи расходятся
+промені розходяться
+the rays spread out
+die Strahlen laufen auseinander
+
+\text{цвет} = \text{свет лампы} \times \text{отражение}
+\text{колір} = \text{світло лампи} \times \text{відбивання}
+\text{colour} = \text{lamp light} \times \text{reflection}
+\text{Farbe} = \text{Lampenlicht} \times \text{Reflexion}
+
+Предмет сам не светится. Он отражает часть лучей и съедает остальные. Красное яблоко отражает красный, а зелёный и синий поглощает. Выключи красную лампу, и яблоку нечего отражать: оно станет чёрным.
+Предмет сам не світиться. Він відбиває частину променів і з’їдає решту. Червоне яблуко відбиває червоний, а зелений і синій поглинає. Вимкни червону лампу, і яблуку нічого відбивати: воно стане чорним.
+An object does not shine by itself. It reflects some of the rays and eats the rest. A red apple reflects red and absorbs green and blue. Switch off the red lamp, and the apple has nothing to reflect: it becomes black.
+Ein Gegenstand leuchtet nicht selbst. Er reflektiert einen Teil der Strahlen und schluckt den Rest. Ein roter Apfel reflektiert Rot und schluckt Grün und Blau. Schalte die rote Lampe aus, und der Apfel hat nichts zu reflektieren: Er wird schwarz.
+
+Из трёх цветов складывает картинку любой экран. А в магазине мясо подсвечивают красноватым светом, чтобы выглядело свежее.
+Із трьох кольорів складає картинку будь-який екран. А в магазині м’ясо підсвічують червонуватим світлом, щоб виглядало свіжішим.
+Any screen makes up its picture from three colours. And in shops meat is lit with reddish light so that it looks fresher.
+Jeder Bildschirm setzt sein Bild aus drei Farben zusammen. Und im Geschäft beleuchtet man Fleisch rötlich, damit es frischer aussieht.
+
+Белый свет
+Біле світло
+White light
+Weißes Licht
+
+Три лампы вместе дают белый. Видим настоящие цвета.
+Три лампи разом дають біле. Бачимо справжні кольори.
+Three lamps together give white. We see the true colours.
+Drei Lampen zusammen geben Weiß. Wir sehen die wahren Farben.
+
+Только синий
+Тільки синій
+Blue only
+Nur Blau
+
+Красное яблоко почернело: отражать ему нечего.
+Червоне яблуко почорніло: відбивати йому нічого.
+The red apple went black: it has nothing to reflect.
+Der rote Apfel wurde schwarz: Er hat nichts zu reflektieren.
+
+Красный и зелёный
+Червоний і зелений
+Red and green
+Rot und Grün
+
+Лимон не изменился: жёлтый – это красный вместе с зелёным.
+Лимон не змінився: жовтий – це червоний разом із зеленим.
+The lemon did not change: yellow is red together with green.
+Die Zitrone änderte sich nicht: Gelb ist Rot zusammen mit Grün.
+
+Красная лампа
+Червона лампа
+Red lamp
+Rote Lampe
+
+Зелёная лампа
+Зелена лампа
+Green lamp
+Grüne Lampe
+
+Синяя лампа
+Синя лампа
+Blue lamp
+Blaue Lampe
+
+Предмет
+Предмет
+Object
+Gegenstand
+
+Яблоко
+Яблуко
+Apple
+Apfel
+
+Лист
+Листок
+Leaf
+Blatt
+
+Лимон
+Лимон
+Lemon
+Zitrone
+
+Бумага
+Папір
+Paper
+Papier
+
+Уголь
+Вугілля
+Coal
+Kohle
+
+к
+ч
+R
+R
+
+з
+з
+G
+G
+
+с
+с
+s
+s
+
+пришло и отразилось
+прийшло і відбилося
+came and was reflected
+kam an und wurde reflektiert
+
+чёрный
+чорний
+black
+schwarz
+
+белый или серый
+білий або сірий
+white or grey
+weiß oder grau
+
+жёлтый
+жовтий
+yellow
+gelb
+
+пурпурный
+пурпуровий
+magenta
+magenta
+
+голубой
+блакитний
+cyan
+cyan
+
+красный
+червоний
+red
+Rot
+
+зелёный
+зелений
+green
+Grün
+
+синий
+синій
+blue
+blau
+
+Видим цвет
+Бачимо колір
+We see the colour
+Wir sehen die Farbe
+
+Отразилось
+Відбилося
+Reflected
+Reflektiert
+
+Поглотилось
+Поглинулося
+Absorbed
+Geschluckt
+
+\lambda_{\text{погл}} = \lambda_{\text{изл}}
+\lambda_{\text{погл}} = \lambda_{\text{випр}}
+\lambda_{\text{abs}} = \lambda_{\text{em}}
+\lambda_{\text{abs}} = \lambda_{\text{em}}
+
+Раскалённое тело даёт сплошную радугу. Разреженный газ светит только отдельными линиями, у каждого газа своими. А если белый свет проходит через холодный газ, тот съедает ровно те же линии, которые сам умеет испускать.
+Розжарене тіло дає суцільну веселку. Розріджений газ світить тільки окремими лініями, у кожного газу своїми. А якщо біле світло проходить крізь холодний газ, той з’їдає точно ті самі лінії, які сам уміє випускати.
+A red-hot body gives a continuous rainbow. A thin gas shines only in separate lines, each gas in its own. And if white light passes through a cold gas, the gas eats exactly the lines that it can give out itself.
+Ein glühender Körper gibt einen durchgehenden Regenbogen. Ein verdünntes Gas leuchtet nur in einzelnen Linien, jedes Gas in eigenen. Und geht weißes Licht durch ein kaltes Gas, schluckt es genau die Linien, die es selbst aussenden kann.
+
+По тёмным линиям на Солнце нашли гелий раньше, чем на Земле.
+За темними лініями на Сонці знайшли гелій раніше, ніж на Землі.
+Dark lines on the Sun revealed helium earlier than it was found on the Earth.
+An dunklen Linien der Sonne fand man Helium früher als auf der Erde.
+
+Нить лампы
+Нитка лампи
+Lamp filament
+Glühfaden
+
+Сплошной спектр, без пропусков. Красного больше, чем синего.
+Суцільний спектр, без пропусків. Червоного більше, ніж синього.
+A continuous spectrum without gaps. There is more red than blue.
+Ein kontinuierliches Spektrum ohne Lücken. Es gibt mehr Rot als Blau.
+
+Водород
+Водень
+Hydrogen
+Wasserstoff
+
+Четыре линии: красная, голубая и две фиолетовые. Свет газа розовый.
+Чотири лінії: червона, блакитна і дві фіолетові. Світло газу рожеве.
+Four lines: a red one, a light blue one and two violet ones. The gas shines pink.
+Vier Linien: eine rote, eine hellblaue und zwei violette. Das Gas leuchtet rosa.
+
+Поглощение
+Поглинання
+Absorption
+Absorption
+
+Чёрная линия точно на месте жёлтой линии натрия.
+Чорна лінія точно на місці жовтої лінії натрію.
+The black line is exactly in the place of the yellow line of sodium.
+Die schwarze Linie liegt genau an der Stelle der gelben Natriumlinie.
+
+Вид спектра
+Вид спектра
+Kind of spectrum
+Art des Spektrums
+
+Сплошной
+Суцільний
+A continuous one
+Ein kontinuierliches
+
+Линейчатый
+Лінійчастий
+A line spectrum
+Ein Linienspektrum
+
+Поглощения
+Поглинання
+Absorption
+Absorption
+
+Газ
+Газ
+Gas
+Gas
+
+Гелий
+Гелій
+Helium
+Helium
+
+Натрий
+Натрій
+Sodium
+Natrium
+
+Ртуть
+Ртуть
+Mercury
+Quecksilber
+
+Неон
+Неон
+Neon
+Neon
+
+Температура нити
+Температура нитки
+Filament temperature
+Fadentemperatur
+
+К
+К
+K
+K
+
+холодный {0}
+холодний {0}
+cold {0}
+kaltes {0}
+
+нм
+нм
+nm
+nm
+
+Спектр
+Спектр
+Spectrum
+Spektrum
+
+сплошной
+суцільний
+continuous
+kontinuierlich
+
+линейчатый
+лінійчастий
+line
+Linien
+
+поглощения
+поглинання
+absorption
+Absorption
+
+Источник
+Джерело
+Source
+Quelle
+
+твёрдое тело или плотный газ
+тверде тіло або густий газ
+a solid or a dense gas
+fester Körper oder dichtes Gas
+
+горячий разреженный газ
+гарячий розріджений газ
+a hot thin gas
+heißes verdünntes Gas
+
+холодный газ перед лампой
+холодний газ перед лампою
+a cold gas in front of a lamp
+kaltes Gas vor einer Lampe
+
+Линий
+Ліній
+Lines
+Linien
+
+нет, все цвета подряд
+немає, усі кольори поспіль
+none, all colours in a row
+keine, alle Farben hintereinander
+
+\text{набор линий} = \text{отпечаток пальцев элемента}
+\text{набір ліній} = \text{відбиток пальців елемента}
+\text{set of lines} = \text{fingerprint of an element}
+\text{Liniensatz} = \text{Fingerabdruck des Elements}
+
+Вверху спектр неизвестной пробы, внизу – эталон элемента. Меняй эталон и смотри, все ли его линии нашлись в пробе. Если да, элемент там есть. Так можно узнать состав того, до чего нельзя дотянуться.
+Угорі спектр невідомої проби, унизу – еталон елемента. Змінюй еталон і дивися, чи всі його лінії знайшлися в пробі. Якщо так, елемент там є. Так можна дізнатися склад того, до чого не можна дотягнутися.
+At the top is the spectrum of an unknown sample, at the bottom the standard of an element. Change the standard and see if all its lines are in the sample. If they are, the element is there. So you can learn what things are made of when you cannot reach them.
+Oben ist das Spektrum einer unbekannten Probe, unten das Muster eines Elements. Ändere das Muster und sieh, ob alle seine Linien in der Probe sind. Wenn ja, ist das Element darin. So erfährt man, woraus Dinge bestehen, die man nicht erreichen kann.
+
+По спектру узнают состав звёзд, качество стали, яд в еде и сорт краски на старой картине.
+За спектром дізнаються склад зір, якість сталі, отруту в їжі та сорт фарби на старій картині.
+A spectrum shows what stars are made of, the quality of steel, poison in food and the kind of paint in an old picture.
+Am Spektrum erkennt man die Zusammensetzung von Sternen, die Güte von Stahl, Gift im Essen und die Farbsorte eines alten Bildes.
+
+Солнце и гелий
+Сонце і гелій
+The Sun and helium
+Sonne und Helium
+
+Все линии гелия на месте. Его так и назвали, по-гречески «солнце».
+Усі лінії гелію на місці. Його так і назвали, грецькою «сонце».
+All the lines of helium are there. It was named after the Greek word for “sun”.
+Alle Heliumlinien sind da. Es heißt nach dem griechischen Wort für „Sonne“.
+
+Уличный фонарь
+Вуличний ліхтар
+Street lamp
+Straßenlaterne
+
+Жёлтый свет фонаря даёт натрий: линия 589 нм.
+Жовте світло ліхтаря дає натрій: лінія 589 нм.
+The yellow light of the lamp comes from sodium: the line at 589 nm.
+Das gelbe Licht der Laterne kommt von Natrium: die Linie bei 589 nm.
+
+Не подходит
+Не підходить
+Does not fit
+Passt nicht
+
+Линий водорода в вывеске нет: внутри другой газ. Найди какой.
+Ліній водню у вивісці немає: усередині інший газ. Знайди який.
+There are no hydrogen lines in the sign: another gas is inside. Find out which.
+In der Leuchtreklame sind keine Wasserstofflinien: Darin ist ein anderes Gas. Finde heraus, welches.
+
+Проба
+Проба
+Sample
+Probe
+
+Солнце
+Сонце
+The Sun
+Sonne
+
+Фонарь
+Ліхтар
+Street lamp
+Laterne
+
+Вывеска
+Вивіска
+Sign
+Leuchtreklame
+
+Лампа дневного света
+Лампа денного світла
+Fluorescent lamp
+Leuchtstofflampe
+
+Эталон
+Еталон
+Standard
+Muster
+
+водород
+водень
+hydrogen
+Wasserstoff
+
+гелий
+гелій
+helium
+Helium
+
+натрий
+натрій
+sodium
+Natrium
+
+неон
+неон
+neon
+Neon
+
+ртуть
+ртуть
+mercury
+Quecksilber
+
+ОТКРЫТО
+ВІДЧИНЕНО
+OPEN
+OFFEN
+
+проба
+проба
+sample
+Probe
+
+эталон: {0}
+еталон: {0}
+standard: {0}
+Muster: {0}
+
+{0} есть
+{0} є
+{0} is there
+{0} ist da
+
+{0}: нет
+{0}: немає
+{0}: no
+{0}: nein
+
+Совпало линий
+Збіглося ліній
+Lines that match
+Übereinstimmende Linien
+
+{0} из {1}
+{0} із {1}
+{0} of {1}
+{0} von {1}
+
+Элемент в пробе
+Елемент у пробі
+Element in the sample
+Element in der Probe
+
+есть
+є
+yes
+ja
+
+нет
+немає
+none
+keiner
+
+Линии пробы
+Лінії проби
+Lines of the sample
+Linien der Probe
+
+тёмные: свет съел холодный газ
+темні: світло з’їв холодний газ
+dark: a cold gas ate the light
+dunkel: kaltes Gas schluckte Licht
+
+яркие: светит сам газ
+яскраві: світить сам газ
+bright: the gas itself shines
+hell: das Gas leuchtet selbst
+
+За красным и фиолетовым спектр не заканчивается. Переключай камеры. Тепловизор видит, как светится тепло: рука и чайник горят в темноте. Ультрафиолет заставляет светиться краску. Рентген проходит сквозь кожу и показывает кости.
+За червоним і фіолетовим спектр не закінчується. Перемикай камери. Тепловізор бачить, як світиться тепло: рука і чайник сяють у темряві. Ультрафіолет змушує світитися фарбу. Рентген проходить крізь шкіру і показує кістки.
+The spectrum does not end beyond red and violet. Switch the cameras. A thermal camera sees heat shine: a hand and a kettle glow in the dark. Ultraviolet makes paint glow. X-rays pass through skin and show bones.
+Hinter Rot und Violett endet das Spektrum nicht. Schalte die Kameras um. Eine Wärmebildkamera sieht, wie Wärme leuchtet: Hand und Wasserkocher glühen im Dunkeln. Ultraviolett lässt Farbe leuchten. Röntgenstrahlen gehen durch die Haut und zeigen Knochen.
+
+Тепловизор находит щели в окнах и людей в дыму, ультрафиолет проверяет деньги, а рентген – переломы.
+Тепловізор знаходить щілини у вікнах і людей у диму, ультрафіолет перевіряє гроші, а рентген – переломи.
+A thermal camera finds gaps in windows and people in smoke, ultraviolet checks money, and X-rays show fractures.
+Die Wärmebildkamera findet Ritzen in Fenstern und Menschen im Rauch, Ultraviolett prüft Geld, und Röntgen zeigt Brüche.
+
+Тепловизор
+Тепловізор
+Thermal camera
+Wärmebild
+
+Чайник горячий, рука тёплая, стол холодный. Свет для этого не нужен.
+Чайник гарячий, рука тепла, стіл холодний. Світло для цього не потрібне.
+The kettle is hot, the hand warm, the table cold. No light is needed for this.
+Der Wasserkocher ist heiß, die Hand warm, der Tisch kalt. Licht braucht man dafür nicht.
+
+Ультрафиолет
+Ультрафіолет
+Ultraviolet
+Ultraviolett
+
+На купюре вспыхнули метки, которых не видно глазом.
+На купюрі спалахнули мітки, яких не видно оком.
+Marks that the eye cannot see lit up on the banknote.
+Auf dem Geldschein leuchteten Zeichen auf, die man mit dem Auge nicht sieht.
+
+Рентген
+Рентген
+X-rays
+Röntgen
+
+Мягкие ткани прозрачны, кости и металл – нет.
+М’які тканини прозорі, кістки і метал – ні.
+Soft tissue is transparent, bones and metal are not.
+Weiches Gewebe ist durchsichtig, Knochen und Metall nicht.
+
+Камера
+Камера
+Camera
+Kamera
+
+Глаз
+Око
+Eye
+Auge
+
+Температура чайника
+Температура чайника
+Temperature of the kettle
+Temperatur des Wasserkochers
+
+рентген
+рентген
+X-rays
+Röntgen
+
+УФ
+УФ
+UV
+UV
+
+инфракрасные
+інфрачервоні
+infrared
+Infrarot
+
+видимый
+видимий
+visible
+sichtbar
+
+Камера ловит волны
+Камера ловить хвилі
+The camera catches waves of
+Die Kamera fängt Wellen von
+
+0,38–0,76 мкм
+0,38–0,76 мкм
+0.38–0.76 μm
+0,38–0,76 μm
+
+8–14 мкм
+8–14 мкм
+8–14 μm
+8–14 μm
+
+0,3–0,38 мкм
+0,3–0,38 мкм
+0.3–0.38 μm
+0,3–0,38 μm
+
+около 0,05 нм
+близько 0,05 нм
+about 0.05 nm
+etwa 0,05 nm
+
+Чайник светит сильнее всего на
+Чайник світить найсильніше на
+The kettle shines most at
+Der Wasserkocher strahlt am stärksten bei
+
+мкм
+мкм
+μm
+μm
+
+Рука
+Рука
+Hand
+Hand

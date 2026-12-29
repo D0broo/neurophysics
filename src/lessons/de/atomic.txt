@@ -1,0 +1,1971 @@
+# quanta/1 Wärmestrahlung
+< waves/electromagnetic-waves/4
+Eisen im Ofen ist zuerst nur heiß, dann kirschrot, orange, gelb, fast weiß. Je heißer ein Körper, desto heller leuchtet er und desto kürzer ist die Hauptwelle.
+$ R = \sigma T^4 | Stefan-Boltzmann-Gesetz: Leistung von 1 m² eines schwarzen Körpers; $\sigma = 5,67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4)$
+$ \lambda_{max} = \frac{b}{T} | Wiensches Verschiebungsgesetz; $b = 2,9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+Diese zwei Gesetze fand man im Versuch. Die alte Physik konnte sie nicht erklären, und aus diesem Misserfolg wurden die Quanten geboren.
+* Alles leuchtet
+Jeder Körper über dem absoluten Nullpunkt strahlt: Tisch, Eis, du. Bei Zimmertemperatur sind die Wellen nur lang, etwa 10 μm, und das Auge sieht sie nicht.
+* Absolut schwarzer Körper
+So heißt ein Körper, der alles Licht schluckt. Ein gutes Modell ist ein kleines Loch in einem geschlossenen Kasten: Der Strahl tritt ein und verirrt sich darin. Bringe den Kasten zum Glühen, und das Loch leuchtet heller als alles ringsum.
+* Guter Absorber, guter Strahler
+Ein schwarzer Ofen wärmt das Zimmer besser als ein glänzender. Und eine Thermoskanne versilbert man, damit sie kaum strahlt. Das Gleichgewicht verlangt: So viel ein Körper aufnehmen kann, so viel kann er auch abgeben.
+* Vierte Potenz
+Verdopple die Temperatur, und die Leistung wächst auf das 16-Fache. Deshalb leuchtet ein Glühfaden bei 3000 K blendend, ein Bügeleisen bei 500 K wärmt nur.
+* Wärmeaustausch
+Ein Körper strahlt nicht nur, er fängt auch die Strahlung der Wände auf. Es zählt die Differenz. Ein unbekleideter Mensch verliert im Zimmer etwa 130 W durch Strahlung, mehr als an die Luft.
+* Ultraviolettkatastrophe
+Nach den Gesetzen des neunzehnten Jahrhunderts müsste jeder Ofen umso stärker strahlen, je kürzer die Welle ist, und sofort unendlich viel Energie abgeben. Im Versuch erreicht die Kurve einen Gipfel und fällt. Die Physik nannte das eine Katastrophe.
+* Temperatur aus der Farbe
+In der Hütte sieht man durch ein Pyrometer auf die Schmelze, in der Astronomie auf einen Stern. Der Gipfel des Spektrums gibt sofort die Temperatur, und man muss nichts berühren.
+! Nimm die Temperatur nur in Kelvin. In Grad Celsius ergibt die vierte Potenz Unsinn.
+@ 328, 331
+& Gesetze
+| R = \sigma T^4 | Leistung von einem Quadratmeter eines schwarzen Körpers
+| \lambda_{max} T = b | wo der Gipfel des Spektrums liegt
+| \sigma = 5,67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4) | Stefan-Boltzmann-Konstante
+& Echte Körper
+| P = \varepsilon \sigma S T^4 | $\varepsilon$ ist der Emissionsgrad, von 0 bis 1
+| P = \varepsilon \sigma S (T^4 - T_0^4) | mit der Strahlung der Wände bei der Temperatur $T_0$
+& Vergleich
+| \frac{R_1}{R_2} = \left( \frac{T_1}{T_2} \right)^4 | Leistungen zweier Körper
+| \frac{\lambda_1}{\lambda_2} = \frac{T_2}{T_1} | Hauptwellen
+& Stern
+| P = 4 \pi r^2 \sigma T^4 | gesamte Leistung eines Sterns vom Radius $r$
+| I = \sigma T^4 \frac{r^2}{d^2} | wie viel im Abstand $d$ ankommt
+~ Woher wissen wir, wie viel Licht die Sonne bei der Erde liefert?
+: Die Oberfläche gibt bei 5800 K $64\ \text{MW}$ je Quadratmeter ab. Bis zur Erde verteilt sich dieser Strom auf eine $\left( \frac{1,5 \cdot 10^{11}}{7 \cdot 10^8} \right)^2 \approx 46000$-mal größere Kugelfläche.
+: Es ergeben sich etwa 1400 W/m². Genau das zeigen auch Satelliten.
+~ Warum ist die Glut im Lagerfeuer rot, eine Gasflamme aber blau?
+: Glut leuchtet als erhitzter Körper: Bei 1000 K sieht man nur den roten Teil des Spektrums.
+: Das Blau des Gases ist anderer Art. Es sind Linien einzelner Moleküle, daher verrät die Farbe dieser Flamme nicht die Temperatur.
+? Die Temperatur eines Sterns ist 2900 K. Bei welcher Wellenlänge leuchtet er am hellsten? Gib die Antwort in Nanometern an.
+= 1000 nm
+> $\lambda = \frac{2,9 \cdot 10^{-3} \cdot 10^9}{2900} = 1000\ \text{nm}$, das sind Infrarotstrahlen.
+? Die Temperatur eines Glühfadens wurde von 1500 K auf 3000 K erhöht. Auf das Wievielfache wuchs die Strahlungsleistung?
+= 16
+> $\left( \frac{3000}{1500} \right)^4 = 2^4 = 16$
+? Wie viel Watt strahlt ein Quadratmeter eines schwarzen Körpers bei 1000 K ab? Gib die Antwort in Kilowatt an, runde auf Zehntel.
+= 56,7 kW
+> $R = 5,67 \cdot 10^{-8} \cdot 1000^4 = 56700\ \text{W}$
+> $\frac{56700}{1000} = 56,7\ \text{kW}$
+? Zwei gleich große Sterne, ein roter und ein blauer. Welcher strahlt mehr ab?
++ Der blaue
+- Der rote
+- Gleich
+> Der blaue ist heißer, und die Leistung wächst mit der vierten Potenz der Temperatur.
+? Ein Körper strahlt 81-mal so viel ab wie bei 300 K. Finde seine Temperatur.
+= 900 K
+> $\sqrt{\sqrt{81}} = 3$, daher $T = 3 \cdot 300 = 900\ \text{K}$.
+? Die Hauptwelle eines Sterns ist 290 nm, die der Sonne 500 nm bei 5800 K. Finde die Temperatur des Sterns.
+= 10000 K
+> $T = \frac{5800 \cdot 500}{290} = 10000\ \text{K}$
+
+# quanta/2 Plancks Hypothese
+< atomic/quanta/1
+1900 nahm Max Planck an, dass Körper Licht nicht ununterbrochen, sondern in einzelnen Portionen aussenden, in Quanten. Nur so ließ sich die Strahlung erhitzter Körper erklären.
+$ E = h \nu = \frac{h c}{\lambda} | $E$ ist die Energie eines Quants, J; $h = 6,63 \cdot 10^{-34}\ \text{J} \cdot \text{s}$ das plancksche Wirkungsquantum
+Je höher die Frequenz, desto größer die Portion. Ein Quant violetten Lichts trägt fast doppelt so viel Energie wie ein rotes.
+Die Portionen sind sehr klein, und es sind riesig viele. Deshalb scheint uns Lampenlicht ununterbrochen, so wie Sand von weitem lückenlos aussieht.
+$ E = \frac{1240}{\lambda} | schnelle Rechnung: $E$ in Elektronenvolt, $\lambda$ in Nanometern
+* Der Geburtstag der Quanten
+Am 14. Dezember 1900 zeigte Planck eine Formel, die genau zum Versuch passte. Um sie herzuleiten, musste er annehmen, dass Energie in Portionen abgegeben wird. Viele Jahre hoffte er selbst, das sei nur ein bequemer Rechentrick.
+* Warum Portionen vor der Katastrophe retten
+Eine kurze Welle braucht eine große Portion. Bei gegebener Temperatur sammelt sich so viel Energie fast nie an einer Stelle. Kurze Wellen kann sich der Körper einfach „nicht leisten“, und das Spektrum bricht ab.
+* Wie Geld im Automaten
+Stell dir einen Automaten vor, der nur Hunderter nimmt. Mit Kleingeld kaufst du nichts, egal wie viel es ist. So ist es auch bei der Schwingung eines Atoms: Sie ändert ihre Energie nur in ganzen Portionen.
+* Wie klein eine Portion ist
+Ein Quant grünen Lichts hat $3,6 \cdot 10^{-19}\ \text{J}$. Eine Lampe wirft mehr als $10^{19}$ davon pro Sekunde aus. Einzelne Portionen zu bemerken ist so schwer wie Sandkörner am Strand vom Flugzeug aus.
+* Elektronenvolt
+In Joule zu rechnen ist unbequem. Ein Elektronenvolt ist die Energie, die ein Elektron beim Durchlaufen von 1 Volt erhält: $1,6 \cdot 10^{-19}\ \text{J}$. Ein Quant sichtbaren Lichts trägt 1,6 bis 3,3 eV.
+* Quanten und Chemie
+Auf dem Foto, im Pflanzenblatt und beim Bräunen zählt ein einzelnes Quant. Reicht seine Energie, verändert sich das Molekül. Deshalb ist rotes Licht im Fotolabor für das Papier ungefährlich, blaues nicht.
+* Das Wirkungsquantum heute
+Seit 2019 gilt sein Wert als exakt, und über ihn definiert man das Kilogramm. Das Urkilogramm in Paris ging in den verdienten Ruhestand.
+! Die Helligkeit des Lichts ist die Zahl der Quanten, und die Energie jedes einzelnen hängt nur von der Frequenz ab.
+@ 328, 333 | 41
+& Energie eines Quants
+| E = h \nu | über die Frequenz
+| E = \frac{h c}{\lambda} | über die Wellenlänge
+| E = \hbar \omega | $\hbar = \frac{h}{2 \pi} = 1,05 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+| E = \frac{1240}{\lambda} | in Elektronenvolt, $\lambda$ in Nanometern
+& Zahl der Quanten
+| N = \frac{W}{h \nu} | in einer Lichtportion mit der Energie $W$
+| \frac{N}{t} = \frac{P \lambda}{h c} | pro Sekunde aus einer Quelle mit der Leistung $P$
+& Elektronenvolt
+| 1\ \text{eV} = 1,6 \cdot 10^{-19}\ \text{J} | Umrechnung in Joule
+| 1\ \text{eV} \to 1240\ \text{nm} | welche Welle ein solches Quant hat
+~ Wie viele Quanten bemerkt das Auge?
+: In völliger Dunkelheit sieht ein Mensch einen Blitz, wenn 5–10 Quanten zugleich die Netzhaut erreichen. Das ist fast die Grenze des Möglichen.
+: Bei gewöhnlichem Licht fliegen jede Sekunde Tausende Milliarden in die Pupille, und die Welt scheint lückenlos.
+~ Warum weist man Radiowellen nicht in Portionen nach?
+: Eine Portion eines Senders mit 100 MHz hat $6,6 \cdot 10^{-26}\ \text{J}$. Die Wärmebewegung der Moleküle im Empfänger ist zehntausendfach größer.
+: Ein Sender mit 1 kW gibt $10^{28}$ davon pro Sekunde ab. Eine einzelne Portion bemerkt man vor diesem Hintergrund nicht.
+? Finde die Energie eines Lichtquants mit der Wellenlänge 620 nm in Elektronenvolt.
+= 2 eV
+> $E = \frac{1240}{620} = 2\ \text{eV}$
+? Die Energie eines Quants ist 3,1 eV. Finde die Wellenlänge in Nanometern.
+= 400 nm
+> $\lambda = \frac{1240}{3,1} = 400\ \text{nm}$
+? Wievielmal größer ist die Energie eines Röntgenquants mit 0,1 nm als die eines Lichtquants mit 500 nm?
+= 5000
+> Die Energie ist umgekehrt proportional zur Wellenlänge: $\frac{500}{0,1} = 5000$.
+? Eine Lampe wurde doppelt so hell gemacht, ihre Farbe blieb gleich. Was änderte sich?
++ Die Zahl der Quanten pro Sekunde
+- Die Energie jedes Quants
+- Die Frequenz des Lichts
+> Die Farbe legt die Frequenz fest und damit die Energie eines Quants. Sie ist gleich geblieben, es sind nur mehr Quanten.
+? Eine Lampe strahlt 3,6 W grünes Licht ab, die Energie eines Quants ist $3,6 \cdot 10^{-19}$ J. Wie viele Quanten fliegen pro Sekunde heraus? Gib die Antwort in Einheiten von $10^{19}$ an.
+= 1
+> $N = \frac{3,6}{3,6 \cdot 10^{-19}} = 10^{19}$
+? Die Energie eines Quants ist $4,8 \cdot 10^{-19}$ J. Wie viel Elektronenvolt sind das?
+= 3 eV
+> $\frac{4,8 \cdot 10^{-19}}{1,6 \cdot 10^{-19}} = 3\ \text{eV}$
+
+# quanta/3 Photoeffekt
+< atomic/quanta/2
+Licht kann Elektronen aus einem Metall schlagen. Das ist der Fotoeffekt. Entdeckt hat ihn Hertz, genau untersucht Stoletow.
+Der Versuch ergab drei Gesetze. Die Zahl der herausgeschlagenen Elektronen ist proportional zur Helligkeit des Lichts. Ihre größte Energie hängt von der Frequenz ab, aber nicht von der Helligkeit. Jedes Metall hat eine Grenzfrequenz: Darunter gibt es keinen Fotoeffekt.
+$ \nu_{min} = \frac{A}{h}, \qquad \lambda_{max} = \frac{h c}{A} | Grenzfrequenz; $A$ ist die Austrittsarbeit, die Energie zum Ablösen eines Elektrons
+Die Wellentheorie konnte diese Gesetze nicht erklären. Nach ihr würde auch schwaches rotes Licht früher oder später ein Elektron herausschlagen.
+$ e U_\text{G} = \frac{m v^2}{2} | Gegenspannung, die die schnellsten Elektronen anhält
+* Eine zufällige Entdeckung
+1887 bemerkte Heinrich Hertz: Ein Funke springt zwischen Kugeln leichter über, wenn man sie mit Ultraviolett beleuchtet. Zum Erklären blieb Hertz keine Zeit. Später verstand man es: Licht schlägt Elektronen aus dem Metall.
+* Stoletows Versuch
+Eine Zinkplatte wurde geladen und mit einer Bogenlampe beleuchtet. Eine negative Ladung verschwand schnell, eine positive blieb. Man stellte Glas dazwischen, und der Effekt war weg: Es hielt das Ultraviolett zurück.
+* Wie man die Kurve aufnahm
+In einer luftleeren Röhre fällt Licht auf die Kathode, und man ändert die Spannung zwischen den Elektroden. Der Strom wächst und stößt an eine Decke: Alle herausgerissenen Elektronen sind schon gesammelt. Das ist der Sättigungsstrom.
+* Strom bei Gegenspannung
+Tausche die Pole, und der Strom verschwindet nicht sofort: Schnelle Elektronen kommen gegen das Feld an. Bei der Spannung $U_\text{G}$ halten selbst die schnellsten an. So misst man ihre Energie.
+* Was man von Wellen erwartete
+Eine Welle schaukelt das Elektron, und je höher sie ist, desto stärker. Dann schlüge helles rotes Licht schnelle Elektronen heraus, und bei schwachem blauen müsste man Minuten warten. Im Versuch ist es umgekehrt, und die Elektronen fliegen sofort heraus.
+* Innerer Fotoeffekt
+In einem Halbleiter reicht das Licht, um ein Elektron zu befreien, ohne es herauszuschlagen. Der Stoff leitet dann besser. Darauf beruhen Lichtsensoren und Kamerasensoren.
+* Solarzelle
+Licht erzeugt an der Grenze zweier Halbleiter Paare aus Elektron und Loch, und das Feld der Grenze trennt sie. Es entsteht etwa ein halbes Volt pro Zelle, ohne bewegte Teile.
+! Die Grenzwellenlänge heißt auch „rote Grenze“, muss aber nicht rot sein. Bei vielen Metallen liegt sie im Ultraviolett.
+@ 335, 338, 343, 346 | 41
+& Grenzfrequenz und Grenzwellenlänge
+| \nu_{min} = \frac{A}{h} | kleinste Frequenz
+| \lambda_{max} = \frac{h c}{A} | größte Wellenlänge
+| \nu < \nu_{min} | bei keiner Helligkeit gibt es einen Fotoeffekt
+& Strom und Spannung
+| e U_\text{G} = \frac{m v_{max}^2}{2} | Gegenspannung
+| I_{\text{sat}} = \frac{N e}{t} | Sättigungsstrom; $N$ ist die Zahl der in der Zeit $t$ herausgerissenen Elektronen
+& Gesetze des Fotoeffekts
+| I_{\text{sat}} \sim \Phi | erstes: der Sättigungsstrom ist proportional zum Lichtstrom
+| E_{max} \sim \nu | zweites: die Energie der Elektronen wächst mit der Frequenz, nicht mit der Helligkeit
+| \nu \ge \nu_{min} | drittes: jeder Stoff hat seine eigene Grenzfrequenz
+& Quantenausbeute
+| \eta = \frac{N_e}{N_\text{Ph}} | wie viele Elektronen je Photon
+~ Woher wissen die Sperren in der U-Bahn, dass du kommst?
+: Quer über den Durchgang scheint ein Strahl auf einen Fotosensor. Solange er beleuchtet ist, fließt Strom. Unterbrichst du den Strahl, fällt der Strom, und das Relais gibt die Flügel frei.
+: Ebenso zählt man Teile am Fließband und schaltet Laternen in der Dämmerung ein.
+~ Warum verliert blankes Zink in der Sonne seine Ladung nicht, Natrium aber schon?
+: Die Austrittsarbeit von Zink ist 4,2 eV, die Grenze 295 nm. Solches Ultraviolett kommt kaum durch die Atmosphäre.
+: Natrium hat 2,3 eV und die Grenze 540 nm. Ihm genügt grünes Licht.
+? Die Austrittsarbeit von Cäsium ist 2 eV. Finde die Grenzwellenlänge in Nanometern.
+= 620 nm
+> $\lambda = \frac{1240}{2} = 620\ \text{nm}$
+? Die Grenzwellenlänge für ein Metall ist 310 nm. Finde die Austrittsarbeit in Elektronenvolt.
+= 4 eV
+> $A = \frac{1240}{310} = 4\ \text{eV}$
+? Die Gegenspannung ist 1,5 V. Wie groß ist die größte Energie der Elektronen in Elektronenvolt?
+= 1,5 eV
+> Die Ladung des Elektrons mal 1,5 V ergibt $E = 1,5\ \text{eV}$.
+? Rotes Licht schlägt keine Elektronen aus Zink. Was hilft?
++ Ultraviolett nehmen
+- Helleres rotes Licht nehmen
+- Länger leuchten
+> Die Energie eines roten Lichtquants reicht nicht, und daran ändert die Zahl der Quanten nichts.
+? Licht reißt $5 \cdot 10^{13}$ Elektronen pro Sekunde heraus, und alle erreichen die Anode. Finde den Sättigungsstrom in Mikroampere.
+= 8 μA
+> $I = 5 \cdot 10^{13} \cdot 1,6 \cdot 10^{-19} = 8 \cdot 10^{-6}\ \text{A}$
+? Die kleinste Frequenz für ein Metall ist $6 \cdot 10^{14}$ Hz. Finde die Grenzwellenlänge in Nanometern.
+= 500 nm
+> $\lambda = \frac{3 \cdot 10^8 \cdot 10^9}{6 \cdot 10^{14}} = 500\ \text{nm}$
+
+# quanta/4 Einsteins Gleichung
+< atomic/quanta/3
+Einstein erklärte den Fotoeffekt einfach: Ein Quant wird von einem Elektron geschluckt. Ein Teil der Energie dient zum Herausreißen, der Rest wird zu seiner Bewegung.
+$ h \nu = A + \frac{m v_{max}^2}{2} | $A$ ist die Austrittsarbeit; der zweite Summand ist die größte Energie des Elektrons
+Daraus sieht man alle Gesetze. Höhere Frequenz bedeutet schnellere Elektronen. Größere Helligkeit bedeutet mehr Elektronen. Ist $h \nu < A$, gibt es keinen Fotoeffekt.
+Das Diagramm der größten Energie über der Frequenz ist eine Gerade. Ihre Steigung ist für alle Metalle gleich, nämlich das plancksche Wirkungsquantum.
+$ U_\text{G} = \frac{h \nu - A}{e} | Gegenspannung
+* Eins zu eins
+Ein Quant teilt sich nicht auf Elektronen auf und wartet nicht auf einen Partner. Es gibt seine ganze Energie einem Elektron. Reicht sie nicht zum Austritt, bleibt das Elektron im Metall und gibt die Energie als Wärme weiter.
+* Wofür die Energie verbraucht wird
+Positive Ionen hindern das Elektron am Austritt. Die Austrittsarbeit ist der Preis dafür. Alles, was vom Quant bleibt, nimmt es als Geschwindigkeit mit.
+* Warum die „größte“ Energie
+Ein Elektron aus der Tiefe stößt unterwegs mit Nachbarn zusammen und verliert einen Teil. Die Gleichung beschreibt die, die direkt an der Oberfläche saßen und ohne Verluste herauskamen.
+* Millikans Prüfung
+Robert Millikan glaubte Einstein nicht und versuchte zehn Jahre lang, die Gleichung im Versuch zu widerlegen. 1916 erhielt Millikan eine saubere Gerade und aus ihrer Steigung das Wirkungsquantum auf ein Prozent genau.
+* Kein Preis für die Relativität
+Den Nobelpreis für 1921 erhielt Einstein gerade für das Gesetz des Fotoeffekts. Die Relativitätstheorie wagte das Komitee nicht zu erwähnen.
+* Diagramm der Spannungen
+Trage die Gegenspannung über der Frequenz auf. Die Gerade schneidet die Frequenzachse bei der Grenzfrequenz und nach unten verlängert die Austrittsarbeit. Bei allen Metallen sind die Geraden parallel.
+* Wenn es zu viele Quanten sind
+Ein starker Laser kann ein Elektron zwingen, zwei Quanten zugleich zu schlucken. Dann fliegt auch das heraus, dem eines nicht reichte. Bei gewöhnlichem Licht ist das aber fast unmöglich.
+! Es ist bequem, alles in Elektronenvolt zu rechnen. Für die Geschwindigkeit des Elektrons muss man die Energie aber in Joule umrechnen.
+@ 340, 341 | 41
+& Gleichung
+| h \nu = A + \frac{m v_{max}^2}{2} | Einsteins Gleichung
+| h \nu = A + e U_\text{G} | über die Gegenspannung
+| h \nu = h \nu_{min} + e U_\text{G} | über die Grenzfrequenz
+& Geschwindigkeit des Elektrons
+| v_{max} = \sqrt{\frac{2 (h \nu - A)}{m}} | solange sie viel kleiner als die Lichtgeschwindigkeit ist
+& Das Wirkungsquantum aus dem Versuch
+| h = e \frac{\Delta U_\text{G}}{\Delta \nu} | Steigung des Diagramms Spannung über Frequenz
+& Fertige Zahlen
+| E_{max} = \frac{1240}{\lambda} - A | in Elektronenvolt, $\lambda$ in Nanometern
+| v_{max} = 5,9 \cdot 10^5 \sqrt{E_{max}} | in m/s, $E_{max}$ in Elektronenvolt
+~ Wie stark lädt sich eine Kugel unter Ultraviolett auf?
+: Elektronen fliegen weg, die Kugel wird positiv und beginnt, sie zurückzuziehen. Ist ihr Potential gleich $U_\text{G}$, hört der Austritt auf.
+: Für Zink und Licht von 200 nm: $\frac{1240}{200} - 4,2 = 2\ \text{eV}$. Die Kugel lädt sich auf 2 V auf und hört auf.
+~ Wodurch unterscheidet sich ein Fotoelektron von einem gewöhnlichen?
+: Durch nichts. Es ist dasselbe Elektron mit derselben Ladung und Masse. Der Name sagt nur, wie es herausflog.
+: Hat ein Metall viele Elektronen verloren und ist nicht geerdet, lädt es sich auf. Deshalb schließt man in Versuchen die Kathode an eine Batterie an.
+? Auf ein Metall mit der Austrittsarbeit 2,1 eV fällt Licht mit 400 nm. Finde die größte Energie der Elektronen in eV.
+= 1 eV
+> Energie des Quants: $\frac{1240}{400} = 3,1\ \text{eV}$.
+> $E = 3,1 - 2,1 = 1\ \text{eV}$
+? Die Energie eines Quants ist 5 eV, die Austrittsarbeit 3,2 eV. Finde die Gegenspannung.
+= 1,8 V
+> $U = 5 - 3,2 = 1,8\ \text{V}$
+? Bei einer Quantenenergie von 4 eV fliegen Elektronen mit 1,5 eV heraus. Mit welcher Energie fliegen sie heraus, wenn die Quantenenergie 6 eV wird?
+= 3,5 eV
+> Austrittsarbeit: $A = 4 - 1,5 = 2,5\ \text{eV}$.
+> $E = 6 - 2,5 = 3,5\ \text{eV}$
+? Die Helligkeit des Lichts wurde verdoppelt, die Frequenz blieb gleich. Was geschah mit der größten Geschwindigkeit der Elektronen?
++ Sie blieb gleich
+- Sie wuchs auf das 2-Fache
+- Sie wuchs auf das 4-Fache
+> Die Geschwindigkeit hängt von der Energie eines Quants ab. Nur die Zahl der Elektronen ist gewachsen.
+? Auf ein Metall mit der Austrittsarbeit 2,3 eV fallen Photonen mit 4,3 eV. Finde die Geschwindigkeit der schnellsten Elektronen in Einheiten von $10^5$ m/s. Runde auf Zehntel.
+= 8,4
+> $E = 4,3 - 2,3 = 2\ \text{eV} = 3,2 \cdot 10^{-19}\ \text{J}$
+> $v = \sqrt{\frac{2 \cdot 3,2 \cdot 10^{-19}}{9,1 \cdot 10^{-31}}} = 8,4 \cdot 10^5\ \text{m}/\text{s}$
+? Bei der Frequenz $6 \cdot 10^{14}$ Hz ist die Gegenspannung 0,5 V, bei $11 \cdot 10^{14}$ Hz 2,57 V. Finde das plancksche Wirkungsquantum in Einheiten von $10^{-34}$ J·s. Runde auf Zehntel.
+= 6,6
+> $h = \frac{1,6 \cdot 10^{-19} \cdot (2,57 - 0,5)}{5 \cdot 10^{14}} = 6,6 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+
+# quanta/5 Photonen
+< atomic/quanta/4
+Ein Lichtquant verhält sich wie ein Teilchen. Man nannte es Photon. Ein Photon bewegt sich immer mit Lichtgeschwindigkeit, seine Masse ist null, aber es hat Energie und Impuls.
+$ p = \frac{h}{\lambda} = \frac{E}{c} | Impuls des Photons, kg·m/s
+Licht zeigt sich als Welle und als Teilchenstrom. Bei der Ausbreitung bemerkt man die Welleneigenschaften, bei der Absorption die Teilcheneigenschaften.
+De Broglie nahm an, dass auch gewöhnliche Teilchen Welleneigenschaften haben. Versuche bestätigten es: Elektronen werden gebeugt.
+$ \lambda = \frac{h}{m v} | Wellenlänge eines Teilchens, m
+* Steckbrief des Photons
+Es hat keine Ladung und keine Masse und kann nicht stillstehen. Es lebt beliebig lange: Das Licht ferner Galaxien fliegt Milliarden Jahre. Es entsteht und verschwindet nur als Ganzes.
+* Eine Masse, die es nicht gibt
+In Schulaufgaben schreibt man dem Photon manchmal die Masse $\frac{h \nu}{c^2}$ zu. Das ist nur seine Energie in anderen Einheiten. Im genauen Sinn ist seine Masse null.
+* Comptons Versuch
+1923 richtete Arthur Compton Röntgenstrahlen auf Graphit. Die gestreuten Strahlen wurden etwas länger. Das Photon stieß das Elektron wie eine Kugel die andere und gab ihm einen Teil seiner Energie.
+* Licht einzeln
+Schwäche Licht so, dass immer nur ein Photon durch zwei Spalte fliegt. Auf dem Film erscheint ein einzelner Punkt, dann noch einer. Nach einer Stunde ergeben die Punkte dieselben Interferenzstreifen.
+* Welle oder Teilchen
+Weder das eine noch das andere im gewohnten Sinn. Die Welle sagt, wo das Photon am wahrscheinlichsten landet, aber es trifft immer an einer Stelle und als Ganzes auf. In der Physik heißt das Welle-Teilchen-Dualismus.
+* Wann was auffälliger ist
+Radiowellen haben winzige Portionen, man sieht nur die Welle. Bei Gammastrahlen ist umgekehrt jedes Quant wie eine Kugel, und Welleneigenschaften sind kaum zu fassen. Sichtbares Licht zeigt beides.
+* Intensität und Photonen
+Die Helligkeit des Lichts sagt, wie viele Photonen pro Sekunde auf einen Quadratmeter fallen. Verdopple sie, und es gibt doppelt so viele Treffer, aber jeder bleibt gleich.
+! Ein Photon kann man nicht anhalten. Es fliegt mit Lichtgeschwindigkeit, oder es wird absorbiert und verschwindet.
+@ 341, 355, 411 | 41
+& Photon
+| p = \frac{h}{\lambda} | Impuls über die Wellenlänge
+| p = \frac{E}{c} | Impuls über die Energie
+| m_0 = 0 | ein Photon hat keine Ruhemasse
+& Compton-Effekt
+| \Delta \lambda = \frac{h}{m_e c} (1 - \cos \theta) | ein gestreutes Photon verliert Energie; $\theta$ ist der Streuwinkel
+& Energie und Masse
+| E = h \nu = \frac{h c}{\lambda} | Energie eines Photons
+| \frac{E}{c^2} = \frac{h \nu}{c^2} | „Masse“ des Photons aus Schulaufgaben
+& Strömung
+| I = N h \nu | $N$ ist die Zahl der Photonen pro Sekunde und Quadratmeter
+~ Kann ein freies Elektron ein ganzes Photon schlucken?
+: Nein. Das Elektron bekäme Energie und Impuls, aber für ein einzelnes Teilchen passen sie nicht zusammen: Der Impuls ist zu klein.
+: Deshalb gibt es den Fotoeffekt nur im Atom oder Metall, wo der Kern den überschüssigen Impuls aufnimmt. Ein freies Elektron streut ein Photon nur.
+~ Wie zählt man einzelne Photonen?
+: Im Fotovervielfacher schlägt ein Photon ein Elektron heraus. Dieses trifft eine Platte und schlägt 3–4 neue heraus, und das zehnmal.
+: Am Ausgang ist eine Million Elektronen, das ist schon ein merklicher Stromimpuls.
+? Ein Laser mit 1 mW leuchtet bei 663 nm. Wie viele Photonen sendet er pro Sekunde aus? Gib die Antwort in Einheiten von $10^{15}$ an, runde auf Zehntel.
+= 3,3
+> Energie des Photons: $E = \frac{6,63 \cdot 10^{-34} \cdot 3 \cdot 10^8}{663 \cdot 10^{-9}} = 3 \cdot 10^{-19}\ \text{J}$.
+> $N = \frac{10^{-3}}{3 \cdot 10^{-19}} = 3,33 \cdot 10^{15}$
+? Die Wellenlänge eines Photons nahm auf ein Drittel ab. Auf das Wievielfache wuchs sein Impuls?
+= 3
+> Der Impuls ist umgekehrt proportional zur Wellenlänge, also wuchs er auf das 3-Fache.
+? Ein Elektron wurde beschleunigt, bis seine Geschwindigkeit auf das 4-Fache wuchs. Wievielmal kleiner wurde seine Wellenlänge?
+= 4
+> $\lambda = \frac{h}{mv}$, also wurde sie 4-mal kleiner.
+? Warum bemerken wir die Welleneigenschaften eines fliegenden Balls nicht?
++ Seine Wellenlänge ist unvorstellbar klein
+- Ein Ball besteht nicht aus Teilchen
+- Der Ball fliegt zu schnell
+> Die Masse des Balls ist im Vergleich zum Elektron riesig, und die Welle ist etwa $10^{24}$-mal kleiner als ein Atom.
+? Der Impuls eines Photons ist $1,326 \cdot 10^{-27}$ kg·m/s. Finde die Wellenlänge in Nanometern.
+= 500 nm
+> $\lambda = \frac{6,63 \cdot 10^{-34} \cdot 10^9}{1,326 \cdot 10^{-27}} = 500\ \text{nm}$
+? Ein Röntgenphoton mit 0,1 nm wurde an einem Elektron im rechten Winkel gestreut. Um wie viele Pikometer wuchs seine Wellenlänge? Die Compton-Wellenlänge des Elektrons ist 2,43 pm.
+= 2,43 pm
+> $\Delta \lambda = 2,43 \cdot (1 - \cos 90^\circ) = 2,43$ pm.
+
+# quanta/6 Lichtdruck
+< atomic/quanta/5
+Photonen tragen Impuls, daher drückt Licht auf eine Fläche. Als Erster maß Lebedew 1899 diesen Druck.
+$ p = \frac{I}{c} (1 + \rho) | $I$ ist die Intensität des Lichts, W/m²; $\rho$ der reflektierte Anteil
+Absorbiert ein Körper das Licht, gibt ihm das Photon seinen ganzen Impuls. Reflektiert er es, kehrt sich der Impuls um, und es wird doppelt so viel übertragen. Deshalb drückt Licht auf einen Spiegel doppelt so stark wie auf eine schwarze Fläche.
+Auf der Erde ist dieser Druck winzig, etwa 5 μPa vom Sonnenlicht. Im Weltall lenkt er aber Kometenschweife ab und kann Schiffe mit Sonnensegel beschleunigen.
+* Wer es zuerst vermutete
+Kepler bemerkte, dass Kometenschweife immer von der Sonne wegzeigen, und meinte, das Licht stoße sie ab. 250 Jahre später berechnete Maxwell diesen Druck aus den eigenen Gleichungen.
+* Warum eine Welle drückt
+Das elektrische Feld der Welle treibt Elektronen im Metall, und das magnetische wirkt auf diesen Strom. Die Ampère-Kraft zeigt dorthin, wohin das Licht läuft. Beide Bilder, Welle und Quant, geben dieselbe Formel.
+* Lebedews Versuch
+Leichte Flügelchen an einem hauchdünnen Faden standen in einem fast luftleeren Gefäß. Man richtete das Licht einer Bogenlampe darauf und fand die Kraft aus der Drehung des Fadens. Der größte Feind war das erwärmte Gas, es stieß stärker als das Licht.
+* Abprallen und Kleben
+Ein Ball, der von der Wand abprallt, stößt sie stärker als ein Lehmklumpen, der kleben bleibt. So auch das Photon: Reflektiert gibt es doppelten Impuls ab, absorbiert einfachen.
+* Segel im Weltall
+2010 entfaltete die japanische Sonde IKAROS eine dünne Folie von 14 mal 14 Metern und flog unter dem Druck der Sonne. Die Kraft ist kleiner als ein Millinewton je hundert Quadratmeter, aber sie wirkt monatelang und braucht keinen Treibstoff.
+* In Sternen
+Im Zentrum eines schweren Sterns drückt das Licht so stark, dass es der Schwerkraft Konkurrenz macht. Deshalb gibt es keine Sterne über 150–300 Sonnenmassen: Das Licht reißt ihnen die Hülle ab.
+* Optische Pinzette
+Ein fokussierter Laserstrahl hält ein durchsichtiges Kügelchen oder eine lebende Zelle. In der Biologie hält man so ein Bakterium, ohne es zu berühren. 2018 gab es dafür den Nobelpreis.
+! Das Rädchen im Glaskolben dreht sich nicht durch den Lichtdruck. Es wird vom erwärmten Gas an den dunklen Seiten der Flügel gestoßen.
+@ 351, 353, 355 | 41
+& Druck
+| p = \frac{I}{c} | schwarze Fläche
+| p = \frac{2 I}{c} | Spiegel
+| p = \frac{I}{c} (1 + \rho) | Fläche mit dem Reflexionsgrad $\rho$
+& Kraft
+| F = \frac{P}{c} (1 + \rho) | das ganze Bündel mit der Leistung $P$ fällt senkrecht auf den Körper
+& Vom Photon abgegebener Impuls
+| \Delta p = \frac{h}{\lambda} | das Photon wurde absorbiert
+| \Delta p = \frac{2h}{\lambda} | das Photon wurde zurückgeworfen
+& Schräger Einfall
+| p = \frac{I}{c} (1 + \rho) \cos^2 \alpha | $\alpha$ ist der Einfallswinkel
+& Über die Zahl der Photonen
+| F = \frac{N h}{t \lambda} (1 + \rho) | $N$ Photonen in der Zeit $t$
+& Sonnenlicht bei der Erde
+| \frac{I}{c} \approx 4,7\ \text{μPa} | schwarze Fläche
+~ Warum verschiebt Lampenlicht kein Papier?
+: Eine Lampe gibt 10 W Licht, alles auf ein schwarzes Blatt: $F = \frac{10}{3 \cdot 10^8} \approx 3,3 \cdot 10^{-8}\ \text{N}$.
+: Das ist die Gewichtskraft eines Staubkorns von drei Mikrogramm. Der Atem eines Menschen ist millionenfach stärker.
+~ Was stößt die Sonne stärker ab, als sie es anzieht?
+: Die Anziehung hängt vom Volumen des Staubkorns ab, der Druck von der Fläche. Je kleiner, desto wichtiger die Fläche.
+: Staubkörner unter einem halben Mikrometer stößt die Sonne hinaus. Deshalb zeigt der Staubschweif eines Kometen von ihr weg.
+? Die Intensität des Sonnenlichts ist 1400 W/m². Finde den Druck auf einen idealen Spiegel in Mikropascal. Runde auf Zehntel.
+= 9,3 μPa
+> Alles wird reflektiert, daher $\rho = 1$.
+> $p = \frac{1400 \cdot 2 \cdot 10^6}{3 \cdot 10^8} = 9,3\ \text{μPa}$
+? Ein Laserstrahl mit 6 MW/m² fällt auf eine schwarze Fläche. Finde den Druck in Millipascal.
+= 20 mPa
+> $p = \frac{6 \cdot 10^6 \cdot 1000}{3 \cdot 10^8} = 20\ \text{mPa}$
+? Ein Sonnensegel von 1000 m² reflektiert das Licht vollständig, der Druck ist 9 μPa. Finde die Kraft in Millinewton.
+= 9 mN
+> $F = pS = 9 \cdot 10^{-6} \cdot 1000 \cdot 1000 = 9\ \text{mN}$
+? Auf welche Fläche drückt Licht stärker?
++ Auf eine spiegelnde
+- Auf eine schwarze
+- Gleich
+> Bei der Reflexion kehrt sich der Impuls des Photons um, und die Fläche erhält doppelt so viel.
+? Ein Laser mit 3 kW leuchtet auf einen Spiegel. Finde die Druckkraft in Mikronewton.
+= 20 μN
+> $F = \frac{2 P}{c} = \frac{2 \cdot 3000 \cdot 10^6}{3 \cdot 10^8} = 20\ \text{μN}$
+? Eine Fläche reflektiert 60 % des Lichts, die Intensität ist 1500 W/m². Finde den Druck in Mikropascal.
+= 8 μPa
+> $p = \frac{1500 \cdot 1,6 \cdot 10^6}{3 \cdot 10^8} = 8\ \text{μPa}$
+
+# atom/1 Rutherfords Versuch
+< electrodynamics/electrostatics/2
+Früher stellte man sich das Atom als positive Kugel vor, in der die Elektronen wie Rosinen im Brötchen sitzen. Rutherford wollte das prüfen und richtete Alphateilchen auf eine dünne Goldfolie.
+Fast alle Teilchen gingen hindurch, einige wurden abgelenkt, und etwa eines von achttausend flog zurück. Also sind fast die ganze Masse und die ganze positive Ladung des Atoms in einem winzigen Kern gesammelt.
+$ r_{\text{Kern}} \sim 10^{-15}\ \text{m}, \;\; r_{\text{Atom}} \sim 10^{-10}\ \text{m} | der Kern ist etwa hunderttausendmal kleiner als das Atom
+So entstand das Planetenmodell: Um den Kern bewegen sich Elektronen. Die Kernladung ist gleich der Nummer des Elements im Periodensystem.
+$ q = +Z e | $Z$ ist die Ordnungszahl des Elements
+* Thomsons Modell
+Nach der Entdeckung des Elektrons stellte sich Joseph John Thomson das Atom als positiven Teig mit eingestreuten Elektronen vor. In so einem weichen Brei hat ein schnelles Teilchen nichts, wovon es abprallen könnte.
+* Das Geschoss
+Ein Alphateilchen ist ein schwerer Heliumkern, fliegt 15-mal langsamer als Licht und ist 7000-mal schwerer als ein Elektron. Elektronen bringen es nicht vom Weg ab, so wie Fliegen keinen Lastwagen.
+* Wie man Blitze zählte
+Geiger und Marsden saßen im Dunkeln am Mikroskop und zählten Fünkchen auf einem Schirm aus Zinksulfid. Vorher gewöhnten sich ihre Augen eine halbe Stunde an die Dunkelheit. In Monaten zählten sie Hunderttausende Blitze.
+* Ein Geschoss prallte vom Papier ab
+Rutherford war nach eigenen Worten so verblüfft, als wäre eine 15-Zoll-Granate von Seidenpapier abgeprallt und zurückgekommen. Es gibt nur eine Erklärung: Ladung und Masse sind in einem Punkt gesammelt, und daneben ist das Feld riesig.
+* Warum die Folie dünn ist
+Gold lässt sich auf Bruchteile eines Mikrometers auswalzen, das sind nur tausend Atomschichten. Dann trifft ein Teilchen höchstens einen Kern, und die Rechnung wird einfach.
+* Was an den Planeten nicht stimmt
+Ein Elektron, das um den Kern kreist, wird beschleunigt und müsste strahlen. Es fiele in einer Hundertmilliardstelsekunde auf den Kern. Atome leben aber ewig. Das Planetenmodell war nur die halbe Antwort.
+* So viele Elektronen wie die Nummer im Periodensystem
+Die Kernladung stimmte mit der Nummer im Periodensystem überein. Die nach der Chemie geordnete Tabelle bekam plötzlich einen physikalischen Sinn.
+! Ein Atom ist fast leer. Vergrößerte man den Kern auf Erbsengröße, wäre das Atom so groß wie ein Stadion.
+@ 363, 365, 370 | 42
+& Größen
+| r_{\text{Atom}} \sim 10^{-10}\ \text{m} | Atom
+| r_{\text{Kern}} \sim 10^{-15}\ \text{m} | Kern
+& Ladung
+| q = Z e | Kern
+| N_e = Z | Elektronen im neutralen Atom
+& Streuung eines Alphateilchens
+| r_{min} = k \frac{2 Z e^2}{E_\text{kin}} | näher kommt es an den Kern nicht heran; $E_\text{kin}$ ist seine Energie
+& Dichte
+| m_{\text{Kern}} \approx 0,9997 \, m_{\text{Atom}} | im Kern ist fast die ganze Masse
+| \frac{V_{\text{Kern}}}{V_{\text{Atom}}} \sim 10^{-14} | Anteil am Volumen, ungefähr
+& Elektron auf der Bahn
+| \frac{m v^2}{r} = k \frac{Z e^2}{r^2} | die Anziehung des Kerns gibt die Zentripetalbeschleunigung
+~ Wie nah kommt ein Alphateilchen an einen Goldkern heran?
+: Die ganze Energie von 7,7 MeV geht in die Abstoßung: $r = \frac{9 \cdot 10^9 \cdot 2 \cdot 79 \cdot (1,6 \cdot 10^{-19})^2}{7,7 \cdot 1,6 \cdot 10^{-13}} \approx 3 \cdot 10^{-14}\ \text{m}$.
+: Der Kern ist noch kleiner, etwa $7 \cdot 10^{-15}\ \text{m}$. Das Teilchen berührte ihn gar nicht, aber der Versuch gab eine Obergrenze für seine Größe.
+~ Warum fallen wir nicht durch den Boden, wenn Atome leer sind?
+: Die Leere ist nur bedingt: Das Feld der Elektronen füllt sie. Nähern sich Atome, stoßen sich die Hüllen ab, und die Kraft wächst schnell.
+: Im Sinne der Kerne berührt der Fuß den Boden eigentlich nicht. Zwischen ihnen bleiben Bruchteile eines Nanometers.
+? Ein Kern ist $10^{-15}$ m groß, ein Atom $10^{-10}$ m. Wie groß in Metern wird das Atom, wenn man den Kern auf 1 mm vergrößert?
+= 100 m
+> Das Atom ist $\frac{10^{-10}}{10^{-15}} = 100000$-mal größer als der Kern.
+> $0,001 \cdot 100000 = 100\ \text{m}$
+? Die Ordnungszahl von Gold ist 79. Wie viele Elektronen hat ein neutrales Atom?
+= 79
+> Im neutralen Atom ist die Zahl der Elektronen gleich der Kernladung: 79.
+? Eines von 8000 Teilchen prallte zurück. Wie viele von 400 Tausend prallen zurück?
+= 50
+> $\frac{400000}{8000} = 50$
+? Warum gingen die meisten Alphateilchen gerade durch die Folie?
++ Das Atom ist fast leer
+- Die Folie ist sehr weich
+- Die Teilchen haben keine Ladung
+> Der Kern nimmt einen winzigen Teil des Atoms ein, es ist schwer, nah an ihn heranzukommen.
+? Wie viele Atomschichten hat eine 0,3 μm dicke Goldfolie, wenn ein Atom 0,3 nm Durchmesser hat?
+= 1000
+> $\frac{300}{0,3} = 1000$
+? Die Energie eines Alphateilchens wurde verdoppelt. Wievielmal näher kommt es an den Kern heran?
+= 2
+> $r_{min}$ ist umgekehrt proportional zur Energie: $\frac{2}{1} = 2$-mal.
+
+# atom/2 Bohrs Postulate
+< atomic/atom/1
+Nach den Gesetzen der gewöhnlichen Physik müsste ein um den Kern fliegendes Elektron strahlen und schnell auf ihn fallen. Atome sind aber stabil. Bohr schlug zwei Regeln vor.
+Erste: Ein Elektron kann nur in besonderen Zuständen mit bestimmter Energie sein. In ihnen strahlt das Atom nicht.
+Zweite: Beim Übergang zwischen Zuständen sendet das Atom ein Photon aus oder absorbiert eines.
+$ h \nu = E_k - E_n | die Energie des Photons ist gleich der Energiedifferenz der Niveaus
+Um auf ein höheres Niveau zu steigen, absorbiert das Atom ein Photon. Kehrt es nach unten zurück, sendet es eines aus. Deshalb besteht das Spektrum eines Gases aus einzelnen Linien.
+$ r_n = n^2 r_1 | Bahnradien des Wasserstoffs; $r_1 = 0,053\ \text{nm}$
+* Mut statt Herleitung
+1913 stritt der siebenundzwanzigjährige Niels Bohr nicht damit, dass Atome stabil sind. Er nahm es als Regel: Auf einer erlaubten Bahn strahlt ein Elektron nicht, und fertig. Warum, wurde erst zehn Jahre später klar.
+* Welche Bahnen erlaubt sind
+Der Drehimpuls $m v r$ des Elektrons kann nur ein ganzzahliges Vielfaches der Portion $\hbar$ sein. Eine Portion ist die erste Bahn, zwei die zweite. Dazwischen gibt es nichts, so wie es keine Stufe Nummer eineinhalb gibt.
+* Radius der ersten Bahn
+Verbinde Bohrs Bedingung mit dem coulombschen Gesetz, und es ergibt sich 0,053 nm. Genau diese Größe des Wasserstoffatoms kannte man aus Versuchen. Das war der erste Triumph der Theorie.
+* Geschwindigkeit des Elektrons
+Auf der ersten Bahn sind es 2200 km/s, das ist $\frac{1}{137}$ der Lichtgeschwindigkeit. In einer Sekunde würde das Elektron sechseinhalb Millionen Milliarden Umläufe machen.
+* Franck-Hertz-Versuch
+Man schickte Elektronen durch Quecksilberdampf und erhöhte die Spannung gleichmäßig. Der Strom wuchs, fiel aber bei 4,9 V scharf ab, dann bei 9,8 V. Die Atome nahmen Energie nur in Portionen von 4,9 eV auf. Und der Dampf selbst begann bei 254 nm zu leuchten.
+* Warum das ein direkter Beweis ist
+$\frac{1240}{4,9} = 253\ \text{nm}$. Was das Atom dem Elektron nahm, gab es als Photon ab. Die Niveaus gibt es unabhängig davon, ob man sie mit Licht oder durch einen Stoß anregt.
+* Wo die Theorie endete
+Wasserstoff beschrieb sie glänzend, Helium mit zwei Elektronen nicht mehr. Bahnen wie Schienen gibt es im Atom nicht, es gibt Wahrscheinlichkeitswolken. Aber die Energieniveaus und die Frequenzregel sind für immer geblieben.
+! Ein Atom absorbiert nicht jedes Photon, sondern nur eines, dessen Energie genau der Differenz zweier Niveaus entspricht.
+@ 376, 379, 401 | 42
+& Strahlung
+| h \nu = E_k - E_n | Übergang vom oberen Niveau $k$ zum unteren $n$
+| \nu = \frac{E_k - E_n}{h} | Frequenz
+| \lambda = \frac{h c}{E_k - E_n} | Wellenlänge
+& Bahnen
+| m v r = n \hbar | erlaubte Bahnen
+| r_n = n^2 r_1 | Wasserstoff, $r_1 = 0,053\ \text{nm}$
+| v_n = \frac{v_1}{n} | Wasserstoff, $v_1 = 2,2 \cdot 10^6\ \text{m}/\text{s}$
+& Atom mit der Kernladung Z und einem Elektron
+| r_n = \frac{n^2}{Z} r_1 | Bahnradius
+| v_n = \frac{Z}{n} v_1 | Geschwindigkeit
+| E_n = -\frac{13,6 Z^2}{n^2} | Energie, eV
+& Franck-Hertz-Versuch
+| e \Delta U = E_2 - E_1 | Abstand zwischen den Stromeinbrüchen
+| \lambda = \frac{1240}{\Delta U} | Welle, bei der der Dampf leuchtet, nm
+~ Warum leuchtet das Gas in einer Lampe erst, wenn man Strom einschaltet?
+: Bei Zimmertemperatur ist die mittlere Energie eines Moleküls 0,04 eV, bis zum ersten angeregten Niveau braucht man einige Elektronenvolt.
+: In der Entladung beschleunigt das Feld Elektronen, sie stoßen Atome und heben sie auf höhere Niveaus. Bei der Rückkehr leuchten die Atome.
+~ Welche Welle hat ein Elektron auf einer stationären Bahn?
+: Auf die Länge der ersten Bahn $2\pi \cdot 0,053 = 0,33\ \text{nm}$ passt genau eine Elektronenwelle, auf die zweite passen zwei.
+: Deshalb sind Bahnen dazwischen unmöglich: Die Welle würde sich selbst auslöschen. So erklärte de Broglie Bohrs Bedingung.
+? Ein Atom ging vom Niveau –1,5 eV auf das Niveau –3,4 eV über. Finde die Energie des Photons.
+= 1,9 eV
+> $E = -1,5 + 3,4 = 1,9\ \text{eV}$. Die Energie des Atoms nahm ab, also wurde ein Photon ausgesandt.
+? Die Energiedifferenz zweier Niveaus ist 2,48 eV. Finde die Wellenlänge der Strahlung in Nanometern.
+= 500 nm
+> $\lambda = \frac{1240}{2,48} = 500\ \text{nm}$
+? Wievielmal größer ist der Radius der dritten Wasserstoffbahn als der der ersten?
+= 9
+> $\frac{r_3}{r_1} = 3^2 = 9$
+? Wann strahlt ein Atom Licht ab?
++ Beim Übergang von einem höheren auf ein tieferes Niveau
+- Die ganze Zeit, solange sich das Elektron bewegt
+- Beim Übergang von einem tieferen auf ein höheres Niveau
+> Die überschüssige Energie nimmt ein Photon mit.
+? Finde den Radius der vierten Wasserstoffbahn in Nanometern. Der Radius der ersten ist 0,053 nm, runde auf Hundertstel.
+= 0,85 nm
+> $r = 4^2 \cdot 0,053 = 0,85\ \text{nm}$
+? In einem Versuch mit Dampf folgen die Stromeinbrüche im Abstand von 2,1 V. Finde die Wellenlänge, bei der der Dampf leuchtet, in Nanometern. Runde auf Ganze.
+= 590 nm
+> $\lambda = \frac{1240}{2,1} = 590\ \text{nm}$. Das ist das gelbe Licht des Natriums.
+
+# atom/3 Energieniveaus
+< atomic/atom/2
+Die Energien der Niveaus im Wasserstoffatom gibt eine einfache Formel. Das tiefste Niveau heißt Grundzustand, die übrigen heißen angeregt.
+$ E_n = -\frac{13,6}{n^2} | Energie des Niveaus $n$ in Elektronenvolt
+Das Minus bedeutet, dass das Elektron an den Kern gebunden ist. Um es von einem nicht angeregten Atom abzulösen, braucht man 13,6 eV. Das ist die Ionisierungsenergie.
+Übergänge auf das zweite Niveau geben die sichtbaren Wasserstofflinien: eine rote, eine hellblaue und zwei violette. Übergänge auf das erste geben Ultraviolett.
+$ N = \frac{n (n - 1)}{2} | wie viele verschiedene Linien ein Gas aussenden kann, dessen Atome auf das Niveau $n$ angeregt sind
+* Treppe mit ungleichen Stufen
+Niveaus zeichnet man als Stufen. Die unterste ist der Grundzustand. Zwischen erster und zweiter liegen 10,2 eV, zwischen zweiter und dritter 1,9, dann wird es immer enger, und bei null verschmelzen sie.
+* Warum die Energie negativ ist
+Null ist ein Elektron, das schon fort ist und ruht. Einem gebundenen fehlt Energie zur Freiheit, und man schreibt sie mit Minus. Je tiefer, desto größer die Schuld.
+* Wie lange ein angeregtes Atom lebt
+Meist etwa $10^{-8}\ \text{s}$. Dann fällt das Elektron nach unten, direkt oder über Stufen. Es gibt Niveaus, auf denen es hunderttausendmal länger bleibt, ohne sie gäbe es keine Laser.
+* Zwei Wege nach oben
+Ein Photon muss genau passen wie ein Schlüssel ins Schloss. Der Stoß eines Elektrons darf aber stärker sein als nötig: Der Rest bleibt beim stoßenden. Deshalb werden in der Entladung alle Niveaus zugleich angeregt.
+* Ionisierung
+Ist die Energie größer als 13,6 eV, geht das Elektron ganz weg. Hier passt jedes solche Photon: Der Überschuss wird zur Geschwindigkeit des Elektrons. Über null gibt es keine Stufen, jede Energie ist möglich.
+* Atome mit vielen Elektronen
+Natrium, Eisen und Neon haben eigene Treppen. Eine gemeinsame Formel gibt es nicht, aber die Frequenzregel ist dieselbe. Jedes Element erkennt man an seinem Satz von Differenzen.
+* Leuchten von Farben
+Ein Textmarker absorbiert Ultraviolett und steigt hoch, kommt aber in zwei Schritten herunter. Der zweite gibt sichtbares Licht. Deshalb wirkt er heller als das Papier.
+! Je höher die Niveaus, desto dichter liegen sie beieinander. Die größte Lücke ist zwischen dem ersten und dem zweiten.
+@ 383, 394, 404 | 42
+& Wasserstoff
+| E_n = -\frac{13,6}{n^2} | eV
+| E_{\text{ion}} = 13,6\ \text{eV} | um ein Elektron vom ersten Niveau abzulösen
+| E = 13,6 \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | Energie des Photons in eV, $k > n$
+& Zahl der Linien
+| N = \frac{n (n - 1)}{2} | vom Niveau $n$ auf allen Wegen nach unten
+& Ionisierung durch Licht
+| h \nu = E_{\text{ion}} + \frac{m v^2}{2} | den Überschuss nimmt das Elektron mit
+| \lambda_{max} = \frac{1240}{E_{\text{ion}}} | längste Welle, die noch ionisiert, nm
+& Stoß eines Elektrons
+| \frac{m v^2}{2} \ge E_k - E_1 | um das Niveau $k$ anzuregen
+~ Was geschieht mit Wasserstoff, wenn man ihn mit Photonen von 11 eV beleuchtet?
+: Nichts. Bis zum zweiten Niveau braucht man 10,2, bis zum dritten 12,1. Eine Stufe mit 11 gibt es nicht, und das Gas ist durchsichtig.
+: Ein Elektron mit 11 eV regt das Atom aber an: Es gibt 10,2 ab und fliegt mit 0,8 weiter.
+~ Warum leuchtet eine Uhr im Dunkeln?
+: Die Farbe wurde mit Licht aufgeladen: Elektronen stiegen auf und blieben in Fallen des Kristalls hängen.
+: Die Wärme drängt sie nach und nach heraus, und sie fallen unter Aussendung von Licht nach unten. Nach einigen Stunden ist der Vorrat zu Ende.
+? Ein Wasserstoffatom ging vom dritten auf das zweite Niveau über. Finde die Energie des Photons, runde auf Hundertstel.
+= 1,89 eV
+> $E_2 = -\frac{13,6}{4} = -3,4\ \text{eV}$, $E_3 = -\frac{13,6}{9} = -1,51\ \text{eV}$.
+> $E = 3,4 - 1,51 = 1,89\ \text{eV}$. Das ist die rote Linie.
+? Welche Energie braucht man, um ein Wasserstoffatom vom ersten auf das zweite Niveau zu heben?
+= 10,2 eV
+> $E = 13,6 - 3,4 = 10,2\ \text{eV}$
+? Wasserstoffatome sind bis zum vierten Niveau angeregt. Wie viele verschiedene Linien kann man in ihrem Spektrum sehen?
+= 6
+> $N = \frac{4 \cdot 3}{2} = 6$
+? Ein Photon mit 5 eV traf ein Wasserstoffatom im Grundzustand. Was geschieht?
++ Das Atom absorbiert es nicht
+- Das Atom geht auf das zweite Niveau
+- Das Atom verliert sein Elektron
+> Man braucht mindestens 10,2 eV, und Niveaus dazwischen gibt es nicht.
+? Ein Photon mit 15 eV riss ein Elektron aus einem nicht angeregten Wasserstoffatom. Mit welcher Energie flog es weg?
+= 1,4 eV
+> $E = 15 - 13,6 = 1,4\ \text{eV}$
+? Welche Energie braucht man, um das Elektron eines Wasserstoffatoms auf dem zweiten Niveau abzulösen?
+= 3,4 eV
+> $E = \frac{13,6}{2^2} = 3,4\ \text{eV}$
+
+# atom/4 Wasserstoffspektrum
+< atomic/atom/3
+Das einfachste Atom gibt das einfachste Spektrum. Im sichtbaren Licht hat Wasserstoff vier Linien: 656, 486, 434 und 410 nm. Der Schullehrer Balmer erriet für sie eine Formel, und Bohr erklärte sie 28 Jahre später.
+$ \frac{1}{\lambda} = R \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | $R = 1,097 \cdot 10^7\ \text{m}^{-1}$ ist die Rydberg-Konstante; $k > n$
+$ E = 13,6 \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | Energie des Photons in Elektronenvolt
+Alle Linien mit demselben unteren Niveau $n$ nennt man eine Serie.
+* Eine Formel aus vier Zahlen erraten
+1885 bemerkte Balmer, dass sich die Wellenlängen wie einfache Brüche verhalten. Er sagte auch eine fünfte Linie voraus, und sie war schon gemessen worden. Warum die Formel gilt, wusste er nicht.
+* Die ersten drei Serien
+Übergänge auf das erste Niveau geben Ultraviolett, die Lyman-Serie. Auf das zweite sichtbares Licht, die Balmer-Serie. Auf das dritte Infrarot, die Paschen-Serie.
+* Seriengrenze
+Die Linien jeder Serie drängen sich an einem Rand. Das ist der Übergang von ganz oben, wo das Elektron fast frei ist. Bei Balmer liegt der Rand bei 365 nm, bei Lyman bei 91 nm.
+* Frequenzen addieren
+Ein Sprung vom dritten auf das erste Niveau gibt die Summe zweier Frequenzen: vom dritten auf das zweite und vom zweiten auf das erste. Diese Regel fand Ritz, bevor es Niveaus gab.
+* Ionen wie Wasserstoff
+Helium ohne ein Elektron hat noch eines, und die Formel ist dieselbe, nur sind die Energien viermal so groß. Die Linien solchen Heliums fand man im Sternenlicht und hielt sie zuerst für eine neue Art Wasserstoff.
+* Die Linie, die die Galaxis zeigt
+Kalter Wasserstoff sendet auch eine Radiowelle von 21 cm aus. Staub hält sie nicht auf. Nach dieser Linie zeichnete man die Spiralarme der Milchstraße.
+* Die rote Farbe der Nebel
+Auf Weltraumbildern gibt es viele rosa Wolken. Das ist Wasserstoff: Das Ultraviolett heißer Sterne reißt Elektronen ab, und bei der Rückkehr durchlaufen sie die Stufe 3 → 2 und leuchten bei 656 nm.
+! In Absorption zeigt kalter Wasserstoff nur die Lyman-Serie: Fast alle seine Atome stehen auf dem ersten Niveau.
+@ 386, 387, 391 | 42
+& Wellenlängen
+| \frac{1}{\lambda} = R \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | Balmer-Rydberg-Formel
+| \nu = R c \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | Frequenz; $R c = 3,29 \cdot 10^{15}\ \text{Hz}$
+| \lambda = \frac{1240}{E} | aus der Energie des Photons, nm
+& Serien
+| n = 1 | Lyman-Serie, Ultraviolett
+| n = 2 | Balmer-Serie, vier Linien sieht das Auge
+| n = 3 | Paschen-Serie, Infrarot
+& Ränder der Serien
+| k = n + 1 | längste Welle der Serie
+| k \to \infty: \quad \lambda = \frac{n^2}{R} | kürzeste Welle der Serie
+& Zusammenhang der Linien
+| \nu_{31} = \nu_{32} + \nu_{21} | Regel von Ritz
+| \frac{1}{\lambda_{31}} = \frac{1}{\lambda_{32}} + \frac{1}{\lambda_{21}} | dasselbe für Wellenlängen
+& Ähnliche Ionen
+| E = 13,6 Z^2 \left( \frac{1}{n^2} - \frac{1}{k^2} \right) | ein Elektron, Kernladung $Z$
+~ Warum hat Wasserstoff nur ein Elektron, aber viele Linien?
+: Jedes Atom sendet auf einmal nur ein Photon aus. In der Röhre sind aber Milliarden Milliarden Atome, und sie stehen auf verschiedenen Stufen.
+: Wir sehen alle Übergänge zugleich. Ein einziges Atom leuchtete nacheinander mal mit der einen, mal mit der anderen Linie.
+~ Woher weiß man, dass die Formel auch für unsichtbare Linien gilt?
+: Balmer kannte nur die sichtbaren. Setze $n = 1$ ein, und du erhältst Wellen unter 122 nm.
+: Lyman suchte sie im Vakuum, weil Luft solches Ultraviolett schluckt, und fand sie 1906 genau dort, wo die Formel es versprach.
+? Ein Wasserstoffatom ging vom vierten auf das zweite Niveau über. Finde die Wellenlänge in Nanometern. Runde auf Ganze.
+= 486 nm
+> $E = 13,6 \cdot \left( \frac{1}{4} - \frac{1}{16} \right) = 2,55\ \text{eV}$
+> $\lambda = \frac{1240}{2,55} = 486\ \text{nm}$, die hellblaue Linie.
+? Finde die Photonenenergie der langwelligsten Linie der Lyman-Serie.
+= 10,2 eV
+> Übergang 2 → 1: $E = 13,6 \cdot \left( 1 - \frac{1}{4} \right) = 10,2\ \text{eV}$.
+? Der Übergang 3 → 2 gibt ein Photon von 1,89 eV, 2 → 1 eines von 10,2 eV. Finde die Energie des Photons beim Übergang 3 → 1. Runde auf Zehntel.
+= 12,1 eV
+> $E = 1,89 + 10,2 = 12,1\ \text{eV}$
+? Welche Wasserstofflinien sieht das Auge?
++ Übergänge auf das zweite Niveau
+- Übergänge auf das erste Niveau
+- Übergänge auf das dritte Niveau
+> Das ist die Balmer-Serie: Die Photonenenergien reichen von 1,9 bis 3 eV.
+? Finde die kürzeste Wellenlänge der Balmer-Serie in Nanometern. Runde auf Ganze.
+= 365 nm
+> $E = \frac{13,6}{4} = 3,4\ \text{eV}$
+> $\lambda = \frac{1240}{3,4} = 365\ \text{nm}$
+? Ein Heliumion mit einem Elektron ging vom zweiten auf das erste Niveau über. Finde die Energie des Photons. Die Kernladung ist 2.
+= 40,8 eV
+> $E = 13,6 \cdot 2^2 \cdot \left( 1 - \frac{1}{4} \right) = 40,8\ \text{eV}$
+
+# atom/5 Teilchenwellen
+< atomic/quanta/5
+Licht erwies sich als Welle und als Teilchen. 1924 fragte Louis de Broglie: Ist vielleicht auch das Elektron eine Welle? Drei Jahre später wurden Elektronen an einem Kristall gebeugt.
+$ \lambda = \frac{h}{p} = \frac{h}{m v} | De-Broglie-Wellenlänge
+$ \lambda = \frac{1,23}{\sqrt{U}} | Elektron nach der Spannung $U$ Volt; $\lambda$ in Nanometern
+Je schwerer und schneller ein Körper, desto kürzer seine Welle. Beim Elektron ist sie so groß wie ein Atom, beim Ball unvorstellbar klein.
+* Kristall statt Gitter
+Für eine so kurze Welle kann man keine Spalte machen. In einem Kristall stehen die Atome aber in regelmäßigen Reihen im Abstand von Bruchteilen eines Nanometers. Davisson und Germer richteten Elektronen auf Nickel, und sie wurden nur unter bestimmten Winkeln reflektiert, wie Röntgenstrahlen.
+* Ringe auf dem Schirm
+George Thomson schickte schnelle Elektronen durch dünne Folie und sah Ringe. Sein Vater erhielt den Nobelpreis dafür, dass das Elektron ein Teilchen ist, der Sohn dafür, dass es eine Welle ist.
+* Einzeln durch zwei Spalte
+Schicke Elektronen einzeln los. Jedes hinterlässt auf dem Schirm einen Punkt. Tausende Punkte ergeben aber Streifen. Das Elektron hat sich nicht geteilt, doch seine Welle ging durch beide Spalte.
+* Was das für eine Welle ist
+Nicht der Stoff ist verschmiert, sondern die Wahrscheinlichkeit. Wo die Welle höher ist, findet man das Elektron öfter. Den Ort eines einzelnen Treffers kann man nicht vorhersagen, nur den Anteil.
+* Antwort auf Bohrs Frage
+Auf die Bahn des Elektrons muss eine ganze Zahl von Wellen passen, sonst löscht die Welle sich selbst aus. Daraus folgen sofort die erlaubten Bahnen: $2 \pi r = n \lambda$.
+* Unschärfe
+Eine Welle kann man nicht in einem Punkt sammeln, ohne verschiedene Längen zu mischen. Je genauer man also den Ort eines Teilchens kennt, desto schlechter kennt man den Impuls. Das ist ein Naturgesetz und keine Schwäche der Geräte.
+* Elektronenmikroskop
+Beschleunige Elektronen mit 100 kV, und ihre Welle wird hunderttausendmal kürzer als die des Lichts. Man bündelt sie mit Magneten statt Glas. So sah man Viren und einzelne Atome.
+! Die Wellenlänge bestimmt der Impuls, nicht die Größe. Auch ein großes Molekül zeigt Interferenz, wenn es langsam fliegt.
+@ 409, 411, 415, 418 | 41
+& Die Wellenlänge
+| \lambda = \frac{h}{m v} | jedes Teilchen bei $v$ viel kleiner als $c$
+| \lambda = \frac{h}{\sqrt{2 m E}} | über die kinetische Energie
+| \lambda = \frac{h}{\sqrt{2 m e U}} | die Ladung $e$ durchlief die Spannung $U$
+| \lambda = \frac{1,23}{\sqrt{U}} | Elektron, in Nanometern
+& Beugung am Kristall
+| 2 d \sin \theta = k \lambda | Bragg-Bedingung
+& Welle auf der Bahn
+| 2 \pi r = n \lambda | auf dem Kreis eine ganze Zahl von Wellen
+| m v r = n \hbar | dieselbe Bedingung in Bohrs Schreibweise
+& Unschärferelation
+| \Delta x \, \Delta p \ge \frac{\hbar}{2} | Ort und Impuls; $\hbar = 1,05 \cdot 10^{-34}\ \text{J} \cdot \text{s}$
+~ Warum wird ein Fußball nicht um das Tor gebeugt?
+: Ein Ball von 0,43 kg fliegt mit 20 m/s: $\lambda = \frac{6,63 \cdot 10^{-34}}{0,43 \cdot 20} \approx 8 \cdot 10^{-35}\ \text{m}$.
+: Das ist $10^{20}$-mal kleiner als ein Atomkern. Hindernisse dieser Größe gibt es nicht, und man kann die Welle nirgends bemerken.
+~ Warum fällt das Elektron nicht auf den Kern?
+: Sperre es in das Volumen des Kerns ein, und die Unschärfe des Impulses wird riesig. Seine Energie würde auf Dutzende Megaelektronenvolt wachsen.
+: So viel kann die Anziehung nicht halten. Deshalb nimmt das Elektron eine Wolke von Atomgröße ein, die kleinste, die sich lohnt.
+? Ein Elektron wurde mit 100 V beschleunigt. Finde seine Wellenlänge in Nanometern. Runde auf Tausendstel.
+= 0,123 nm
+> $\lambda = \frac{1,23}{\sqrt{100}} = 0,123\ \text{nm}$
+? Ein Teilchen der Masse $6,63 \cdot 10^{-27}$ kg fliegt mit 1000 m/s. Finde die Wellenlänge in Nanometern.
+= 0,1 nm
+> $\lambda = \frac{6,63 \cdot 10^{-34} \cdot 10^9}{6,63 \cdot 10^{-27} \cdot 1000} = 0,1\ \text{nm}$
+? Die Beschleunigungsspannung wurde auf das 9-Fache erhöht. Wievielmal kleiner wurde die Wellenlänge des Elektrons?
+= 3
+> $\sqrt{9} = 3$
+? Ein Proton und ein Elektron fliegen gleich schnell. Wer hat die größere Wellenlänge?
++ Das Elektron
+- Das Proton
+- Sie ist gleich
+> Die Masse des Elektrons ist 1836-mal kleiner, also ist der Impuls kleiner und die Welle länger.
+? Auf die zweite Wasserstoffbahn passen zwei Wellen des Elektrons. Der Bahnradius ist 0,212 nm. Finde die Wellenlänge. Runde auf Hundertstel, gib die Antwort in Nanometern an.
+= 0,67 nm
+> $\lambda = \frac{2 \cdot 3,14 \cdot 0,212}{2} = 0,67\ \text{nm}$
+? Elektronen mit 0,2 nm Wellenlänge werden an Kristallschichten im Abstand von 0,2 nm reflektiert. Finde den Glanzwinkel erster Ordnung in Grad.
+= 30 °
+> $\sin \theta = \frac{0,2}{2 \cdot 0,2} = 0,5$, der Winkel ist 30 Grad.
+
+# atom/6 Laser
+< atomic/atom/3
+Ein angeregtes Atom kann ein Photon von selbst aussenden oder unter der Wirkung eines vorbeifliegenden Photons. Im zweiten Fall gleicht das neue Photon dem ersten genau: gleiche Frequenz, Phase und Richtung. Das ist stimulierte Emission, Einstein hat sie vorhergesagt.
+Gibt es mehr angeregte als gewöhnliche Atome, löst ein Photon eine Lawine gleicher Photonen aus. Damit sie wächst, stellt man den Stoff zwischen zwei Spiegel, von denen einer halbdurchlässig ist. So arbeitet ein Laser.
+$ N = 2^k | Zahl der Photonen nach $k$ Verdopplungen
+Ein Laserstrahl ist einfarbig, schmal und sehr hell. Man schneidet damit Metall, behandelt Augen, überträgt Daten durch Glasfasern und liest CDs.
+$ E = P t | Energie des Impulses; $P$ ist die Leistung, $t$ die Dauer
+* Drei Arten, einem Photon zu begegnen
+Ein Atom unten kann ein Photon absorbieren. Ein Atom oben kann von selbst fallen, wann es will. Oder es fällt durch den Anstoß eines vorbeifliegenden Photons und sendet dessen genaue Kopie aus. Die dritte Art sagte Einstein 1916 voraus.
+* Warum ein gewöhnliches Medium nicht verstärkt
+Unten sind immer mehr Atome, daher gibt es mehr Absorptionen als Kopien. Damit das Licht wächst, müssen oben mehr sein als unten. Das nennt man Inversion.
+* Zwei Niveaus genügen nicht
+Pumpe zwei Niveaus mit Licht, und bestenfalls werden es gleich viele: Ein Photon hebt und senkt gleich gern. Man braucht ein drittes Niveau, auf dem das Atom bleibt, bis sich die anderen sammeln.
+* Rubinlaser
+1960 wickelte Theodore Maiman eine Blitzlampe um einen Rubinstab. Chromionen flogen nach oben, glitten schnell auf ein langlebiges Niveau und warteten dort Tausendstelsekunden. Dann leuchteten alle auf einmal bei 694 nm.
+* Spiegel
+Sie jagen das Licht im Stab hin und her, und mit jedem Durchgang wird es stärker. Andere Richtungen fliegen seitlich hinaus. Ein Spiegel lässt ein, zwei Prozent durch, und das ist der Strahl.
+* Welche es gibt
+Ein Helium-Neon-Laser leuchtet rot, ein Kohlendioxidlaser schneidet Stahl mit einem unsichtbaren Strahl von 10,6 μm. Ein Halbleiterlaser ist kleiner als ein Reiskorn, er steckt im Kassenscanner und in der Glasfasertechnik.
+* Was Licht im Gleichschritt kann
+Den Abstand zum Mond messen, ein räumliches Hologramm aufnehmen, eine Netzhaut anschweißen, Atome fast bis null abkühlen. All das, weil seine Wellen abgestimmt sind.
+! Ein Laser erzeugt keine Energie. Er sammelt sie nur in einem schmalen Bündel, und sein Wirkungsgrad ist oft klein.
+@ 432, 435, 437 | 42
+& Stimulierte Emission
+| h \nu = E_2 - E_1 | ein Photon löst ein zweites, genau gleiches aus
+| N_2 > N_1 | Inversion: auf dem oberen Niveau sind mehr Atome
+| N = 2^k | Photonen nach $k$ Verdopplungen
+& Strahl
+| P = \frac{E}{t} | Leistung des Impulses
+| I = \frac{P}{S} | Intensität
+| \varphi \sim \frac{\lambda}{D} | Divergenz eines Strahls der Breite $D$
+& Rubin
+| \lambda = 694\ \text{nm} | roter Strahl
+| h \nu = 1,79\ \text{eV} | Energie des Quants
+& Zahl der Photonen
+| N = \frac{P t \lambda}{h c} | in einem Impuls der Leistung $P$ und Länge $t$
+& Fleck
+| d \approx D + \varphi L | Durchmesser im Abstand $L$; $\varphi$ ist die Divergenz, rad
+~ Warum darf man selbst in einen schwachen Laserpointer nicht schauen?
+: Ein Laserpointer hat 5 mW, eine Lampe 10 W. Aber die Augenlinse sammelt den Strahl in einem Punkt von 10–20 μm, und dort ist die Intensität hundertfach größer als von der Sonne.
+: Es tut nicht weh, aber die Netzhautzellen sterben in Sekundenbruchteilen und erholen sich nicht.
+~ Wie viele Atome braucht man, damit ein Rubin aufblitzt?
+: Ein Impuls von 1 J hat $\frac{1}{1,79 \cdot 1,6 \cdot 10^{-19}} \approx 3,5 \cdot 10^{18}$ Photonen. So viele Chromionen müssen herunterkommen.
+: Ein Kubikzentimeter Rubin enthält $1,6 \cdot 10^{19}$ davon, daher genügt ein bleistiftdicker Stab.
+? Ein Laserimpuls dauert 10 ns und trägt 0,5 J. Finde die Leistung in Megawatt.
+= 50 MW
+> $P = \frac{0,5}{10 \cdot 10^{-9}} = 5 \cdot 10^7\ \text{W}$, also 50 MW.
+? Ein Laser nimmt 20 W aus dem Netz auf und gibt einen Strahl mit 5 W. Finde den Wirkungsgrad.
+= 25 %
+> $\eta = \frac{5}{20} \cdot 100 = 25 \%$
+? Ein Photon löste eine Lawine aus, in der sich ihre Zahl 8-mal verdoppelte. Wie viele Photonen sind es nun?
+= 256
+> $2^8 = 256$
+? Wodurch unterscheidet sich Laserlicht von Lampenlicht?
++ Alle Wellen sind gleich und abgestimmt
+- Es ist schneller
+- Es ist immer rot
+> Die Photonen eines Lasers sind genaue Kopien voneinander, daher ist der Strahl schmal und einfarbig.
+? Ein Laserstrahl hat die Divergenz 0,001 rad und am Ausgang 2 mm Breite. Wie breit ist der Fleck in 100 m? Gib die Antwort in Zentimetern an.
+= 10,2 cm
+> $d = 0,2 + 0,001 \cdot 10000 = 10,2\ \text{cm}$
+? Ein Übergang im Laser gibt Photonen von 1,24 eV. Finde die Wellenlänge in Nanometern.
+= 1000 nm
+> $\lambda = \frac{1240}{1,24} = 1000\ \text{nm}$, ein unsichtbarer Infrarotstrahl.
+
+# nucleus/1 Protonen und Neutronen
+< atomic/atom/1
+Der Kern besteht aus Protonen und Neutronen. Zusammen heißen sie Nukleonen. Ein Proton ist positiv geladen, ein Neutron hat keine Ladung. Ihre Massen sind fast gleich und etwa 1840-mal so groß wie die des Elektrons.
+$ A = Z + N | $A$ ist die Massenzahl; $Z$ die Zahl der Protonen; $N$ die Zahl der Neutronen
+Einen Kern schreibt man so: ${}^{A}_{Z}X$. Oben steht die Massenzahl, unten die Ladung. Der Kern ${}^{23}_{11}Na$ hat zum Beispiel 11 Protonen und 12 Neutronen.
+Das Volumen des Kerns ist proportional zur Zahl der Nukleonen, daher sind alle Kerne gleich dicht. Ein Kubikzentimeter davon wöge Hunderte Millionen Tonnen.
+$ R \approx 1,2 \cdot 10^{-15} \sqrt[3]{A} | Kernradius, m
+* Wie man das Proton fand
+1919 beschoss Rutherford Stickstoff mit Alphateilchen. Heraus flogen leichte Teilchen mit der Ladung +1, Wasserstoffkerne. Sie erwiesen sich als Baustein aller Kerne, und Rutherford nannte sie Protonen.
+* Etwas fehlte
+Die Ladung von Helium ist 2, die Masse aber 4. Woher kommen die zwei weiteren Einheiten? Man dachte, im Kern säßen zusätzliche Protonen mit Elektronen. Ein so leichtes Elektron lässt sich aber nicht in einen Kern sperren: Der Platz reicht ihm nicht.
+* Wie man das Neutron fing
+1932 untersuchte James Chadwick seltsame Strahlen aus Beryllium. Sie gingen durch Blei, schlugen aber Protonen aus Paraffin. Aus dem Rückstoß fand er eine Masse fast gleich der des Protons. Eine Ladung hatte das Teilchen nicht.
+* Warum das Neutron so nützlich ist
+Der Kern stößt es nicht ab. Selbst ein sehr langsames Neutron kommt dicht heran und dringt ein. Deshalb löst gerade das Neutron die Spaltung von Uran aus.
+* Ein einzelnes Neutron lebt nicht lange
+Außerhalb des Kerns wird es nach etwa 15 Minuten zu Proton, Elektron und Antineutrino. In einem festen Kern hält es ewig: Dort lohnt sich der Zerfall nicht.
+* Tropfen
+Ein Kern gleicht einem Wassertropfen: Die Dichte ist überall gleich, die Teilchen halten sich an ihren Nachbarn fest. Kommen Nukleonen dazu, wächst der Tropfen, wird aber nicht dichter.
+* Ein Stern aus Neutronen
+Stürzt ein großer Stern zusammen, wird sein Herz zu einer Kugel von etwa 10 km Radius gepresst. Das ist fast ein einziger riesiger Kern, eineinhalbmal so schwer wie die Sonne.
+! Die Zahl der Protonen bestimmt das Element. Ändert sie sich, entsteht ein anderes Element.
+@ 495, 500, 502 | 43
+& Zusammensetzung
+| A = Z + N | Massenzahl
+| N = A - Z | Neutronen
+| {}^{A}_{Z}X | Schreibweise des Kerns
+& Größe und Dichte
+| R \approx 1,2 \cdot 10^{-15} \sqrt[3]{A} | Radius, m
+| \rho \approx 2,3 \cdot 10^{17}\ \text{kg}/\text{m}^3 | bei allen Kernen fast gleich
+& Massen
+| m_p = 1,00728\ \text{u} | Proton, das sind 938,27 MeV
+| m_n = 1,00866\ \text{u} | Neutron, das sind 939,57 MeV
+| 1\ \text{u} = 1,66 \cdot 10^{-27}\ \text{kg} | ein Zwölftel der Masse eines Kohlenstoff-12-Atoms
+~ Wie wog man ein Teilchen ohne Ladung?
+: Das Neutron stieß mit Wasserstoff- und Stickstoffkernen zusammen. Es gab ihnen verschiedene Geschwindigkeiten, und Chadwick maß sie.
+: Aus Impuls- und Energieerhaltung ergaben sich für zwei Stöße zwei Gleichungen mit zwei Unbekannten: Geschwindigkeit und Masse des Neutrons.
+~ Warum bremst man Neutronen mit Wasser und nicht mit Blei?
+: Ein kleiner Ball prallt von der Wand fast ohne Geschwindigkeitsverlust ab. Einer Kugel gleicher Masse kann er aber seine ganze Bewegung übertragen.
+: Ein Wasserstoffkern wiegt so viel wie ein Neutron, daher bremst Wasser es in etwa zwanzig Stößen. In Blei bräuchte man Tausende.
+? Wie viele Neutronen hat der Urankern ${}^{238}_{92}U$?
+= 146
+> $N = 238 - 92 = 146$
+? Ein Kern hat 26 Protonen und 30 Neutronen. Finde die Massenzahl.
+= 56
+> $A = 26 + 30 = 56$. Das ist Eisen.
+? Wievielmal größer ist der Radius eines Kerns mit der Massenzahl 216 als mit der Massenzahl 8?
+= 3
+> Kubikwurzeln: $6$ und $2$. Verhältnis der Radien $\frac{6}{2} = 3$.
+? Was bestimmt den Platz eines Elements im Periodensystem?
++ Die Zahl der Protonen
+- Die Zahl der Neutronen
+- Die Masse des Atoms
+> Die Ordnungszahl ist gleich der Kernladung, also der Zahl der Protonen.
+? Finde den Radius eines Kerns mit der Massenzahl 27 in Einheiten von $10^{-15}$ m.
+= 3,6
+> $R = 1,2 \cdot \sqrt[3]{27} = 1,2 \cdot 3 = 3,6$
+? Wie viele Nukleonen hat ein Wassermolekül aus Wasserstoff-1 und Sauerstoff-16 insgesamt?
+= 18
+> $2 \cdot 1 + 16 = 18$
+
+# nucleus/2 Isotope
+< atomic/nucleus/1
+Isotope sind Arten eines Elements mit gleich vielen Protonen, aber verschieden vielen Neutronen. Chemisch unterscheiden sie sich kaum, ihre Kerneigenschaften können ganz verschieden sein.
+Wasserstoff hat drei Isotope: das gewöhnliche, Deuterium mit einem Neutron und Tritium mit zwei. Tritium ist radioaktiv. Wasser mit Deuterium ist etwa 11 % schwerer als gewöhnliches.
+$ M = \frac{p_1 M_1 + p_2 M_2}{100} | mittlere Atommasse; $p_1$ und $p_2$ sind die Anteile der Isotope in Prozent
+Deshalb sind die Massen im Periodensystem oft gebrochen: Chlor hat 35,5.
+Isotope helfen, das Alter von Funden mit Kohlenstoff-14 zu bestimmen, Stoffe im Körper zu verfolgen und Tumore zu behandeln.
+* Ein Platz im Periodensystem
+Das Wort „Isotop“ bedeutet auf Griechisch „derselbe Platz“. Soddy erfand es, als sich zeigte: Stoffe mit verschiedener Radioaktivität sind chemisch nicht zu unterscheiden und gehören in ein Feld.
+* Wie man sie sah
+Aston schickte Neonionen durch ein elektrisches und ein magnetisches Feld. Statt einer Linie erschienen auf der Platte zwei, mit den Massen 20 und 22. Gewöhnliches Neon erwies sich als Gemisch.
+* Warum die Chemie sie nicht unterscheidet
+Über die Chemie entscheiden die Elektronen, und davon haben Isotope gleich viele. Der Kern in der Mitte ist etwas schwerer, mehr nicht. Ausnahme ist Wasserstoff: Deuterium ist doppelt so schwer, und der Unterschied ist merklich.
+* Uran trennen
+Die Masse von Uran-235 ist nur 1,3 % kleiner als die von 238. Für Kraftwerksbrennstoff hebt man seinen Anteil von 0,7 auf 3–5 %. Ein Gas mit Uran dreht man in Zentrifugen, und das schwere wandert etwas lieber zur Wand.
+* Eine Uhr im Baum
+Kosmische Strahlen erzeugen in der Luft ständig Kohlenstoff-14. Ein lebender Baum nimmt ihn beim Atmen auf. Nach dem Tod wird der Vorrat nicht erneuert und nimmt ab, aus dem Rest bestimmt man das Alter.
+* Markierte Atome
+Gib etwas radioaktiven Phosphor in den Dünger, und ein Zähler zeigt, wohin er in der Pflanze ging. So sieht man in der Medizin, wie die Schilddrüse Jod sammelt.
+* Temperatur alter Meere
+Wasser enthält leichten und schweren Sauerstoff. Je kälter das Meer, desto mehr schwerer geht in die Muscheln. An ihnen erkennt man das Klima vor Millionen Jahren.
+! Auch die Zahl der Elektronen ist bei Isotopen gleich, daher lassen sie sich chemisch kaum trennen.
+@ 498, 502 | 43
+& Isotope
+| Z_1 = Z_2, \quad N_1 \ne N_2 | ein Element, verschiedene Zahl von Neutronen
+| M = \frac{p_1 M_1 + p_2 M_2}{100} | mittlere Masse; $p$ sind die Anteile in Prozent
+& Zahl der Kerne
+| N = \frac{m}{M} N_A | in einer Probe der Masse $m$
+& Trennung nach der Masse
+| R = \frac{m v}{q B} | das schwere Isotop läuft auf einem Bogen mit größerem Radius
+& Wasserstoff
+| {}^{1}_{1}H, \; {}^{2}_{1}H, \; {}^{3}_{1}H | Protium, Deuterium, Tritium
+~ Warum hat Chlor die Masse 35,5, wenn es kein halbes Nukleon gibt?
+: Kein Chloratom wiegt 35,5. Drei Viertel wiegen 35, ein Viertel 37.
+: In der Tabelle steht der Mittelwert. So bedeuten auch „2,3 Kinder pro Familie“ nicht, dass es irgendwo 0,3 Kinder gibt.
+~ Darf man schweres Wasser trinken?
+: Ein Schluck schadet nicht, es ist auch in gewöhnlichem Wasser, etwa 0,015 %.
+: Ersetzt es aber einen merklichen Teil des Wassers im Körper, werden die Reaktionen in den Zellen langsamer. Mäuse sterben, wenn etwa ein Drittel ersetzt ist.
+? Chlor besteht zu 75 % aus dem Isotop mit der Masse 35 und zu 25 % aus dem mit 37. Finde die mittlere Masse.
+= 35,5
+> $M = \frac{75 \cdot 35 + 25 \cdot 37}{100} = 35,5$
+? Wie viele Neutronen mehr hat der Kern von Uran-238 als der von Uran-235?
+= 3
+> Protonen gleich viele: $238 - 235 = 3$.
+? Bor besteht zu 20 % aus Bor-10 und zu 80 % aus Bor-11. Finde die mittlere Masse.
+= 10,8
+> $M = \frac{20 \cdot 10 + 80 \cdot 11}{100} = 10,8$
+? Wodurch unterscheiden sich die Kerne der Isotope eines Elements?
++ Die Zahl der Neutronen
+- Die Zahl der Protonen
+- Durch die Ladung
+> Die Kernladung ist bei ihnen gleich, sonst wären es verschiedene Elemente.
+? Die mittlere Masse eines Elements ist 63,6. Es besteht aus Isotopen mit den Massen 63 und 65. Finde den Anteil des schweren in Prozent.
+= 30 %
+> $p = \frac{63,6 - 63}{65 - 63} \cdot 100 = 30 \%$
+? Wie viele Atome sind in 1 g Uran-238? Gib die Antwort in Einheiten von $10^{21}$ an, runde auf Hundertstel.
+= 2,53
+> $N = \frac{1}{238} \cdot 6,02 \cdot 10^{23} = 2,53 \cdot 10^{21}$
+
+# nucleus/3 Kernkräfte
+< atomic/nucleus/1
+Protonen stoßen einander ab, aber der Kern fliegt nicht auseinander. Ihn halten die Kernkräfte, die stärksten in der Natur.
+Sie sind etwa 100-mal stärker als elektrische, wirken aber nur auf sehr kleine Abstände von der Größe eines Nukleons.
+$ r \approx 2 \cdot 10^{-15}\ \text{m} | Reichweite der Kernkräfte
+Diesen Kräften ist es gleich, ob sie ein Proton oder ein Neutron vor sich haben. Jedes Nukleon zieht nur seine nächsten Nachbarn an.
+$ F = k \frac{e^2}{r^2} | Abstoßungskraft zweier Protonen
+In großen Kernen stoßen sich alle Protonen gegenseitig ab, die Kernkräfte halten aber nur Nachbarn. Deshalb brauchen schwere Kerne zusätzliche Neutronen, und die schwersten sind instabil.
+* Klettband
+Zwei Klettbänder spüren nichts, bis sie sich berühren. Berühren sie sich, reißt man sie nicht auseinander. Kernkräfte verhalten sich ähnlich: Jenseits von zwei, drei Femtometern gibt es sie nicht.
+* Nur mit Nachbarn
+Jedes Nukleon hat höchstens etwa zehn nahe Nachbarn und hält sonst niemanden. Deshalb wächst die Bindungsenergie proportional zur Zahl der Nukleonen und nicht zu ihrem Quadrat.
+* Warum Nukleonen nicht zu einem Punkt verkleben
+Näher als ein halbes Femtometer wird die Anziehung zu starker Abstoßung. Deshalb halten Nukleonen Abstand, und die Dichte aller Kerne ist gleich.
+* Der Überträger
+1935 nahm Hideki Yukawa an, dass Nukleonen ein Teilchen austauschen, das gut zweihundertmal schwerer als ein Elektron ist. Zwölf Jahre später fand man in kosmischen Strahlen das Pi-Meson. Je schwerer der Überträger, desto kürzer sein Weg.
+* Woher sie wirklich kommen
+Nukleonen bestehen aus Quarks, die von Gluonen gehalten werden. Die Kernkraft ist ein schwacher Nachhall dieser Bindung nach außen, so wie die Anziehung von Molekülen ein Nachhall der elektrischen Kräfte in ihnen ist.
+* Grenze für den Kern
+Die Abstoßung der Protonen wächst schneller als die Anziehung. Nach Blei und Bismut mit 83 Protonen gibt es keine stabilen Kerne mehr. Das schwerste erzeugte Element hat die Nummer 118.
+* Magische Zahlen
+Kerne mit 2, 8, 20, 28, 50, 82 Protonen oder 126 Neutronen sind besonders fest. Auch Nukleonen im Kern füllen Schalen wie Elektronen im Atom.
+! Kernkräfte sind weder eine Fortsetzung der elektrischen noch Schwerkraft. Es ist eine andere Wechselwirkung, die starke.
+@ 504, 505 | 43
+& Vergleich der Kräfte
+| F_{\text{Kern}} \approx 100 F_{\text{el}} | bei Abständen im Kern
+| r \approx 2 \cdot 10^{-15}\ \text{m} | weiter weg verschwinden die Kernkräfte
+| F = k \frac{e^2}{r^2} | Abstoßung zweier Protonen
+& Ladungsunabhängigkeit
+| F_{pp} \approx F_{nn} \approx F_{pn} | Kernkräften ist die Ladung gleich
+& Der Überträger
+| r \approx \frac{\hbar}{m c} | Reichweite der Kraft über die Masse $m$ des Überträgers
+| m_\pi \approx 140\ \text{MeV}/c^2 | Pi-Meson: es ergibt sich etwa $1,4 \cdot 10^{-15}\ \text{m}$
+& Stabile Kerne
+| N \approx Z | leichte Kerne
+| N \approx 1,5 Z | die schwersten
+~ Warum gibt es keinen Kern nur aus Neutronen?
+: Die Anziehung zwischen zwei Neutronen ist nur ein wenig schwächer als nötig, um sie zusammenzuhalten. Und ein überzähliges Neutron wird noch zum Proton.
+: Eine Ausnahme ist der Neutronenstern. Dort hält die Schwerkraft die Neutronen zusammen.
+~ Wievielmal größer ist die elektrische Kraft zweier Protonen als ihre Schwerkraft?
+: $\frac{k e^2}{G m^2} = \frac{9 \cdot 10^9 \cdot 2,56 \cdot 10^{-38}}{6,67 \cdot 10^{-11} \cdot 2,79 \cdot 10^{-54}} \approx 1,2 \cdot 10^{36}$.
+: Deshalb vergisst man in der Welt der Kerne die Schwerkraft ganz.
+? Mit welcher Kraft stoßen sich zwei Protonen im Abstand $2 \cdot 10^{-15}$ m ab? Runde auf Zehntel.
+= 57,6 N
+> $F = \frac{9 \cdot 10^9 \cdot (1,6 \cdot 10^{-19})^2}{(2 \cdot 10^{-15})^2} = 57,6\ \text{N}$
+> Für ein Teilchen eine riesige Kraft: Genau sie überwindet die Kernanziehung.
+? Wie viele Neutronen kommen in Blei ${}^{208}_{82}Pb$ auf ein Proton? Runde auf Hundertstel.
+= 1,54
+> $N = 208 - 82 = 126$
+> $\frac{126}{82} = 1,54$
+? Der Abstand zwischen Protonen wuchs auf das 5-Fache. Wievielmal schwächer wurde die elektrische Abstoßung?
+= 25
+> $5^2 = 25$. Kernkräfte wären in diesem Abstand fast ganz verschwunden.
+? Zwischen welchen Teilchen wirken Kernkräfte?
++ Zwischen beliebigen Nukleonen
+- Nur zwischen Protonen
+- Zwischen Protonen und Elektronen
+> Die starke Wechselwirkung hängt nicht von der Ladung ab, wirkt aber nicht auf Elektronen.
+? Finde die Abstoßungsenergie zweier Protonen im Abstand $2 \cdot 10^{-15}$ m in MeV. Runde auf Hundertstel.
+= 0,72 MeV
+> $E = \frac{9 \cdot 10^9 \cdot 1,6 \cdot 10^{-19}}{2 \cdot 10^{-15} \cdot 10^6} = 0,72\ \text{MeV}$
+? Die elektrische Kraft zweier Protonen ist $1,2 \cdot 10^{36}$-mal größer als ihre Schwerkraft, die Kernkraft noch 100-mal stärker. Wievielmal größer ist die Kernkraft als die Schwerkraft? Gib die Antwort in Einheiten von $10^{38}$ an.
+= 1,2
+> $1,2 \cdot 10^{36} \cdot 100 = 1,2 \cdot 10^{38}$
+
+# nucleus/4 Bindungsenergie
+< atomic/nucleus/3
+Die Masse eines Kerns ist immer kleiner als die Summe der Massen seiner Protonen und Neutronen. Dieser Unterschied heißt Massendefekt. Er wurde zu der Energie, die beim Zusammenbau des Kerns frei wurde.
+$ \Delta m = Z m_p + N m_n - m_{\text{K}} | Massendefekt
+$ E = \Delta m \, c^2 | Bindungsenergie; so viel braucht man, um den Kern zu zerlegen
+Bequem rechnet man in atomaren Masseneinheiten: Einer Einheit entsprechen 931,5 MeV.
+$ E = 931,5 \cdot \Delta m | $E$ in Megaelektronenvolt, $\Delta m$ in u
+Wie fest ein Kern ist, zeigt die Bindungsenergie pro Nukleon. Am größten ist sie bei Kernen nahe Eisen, etwa 8,8 MeV. Deshalb liefern sowohl die Spaltung schwerer als auch die Verschmelzung leichter Kerne Energie.
+* Wo die Masse geblieben ist
+Wiege zwei Protonen und zwei Neutronen einzeln und dann einen Heliumkern. Der Kern ist fast ein Prozent leichter. Beim Zusammenbau flog Energie weg und mit ihr Masse: So wirkt $E = m c^2$.
+* Grube
+Ein Ball in einer Grube kommt nicht von selbst heraus, man muss ihn heben. Auch ein Nukleon im Kern liegt in einer Grube. Die Bindungsenergie ist der Aufwand, um alle nach oben zu holen.
+* Wie viel das ist
+Beim Zusammenbau von einem Gramm Helium aus Nukleonen werden 680 Milliarden Joule frei. Das entspricht dem Verbrennen von über zwanzig Tonnen Kohle.
+* Der Eisenberg
+Trage die Energie pro Nukleon über der Massenzahl auf. Die Kurve steigt schnell, erreicht bei Eisen und Nickel den Gipfel und fällt langsam bis Uran. Auf diesen Berg kann man von zwei Seiten steigen.
+* Zwei Wege zur Energie
+Links verschmelzen leichte Kerne, rechts spalten sich schwere. In beiden Fällen setzen sich die Nukleonen tiefer, und der Unterschied wird frei. Aus Eisen ist nichts zu holen.
+* Warum Helium besonders ist
+Helium-4 hat pro Nukleon 7,1 MeV, viel mehr als seine Nachbarn. Deshalb werfen schwere Kerne gerade Helium aus und nicht einzelne Protonen.
+* Das Ende eines Sterns
+Ein Stern verschmilzt Schritt für Schritt Wasserstoff zu Helium, Helium zu Kohlenstoff und so weiter bis Eisen. Bei Eisen ist der Brennstoff zu Ende, und das Herz eines großen Sterns stürzt in einer Sekunde ein.
+! Die Bindungsenergie ist kein Vorrat im Kern, sondern das, was ihm fehlt, um in einzelne Nukleonen zu zerfallen.
+@ 500, 505, 507 | 43
+& Massendefekt
+| \Delta m = Z m_p + N m_n - m_{\text{K}} | über die Kernmasse
+| \Delta m = Z m_H + N m_n - m_{\text{At}} | über die Atommasse; $m_H$ ist die Masse des Wasserstoffatoms
+& Energie
+| E_{\text{B}} = \Delta m \, c^2 | in Joule
+| E_{\text{B}} = 931,5 \cdot \Delta m | in MeV, wenn $\Delta m$ in u ist
+| \varepsilon = \frac{E_{\text{B}}}{A} | Bindungsenergie pro Nukleon: je größer, desto fester der Kern
+| \varepsilon_{max} \approx 8,8\ \text{MeV} | bei Kernen nahe Eisen
+& Ein Teilchen ablösen
+| E_n = 931,5 (m_{A-1} + m_n - m_A) | Ablöseenergie eines Neutrons, MeV
+& Energie pro Nukleon, MeV
+| \varepsilon({}^{2}H) = 1,1 | Deuterium
+| \varepsilon({}^{4}He) = 7,1 | Helium
+| \varepsilon({}^{56}Fe) = 8,8 | Eisen
+| \varepsilon({}^{235}U) = 7,6 | Uran
+~ Warum prüft man beim Verbrennen von Kohle die Masse nicht?
+: Sie nimmt auch ab, aber winzig wenig. Eine Tonne Kohle gibt $3 \cdot 10^{10}\ \text{J}$, das sind $\frac{3 \cdot 10^{10}}{9 \cdot 10^{16}} \approx 3 \cdot 10^{-7}\ \text{kg}$.
+: Ein Drittel Milligramm je Tonne bemerkt keine Waage. Bei Kernen erreicht der Unterschied ein Prozent.
+~ Woher kommen Gold und Uran, wenn ein Stern bei Eisen aufhört?
+: Um einen schwereren Kern zu bauen, muss man Energie aufwenden. Sie reicht bei der Explosion eines Sterns oder beim Zusammenstoß zweier Neutronensterne.
+: Dort gibt es so viele Neutronen, dass Kerne sie einfangen, bevor sie zerfallen. Das Gold im Ring hat einmal eine solche Katastrophe erlebt.
+? Der Massendefekt des Kerns Helium-4 ist 0,0304 u. Finde die Bindungsenergie pro Nukleon, runde auf Zehntel.
+= 7,1 MeV
+> $E = 931,5 \cdot 0,0304 = 28,3\ \text{MeV}$
+> Pro Nukleon: $\frac{28,3}{4} = 7,1\ \text{MeV}$.
+? Der Massendefekt eines Kerns ist 0,1 u. Finde die Bindungsenergie.
+= 93,15 MeV
+> $E = 931,5 \cdot 0,1 = 93,15\ \text{MeV}$
+? Die Bindungsenergie des Kerns Eisen-56 ist 492 MeV. Wie viel kommt auf ein Nukleon? Runde auf Zehntel.
+= 8,8 MeV
+> $\frac{492}{56} = 8,8\ \text{MeV}$
+? Welche Kerne sind am festesten?
++ Mittlere, nahe Eisen
+- Die schwersten
+- Die leichtesten
+> Sie haben die größte Bindungsenergie pro Nukleon.
+? Die Masse des Deuteriumkerns ist um 0,00239 u kleiner als die Summe der Massen von Proton und Neutron. Finde seine Bindungsenergie. Runde auf Hundertstel.
+= 2,23 MeV
+> $E = 931,5 \cdot 0,00239 = 2,23\ \text{MeV}$
+? Die Bindungsenergie eines Kerns ist 1800 MeV, pro Nukleon sind es 7,5 MeV. Finde die Massenzahl.
+= 240
+> $A = \frac{1800}{7,5} = 240$
+
+# radioactivity/1 Alpha-, Beta- und Gammastrahlung
+< atomic/nucleus/1
+Manche Kerne sind instabil und zerfallen von selbst. Das ist Radioaktivität, Becquerel hat sie entdeckt, Marie und Pierre Curie haben sie untersucht.
+Alphateilchen sind Heliumkerne ${}^4_2He$. Ein Blatt Papier hält sie auf. Betateilchen sind schnelle Elektronen, vor ihnen schützen einige Millimeter Aluminium. Gammastrahlen sind Photonen großer Energie, zum Schutz braucht man eine dicke Schicht Blei oder Beton.
+Im Magnetfeld werden Alpha- und Betateilchen in verschiedene Richtungen abgelenkt, Gammastrahlen laufen gerade: Sie haben keine Ladung.
+$ I = \frac{I_0}{2^{x/d}} | Schwächung von Gammastrahlen; $d$ ist die Dicke der Schicht, die die Hälfte schluckt; $x$ die Dicke des Schutzes
+* Platte in der Schublade
+1896 wickelte Henri Becquerel eine Fotoplatte in schwarzes Papier, legte ein Uransalz darauf und wartete auf die Sonne. Das Wetter wurde schlecht, er räumte alles in eine Schublade und entwickelte die Platte später. Darauf war eine klare Spur: Das Salz strahlte von selbst.
+* Polonium und Radium
+Marie und Pierre Curie bemerkten, dass Uranerz stärker strahlt als Uran selbst. Sie verarbeiteten in einem Schuppen Tonnen von Erz und gewannen zwei neue Elemente. Radium leuchtete im Dunkeln.
+* Drei Strahlen
+Rutherford stellte eine Probe in einen Bleischacht und schaltete ein Magnetfeld ein. Der Strahl teilte sich in drei. Einer wich etwas zur Seite, der zweite stark zur anderen, der dritte bemerkte das Feld nicht.
+* Wer wie Energie verliert
+Ein Alphateilchen ist schwer und doppelt geladen. Es reißt aus jedem Atom unterwegs Elektronen und kommt in Luft nur wenige Zentimeter weit. Ein Elektron fliegt Meter, ein Gammaquant Hunderte Meter.
+* Woher Gammastrahlen kommen
+Nach dem Zerfall bleibt der Kern oft angeregt wie ein Atom. Beim Abstieg auf ein tieferes Niveau sendet er ein Photon aus. Nur ist die Stufe hier hunderttausendfach größer, daher ist es kein Licht, sondern ein Gammastrahl.
+* Beta plus
+Hat ein Kern zu viele Protonen, wird eines zum Neutron, und ein Positron fliegt heraus. Solche Kerne erzeugt man in Beschleunigern und nutzt sie in Tomographen.
+* Wie ein Alphateilchen herauskommt
+Seine Energie reicht nicht, um die Barriere des Kerns zu überwinden. Das Teilchen hat aber eine Welle, und ein winziger Teil davon sickert durch die Wand. Das ist der Tunneleffekt, ohne ihn würde Uran nicht zerfallen.
+! Das Elektron des Betazerfalls saß nicht vorher im Kern. Es entsteht, wenn ein Neutron zum Proton wird.
+@ 446, 449, 452 | 43
+& Strahlungen
+| \alpha: \; {}^{4}_{2}He | Heliumkerne, ein Blatt Papier hält sie auf
+| \beta: \; {}^{0}_{-1}e | Elektronen, einige Millimeter Aluminium halten sie auf
+| \gamma: \; E = h \nu | Photonen, Blei schwächt sie
+& Schutz
+| I = \frac{I_0}{2^{x/d}} | $d$ ist die Halbwertsschicht
+| I = \frac{I_0}{2^n} | $n$ solche Schichten
+| \frac{I_1}{I_2} = \frac{r_2^2}{r_1^2} | Schutz durch Abstand
+& Geschwindigkeiten und Reichweite
+| v_\alpha \approx 0,05 c | kommt in Luft 3–8 cm weit
+| v_\beta \text{bis} 0,99 c | kommt in Luft Meter weit
+| v_\gamma = c | etwa 100 m Luft halten die Hälfte auf
+~ Warum wurde Marie Curie krank, und warum bewahrt man ihre Hefte noch heute in Blei auf?
+: Damals wusste man nichts vom Schaden der Strahlung. Sie trug Röhrchen mit Radium in der Tasche und bewahrte sie im Schreibtisch auf.
+: Die Halbwertszeit von Radium ist 1600 Jahre. In hundert Jahren wurde es in den Heften nur um 4 % weniger.
+~ Warum ist die Erde innen heiß?
+: In ihrer Tiefe zerfallen noch immer Uran, Thorium und Kalium-40. Das gibt etwa die Hälfte der Wärme von innen.
+: Ohne sie wäre der Planet viel stärker abgekühlt, es gäbe also weniger Vulkane und weniger Bewegung der Kontinente.
+? Eine 1,3 cm dicke Bleischicht schwächt Gammastrahlen auf die Hälfte. Wievielmal schwächt eine Schicht von 3,9 cm?
+= 8
+> Halbwertsschichten: $\frac{3,9}{1,3} = 3$.
+> $2^3 = 8$
+? Wie viele Nukleonen tragen zwei Alphateilchen insgesamt aus dem Kern fort?
+= 8
+> In jedem sind 4 Nukleonen: $2 \cdot 4 = 8$.
+? 6 cm dicker Beton schwächt Strahlen auf die Hälfte. Welche Schicht schwächt sie 16-mal? Gib die Antwort in Zentimetern an.
+= 24 cm
+> $16 = 2^4$, man braucht vier Schichten: $4 \cdot 6 = 24\ \text{cm}$.
+? Welche Strahlung dringt am tiefsten ein?
++ Gammastrahlung
+- Alphastrahlung
+- Betastrahlung
+> Photonen haben keine Ladung, daher wechselwirken sie seltener mit Stoffen.
+? Eine Platte aus einem Material mit 2 cm Halbwertsschicht ist 10 cm dick. Welcher Teil der Gammastrahlen geht durch? Gib die Antwort in Prozent an, runde auf Zehntel.
+= 3,1 %
+> $\frac{100}{2^5} = 3,1 \%$
+? Ein Zähler zeigt 2 m von einer kleinen Quelle 900 Impulse pro Minute. Wie viele zeigt er in 6 m? Vernachlässige die Absorption.
+= 100
+> $\frac{900}{3^2} = 100$
+
+# radioactivity/2 Verschiebungssätze
+< atomic/radioactivity/1
+Beim Zerfall bleiben Ladung und Nukleonenzahl erhalten. Deshalb sind die Summen der oberen und der unteren Zahlen links und rechts gleich.
+$ {}^{A}_{Z}X \to {}^{A-4}_{Z-2}Y + {}^{4}_{2}He | Alphazerfall: das Element rückt um zwei Felder zum Anfang des Periodensystems
+$ {}^{A}_{Z}X \to {}^{A}_{Z+1}Y + {}^{0}_{-1}e | Betazerfall: um ein Feld zum Ende des Periodensystems
+Beim Betazerfall fliegt auch ein Antineutrino heraus, ein kaum fassbares Teilchen ohne Ladung. Gammastrahlung ändert die Zahlen nicht: Der Kern wirft nur überschüssige Energie ab.
+Schwere Kerne zerfallen viele Male nacheinander, bis ein stabiler entsteht, meist Blei.
+* Wer die Regel bemerkte
+1913 sammelten Frederick Soddy und Kasimir Fajans Daten über Dutzende Umwandlungen und sahen eine Ordnung: Alpha immer zwei Felder zurück, Beta eines vor. So bekam die Chemie eine Karte der Zerfälle.
+* Der Traum der Alchemisten wurde wahr
+Ein Element verwandelt sich wirklich in ein anderes. Als Soddy das verstand und rief: „Rutherford, das ist Transmutation!“, bat Rutherford, dieses Wort nicht zu sagen, damit man sie nicht für Alchemisten halte.
+* Wie man eine Gleichung prüft
+Addiere rechts und links die oberen Zahlen, dann die unteren. Stimmt es nicht, hast du ein Teilchen vergessen. Beim Elektron steht unten –1, das hilft, die Ladung auszugleichen.
+* Was das Neutron tut
+Beim Betazerfall wird ein Neutron zum Proton. Es sind gleich viele Nukleonen, aber ein Proton mehr. Deshalb ist die Masse fast gleich, das Element aber schon ein anderes.
+* Beta plus und Einfang
+Auch der umgekehrte Tausch ist möglich: Ein Proton wird zum Neutron. Der Kern sendet entweder ein Positron aus oder zieht ein Elektron aus der nächsten Schale ein. In beiden Fällen rückt er ein Feld zurück.
+* Vier Familien
+Die Massenzahl ändert sich nur um 4, daher bilden alle schweren Kerne vier Reihen. Uran-238 endet bei Blei-206, Uran-235 bei Blei-207, Thorium-232 bei Blei-208. Die vierte Reihe ist fast ausgestorben, sie ist zu kurzlebig.
+* Gas aus dem Keller
+In der Uranreihe gibt es Radon, ein schweres radioaktives Gas. Es sickert aus dem Boden und sammelt sich in Kellern. Ein offenes Fenster löst fast das ganze Problem.
+! Die Massenzahl ändert nur der Alphazerfall, gleich um 4. Beginne mit ihm, wenn du die Zerfälle zählst.
+@ 477, 480, 483 | 43
+& Regeln
+| {}^{A}_{Z}X \to {}^{A-4}_{Z-2}Y + {}^{4}_{2}He | Alphazerfall
+| {}^{A}_{Z}X \to {}^{A}_{Z+1}Y + {}^{0}_{-1}e + \overline{\nu} | Betazerfall, es fliegt auch ein Antineutrino heraus
+| {}^{A}_{Z}X^* \to {}^{A}_{Z}X + \gamma | Gammastrahlung: der Kern bleibt derselbe
+& Zerfallskette
+| N_\alpha = \frac{A_1 - A_2}{4} | Zahl der Alphazerfälle
+| N_\beta = 2 N_\alpha - (Z_1 - Z_2) | Zahl der Betazerfälle
+& Beta-plus-Zerfall
+| {}^{A}_{Z}X \to {}^{A}_{Z-1}Y + {}^{0}_{+1}e + \nu | es fliegen ein Positron und ein Neutrino heraus
+| {}^{A}_{Z}X + {}^{0}_{-1}e \to {}^{A}_{Z-1}Y + \nu | Einfang eines Elektrons aus der Schale
+& Reihen
+| A = 4n + 2 | Uran-238-Reihe, bis Blei-206
+| A = 4n + 3 | Uran-235-Reihe, bis Blei-207
+| A = 4n | Thorium-232-Reihe, bis Blei-208
+~ Wie kommt Radium ins Erz, wenn es nur 1600 Jahre lebt?
+: Es entsteht ständig aus Uran und zerfällt ständig. Kommt so viel hinzu, wie verschwindet, ändert sich seine Menge nicht.
+: Wie Wasser in einer Wanne mit offenem Hahn und Abfluss. Auf eine Tonne Uran kommt etwa ein Drittel Gramm Radium.
+~ Kann nach Zerfällen dasselbe Element entstehen?
+: Ja. Ein Alphazerfall ist minus zwei, zwei Betazerfälle sind plus zwei. Die Ladung ist dieselbe, die Massenzahl um 4 kleiner.
+: So entsteht aus Uran-238 über Thorium und Protactinium Uran-234, ein Isotop desselben Urans.
+? Uran ${}^{238}_{92}U$ wurde nach einer Zerfallskette zu Blei ${}^{206}_{82}Pb$. Wie viele Betazerfälle gab es?
+= 6
+> Alphazerfälle: $\frac{238 - 206}{4} = 8$.
+> Sie würden die Ladung um 16 verringern, auf $92 - 16 = 76$.
+> Sie ist aber 82, also gab es $82 - 76 = 6$ Betazerfälle.
+? Der Kern ${}^{226}_{88}Ra$ machte einen Alphazerfall durch. Finde die Ladung des neuen Kerns.
+= 86
+> $Z = 88 - 2 = 86$. Das ist Radon.
+? Der Kern ${}^{14}_{6}C$ machte einen Betazerfall durch. Finde die Ladung des neuen Kerns.
+= 7
+> $Z = 6 + 1 = 7$. Kohlenstoff wurde zu Stickstoff.
+? Wie ändert sich die Massenzahl beim Betazerfall?
++ Er bleibt gleich
+- Sie nimmt um 1 ab
+- Sie nimmt um 4 ab
+> Ein Neutron wird zum Proton, die gesamte Nukleonenzahl bleibt gleich.
+? Thorium ${}^{232}_{90}Th$ wurde nach einer Zerfallskette zu Blei ${}^{208}_{82}Pb$. Wie viele Alphazerfälle gab es?
+= 6
+> $\frac{232 - 208}{4} = 6$
+? Der Kern ${}^{22}_{11}Na$ sandte ein Positron aus. Finde die Ladung des neuen Kerns.
+= 10
+> $Z = 11 - 1 = 10$. Natrium wurde zu Neon.
+
+# radioactivity/3 Zerfallsgesetz
+< atomic/radioactivity/1
+Wann ein einzelner Kern zerfällt, kann man nicht vorhersagen. Sind es aber viele, zerfällt in einer bestimmten Zeit genau die Hälfte. Diese Zeit ist die Halbwertszeit.
+$ N = N_0 \cdot 2^{-t/T} | $N_0$ ist die Zahl der Kerne am Anfang; $T$ die Halbwertszeit; $N$ die Zahl der übrigen
+Nach zwei Halbwertszeiten bleibt ein Viertel, nach drei ein Achtel. Halbwertszeiten reichen je nach Stoff von Sekundenbruchteilen bis zu Milliarden Jahren. Weder Wärme noch Druck beeinflussen sie.
+$ A = \frac{0,693 N}{T} | Aktivität: Zahl der Zerfälle pro Sekunde, Bq; $T$ in Sekunden
+Mit Kohlenstoff-14 und seiner Halbwertszeit von 5700 Jahren bestimmt man das Alter alter Funde.
+* Münzen
+Wirf hundert Münzen und nimm alle mit Kopf weg. Es bleiben etwa fünfzig. Wirf sie, und es bleiben etwa fünfundzwanzig. Keine Münze kennt ihr Schicksal, aber das Gesetz für alle ist genau.
+* Kerne altern nicht
+Ein Kern, der eine Milliarde Jahre gelebt hat, unterscheidet sich nicht von einem neuen. Die Wahrscheinlichkeit, in der nächsten Sekunde zu zerfallen, ist für beide gleich. Bei Menschen und Autos ist das nicht so.
+* Riesige Unterschiede
+Polonium-214 lebt Bruchteile einer Millisekunde, Iod-131 8 Tage, Cäsium-137 30 Jahre, Uran-238 4,5 Milliarden Jahre. Deshalb sind bei den einen die ersten Tage gefährlich, bei den anderen Jahrhunderte.
+* Schnell oder lange
+Je kürzer die Halbwertszeit, desto mehr Zerfälle pro Sekunde. Ein Stoff, der Milliarden Jahre lebt, strahlt schwach. Am gefährlichsten ist die Mitte: Sie strahlt merklich und verschwindet nicht im Lauf eines Menschenlebens.
+* Zehn Halbwertszeiten
+In zehn Halbwertszeiten wird es tausendmal weniger Stoff: $2^{10} = 1024$. Nach dieser Regel entscheidet man, wie lange man Abfälle lagert.
+* Alter der Erde
+In Mineralen wird Uran zu Blei. Vergleiche, wie viel übrig ist und wie viel sich ansammelte, und du erfährst, wann der Stein fest wurde. Für Meteoriten ergeben sich 4,55 Milliarden Jahre.
+* Grenze der Kohlenstoffuhr
+Kohlenstoff-14 taugt bis 50 Tausend Jahre: Danach bleibt weniger als ein Prozent, und Störungen sind stärker als das Signal. Dinosaurierknochen kann man damit nicht prüfen, dafür nimmt man Kalium.
+! In zwei Halbwertszeiten zerfällt nicht der ganze Stoff, sondern drei Viertel. Jedes Mal zerfällt die Hälfte des Rests.
+@ 486, 489, 492 | 43
+& Gesetz
+| N = N_0 \cdot 2^{-t/T} | übrige Kerne
+| N_{\text{zerf}} = N_0 (1 - 2^{-t/T}) | zerfallen
+| m = m_0 \cdot 2^{-t/T} | Masse des nicht Zerfallenen
+| N = N_0 e^{-\lambda t} | dasselbe über die Zerfallskonstante
+& Zerfallskonstante
+| \lambda = \frac{\ln 2}{T} = \frac{0,693}{T} | Wahrscheinlichkeit des Zerfalls pro Sekunde
+| \tau = \frac{1}{\lambda} | mittlere Lebensdauer eines Kerns
+& Aktivität
+| A = \lambda N | Zahl der Zerfälle pro Sekunde, Bq
+| A = A_0 \cdot 2^{-t/T} | nimmt so ab wie die Zahl der Kerne
+& Alter eines Funds
+| t = T \log_2 \frac{A_0}{A} | für Kohlenstoff-14 $T \approx 5730$ Jahre
+& Zahl der Halbwertszeiten
+| n = \frac{t}{T} = \log_2 \frac{N_0}{N} | wie oft halbiert wurde
+~ Warum misst man die Aktivität nicht durch Wiegen?
+: Ein Gramm Radium gibt 37 Milliarden Zerfälle pro Sekunde, und in einem Jahr nimmt die Masse um weniger als ein halbes Milligramm ab.
+: Ein Zähler bemerkt jeden einzelnen Zerfall. Er ist milliardenfach empfindlicher als eine Waage.
+~ Kann ein radioaktiver Stoff ganz verschwinden?
+: Nach der Formel nie: die Hälfte der Hälfte und so weiter. Die Zahl der Kerne ist aber endlich, und der letzte zerfällt irgendwann.
+: In einem Gramm sind es etwa $10^{21}$, das ist $2^{70}$. Also braucht man ungefähr 70 Halbwertszeiten.
+? Die Halbwertszeit von Iod-131 ist 8 Tage. Welcher Teil bleibt nach 24 Tagen? Gib die Antwort in Prozent an.
+= 12,5 %
+> Es vergingen $\frac{24}{8} = 3$ Halbwertszeiten.
+> $\frac{100}{2^3} = 12,5 \%$
+? Es waren 80 g eines Stoffs, übrig sind 5 g. Wie viele Halbwertszeiten vergingen?
+= 4
+> $\frac{80}{5} = 16$, und $16 = 2^4$. Es vergingen $4$ Halbwertszeiten.
+? In altem Holz blieb ein Viertel des Kohlenstoffs-14. Finde sein Alter. Die Halbwertszeit ist 5700 Jahre.
+= 11400 Jahre
+> Ein Viertel bleibt nach zwei Halbwertszeiten: $2 \cdot 5700 = 11400$ Jahre.
+? Eine radioaktive Probe wurde stark gekühlt. Was geschah mit der Halbwertszeit?
++ Er blieb gleich
+- Sie wuchs
+- Er nahm ab
+> Der Zerfall läuft im Kern ab, die Temperatur beeinflusst nur die Bewegung der Atome.
+? Die Aktivität einer Probe fiel in 6 Stunden von 800 auf 100 Bq. Finde die Halbwertszeit in Stunden.
+= 2 h
+> $\frac{800}{100} = 8 = 2^3$, es vergingen drei Halbwertszeiten.
+> $T = \frac{6}{3} = 2\ \text{h}$
+? Eine Probe hat $10^{15}$ Kerne, die Halbwertszeit ist 693 s. Finde die Aktivität in Einheiten von $10^{12}$ Bq.
+= 1
+> $A = \frac{0,693 \cdot 10^{15}}{693} = 10^{12}\ \text{Bq}$
+
+# radioactivity/4 Wirkung der Strahlung
+< atomic/radioactivity/1
+Strahlung schlägt Elektronen aus Atomen in Zellen. Die Zelle kann den Schaden reparieren, sterben oder sich verändern. Deshalb sind große Dosen gefährlich.
+$ D = \frac{E}{m} | Energiedosis, Gy: Energie pro Kilogramm Stoff
+Verschiedene Strahlungen schaden verschieden stark, daher führt man einen Qualitätsfaktor ein. Für Gamma- und Betastrahlen ist er 1, für Alphateilchen 20.
+$ H = k D | Äquivalentdosis, Sv
+Die natürliche Strahlung gibt einem Menschen etwa 2–3 mSv im Jahr: aus Gestein, Luft und Weltall. Eine Zahnaufnahme fügt etwa 0,005 mSv hinzu. Es schützen Zeit, Abstand und Abschirmung: kürzer dabei sein, weiter weg stehen, eine Wand aufstellen.
+* Was in der Zelle geschieht
+Eine Zelle besteht zu zwei Dritteln aus Wasser. Strahlung zerschlägt dessen Moleküle in sehr aktive Bruchstücke, und diese beschädigen die DNA. Die meisten Schäden repariert die Zelle selbst in einigen Stunden.
+* Wenig Joule, viel Schaden
+Eine tödliche Dosis von 5 Gy sind nur 350 J pro Mensch, die Wärme eines Schlucks heißen Tees. Gefährlich ist nicht die Wärme: Jede Portion trifft genau ein Molekül.
+* Woher wir die Dosis bekommen
+Fast die Hälfte gibt Radon aus dem Boden, den Rest geben Weltall, Gestein, Nahrung und Medizin. Eine Banane enthält Kalium-40, in deinem Körper zerfallen jede Sekunde etwa 8000 Kerne. Das ist normal.
+* Dosis und Zeit
+Dieselbe Dosis wirkt in einer Sekunde anders als im ganzen Leben. Deshalb spricht man auch von der Dosisleistung. Üblich sind 0,1–0,2 μSv pro Stunde.
+* Flug und Berge
+In 10 km Höhe ist wenig Luft über dem Kopf, und es gibt mehr kosmische Strahlen. Ein Flug über den Ozean fügt etwa 0,05 mSv hinzu, so viel wie einige Zahnaufnahmen.
+* Behandlung
+Tumorzellen teilen sich oft und reparieren sich schlechter. Man richtet Strahlen von verschiedenen Seiten so, dass sie sich im Tumor treffen. Gesundes Gewebe erhält je ein wenig, der Tumor alles zugleich.
+* Andere Berufe der Strahlung
+Man sterilisiert damit Spritzen direkt in der Packung, prüft Schweißnähte von Rohren, macht Gewürze länger haltbar. Ein Gegenstand wird durch Gammastrahlen nicht radioaktiv.
+! Von außen sind Alphateilchen fast ungefährlich, die Haut hält sie auf. Gelangt ihre Quelle aber mit Nahrung oder Luft in den Körper, ist sie gefährlicher als andere.
+@ 457, 460 | 43
+& Dosen
+| D = \frac{E}{m} | Energiedosis, Gy = J/kg
+| H = k D | Äquivalentdosis, Sv; $k$ ist der Qualitätsfaktor
+| k = 1 | Röntgen-, Gamma- und Betastrahlen
+| k = 20 | Alphateilchen
+& Dosisleistung
+| P = \frac{D}{t} | Dosis pro Zeiteinheit
+& Andere Einheiten
+| 1\ \text{Sv} = 100\ \text{rem} | alte Einheit der Äquivalentdosis
+| 1\ \text{R} = 2,58 \cdot 10^{-4}\ \text{C}/\text{kg} | Röntgen: Ladung der Ionen in einem Kilogramm Luft
+& Sicherer Abstand
+| H = \frac{P_1 t}{r^2} | Dosis in $r$ Metern; $P_1$ ist die Dosisleistung in 1 m
+~ Wozu gibt man bei einem Unfall Iodtabletten?
+: Unter den Spaltprodukten ist radioaktives Iod-131. Die Schilddrüse sammelt jedes Iod und unterscheidet Isotope nicht.
+: Sättigt man sie vorher mit gewöhnlichem, bleibt für radioaktives kein Platz. Vor anderen Stoffen schützen die Tabletten nicht, und man darf sie nur auf Anweisung von Ärzten und Behörden nehmen.
+~ Wodurch unterscheidet sich Kontamination von Bestrahlung?
+: Bestrahlung ist Licht einer Lampe: Du gehst weg, und alles ist vorbei. Kontamination ist Farbe an den Händen: Die Quelle blieb an dir.
+: Deshalb wäscht man Staub ab, zieht Kleidung aus und prüft Lebensmittel.
+? Ein Körper von 60 kg absorbierte 0,3 J Energie von Alphastrahlung. Finde die Äquivalentdosis in Sievert. Der Qualitätsfaktor ist 20.
+= 0,1 Sv
+> $D = \frac{0,3}{60} = 0,005\ \text{Gy}$
+> $H = 20 \cdot 0,005 = 0,1\ \text{Sv}$
+? Gewebe von 2 kg absorbierte 0,01 J. Finde die Dosis in Milligray.
+= 5 mGy
+> $D = \frac{0,01 \cdot 1000}{2} = 5\ \text{mGy}$
+? 1 m von einer kleinen Quelle ist die Dosis pro Stunde 0,9 mSv. Wie groß ist sie in 3 m?
+= 0,1 mSv
+> Strahlung verteilt sich auf eine Kugelfläche und wird mit dem Quadrat des Abstands schwächer: $\frac{0,9}{3^2} = 0,1\ \text{mSv}$.
+? Wie verringert man die Dosis einer Gammaquelle am besten?
++ Weiter weggehen
+- Gummihandschuhe anziehen
+- Einen Ventilator einschalten
+> Die Dosis fällt mit dem Quadrat des Abstands. Handschuhe halten Gammastrahlen nicht auf.
+? Die Dosisleistung im Flugzeug ist 5 μSv pro Stunde. Welche Dosis bekommt ein Fluggast in 10 Stunden? Gib die Antwort in Millisievert an.
+= 0,05 mSv
+> $H = \frac{5 \cdot 10}{1000} = 0,05\ \text{mSv}$
+? Die natürliche Dosis ist 2,4 mSv im Jahr. Wie viele Millisievert sind das in 70 Jahren?
+= 168 mSv
+> $2,4 \cdot 70 = 168\ \text{mSv}$
+
+# radioactivity/5 Zähler und Kammern
+< atomic/radioactivity/1
+Ein einzelnes Teilchen kann man weder sehen noch wiegen: Seine Energie ist milliardenfach kleiner, als ein Zeiger braucht. Es kann aber eine Lawine auslösen wie ein Steinchen im Gebirge.
+Im Geigerzähler schlägt ein Teilchen einige Elektronen aus dem Gas. Das Feld beschleunigt sie, sie schlagen neue heraus, und der Strom knackt im Lautsprecher.
+$ N = 2^n | Elektronen in der Lawine nach $n$ Verdopplungen
+$ \eta = \frac{N_{\text{det}}}{N} | welchen Anteil der Teilchen das Gerät bemerkte
+Andere Geräte zeigen kein Knacken, sondern den ganzen Weg des Teilchens.
+* Geigerzähler
+Ein Rohr mit Gas, in der Achse ein dünner Draht unter Hunderten Volt. Am Draht ist das Feld sehr stark, dort entsteht die Lawine. Nach einem Knacken braucht das Gerät etwa eine Zehntausendstelsekunde, um sich zu erholen.
+* Was er nicht kann
+Der Geigerzähler zählt nur. Die Energie eines Teilchens unterscheidet er nicht: Die Lawine ist immer gleich. Gammastrahlen bemerkt er schlecht, etwa einen von hundert, die übrigen fliegen hindurch.
+* Blitze und Vervielfachung
+Ein Kristall blitzt beim Stoß eines Teilchens auf. Das Licht schlägt ein Elektron heraus, dieses trifft eine Platte und schlägt mehrere neue heraus, und das zehnmal. Je heller der Blitz, desto größer die Energie, und das Gerät misst sie.
+* Nebelkammer
+Dampf ist so gekühlt, dass jeden Moment Nebel entsteht. Fliegt ein Teilchen hindurch, setzen sich Tröpfchen auf die Ionen, und man sieht eine weiße Spur wie hinter einem Flugzeug. Dick und kurz ist Alpha, dünn und gewunden ein Elektron.
+* Spur im Magnetfeld
+Stelle die Kammer zwischen Magnetpole, und die Spur krümmt sich. Die Richtung verrät das Vorzeichen der Ladung, die Stärke den Impuls. So fand man 1932 das Positron: eine Spur wie beim Elektron, aber andersherum gekrümmt.
+* Blasenkammer
+Statt Dampf ist hier überhitzte Flüssigkeit, und längs der Spur entstehen Bläschen. Flüssigkeit ist dichter als Gas, darin gibt es öfter Zusammenstöße. Abgelöst wurde sie von elektronischen Detektoren: Millionen Siliziumpunkte und ein Computer.
+* Blaues Leuchten
+In Wasser ist Licht langsamer als im Vakuum, und ein schnelles Teilchen kann es überholen. Dann zieht es einen Kegel blauen Lichts nach wie ein Überschallflugzeug seine Stoßwelle. Aus dem Kegelwinkel findet man die Geschwindigkeit.
+$ \cos \theta = \frac{c}{n v} | Winkel der Tscherenkow-Strahlung
+! Im Vakuum überholt ein Teilchen das Licht nicht. Es überholt es nur in einem Stoff.
+@ 462, 465, 469 | 43
+& Teilchen zählen
+| \eta = \frac{N_{\text{det}}}{N} | Nachweiswahrscheinlichkeit des Zählers
+| A = \frac{n - n_\text{0}}{\eta} | Aktivität, wenn der Detektor die Quelle umgibt; $n_\text{0}$ ist der Nulleffekt
+| \Delta N \approx \sqrt{N} | zufällige Streuung beim Zählen von $N$ Teilchen
+& Verstärkung
+| N = 2^n | Lawine im Gas
+| M = \delta^k | Fotovervielfacher: $k$ Platten, jede gibt $\delta$ Elektronen
+& Spur im Magnetfeld
+| R = \frac{m v}{q B} | Radius der Spur
+| p = q B R | Impuls des Teilchens
+& Tscherenkow-Strahlung
+| v > \frac{c}{n} | wann sie auftritt
+| \cos \theta = \frac{c}{n v} | unter welchem Winkel das Licht läuft
+~ Warum knackt der Zähler, auch wenn nichts in der Nähe ist?
+: Das ist der Nulleffekt: kosmische Strahlen, Radon, Kalium in den Wänden. Üblich sind 20–40 Impulse pro Minute.
+: Deshalb misst man zuerst den Nulleffekt, dann die Quelle, und subtrahiert. Und man zählt länger: Die Streuung wächst langsamer als die Zählung selbst.
+~ Wozu versteckt man einen Detektor tief unter der Erde?
+: Neutrinos fängt man eines am Tag, kosmische Teilchen fliegen zu Tausenden. Ein Kilometer Fels hält sie auf, das Neutrino geht hindurch.
+: In Japan steht unter einem Berg ein Tank mit 50 Tausend Tonnen Wasser. Tausende Fotovervielfacher warten auf einen blauen Blitz.
+? Ein Fotovervielfacher hat 8 Platten, jede macht aus einem Elektron 4. Wie viele Elektronen entstehen aus einem?
+= 65536
+> $M = 4^8 = 65536$
+? Ein Zähler zeigte 1240 Impulse in 10 Minuten, der Nulleffekt ist 24 Impulse pro Minute. Wie viele Impulse pro Minute gibt die Quelle selbst?
+= 100
+> $\frac{1240}{10} - 24 = 100$
+? Ein Zähler bemerkt 2 % der Gammaquanten. Durch ihn gingen 5000 Quanten. Wie viele zählt er?
+= 100
+> $5000 \cdot 0,02 = 100$
+? Woran unterscheidet man in einer Kammer mit Magnetfeld ein Positron von einem Elektron?
++ Die Spur ist andersherum gekrümmt
+- Die Spur ist dicker
+- Die Spur ist gerade
+> Die Massen sind gleich, die Vorzeichen der Ladungen verschieden, und die Kraft des Felds zeigt entgegengesetzt.
+? Ab welcher kleinsten Geschwindigkeit leuchtet ein Elektron in Glas mit der Brechzahl 1,5? Gib die Antwort als Anteil der Lichtgeschwindigkeit an, runde auf Hundertstel.
+= 0,67
+> $\frac{v}{c} = \frac{1}{1,5} = 0,67$
+? Man zählte 10000 Teilchen. Wie groß ist die zufällige Streuung in Prozent dieser Zahl?
+= 1 %
+> $\Delta N = \sqrt{10000} = 100$
+> $\frac{100}{10000} \cdot 100 = 1 \%$
+
+# reactions/1 Reaktionsenergie
+< atomic/nucleus/4
+Eine Kernreaktion ist die Umwandlung von Kernen beim Zusammenstoß mit Teilchen oder miteinander. Ladung und Nukleonenzahl bleiben erhalten.
+$ {}^{14}_{7}N + {}^{4}_{2}He \to {}^{17}_{8}O + {}^{1}_{1}H | erste künstliche Reaktion, Rutherford, 1919
+Ist die Masse der Produkte kleiner als die der Ausgangskerne, wird Energie frei. Ist sie größer, läuft die Reaktion nur mit Energieaufwand ab.
+$ Q = (m_{\text{vor}} - m_{\text{nach}}) c^2 = 931,5 \cdot \Delta m | $Q$ in MeV, $\Delta m$ in u
+Kernreaktionen liefern millionenfach mehr Energie als chemische: Es ändern sich die Kerne selbst und nicht nur die Bindungen zwischen Atomen.
+* Die erste Reaktion
+1919 bemerkte Rutherford in einem Gefäß mit Stickstoff Blitze dort, wohin Alphateilchen nicht mehr gelangen konnten. Es kamen Protonen an. Aus Stickstoff war Sauerstoff geworden: Zum ersten Mal verwandelte ein Mensch absichtlich ein Element in ein anderes.
+* Bilanz wie in der Buchhaltung
+Links und rechts muss alles stimmen: Ladung, Nukleonenzahl, Energie und Impuls. Die Masse allein muss es nicht: Ein Teil kann zu Bewegung werden und umgekehrt.
+* Schwelle
+Schluckt eine Reaktion Energie, genügt es nicht, dem Teilchen genau $|Q|$ zu geben. Nach dem Stoß fliegen die Bruchstücke weiter vorwärts, und ein Teil der Energie geht dafür drauf. Man braucht etwas mehr.
+* Barriere
+Ein Proton und ein Alphateilchen hindert die Kernladung, man muss sie beschleunigen. Ein Neutron kommt frei hindurch, selbst wenn es fast steht. Deshalb sind Reaktionen mit Neutronen die leichtesten.
+* Zwischenkern
+Das Geschoss flog hinein, und seine Energie verteilte sich auf alle Nukleonen. Für einen Moment entstand ein heißer Kern wie ein siedender Tropfen. Dann sammelt ein Teilchen zufällig genug Energie und fliegt heraus.
+* Künstliche Radioaktivität
+1934 bestrahlten Irène und Frédéric Joliot-Curie Aluminium, entfernten die Quelle, und die Folie strahlte weiter. Sie hatten ein neues radioaktives Isotop geschaffen, Phosphor-30. Heute macht man so Arzneimittel.
+* Millionenfach
+Beim Verbrennen gibt ein Molekül einige Elektronenvolt, bei einer Kernreaktion ein Kern einige Millionen. Daher der Unterschied zwischen einem Waggon Kohle und einer Urantablette.
+! Vergleiche in der Gleichung die oberen und die unteren Zahlen getrennt. So findet man leicht ein unbekanntes Teilchen.
+@ 509, 511 | 43
+& Erhaltungssätze
+| A_1 + A_2 = A_3 + A_4 | Summe der oberen Zahlen
+| Z_1 + Z_2 = Z_3 + Z_4 | Summe der unteren Zahlen
+& Energie
+| Q = (m_{\text{vor}} - m_{\text{nach}}) c^2 | Energieausbeute der Reaktion
+| Q = E_{\text{B}. \text{nach}} - E_{\text{B}. \text{vor}} | über die Bindungsenergien
+| Q > 0 | Energie wird frei
+| Q < 0 | die Reaktion braucht Energie von außen
+& Bekannte Reaktionen
+| {}^{14}_{7}N + {}^{4}_{2}He \to {}^{17}_{8}O + {}^{1}_{1}H | Entdeckung des Protons
+| {}^{9}_{4}Be + {}^{4}_{2}He \to {}^{12}_{6}C + {}^{1}_{0}n | Entdeckung des Neutrons
+& Schwelle der Reaktion
+| E_{\text{S}} = |Q| \frac{m + M}{M} | $m$ ist das einfallende Teilchen, $M$ der ruhende Kern
+~ Kann man aus Quecksilber Gold machen?
+: Ja, wenn man Quecksilber-196 mit Neutronen beschießt. Es entsteht Quecksilber-197, fängt ein Elektron ein und wird zu Gold-197.
+: In der Natur ist aber nur 0,15 % Quecksilber-196, und ein Reaktor kostet millionenfach mehr als das gewonnene Gold.
+~ Warum darf man in der Formel Atommassen statt Kernmassen nehmen?
+: Atome haben Elektronen, aber links und rechts gleich viele: Die Summe der Ladungen bleibt erhalten.
+: Beim Subtrahieren kürzen sich die Elektronenmassen heraus. Vorsicht ist nur bei Positronen nötig.
+? Die Masse der Teilchen ist vor der Reaktion 5,0301 u, danach 5,0113 u. Finde die frei gewordene Energie, runde auf Zehntel.
+= 17,5 MeV
+> $\Delta m = 5,0301 - 5,0113 = 0,0188$ u.
+> $Q = 931,5 \cdot 0,0188 = 17,5\ \text{MeV}$
+? Finde in der Reaktion ${}^{9}_{4}Be + {}^{4}_{2}He \to {}^{12}_{6}C + X$ die Massenzahl des Teilchens $X$.
+= 1
+> Obere Zahlen: $9 + 4 - 12 = 1$. Untere: $4 + 2 - 6 = 0$. Das ist ein Neutron.
+? Die Masse der Produkte ist um 0,002 u kleiner als am Anfang. Wie viel Energie wurde frei? Runde auf Hundertstel.
+= 1,86 MeV
+> $Q = 931,5 \cdot 0,002 = 1,86\ \text{MeV}$
+? Die Masse der Kerne wurde nach der Reaktion größer. Was bedeutet das?
++ Die Reaktion schluckte Energie
+- Die Reaktion gab Energie ab
+- Ein Erhaltungssatz wurde verletzt
+> Die fehlende Masse kam aus der kinetischen Energie der Teilchen.
+? Eine Reaktion schluckt 1,2 MeV, der Kern ist 4-mal schwerer als das einfallende Teilchen. Finde die Schwellenenergie in MeV.
+= 1,5 MeV
+> $E = 1,2 \cdot \frac{1 + 4}{4} = 1,5\ \text{MeV}$
+? Die Bindungsenergie der Kerne ist vor der Reaktion 40 MeV, danach 47,5 MeV. Wie viel Energie wurde frei?
+= 7,5 MeV
+> $Q = 47,5 - 40 = 7,5\ \text{MeV}$
+
+# reactions/2 Spaltung von Uran
+< atomic/reactions/1
+Schluckt ein Kern Uran-235 ein langsames Neutron, streckt er sich wie ein Tropfen und reißt in zwei Bruchstücke. Dabei fliegen 2–3 neue Neutronen heraus, und etwa 200 MeV werden frei.
+$ {}^{235}_{92}U + {}^{1}_{0}n \to {}^{144}_{56}Ba + {}^{89}_{36}Kr + 3\,{}^{1}_{0}n | eine von vielen Arten der Spaltung
+Der größte Teil der Energie geht in die Bewegung der Bruchstücke: Gleich geladen, stoßen sie sich mit riesiger Kraft ab. Sie werden im Stoff gebremst und erwärmen ihn.
+$ E = N \cdot 200\ \text{MeV} | $N$ ist die Zahl der gespaltenen Kerne
+Ein Gramm Uran-235 gibt bei vollständiger Spaltung so viel Wärme wie etwa 2,5–3 Tonnen Kohle.
+* Der Irrtum, der alles aufdeckte
+Fermi bestrahlte Uran mit Neutronen und dachte, es entstünden neue schwere Elemente. Otto Hahn und Fritz Straßmann fanden 1938 in einer Probe Barium, ein Element, das halb so schwer wie Uran ist. Das schien unmöglich.
+* Spaziergang im Schnee
+Lise Meitner und ihr Neffe Otto Frisch verstanden auf einem Winterspaziergang, was los war. Der Kern ist ein Tropfen. Das Neutron brachte ihn zum Schwingen, er streckte sich zur Hantel, und die Abstoßung der Protonen zerriss den Steg.
+* Warum ein langsames Neutron genügt
+Dringt es in Uran-235 ein, werden 6,5 MeV Bindungsenergie frei. Das genügt, damit der Tropfen reißt. In Uran-238 wird weniger frei, 4,8 MeV, und es braucht ein schnelles Neutron.
+* Verschiedene Bruchstücke
+In zwei gleiche Hälften teilt sich ein Kern selten. Meist hat ein Bruchstück etwa 95, das andere etwa 140. Es gibt Dutzende Varianten, und fast alle Bruchstücke sind radioaktiv: Sie haben zu viele Neutronen.
+* Wohin die 200 MeV gehen
+Etwa 170 nehmen die Bruchstücke mit, 5 die Neutronen, den Rest Gammastrahlen und spätere Zerfälle. Ein Bruchstück kommt in Uran ein Hundertstelmillimeter weit und gibt alles als Wärme ab.
+* Verzögerte Neutronen
+Fast alle Neutronen fliegen sofort heraus, aber etwa 0,65 % erst nach Sekunden, aus Zerfällen der Bruchstücke. Das wirkt wie eine Kleinigkeit, doch ohne sie ließe sich ein Reaktor nicht steuern.
+* Spaltung ohne Anstoß
+Uran spaltet sich manchmal auch von selbst, aber sehr selten. Das entdeckten 1940 Fljorow und Petrschak, die in der U-Bahn arbeiteten, um sich vor kosmischen Strahlen zu schützen.
+! Natürliches Uran besteht fast ganz aus Uran-238, das langsame Neutronen nicht spalten. Uran-235 macht darin nur 0,7 % aus.
+@ 511, 514, 515 | 43
+& Spaltung
+| {}^{235}_{92}U + {}^{1}_{0}n \to {}^{144}_{56}Ba + {}^{89}_{36}Kr + 3\,{}^{1}_{0}n | eine der Varianten
+| E_1 \approx 200\ \text{MeV} = 3,2 \cdot 10^{-11}\ \text{J} | ein Urankern
+& Energie des Brennstoffs
+| N = \frac{m}{M} N_A | Kerne in der Masse $m$
+| E = \frac{m}{M} N_A E_1 | wenn sich alle gespalten haben
+& Wohin die Energie geht
+| E_{\text{Spalt}} \approx 170\ \text{MeV} | Bewegung der Bruchstücke
+| E_n \approx 5\ \text{MeV} | Bewegung der Neutronen
+& Vergleich mit Brennstoff
+| 1\ \text{g} {}^{235}U \approx 8,2 \cdot 10^{10}\ \text{J} | bei vollständiger Spaltung
+~ Warum sind die Bruchstücke radioaktiv?
+: In Uran kommen auf ein Proton 1,55 Neutronen, mittelgroße Kerne brauchen etwa 1,3. Die überzähligen Neutronen bekamen die Bruchstücke.
+: Sie werden den Überschuss durch Betazerfälle los, einen nach dem anderen. Deshalb hält man abgebrannten Brennstoff jahrelang in Wasser.
+~ Wie zeigt die Tropfenformel, dass Uran an der Grenze liegt?
+: Die Oberfläche zieht den Tropfen zusammen, die Ladung dehnt ihn. Ihr Verhältnis wächst wie $\frac{Z^2}{A}$.
+: Bei Uran ist es 36, bei 45–50 zerfiele ein Kern sofort. Deshalb gibt es in der Natur keine Kerne, die viel schwerer als Uran sind.
+? Finde in der Reaktion ${}^{235}_{92}U + {}^{1}_{0}n \to {}^{140}_{54}Xe + {}^{94}_{38}Sr + k \, {}^{1}_{0}n$ die Zahl der Neutronen $k$.
+= 2
+> Obere Zahlen: $235 + 1 = 236$, Bruchstücke: $140 + 94 = 234$.
+> $k = 236 - 234 = 2$
+? Wie viel Energie wird bei der Spaltung von 5 Urankernen frei, wenn jeder 200 MeV gibt?
+= 1000 MeV
+> $E = 5 \cdot 200 = 1000\ \text{MeV}$
+? Wie viele Spaltungen pro Sekunde geben 3,2 W? Eine Spaltung liefert $3,2 \cdot 10^{-11}$ J. Gib die Antwort in Einheiten von $10^{11}$ an.
+= 1
+> $N = \frac{3,2}{3,2 \cdot 10^{-11}} = 10^{11}$
+> In Einheiten von $10^{11}$ ist das 1.
+? Woher kommt die Energie bei der Spaltung von Uran?
++ Die Bruchstücke sind fester, ihre gesamte Masse ist kleiner
+- Elektronen verbrennen
+- Das Neutron bringt sie mit
+> Die Bindungsenergie pro Nukleon ist bei den Bruchstücken größer. Der Massenunterschied wird zu Energie.
+? Wie viel Energie gibt 1 g Uran-235 ab, wenn es sich ganz spaltet? Es sind $2,56 \cdot 10^{21}$ Kerne, einer gibt $3,2 \cdot 10^{-11}$ J. Gib die Antwort in Einheiten von $10^{10}$ J an, runde auf Zehntel.
+= 8,2
+> $E = 2,56 \cdot 10^{21} \cdot 3,2 \cdot 10^{-11} = 8,2 \cdot 10^{10}\ \text{J}$
+? Die Bruchstücke nehmen 170 von 200 MeV mit. Wie viel Prozent sind das?
+= 85 %
+> $\frac{170}{200} \cdot 100 = 85 \%$
+
+# reactions/3 Kettenreaktion
+< atomic/reactions/2
+Bei der Spaltung herausgeflogene Neutronen können neue Kerne spalten, diese geben weitere Neutronen, und die Reaktion erhält sich selbst. Das ist eine Kettenreaktion.
+$ k = \frac{N_{i+1}}{N_i} | Multiplikationsfaktor: wievielmal mehr Neutronen in der nächsten Generation sind
+Ist $k < 1$, erlischt die Reaktion. Ist $k = 1$, läuft sie gleichmäßig. Ist $k > 1$, wächst sie wie eine Lawine.
+$ N = N_0 k^n | Zahl der Neutronen nach $n$ Generationen
+Ein Teil der Neutronen fliegt hinaus. Je größer das Stück, desto kleiner diese Verluste. Die kleinste Masse, bei der die Reaktion von selbst läuft, heißt kritisch. Ein Neutronenreflektor verringert sie.
+* Domino
+Ein Stein stößt zwei an, diese vier, und nach zwanzig Reihen fällt eine Million. Stößt aber jeder im Mittel weniger als einen an, stirbt die Welle ab. Die ganze Frage liegt in der Zahl $k$.
+* Wo Neutronen verloren gehen
+Eines fliegt hinaus, ein anderes schluckt Uran-238 oder eine Verunreinigung, ein drittes dringt in einen Kern ein, spaltet ihn aber nicht. Damit die Reaktion lebt, muss von zwei, drei neuen mindestens eines sein Ziel erreichen.
+* Ein natürlicher Reaktor
+Vor fast zwei Milliarden Jahren lief in Oklo in Afrika eine Reaktion von selbst in Uranlagern mit Grundwasser. Damals gab es mehr Uran-235, etwa 3 %. Wird es heiß, kocht das Wasser weg und die Reaktion lässt nach, kühlt es ab, beginnt sie von neuem.
+* Der erste Start
+Am 2. Dezember 1942 schichtete Enrico Fermi unter der Tribüne eines Stadions in Chicago Graphit und Uran 6 Meter hoch auf. Langsam zog man die Stäbe heraus, die Zähler knackten immer schneller. Die Reaktion lief 28 Minuten bei einem halben Watt.
+* Wie man genau eins hält
+Prompte Neutronen leben Tausendstelsekunden, da kommt man nicht nach. Man stellt den Reaktor aber so ein, dass zur Eins gerade die verzögerten fehlen. Dann ändert sich die Leistung in Minuten.
+* Die Größe zählt
+Neutronen entstehen im ganzen Volumen, entkommen aber durch die Oberfläche. Mach das Stück doppelt so groß, und das Volumen wächst auf das 8-Fache, die Oberfläche auf das 4-Fache. Der Anteil der Verluste sinkt.
+* Bremsen hilft
+Ein langsames Neutron findet Uran-235 hundertfach leichter als ein schnelles. Deshalb läuft die Reaktion mit Wasser oder Graphit sogar mit schwach angereichertem Brennstoff.
+! Bei $k = 1$ ist die Reaktion nicht stehen geblieben. Sie läuft mit konstanter Leistung, wie es im Reaktor sein soll.
+@ 518, 521 | 43
+& Multiplikationsfaktor
+| k = \frac{N_{i+1}}{N_i} | Verhältnis benachbarter Generationen
+| k < 1 | die Reaktion erlischt
+| k = 1 | sie läuft gleichmäßig, wie im Reaktor
+| k > 1 | sie wächst
+& Wachstum
+| N = N_0 k^n | nach $n$ Generationen
+| t = n \tau | $\tau$ ist die Dauer einer Generation
+& Neutronenverluste
+| \frac{S}{V} = \frac{3}{R} | Oberfläche pro Volumen einer Kugel: je größer die Kugel, desto kleiner die Verluste
+& Reserve des Reaktors
+| \rho = \frac{k - 1}{k} | Reaktivität: 0 bei gleichmäßigem Betrieb
+| \rho < 0,0065 | solange das gilt, steuern verzögerte Neutronen den Reaktor
+~ Warum läuft die Reaktion in natürlichem Uran nicht von selbst?
+: Darin sind 0,7 % Uran-235, der Rest ist Uran-238, das Neutronen ohne Spaltung schluckt.
+: Mit gewöhnlichem Wasser fehlt ein wenig. Mit schwerem Wasser oder reinem Graphit, die kaum etwas schlucken, läuft die Reaktion auch mit natürlichem Uran.
+~ Wie viele Neutronengenerationen vergehen im Reaktor pro Sekunde?
+: Ein promptes Neutron lebt in einem gewöhnlichen Wasserreaktor etwa eine Zehntausendstelsekunde. In einer Sekunde folgen zehntausend Generationen aufeinander.
+: Bei $k = 1,001$ wüchse die Leistung auf das $1,001^{10000} \approx 22000$-Fache. Die verzögerten Neutronen retten uns.
+? Am Anfang war ein Neutron, der Multiplikationsfaktor ist 2. Wie viele Neutronen sind es in der zehnten Generation?
+= 1024
+> $N = 1 \cdot 2^{10} = 1024$
+? In einer Generation sind 500 Neutronen, in der nächsten 600. Finde den Multiplikationsfaktor.
+= 1,2
+> $k = \frac{600}{500} = 1,2$
+? Der Multiplikationsfaktor ist 0,5, am Anfang sind es 800 Neutronen. Wie viele sind es nach 3 Generationen?
+= 100
+> $N = 800 \cdot 0,5^3 = 100$
+? Warum explodiert ein kleines Stück Uran-235 nicht?
++ Zu viele Neutronen fliegen hinaus
+- Es enthält keine Neutronen
+- Es ist zu kalt
+> Die Masse ist kleiner als die kritische, der Multiplikationsfaktor kleiner als eins.
+? Wievielmal kleiner wird das Verhältnis von Oberfläche zu Volumen, wenn der Kugelradius auf das 3-Fache wächst?
+= 3
+> $\frac{S}{V} = \frac{3}{R}$, also wird das Verhältnis $\frac{3}{1} = 3$-mal kleiner.
+? Von 250 Neutronen flogen 80 hinaus, 70 wurden ohne Spaltung geschluckt, die übrigen lösten eine Spaltung aus. Jede Spaltung gibt 2,5 Neutronen. Finde den Multiplikationsfaktor.
+= 1
+> $\frac{(250 - 80 - 70) \cdot 2,5}{250} = 1$. Die Reaktion läuft gleichmäßig.
+
+# reactions/4 Kernreaktor
+< atomic/reactions/3
+Im Reaktor läuft die Kettenreaktion gesteuert ab. Die Wärme der Spaltung erhitzt Wasser, der Dampf dreht eine Turbine und diese einen Generator.
+Das sind die Hauptteile. Der Brennstoff ist angereichertes Uran. Der Moderator, Wasser oder Graphit, bremst Neutronen, damit sie Kerne besser spalten. Steuerstäbe aus Bor oder Cadmium schlucken überzählige Neutronen. Das Kühlmittel führt die Wärme ab.
+$ \eta = \frac{P_{\text{el}}}{P_{\text{th}}} | Wirkungsgrad des Kraftwerks, meist etwa 33 %
+$ P_{\text{th}} = \frac{N E_1}{t} | $N$ ist die Zahl der Spaltungen in der Zeit $t$; $E_1 = 3,2 \cdot 10^{-11}\ \text{J}$
+Um den Reaktor abzuschalten, senkt man die Stäbe ganz ab. Wärme entsteht auch danach: Die Bruchstücke zerfallen weiter, daher muss man sie noch lange kühlen.
+* Brennstofftablette
+Urandioxid presst man zu fingernagelgroßen Zylindern und füllt sie in dünne Rohre aus Zirkonium. Eine Tablette wiegt einige Gramm und ersetzt fast eine Tonne Kohle.
+* Zwei Kreisläufe
+Das Wasser am Brennstoff steht unter 160 Atmosphären und siedet bei 320 °C nicht. Im Dampferzeuger gibt es Wärme an anderes Wasser ab, und zur Turbine geht schon sauberer Dampf. Das radioaktive Wasser bleibt innen.
+* Stäbe
+Bor und Cadmium schlucken gierig Neutronen. Schiebt man die Stäbe hinein, sinkt die Leistung, zieht man sie heraus, steigt sie. Die Notstäbe hängen an Elektromagneten: Fällt der Strom aus, fallen sie von selbst.
+* Wasser als Beschützer
+Im Wasserreaktor kühlt und bremst das Wasser. Siedet es oder läuft es aus, werden die Neutronen nicht mehr gebremst, und die Reaktion erlischt von selbst. Eine solche Sicherheit baut man in die Konstruktion ein.
+* Wärme nach dem Abschalten
+Direkt nach dem Abschalten geben die Bruchstücke etwa 6 % der früheren Wärme ab, nach einem Tag weniger als ein Prozent. Bei einem großen Reaktor sind das immer noch Dutzende Megawatt. In Fukushima versagte gerade die Kühlung.
+* Schnelle Neutronen
+Ein Reaktor ohne Moderator kann Uran-238 in Plutonium verwandeln, das sich auch spaltet. So wird auch der Teil des Urans genutzt, der 99,3 % ausmacht. Gekühlt wird er mit flüssigem Natrium.
+* Abfälle
+In einem Jahr hinterlässt ein großer Block etwa 20–25 Tonnen abgebrannten Brennstoff. Zuerst hält man ihn jahrelang in einem Becken, dann wird er aufbereitet oder in festen Behältern gelagert. Die Hauptsorge ist, dass Wasser ihn nicht nach außen trägt.
+! Ein Reaktor kann nicht wie eine Atombombe explodieren: Sein Brennstoff enthält zu wenig Uran-235. Gefährlich sind Überhitzung und das Austreten radioaktiver Stoffe.
+@ 521, 524 | 43
+& Leistung
+| P_{\text{th}} = \frac{N E_1}{t} | Wärme der Spaltungen
+| P_{\text{el}} = \eta P_{\text{th}} | elektrische Leistung
+| \eta = \frac{P_{\text{el}}}{P_{\text{th}}} | Wirkungsgrad des Kraftwerks
+& Brennstoffverbrauch
+| m = \frac{P_{\text{el}} t M}{\eta E_1 N_A} | Masse des in der Zeit $t$ gespaltenen Uran-235
+& Erzeugung neuen Brennstoffs
+| {}^{238}_{92}U + {}^{1}_{0}n \to {}^{239}_{92}U \to {}^{239}_{93}Np \to {}^{239}_{94}Pu | nach zwei Betazerfällen entsteht Plutonium
+& Wärme nach dem Abschalten
+| P \approx 0,06 P_0 | direkt nach dem Abschalten
+| P \approx 0,005 P_0 | nach einem Tag
+~ Warum leuchtet das Wasser im Reaktorbecken blau?
+: Elektronen aus den Bruchstücken fliegen im Wasser schneller als das Licht im Wasser. Es entsteht Tscherenkow-Strahlung.
+: Zwei Meter Wasser über dem Brennstoff schützen schon zuverlässig, daher kann man dieses Leuchten von oben ansehen.
+~ Worin ist ein Urankraftwerk besser und schlechter als ein Kohlekraftwerk?
+: Es stößt kein Kohlendioxid aus und braucht Dutzende Tonnen Brennstoff im Jahr statt Millionen Tonnen Kohle.
+: Dafür ist der Bau teuer, die Abfälle lagert man Jahrhunderte, und ein seltener Unfall kann sehr schwer sein. Deshalb entscheiden Länder diese Frage verschieden.
+? Die Wärmeleistung eines Reaktors ist 3000 MW, der Wirkungsgrad des Kraftwerks 33 %. Finde die elektrische Leistung.
+= 990 MW
+> $P = 3000 \cdot 0,33 = 990\ \text{MW}$
+? Ein Kraftwerk gibt 1000 MW elektrische Leistung bei 40 % Wirkungsgrad. Finde die Wärmeleistung.
+= 2500 MW
+> $P = \frac{1000}{0,4} = 2500\ \text{MW}$
+? Ein Reaktor verbraucht 3 kg Uran-235 am Tag. Wie viele Kilogramm sind es in 300 Tagen?
+= 900 kg
+> $m = 3 \cdot 300 = 900\ \text{kg}$
+? Wozu braucht ein Reaktor einen Moderator?
++ Langsame Neutronen spalten Uran-235 besser
+- Um die Reaktion anzuhalten
+- Um den Dampf zu kühlen
+> Ein schnelles Neutron fliegt öfter vorbei oder wird von Uran-238 ohne Spaltung geschluckt.
+? Die Wärmeleistung eines Reaktors ist 3000 MW. Wie viele Megawatt Wärme gibt er direkt nach dem Abschalten, wenn es 6 % sind?
+= 180 MW
+> $P = 3000 \cdot 0,06 = 180\ \text{MW}$
+? Wie viele Spaltungen pro Sekunde braucht man für 3200 MW Wärmeleistung? Eine Spaltung gibt $3,2 \cdot 10^{-11}$ J. Gib die Antwort in Einheiten von $10^{20}$ an.
+= 1
+> $N = \frac{3200 \cdot 10^6}{3,2 \cdot 10^{-11}} = 10^{20}$
+
+# reactions/5 Kernfusion
+< atomic/reactions/1
+Leichte Kerne können zu einem schwereren verschmelzen. Dabei wird pro Kilogramm Brennstoff mehrfach so viel Energie frei wie bei der Spaltung von Uran. So leuchten Sterne.
+$ {}^{2}_{1}H + {}^{3}_{1}H \to {}^{4}_{2}He + {}^{1}_{0}n + 17,6\ \text{MeV} | Verschmelzung von Deuterium und Tritium
+Kerne stoßen sich ab, und man bringt sie schwer zusammen. Nötig sind etwa hundert Millionen Grad. Der Stoff wird dabei zu Plasma, und ein Magnetfeld kann es halten. Eine Anlage in Form eines Rings nennt man Tokamak.
+In der Sonne wird Wasserstoff zu Helium. Jede Sekunde verliert sie über 4 Millionen Tonnen Masse: Sie geht mit dem Licht fort.
+$ \Delta m = \frac{E}{c^2} | Masse, die zu Energie wurde
+* Warum es schwer ist
+Zwei Wasserstoffkerne stoßen sich ab wie zwei Magnete mit gleichen Polen. Damit sie sich verbinden, muss man sie auf $10^{-15}\ \text{m}$ nähern. Bei Zimmertemperatur kommen sie nicht einmal auf ein Hundertstel des Nötigen heran.
+* Hilfe der Wellen
+Im Zentrum der Sonne sind es 15 Millionen Grad, und nach einfacher Rechnung ist das zu wenig. Kerne sind aber auch Wellen, und ab und zu sickern sie durch die Barriere. Deshalb brennt die Sonne langsam, Milliarden Jahre.
+* Die Küche der Sonne
+Zwei Protonen verschmelzen zu Deuterium, ein drittes kommt dazu, es entsteht Helium-3. Zwei davon geben Helium-4 und zwei Protonen zurück. Der erste Schritt dauert am längsten: Ein Proton wartet Milliarden Jahre darauf.
+* Tokamak
+Plasma ist ein geladenes Gas, und ein Magnetfeld hält es im Ring, ohne dass es die Wände berührt. Das Wort entstand aus dem Russischen für „toroidale Kammer mit Magnetspulen“. Der größte, ITER, wird in Frankreich gebaut.
+* Der Weg mit Lasern
+Eine Kapsel mit Deuterium und Tritium wird von allen Seiten mit Lasern getroffen. Sie wird gepresst und zündet, bevor sie auseinanderfliegen kann. Im Dezember 2022 gewann man in den USA erstmals mehr Energie, als das Laserlicht brachte.
+* Brennstoff aus dem Meer
+Jeder Liter Wasser enthält 0,03 g Deuterium, an Energie so viel wie 300 Liter Benzin. Tritium gibt es in der Natur fast nicht, man macht es aus Lithium direkt in den Wänden der Anlage.
+* Lawson-Kriterium
+Plasma muss heiß genug und dicht genug sein und lange genug leben. Wichtig ist das Produkt aus Dichte und Zeit. Was am einen fehlt, hol beim anderen herein.
+! Fusion läuft in Sternen und Bomben ab, ein Kraftwerk damit gibt es noch nicht: Plasma lange und mit Gewinn zu halten ist sehr schwer.
+@ 526, 530, 531 | 43
+& Fusion
+| {}^{2}_{1}H + {}^{3}_{1}H \to {}^{4}_{2}He + {}^{1}_{0}n + 17,6\ \text{MeV} | Deuterium und Tritium
+| 4\,{}^{1}_{1}H \to {}^{4}_{2}He + 2 e^+ + 2 \nu | 26,7 MeV werden frei: Summe der Reaktionen in der Sonne samt Annihilation der Positronen
+& Bedingungen
+| T \sim 10^8\ \text{K} | Temperatur des Plasmas in der Anlage
+| E = \frac{3}{2} k T | mittlere Energie der Teilchen
+| n \tau > 10^{20}\ \text{s}/\text{m}^3 | Lawson-Kriterium für Deuterium mit Tritium
+& Sonne
+| \Delta m = \frac{P t}{c^2} | Massenverlust durch Strahlung; $P = 3,8 \cdot 10^{26}\ \text{W}$
+& Andere Reaktionen
+| {}^{2}_{1}H + {}^{2}_{1}H \to {}^{3}_{2}He + {}^{1}_{0}n + 3,3\ \text{MeV} | zwei Deuteriumkerne
+| {}^{6}_{3}Li + {}^{1}_{0}n \to {}^{4}_{2}He + {}^{3}_{1}H + 4,8\ \text{MeV} | Gewinnung von Tritium
+~ Warum kann ein Fusionskraftwerk nicht explodieren?
+: In der Kammer ist jederzeit etwa ein Gramm Brennstoff, genug für einige Sekunden. Jede Störung kühlt das Plasma, und die Reaktion erlischt.
+: Sie zu erhalten ist schwer, sie zu löschen leicht. Bei der Spaltung von Uran ist es genau umgekehrt.
+~ Wie lange reicht die Sonne noch?
+: Sie verliert 4,3 Millionen Tonnen pro Sekunde, wiegt aber $2 \cdot 10^{30}\ \text{kg}$. In 10 Milliarden Jahren verschwindet weniger als ein Tausendstel ihrer Masse.
+: Zu Ende geht nicht die Masse, sondern der Wasserstoff im Zentrum. Das geschieht in etwa 5 Milliarden Jahren.
+? Beim Verschmelzen eines Kernpaars werden 17,6 MeV frei, es hat 5 Nukleonen. Bei der Spaltung von Uran sind es 200 MeV für 236 Nukleonen. Wievielmal günstiger ist die Fusion pro Nukleon? Runde auf Zehntel.
+= 4,2
+> Fusion: $\frac{17,6}{5} = 3,52\ \text{MeV}$. Spaltung: $\frac{200}{236} = 0,847\ \text{MeV}$.
+> $\frac{3,52}{0,847} = 4,2$
+? Ein Stern strahlt $9 \cdot 10^{25}$ J pro Sekunde ab. Wie viel Masse verliert er pro Sekunde in Millionen Tonnen?
+= 1 Mio. t
+> $m = \frac{9 \cdot 10^{25}}{(3 \cdot 10^8)^2} = 10^9\ \text{kg}$
+> Das sind $\frac{10^9}{10^9} = 1$ Millionen Tonnen.
+? Ein Neutron nimmt 80 % der Reaktionsenergie von 17,6 MeV mit. Wie viele MeV sind das? Runde auf Zehntel.
+= 14,1 MeV
+> $E = 17,6 \cdot 0,8 = 14,1\ \text{MeV}$
+? Wozu braucht die Fusion eine so hohe Temperatur?
++ Damit die Kerne die Abstoßung überwinden
+- Damit der Wasserstoff Feuer fängt
+- Um die Wände zu verdampfen
+> Nur sehr schnelle Kerne kommen sich so nahe, dass Kernkräfte zu wirken beginnen.
+? Wie viel Energie gibt die Fusion von $10^{20}$ Paaren Deuterium und Tritium? Pro Paar 17,6 MeV. Gib die Antwort in Megajoule an, runde auf Ganze.
+= 282 MJ
+> $E = \frac{10^{20} \cdot 17,6 \cdot 1,6 \cdot 10^{-13}}{10^6} = 282\ \text{MJ}$
+? Welche Energie nimmt der Heliumkern mit, wenn das Neutron von 17,6 MeV 14,1 MeV bekommt?
+= 3,5 MeV
+> $17,6 - 14,1 = 3,5\ \text{MeV}$
+
+# particles/1 Teilchen und Antiteilchen
+< atomic/quanta/5
+Zu jedem Teilchen gibt es ein Antiteilchen: gleiche Masse, entgegengesetzte Ladung. Beim Elektron ist es das Positron, beim Proton das Antiproton. Manche Teilchen, etwa das Photon, sind ihr eigenes Antiteilchen.
+Treffen sich Teilchen und Antiteilchen, verschwinden sie, und ihre Energie wird zu Photonen. Das ist Annihilation. Auch das Umgekehrte ist möglich: Ein Photon großer Energie erzeugt ein Paar.
+$ e^- + e^+ \to 2 \gamma | Annihilation von Elektron und Positron
+$ E = 2 m c^2 | Energie, die frei wird, wenn die Teilchen fast ruhen; beim Elektron $m c^2 = 0,511\ \text{MeV}$
+Positronen helfen in der Medizin: Im Tomographen findet man mit zwei Photonen, die in verschiedene Richtungen fliegen, das kranke Organ.
+* Eine überzählige Wurzel
+1928 verband Paul Dirac die Quanten mit der Relativitätstheorie. Die Gleichung gab zwei Lösungen: eine für das Elektron, die andere für ein gleiches Teilchen mit Plus. Dirac warf die zweite Wurzel nicht weg, sondern glaubte ihr.
+* Eine Spur in die falsche Richtung
+Vier Jahre später sah sich Carl Anderson Aufnahmen kosmischer Strahlen an. Eine Spur bog sich im Magnetfeld wie die eines Elektrons, aber andersherum. Das war das Positron.
+* Eine Gabel auf dem Bild
+Ein Gammaquant traf eine Bleiplatte und verschwand, und zwei Teilchen flogen heraus. Ihre Spuren liefen in gleichen Bögen auseinander. Energie war vor den Augen zu Stoff geworden.
+* Antimaterie
+Das Antiproton entdeckte man 1955, das Antineutron ein Jahr später. Aus Positron und Antiproton baut man Antiwasserstoff und hält ihn minutenlang in einer Magnetfalle. Sein Spektrum unterscheidet sich nicht vom gewöhnlichen.
+* Der dichteste Brennstoff
+Ein halbes Gramm Materie und ein halbes Gramm Antimaterie geben $9 \cdot 10^{13}\ \text{J}$, hundertfach mehr als die Fusion. Antimaterie muss man aber selbst herstellen, und in all den Jahren erhielt man Milliardstel Gramm.
+* Wo sie geblieben ist
+Am Anfang des Universums gab es fast gleich viele Teilchen und Antiteilchen. Fast alle verschwanden, und auf eine Milliarde blieb ein Teilchen übrig. Aus diesen übrigen bestehen die Sterne und du. Warum es den Überschuss gab, weiß man noch nicht.
+* Tomograph
+Einem Menschen gibt man Zucker mit einem Isotop, das Positronen aussendet. Ein Tumor nimmt Zucker lieber auf. Jedes Positron trifft ein Elektron, zwei Photonen fliegen in entgegengesetzte Richtungen, und das Gerät zieht zwischen ihnen eine Linie.
+! Bei Annihilation im Vakuum kann nicht nur ein Photon entstehen: Der Impuls bliebe nicht erhalten.
+@ 535, 538, 540 | 43
+& Annihilation und Paarerzeugung
+| e^- + e^+ \to 2 \gamma | Annihilation
+| \gamma \to e^- + e^+ | Paarerzeugung, nur neben einem Kern
+| h \nu \ge 2 m c^2 | nötige Photonenenergie; beim Elektron $1,02\ \text{MeV}$
+& Antiteilchen
+| m_{\overline{p}} = m_p | die Massen sind gleich
+| q_{\overline{p}} = -q_p | die Ladungen sind entgegengesetzt
+& Ruheenergie
+| m_e c^2 = 0,511\ \text{MeV} | Elektron und Positron
+| m_p c^2 = 938\ \text{MeV} | Proton und Antiproton
+& Annihilation von Materie
+| E = 2 m c^2 | Masse $m$ Materie und ebenso viel Antimaterie
+~ Warum unterscheidet sich ein Neutron vom Antineutron, wenn beide keine Ladung haben?
+: Im Neutron sind Quarks mit Ladungen, im Antineutron Antiquarks. Die Summe ist bei beiden null, der Aufbau aber entgegengesetzt.
+: Deshalb annihilieren sie, wenn sie sich treffen. Das Photon hat nichts, worin es sich unterscheiden könnte, es ist sein eigenes Antiteilchen.
+~ Könnte es irgendwo eine Galaxie aus Antimaterie geben?
+: Ihr Licht wäre genau gleich, daran könnte man sie nicht erkennen. Zwischen Galaxien ist aber dünnes Gas.
+: An der Grenze zweier Welten würde es annihilieren und hell in Gammastrahlen leuchten. Solche Grenzen fand man nicht.
+? Welche Energie braucht ein Photon, um ein Paar aus Elektron und Positron zu erzeugen?
+= 1,022 MeV
+> $E = 2 \cdot 0,511 = 1,022\ \text{MeV}$
+? Ein Elektron und ein Positron ruhen fast und annihilieren in zwei Photonen. Welche Energie hat jedes Photon?
+= 0,511 MeV
+> Die Energie wird gleich geteilt: $\frac{1,022}{2} = 0,511\ \text{MeV}$.
+? Ein Photon mit 3,022 MeV erzeugte ein Paar aus Elektron und Positron. Wie viel kinetische Energie bekamen beide zusammen?
+= 2 MeV
+> $E = 3,022 - 1,022 = 2\ \text{MeV}$
+? Wodurch unterscheidet sich ein Positron von einem Elektron?
++ Durch das Vorzeichen der Ladung
+- Durch die Masse
+- Durch die Größe
+> Teilchen und Antiteilchen haben gleiche Massen und entgegengesetzte Ladungen.
+? Wie viel Energie wird bei der Annihilation von 1 g Materie mit 1 g Antimaterie frei? Gib die Antwort in Einheiten von $10^{14}$ J an.
+= 1,8
+> $E = 2 \cdot 0,001 \cdot (3 \cdot 10^8)^2 = 1,8 \cdot 10^{14}\ \text{J}$
+? Ein Proton und ein Antiproton ruhen fast und annihilieren. Wie viel Energie wird frei, wenn die Ruheenergie von jedem 938 MeV ist?
+= 1876 MeV
+> $E = 2 \cdot 938 = 1876\ \text{MeV}$
+
+# particles/2 Neutrinos
+< atomic/particles/1
+Durch deinen Fingernagel gehen jede Sekunde etwa 60 Milliarden Neutrinos von der Sonne. Du spürst sie nicht und sie dich auch nicht: Ein solches Teilchen kann durch die Erde fliegen und nichts berühren.
+Ein Neutrino hat keine Ladung und fast keine Masse und nimmt nur an der schwachen Wechselwirkung und der Schwerkraft teil.
+$ n \to p + e^- + \overline{\nu} | Zerfall des Neutrons: mit dem Elektron fliegt ein Antineutrino heraus
+$ E_e + E_\nu = E | die Zerfallsenergie teilt sich zwischen Elektron und Antineutrino jedes Mal anders auf
+* Die verschwundene Energie
+Beim Betazerfall flogen Elektronen mit verschiedener Energie heraus, obwohl es die gleiche sein sollte. Ein Teil der Energie ging verloren. Niels Bohr war schon bereit zuzugeben, dass der Erhaltungssatz verletzt ist.
+* Ein verzweifeltes Mittel
+1930 schlug Wolfgang Pauli vor: Ein unsichtbares Teilchen ohne Ladung nimmt die Energie mit. Er nannte die Idee selbst verzweifelt und zweifelte, dass man es je fangen werde. Den Namen „Neutrino“, kleines Neutron, erfand Fermi.
+* Der Fang
+1956 stellten Reines und Cowan einen Wassertank neben einen Reaktor. Von Billionen Antineutrinos pro Sekunde stießen einige pro Stunde mit Protonen zusammen. Jedes Mal gab es zwei Blitze nacheinander, ein Irrtum war ausgeschlossen.
+* Zwei Drittel fehlen
+Raymond Davis fing dreißig Jahre lang Sonnenneutrinos in einem Tank mit Reinigungsflüssigkeit unter der Erde. Es waren dreimal weniger, als die Rechnung versprach. Weder er noch die Sonnentheorie hatte sich geirrt.
+* Drei Sorten
+Es gibt Elektron-, Myon- und Tau-Neutrinos. Im Flug wird eine Sorte zur anderen, und auf dem Weg von der Sonne ändern zwei Drittel ihre Art. Wenn sie sich ändern, haben sie Masse, wenn auch eine winzige.
+* Nachricht von einem Stern
+Licht kommt aus dem Zentrum der Sonne in Tausenden Jahren heraus, Neutrinos in zwei Sekunden. 1987 meldeten sie die Explosion eines Sterns drei Stunden, bevor man sie in Teleskopen sah.
+* Ein Teleskop aus Eis
+Am Südpol senkte man Tausende Sensoren in einen Eiswürfel mit einem Kilometer Kantenlänge. Ein seltenes Neutrino erzeugt im Eis ein Teilchen, und dieses zieht einen blauen Blitz nach sich. Am Blitz sieht man, woher es kam.
+! Neutrino und Neutron sind verschiedene Teilchen. Ein Neutron hat die Masse eines Protons, ein Neutrino ist mindestens eine Million Mal leichter als ein Elektron.
+@ 542, 545 | 43
+& Reaktionen mit Neutrinos
+| n \to p + e^- + \overline{\nu}_e | Beta-minus-Zerfall
+| p \to n + e^+ + \nu_e | Beta-plus-Zerfall, nur im Kern
+| \overline{\nu}_e + p \to n + e^+ | so fing man das Antineutrino
+& Erhaltungssätze
+| Q = E_e + E_\nu | Zerfallsenergie
+| \vec{p}_{\text{Kern}} + \vec{p}_e + \vec{p}_\nu = 0 | Impuls, wenn der Kern ruhte
+| L_e = const | Leptonen minus Antileptonen
+& Sorten
+| \nu_e, \; \nu_\mu, \; \nu_\tau | Elektron-, Myon-, Tau-Neutrino
+| m_\nu < 1\ \text{eV}/c^2 | Masse; beim Elektron 511 000
+& Strömung
+| \Phi \approx 6 \cdot 10^{10}\ \text{cm}^{-2}\ \text{s}^{-1} | von der Sonne, bei der Erde
+~ Woher kommen die Neutrinos bei uns zu Hause?
+: Die meisten von der Sonne. Auch von kosmischen Strahlen, von Reaktoren und aus dem Erdinneren.
+: Du bist selbst eine Quelle: Kalium-40 im Körper sendet einige Tausend Antineutrinos pro Sekunde aus.
+~ Wie dick müsste eine Wand sein, um Neutrinos aufzuhalten?
+: Die Hälfte der Sonnenneutrinos würde eine Bleischicht von etwa einem Lichtjahr Dicke aufhalten.
+: Deshalb fängt man sie nicht mit Dicke, sondern mit Menge: Tausende Tonnen Wasser und Jahre des Wartens.
+? Bei einem Betazerfall wurden 0,78 MeV frei. Das Elektron bekam 0,3 MeV. Wie viel nahm das Antineutrino mit? Vernachlässige den Rückstoß des Kerns.
+= 0,48 MeV
+> $0,78 - 0,3 = 0,48\ \text{MeV}$
+? Durch 1 cm² gehen $6 \cdot 10^{10}$ Neutrinos pro Sekunde. Wie viele gehen in 10 Sekunden durch eine Handfläche von 100 cm²? Gib die Antwort in Einheiten von $10^{13}$ an.
+= 6
+> $6 \cdot 10^{10} \cdot 100 \cdot 10 = 6 \cdot 10^{13}$
+? Davis erwartete 90 Ereignisse und erhielt ein Drittel. Wie viele Neutrinos fing er?
+= 30
+> $\frac{90}{3} = 30$
+? Warum nahm Pauli ein neues Teilchen an?
++ Beim Betazerfall ging die Energie nicht auf
+- Man fand eine neue Spur in der Kammer
+- Es fehlte elektrische Ladung
+> Die Energie der Elektronen war verschieden. Den Fehlbetrag musste jemand mitnehmen.
+? Ein Stern explodierte in 160 Tausend Lichtjahren Entfernung. Die Neutrinos kamen 3 Stunden vor dem Licht. Wie viele Jahre flogen sie, in Tausend?
+= 160
+> Ihre Geschwindigkeit ist fast gleich der des Lichts, also dauerte der Weg dieselben $160$ Tausend Jahre, das Licht wurde nur im Stern selbst aufgehalten.
+? Wie viele Teilchen entstehen beim Zerfall eines Neutrons?
+= 3
+> Proton, Elektron und Antineutrino: $1 + 1 + 1 = 3$.
+
+# particles/3 Arten der Wechselwirkungen
+< atomic/particles/1
+Alle Kräfte der Natur lassen sich auf vier Wechselwirkungen zurückführen. Die starke hält Kerne zusammen. Die elektromagnetische schafft Atome, Licht, Reibung und Elastizität. Die schwache verwandelt Teilchen in andere, etwa beim Betazerfall. Die Gravitation lenkt Planeten und Sterne.
+$ 1 : 10^{-2} : 10^{-6} : 10^{-38} | ungefähre Stärke: starke, elektromagnetische, schwache, Gravitation
+Die starke und die schwache wirken nur auf Abstände kleiner als ein Kern. Die beiden anderen auf beliebige.
+Wechselwirkungen übertragen Trägerteilchen: das Photon die elektromagnetische, Gluonen die starke, die schweren $W$- und $Z$-Bosonen die schwache.
+* Vier statt tausend
+Reibung, Elastizität, Stoß, Magnet, Klebstoff, Blitz: All das ist eine elektromagnetische Wechselwirkung. Hunderte Jahre führte man verschiedene Kräfte zusammen, und nur vier blieben übrig.
+* Ein Ball zwischen Booten
+Zwei Menschen in Booten werfen sich einen schweren Ball zu und treiben auseinander. Der Ball übertrug den Stoß. Auch Teilchen tauschen Träger aus, nur für die Anziehung passt dieses Bild nicht mehr.
+* Warum manche Kräfte weit und andere nah reichen
+Um einen schweren Träger zu erzeugen, leiht man Energie für sehr kurze Zeit. Weit kommt er nicht. Ein Photon hat keine Masse, und sein Weg ist unendlich.
+* Wozu man die schwache braucht
+Ohne sie könnte ein Proton nicht zum Neutron werden, und der Wasserstoff in der Sonne finge nicht an zu brennen. Sie ist schwach, deshalb leuchtet die Sonne Milliarden Jahre und ist nicht sofort explodiert.
+* Vereinigung
+Maxwell zeigte, dass Elektrizität und Magnetismus eins sind. In den 1960ern vereinten Glashow, Weinberg und Salam sie noch mit der schwachen. Bei großen Energien verschwindet der Unterschied.
+* Higgs-Feld
+Warum sind $W$ und $Z$ schwer, das Photon aber nicht? Nach der Theorie füllt ein Feld den ganzen Raum, und Teilchen, die daran hängen bleiben, bekommen Masse. Das Higgs-Boson ist ein Spritzer dieses Felds.
+* Was wir nicht wissen
+Die Gravitation gehört nicht zu diesem Bild, für sie gibt es keine Quantentheorie. Und 95 % des Universums sind Dunkle Materie und Dunkle Energie, und woraus sie bestehen, ist unbekannt.
+! Die Gravitation ist die schwächste, im Weltall aber die wichtigste: Sie zieht nur an, während die elektrischen Ladungen großer Körper fast ausgeglichen sind.
+@ 549 | 43
+& Träger
+| \gamma | Photon: elektromagnetische Wechselwirkung
+| g | Gluonen: starke
+| W^+, \; W^-, \; Z^0 | schwache
+| G | Graviton: vorhergesagt, aber nicht gefunden
+& Reichweite
+| r \sim 10^{-15}\ \text{m} | starke
+| r \sim 10^{-18}\ \text{m} | schwache
+| r = \infty | elektromagnetische und Gravitation
+& Kraft und Masse des Trägers
+| r \approx \frac{\hbar}{m c} | je schwerer der Träger, desto kürzer die Reichweite
+| m_W \approx 80\ \text{GeV}/c^2 | 86-mal schwerer als ein Proton
+& Wer was spürt
+| q, \; g | starke: Quarks und Gluonen
+| q, \; l, \; \nu | schwache: alle Quarks und Leptonen
+| Q \ne 0 | elektromagnetische: alles, was Ladung hat
+~ Warum bemerken wir die schwache und die starke Wechselwirkung nicht?
+: Sie enden bei der Größe eines Kerns. Zwei Atome sind schon zu weit voneinander entfernt.
+: Dafür hat Materie dank der starken Masse, und dank der schwachen leuchtet die Sonne.
+~ Wie besiegt ein kleiner Magnet die ganze Erde?
+: Er hält eine Büroklammer, obwohl der Planet sie nach unten zieht. So viel stärker sind elektromagnetische Kräfte als die Schwerkraft.
+: Die Erde gewinnt nur, weil ihre Masse riesig ist und alles in eine Richtung zieht.
+? Wievielmal schwächer ist die elektromagnetische Wechselwirkung als die starke, wenn sich ihre Stärken wie $10^{-2}$ zu 1 verhalten?
+= 100
+> $\frac{1}{10^{-2}} = 100$
+? Wie viele der vier Wechselwirkungen wirken auf beliebige Abstände?
+= 2
+> Die elektromagnetische und die Gravitation, zusammen 2.
+? Das Licht eines Sterns brauchte 4 Jahre. Nach wie vielen Jahren würden wir spüren, dass er sich plötzlich verschoben hat? Gravitation breitet sich mit Lichtgeschwindigkeit aus.
+= 4 Jahre
+> Die Änderung des Felds braucht so lange wie das Licht: 4 Jahre.
+? Welche Wechselwirkung ist für die Reibungskraft verantwortlich?
++ Die elektromagnetische
+- Die Gravitation
+- Die schwache
+> Reibung und Elastizität entstehen durch Anziehung und Abstoßung geladener Teilchen in Atomen.
+? Wievielmal stärker ist die starke Wechselwirkung als die Gravitation, wenn sich die Stärken wie 1 zu $10^{-38}$ verhalten? Gib als Antwort den Exponenten der Zehn an.
+= 38
+> $\frac{1}{10^{-38}} = 10^{38}$, der Exponent ist 38.
+? Die Masse des $W$-Bosons ist 80,4 GeV, die des Protons 0,938 GeV. Wievielmal schwerer ist das Boson? Runde auf Ganze.
+= 86
+> $\frac{80,4}{0,938} = 86$
+
+# particles/4 Quarks und Leptonen
+< atomic/particles/1
+Proton und Neutron bestehen aus Quarks. Es gibt sechs Arten, gewöhnliche Materie besteht aber aus zweien: Up $u$ und Down $d$.
+$ q_u = +\frac{2}{3} e, \qquad q_d = -\frac{1}{3} e | Ladungen der Quarks
+$ p = u u d, \qquad n = u d d | Zusammensetzung von Proton und Neutron
+Ein einzelnes Quark kann man nicht erhalten. Je weiter man es zieht, desto mehr Energie braucht man, und statt eines freien Quarks entsteht ein neues Paar.
+Ein Elektron enthält keine Quarks. Es gehört zu den Leptonen, auch davon gibt es sechs: Elektron, Myon, Tau-Teilchen und drei Neutrinos. Leptonen spüren die starke Wechselwirkung nicht.
+* Ein Zoo von Teilchen
+Bis in die 1960er fand man über hundert Teilchen, und es gab keine Ordnung darin. Fermi scherzte, wenn er sich alle Namen merken könnte, wäre er Botaniker geworden.
+* Drei Bausteine
+1964 bemerkten Murray Gell-Mann und George Zweig, dass sich alles aus drei Teilen mit gebrochenen Ladungen zusammensetzt. Das Wort „Quark“ nahm Gell-Mann aus einem Roman von Joyce.
+* Wie man sie sah
+Man beschoss ein Proton mit schnellen Elektronen. Manche prallten unter großen Winkeln ab wie Rutherfords Alphateilchen. Also sind innen harte Körnchen.
+* Warum man sie nicht herausziehen kann
+Eine gewöhnliche Kraft wird mit dem Abstand schwächer, diese nicht. Die Quarks hält gleichsam ein Gummiband. Zieh stärker, es reißt, aber an den Enden erscheinen ein neues Quark und ein Antiquark.
+* Woher die Masse des Protons kommt
+Die Quarks $u$ und $d$ sind leicht, zusammen wiegen sie nur etwa ein Prozent des Protons. Die übrigen 99 % sind Energie ihrer Bewegung und des Gluonenfelds. Fast deine ganze Masse besteht aus dieser Energie.
+* Drei Generationen
+Quarks treten paarweise auf: $u$ und $d$, $c$ und $s$, $t$ und $b$. Leptonen auch: Elektron, Myon, Tau, jedes mit eigenem Neutrino. Der Stoff um uns besteht aus der ersten Generation. Wozu die Natur zwei weitere braucht, ist unbekannt.
+* Das schwerste
+Das Quark $t$ fand man zuletzt, 1995. Es wiegt so viel wie ein Goldatom und lebt so kurz, dass es sich nicht mit anderen verbinden kann.
+! Eine gebrochene Ladung haben nur Quarks innerhalb von Teilchen. Jedes freie Teilchen hat eine ganze Ladung.
+@ 547, 548 | 43
+& Ladungen der Quarks
+| q_u = q_c = q_t = +\frac{2}{3} e | Up-Typ
+| q_d = q_s = q_b = -\frac{1}{3} e | Down-Typ
+& Zusammensetzung
+| p = u u d | Proton
+| n = u d d | Neutron
+| \pi^+ = u \overline{d} | Meson: Quark und Antiquark
+& Zerfall des Neutrons
+| n \to p + e^- + \overline{\nu}_e | ein freies Neutron lebt etwa 15 Minuten
+& Leptonen
+| e^-, \; \mu^-, \; \tau^- | Ladung $-1$
+| \nu_e, \; \nu_\mu, \; \nu_\tau | Ladung 0
+& Masse
+| m_\mu \approx 207 m_e | Myon
+| m_\tau \approx 3477 m_e | Tau-Teilchen
+~ Erreicht ein Myon den Boden?
+: Es entsteht in 15 km Höhe und lebt im Mittel 2,2 μs. Ohne Relativitätstheorie käme es etwa 660 m weit.
+: Bei der Geschwindigkeit $0,9995c$ läuft seine Zeit aber 30-mal langsamer. Deshalb fliegt jede Sekunde etwa ein Myon durch deine Handfläche.
+~ Sind Quarks selbst elementar?
+: Bisher ja: Bis zu Größen von $10^{-19}\ \text{m}$ fand man weder bei Quarks noch beim Elektron eine Struktur.
+: Das sagte man aber einst auch vom Atom und vom Proton. Die Antwort gibt ein stärkeres Mikroskop, also ein Beschleuniger.
+? Finde die Ladung eines Teilchens aus den Quarks $u$, $d$ und $d$ in Einheiten von $e$.
+= 0
+> $q = \frac{2}{3} - \frac{1}{3} - \frac{1}{3} = 0$. Das ist ein Neutron.
+? Finde die Ladung eines Teilchens aus drei $u$-Quarks in Einheiten von $e$.
+= 2
+> $q = 3 \cdot \frac{2}{3} = 2$
+? Ein Pi-Meson besteht aus einem $u$-Quark und einem Antiquark $d$ mit der Ladung $+\frac{1}{3} e$. Finde seine Ladung in Einheiten von $e$.
+= 1
+> $q = \frac{2}{3} + \frac{1}{3} = 1$
+? Welches Teilchen besteht nicht aus Quarks?
++ Das Elektron
+- Das Proton
+- Das Neutron
+> Das Elektron ist ein Lepton, eine innere Struktur fand man nicht.
+? Finde die Ladung eines Teilchens aus den Quarks $d$, $d$ und $d$ in Einheiten von $e$. Vergiss das Vorzeichen nicht.
+= -1
+> $q = -\frac{1}{3} \cdot 3 = -1$
+? Die Ruheenergie des Myons ist 105,7 MeV, die des Elektrons 0,511 MeV. Wievielmal schwerer ist das Myon? Runde auf Ganze.
+= 207
+> $\frac{105,7}{0,511} = 207$
+
+# particles/5 Beschleuniger
+< atomic/particles/1
+Um Teilchen zu untersuchen, beschleunigt man sie fast auf Lichtgeschwindigkeit und lässt sie zusammenstoßen. Die Energie des Stoßes wird zu neuen Teilchen. Je größer sie ist, desto schwerere Teilchen kann man erhalten.
+Ein elektrisches Feld beschleunigt, ein magnetisches lenkt die Teilchen ab und hält sie auf dem Ring.
+$ E = q U | Energie, die ein Teilchen beim einmaligen Durchlaufen der Spannung $U$ erhält
+$ p = q B R | Impuls eines Teilchens auf einem Kreis mit dem Radius $R$ im Feld $B$
+Der größte Beschleuniger ist der Große Hadronen-Speicherring bei Genf, sein Ring ist 27 km lang. 2012 fand man dort das Higgs-Boson.
+$ E = m c^2 | um ein Teilchen der Masse $m$ zu erzeugen, braucht man mindestens diese Energie
+* Wozu so viel Energie
+Um Kleines zu sehen, braucht man eine kurze Welle, und die eines Teilchens ist umso kürzer, je größer der Impuls ist. Zweitens entstehen aus der Stoßenergie neue Teilchen. Ein Beschleuniger ist Mikroskop und Fabrik zugleich.
+* Der gerade Weg
+Im Linearbeschleuniger fliegt ein Teilchen durch eine Reihe von Röhren. Während es in einer Röhre ist, wechselt die Polung, und in jedem Spalt schiebt das Feld wieder vorwärts. Der längste, in Stanford, ist 3 km lang.
+* In der Spirale
+1931 rollte Ernest Lawrence den Weg zu einer Spirale auf. Ein Magnet lenkt das Teilchen ab, und es durchläuft immer wieder denselben Spalt. Das erste Zyklotron passte auf eine Handfläche.
+* Warum es an eine Grenze stößt
+Die Umlaufzeit bleibt gleich, solange die Geschwindigkeit klein ist. Nahe der Lichtgeschwindigkeit gibt das Teilchen schwerer nach, bleibt hinter dem Feld zurück und gerät aus dem Takt. Man musste die Frequenz ändern und den Magneten im Lauf verstärken: So entstand das Synchrotron.
+* Der große Speicherring
+Im Ring unter der Erde sind 1232 Magnete von je 15 Metern, man hält sie bei –271 °C, kälter als das Weltall. Protonen machen 11 Tausend Umläufe pro Sekunde, und ihre Gegenstrahlen stoßen eine Milliarde Mal pro Sekunde zusammen.
+* Licht in den Kurven
+Eine Ladung strahlt in der Kurve und verliert Energie. Ein leichtes Elektron verliert billionenfach mehr als ein Proton. In der Teilchenphysik stört das, in der Biologie ist es das hellste Röntgenlicht, damit untersucht man Eiweiße.
+* Nicht nur Wissenschaft
+Von über dreißigtausend Beschleunigern der Welt arbeiten fast alle in Krankenhäusern und Fabriken. Sie bestrahlen Tumore, erzeugen Isotope und ändern die Eigenschaften von Silizium für Mikrochips.
+! Ein Magnetfeld macht Teilchen nicht schneller: Seine Kraft steht senkrecht zur Geschwindigkeit. Energie fügt nur das elektrische Feld hinzu.
+@ 536 | 43
+& Beschleunigung
+| E = q U N | $N$ Durchläufe der Spannung $U$
+| R = \frac{m v}{q B} | Kreisradius, die Geschwindigkeit ist viel kleiner als $c$
+| T = \frac{2 \pi m}{q B} | die Umlaufzeit hängt nicht von der Geschwindigkeit ab, darauf beruht das Zyklotron
+& Schnelle Teilchen
+| E = \frac{m c^2}{\sqrt{1 - v^2/c^2}} | gesamte Energie
+| E^2 = (p c)^2 + (m c^2)^2 | Energie und Impuls
+| p \approx \frac{E}{c} | die Geschwindigkeit ist fast gleich $c$
+& Gegenstrahlen und Ziel
+| E_{\text{verf}} = 2 E | zwei gleiche Gegenstrahlen
+| E_{\text{verf}} \approx \sqrt{2 E m c^2} | Stoß auf ein ruhendes Teilchen der Masse $m$
+& Mikroskop
+| \lambda \approx \frac{h c}{E} | welche Größen man erkennen kann
+~ Sind die Zusammenstöße im Speicherring gefährlich?
+: Die Energie eines Protons ist 7 TeV, wie bei einer fliegenden Mücke. Sie ist nur in einem Punkt gesammelt.
+: Kosmische Strahlen mit viel größerer Energie treffen die Erde seit Milliarden Jahren, und ihr ist nichts passiert.
+~ Warum macht man den Ring so groß?
+: Der Radius ist $R = \frac{p}{qB}$. Magnete über 8–10 T sind noch sehr schwer herzustellen.
+: Um die Energie zu erhöhen, bleibt nur ein größerer Radius. Deshalb ist das nächste Projekt ein etwa 90 km langer Ring.
+? Ein Proton durchläuft bei jedem Umlauf 2 MV. Wie viele Umläufe braucht es für 6 GeV?
+= 3000
+> Pro Umlauf erhält das Proton 2 MeV, nötig sind 6000 MeV.
+> $N = \frac{6000}{2} = 3000$
+? Wie viele Umläufe pro Sekunde macht ein Teilchen fast mit Lichtgeschwindigkeit auf einem 27 km langen Ring? Runde auf Hunderter.
+= 11100
+> $N = \frac{300000}{27} = 11100$
+? Zwei Gegenstrahlen mit Teilchen von je 6500 GeV stoßen zusammen. Welche Energie steht für neue Teilchen zur Verfügung? Gib die Antwort in Teraelektronenvolt an.
+= 13 TeV
+> $E = \frac{6500 + 6500}{1000} = 13\ \text{TeV}$
+? Warum lässt man Teilchen in Gegenstrahlen zusammenstoßen?
++ Die ganze Energie geht in neue Teilchen
+- So sieht man sie leichter
+- So strahlen sie nicht
+> Trifft man ein ruhendes Ziel, bleibt der größte Teil der Energie Bewegung der Bruchstücke nach vorn.
+? Ein Elektron durchlief einen Linearbeschleuniger aus 100 Spalten von je 30 kV. Finde seine Energie in MeV.
+= 3 MeV
+> $E = \frac{100 \cdot 30}{1000} = 3\ \text{MeV}$
+? Der Bahnradius eines Protons ist 0,5 m im Feld 1,67 T. Finde seinen Impuls in Einheiten von $10^{-19}$ kg·m/s. Runde auf Hundertstel.
+= 1,34
+> $p = 1,6 \cdot 10^{-19} \cdot 1,67 \cdot 0,5 = 1,34 \cdot 10^{-19}\ \text{kg} \cdot \text{m}/\text{s}$

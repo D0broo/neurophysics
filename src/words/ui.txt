@@ -1,0 +1,899 @@
+Оглавление
+Зміст
+Contents
+Inhalt
+
+Материалы
+Матеріали
+Materials
+Materialien
+
+Поиск
+Пошук
+Search
+Suche
+
+Темы ·
+Теми ·
+Topics ·
+Themen ·
+
+К шару
+До кулі
+To the orb
+Zur Kugel
+
+Уроки ·
+Уроки ·
+Lessons ·
+Lektionen ·
+
+Схема
+Схема
+Map
+Plan
+
+Закрыть
+Закрити
+Close
+Schließen
+
+Энциклопедия
+Енциклопедія
+Encyclopedia
+Enzyklopädie
+
+Лаборатория
+Лабораторія
+Laboratory
+Labor
+
+Карта знаний
+Карта знань
+Knowledge map
+Wissenskarte
+
+Настройки
+Налаштування
+Settings
+Einstellungen
+
+← На главную
+← На головну
+← Home
+← Zur Startseite
+
+Уровень
+Рівень
+Level
+Stufe
+
+Школа
+Школа
+School
+Schule
+
+Университет
+Університет
+University
+Universität
+
+Университетский курс появится позже. Сейчас готова школьная программа:
+Університетський курс з’явиться пізніше. Зараз готова шкільна програма:
+The university course will come later. The school course is ready now:
+Der Universitätskurs kommt später. Fertig ist jetzt der Schulkurs:
+
+разделов и
+розділів і
+sections and
+Bereiche und
+
+урок.
+урок.
+lessons.
+Lektionen.
+
+Меню
+Меню
+Menu
+Menü
+
+Язык: {0}
+Мова: {0}
+Language: {0}
+Sprache: {0}
+
+Главная
+Головна
+Home
+Startseite
+
+Язык
+Мова
+Language
+Sprache
+
+Университет появится позже.
+Університет з’явиться пізніше.
+The university course will come later.
+Der Universitätskurs kommt später.
+
+/ раздел
+/ розділ
+/ section
+/ Bereich
+
+Нажми на любой шар
+Натисни на будь-яку кулю
+Press any ball
+Drücke auf eine Kugel
+
+Тяни, чтобы крутить. Нажми, чтобы раскрыть
+Тягни, щоб крутити. Натисни, щоб розкрити
+Drag to spin. Press to open
+Ziehen zum Drehen. Drücken zum Öffnen
+
+Все темы
+Усі теми
+All topics
+Alle Themen
+
+Собрать шар
+Зібрати кулю
+Join the orb
+Kugel verbinden
+
+База
+База
+Basics
+Basis
+
+Теория
+Теорія
+Theory
+Theorie
+
+Разбор
+Розбір
+Example
+Beispiel
+
+Задачи
+Задачі
+Problems
+Aufgaben
+
+Пока не так, попробуй ещё раз
+Поки що не так, спробуй ще раз
+Not quite, try again
+Noch nicht richtig, versuche es noch einmal
+
+Ответ
+Відповідь
+Answer
+Antwort
+
+Проверить
+Перевірити
+Check
+Prüfen
+
+Верно!
+Правильно!
+Correct!
+Richtig!
+
+Подсказка
+Підказка
+Hint
+Hinweis
+
+Решение
+Розв’язок
+Solution
+Lösung
+
+Таблица формул
+Таблиця формул
+Table of formulas
+Formeltabelle
+
+Выражение
+Вираз
+Expression
+Ausdruck
+
+Результат
+Результат
+Result
+Ergebnis
+
+Открыть оригинал · 
+Відкрити оригінал · 
+Open the original · 
+Original öffnen · 
+
+с.
+с.
+p.
+S.
+
+Эта тема опирается на другую. Проверь, что помнишь главное из неё.
+Ця тема спирається на іншу. Перевір, чи пам’ятаєш головне з неї.
+This topic builds on another one. Check that you remember its main points.
+Dieses Thema baut auf einem anderen auf. Prüfe, ob du das Wichtigste daraus noch weißt.
+
+Повторить:
+Повторити:
+Review:
+Wiederholen:
+
+ · решено {0} из {1}
+ · розв’язано {0} з {1}
+ · solved {0} of {1}
+ · gelöst {0} von {1}
+
+Урок {0} из {1}{2}
+Урок {0} з {1}{2}
+Lesson {0} of {1}{2}
+Lektion {0} von {1}{2}
+
+Визуализация
+Візуалізація
+Visualization
+Visualisierung
+
+На что обратить внимание
+На що звернути увагу
+What to pay attention to
+Worauf du achten solltest
+
+Оригинал
+Оригінал
+Original
+Original
+
+Разборы в книге
+Розбори в книзі
+Worked examples in the book
+Beispiele im Buch
+
+Задачи и ответы
+Задачі та відповіді
+Problems and answers
+Aufgaben und Antworten
+
+Разбор задачи
+Розбір задачі
+Worked example
+Beispielaufgabe
+
+К урокам
+До уроків
+To the lessons
+Zu den Lektionen
+
+ЯЇz
+ЯЇz
+Az
+Äz
+
+Урок
+Урок
+Lesson
+Lektion
+
+Тема
+Тема
+Topic
+Thema
+
+Раздел
+Розділ
+Section
+Bereich
+
+Тема, формула или глава книги
+Тема, формула або розділ книги
+Topic, formula or book chapter
+Thema, Formel oder Buchkapitel
+
+Очистить
+Очистити
+Clear
+Löschen
+
+Результаты
+Результати
+Results
+Ergebnisse
+
+Быстрый переход
+Швидкий перехід
+Quick links
+Schnellzugriff
+
+Ничего не найдено
+Нічого не знайдено
+Nothing found
+Nichts gefunden
+
+Выбрать
+Вибрати
+Select
+Auswählen
+
+Открыть
+Відкрити
+Open
+Öffnen
+
+относител
+відносн
+relativity
+relativität
+
+относи­тел
+віднос­н
+relativi­ty
+relativi­tät
+
+← Назад
+← Назад
+← Back
+← Zurück
+
+Экономно
+Ощадно
+Economy
+Sparsam
+
+Баланс
+Баланс
+Balance
+Ausgewogen
+
+Высокое
+Висока
+High
+Hoch
+
+Ночной режим
+Нічний режим
+Night mode
+Nachtmodus
+
+Анимации
+Анімації
+Animations
+Animationen
+
+Звуки слизи
+Звуки слизу
+Slime sounds
+Schleimgeräusche
+
+Атмосфера
+Атмосфера
+Atmosphere
+Atmosphäre
+
+Качество графики
+Якість графіки
+Graphics quality
+Grafikqualität
+
+Интенсивность эффектов
+Інтенсивність ефектів
+Effects intensity
+Stärke der Effekte
+
+Ползунок меняет искры над долиной и силу паутины. Если картинка идёт рывками, выбери «Экономно».
+Повзунок змінює іскри над долиною та силу павутини. Якщо картинка йде ривками, вибери «Ощадно».
+The slider changes the sparks over the valley and the strength of the web. If the picture stutters, choose “Economy”.
+Der Regler ändert die Funken über dem Tal und die Stärke des Netzes. Wenn das Bild ruckelt, wähle „Sparsam“.
+
+Сохранено на устройстве
+Збережено на пристрої
+Saved on this device
+Auf dem Gerät gespeichert
+
+Сбросить
+Скинути
+Reset
+Zurücksetzen
+
+Разделы книги
+Розділи книги
+Book chapters
+Buchkapitel
+
+Выбрать книгу
+Вибрати книгу
+Choose a book
+Buch auswählen
+
+Открыть оригинал PDF
+Відкрити оригінал PDF
+Open the original PDF
+Original-PDF öffnen
+
+Поиск по разделам
+Пошук за розділами
+Search the chapters
+Kapitel durchsuchen
+
+Задания
+Завдання
+Problems
+Aufgaben
+
+Ответы
+Відповіді
+Answers
+Antworten
+
+Нет совпадений
+Немає збігів
+No matches
+Keine Treffer
+
+Предыдущая страница
+Попередня сторінка
+Previous page
+Vorherige Seite
+
+Стр.
+Стор.
+Page
+Seite
+
+Страница книги
+Сторінка книги
+Book page
+Buchseite
+
+Следующая страница
+Наступна сторінка
+Next page
+Nächste Seite
+
+Уменьшить
+Зменшити
+Zoom out
+Verkleinern
+
+Сбросить масштаб
+Скинути масштаб
+Reset zoom
+Zoom zurücksetzen
+
+Увеличить
+Збільшити
+Zoom in
+Vergrößern
+
+Загрузка ·
+Завантаження ·
+Loading ·
+Wird geladen ·
+
+Не удалось показать страницу. Открой оригинал PDF по ссылке вверху.
+Не вдалося показати сторінку. Відкрий оригінал PDF за посиланням угорі.
+The page could not be shown. Open the original PDF with the link above.
+Die Seite konnte nicht angezeigt werden. Öffne das Original-PDF über den Link oben.
+
+рентген
+рентген
+X-rays
+Röntgen
+
+ультрафиолет
+ультрафіолет
+ultraviolet
+Ultraviolett
+
+видимый свет
+видиме світло
+visible light
+sichtbares Licht
+
+инфракрасный
+інфрачервоне
+infrared
+Infrarot
+
+Цезий
+Цезій
+Caesium
+Cäsium
+
+Натрий
+Натрій
+Sodium
+Natrium
+
+Цинк
+Цинк
+Zinc
+Zink
+
+Платина
+Платина
+Platinum
+Platin
+
+Продолжить
+Продовжити
+Resume
+Fortsetzen
+
+Пауза
+Пауза
+Pause
+Pause
+
+Медленно
+Повільно
+Slow
+Langsam
+
+Заново
+Заново
+Restart
+Neu starten
+
+Звук
+Звук
+Sound
+Schall
+
+Тяни картинку, чтобы повернуть
+Тягни картинку, щоб повернути
+Drag the picture to rotate it
+Ziehe das Bild, um es zu drehen
+
+Пунктирные кружки можно тянуть
+Пунктирні кружки можна тягнути
+Dotted circles can be dragged
+Gepunktete Kreise lassen sich ziehen
+
+Попробуй
+Спробуй
+Try it
+Probiere es aus
+
+Что происходит
+Що відбувається
+What is happening
+Was passiert
+
+Где пригодится
+Де знадобиться
+Where it is useful
+Wo es nützlich ist
+
+Предыдущий опыт
+Попередній дослід
+Previous experiment
+Voriges Experiment
+
+Следующий опыт
+Наступний дослід
+Next experiment
+Nächstes Experiment
+
+К уроку
+До уроку
+To the lesson
+Zur Lektion
+
+Введи число, например 0,5 или 1/2
+Введи число, наприклад 0,5 або 1/2
+Enter a number, for example 0.5 or 1/2
+Gib eine Zahl ein, zum Beispiel 0,5 oder 1/2
+
+лантаноиды
+лантаноїди
+lanthanides
+Lanthanoide
+
+актиноиды
+актиноїди
+actinides
+Actinoide
+
+группа {0}
+група {0}
+group {0}
+Gruppe {0}
+
+Таблица Менделеева
+Таблиця Менделєєва
+Periodic table
+Periodensystem
+
+протон
+протон
+proton
+Proton
+
+протона
+протони
+protons
+Protonen
+
+протонов
+протонів
+protons
+Protonen
+
+Главное
+Головне
+Main
+Wichtigstes
+
+Самый устойчивый изотоп имеет массовое число {0}
+Найстійкіший ізотоп має масове число {0}
+The most stable isotope has mass number {0}
+Das stabilste Isotop hat die Massenzahl {0}
+
+Относительная атомная масса {0}
+Відносна атомна маса {0}
+Relative atomic mass {0}
+Relative Atommasse {0}
+
+Порядковый номер {0}: в ядре {1} {2}, вокруг ядра нейтрального атома столько же электронов. {3}. Период {4}, {5}.
+Порядковий номер {0}: у ядрі {1} {2}, навколо ядра нейтрального атома стільки ж електронів. {3}. Період {4}, {5}.
+Atomic number {0}: {1} {2} in the nucleus and as many electrons around it in a neutral atom. {3}. Period {4}, {5}.
+Ordnungszahl {0}: {1} {2} im Kern, im neutralen Atom umgeben ihn ebenso viele Elektronen. {3}. Periode {4}, {5}.
+
+Все записи
+Усі записи
+All entries
+Alle Einträge
+
+Избранное
+Обране
+Favourites
+Favoriten
+
+Формулы
+Формули
+Formulas
+Formeln
+
+Законы
+Закони
+Laws
+Gesetze
+
+Принципы и постулаты
+Принципи та постулати
+Principles and postulates
+Prinzipien und Postulate
+
+Определения
+Означення
+Definitions
+Definitionen
+
+Величины
+Величини
+Quantities
+Größen
+
+Формула
+Формула
+Formula
+Formel
+
+Закон
+Закон
+Law
+Gesetz
+
+Принцип
+Принцип
+Principle
+Prinzip
+
+Определение
+Означення
+Definition
+Definition
+
+Величина
+Величина
+Quantity
+Größe
+
+В избранное
+До обраного
+Add to favourites
+Zu den Favoriten
+
+Приставки
+Префікси
+Prefixes
+Vorsätze
+
+Приставки единиц
+Префікси одиниць
+Unit prefixes
+Vorsätze für Einheiten
+
+Название
+Назва
+Name
+Name
+
+Знак
+Позначення
+Symbol
+Zeichen
+
+Множитель
+Множник
+Factor
+Faktor
+
+Скопировано
+Скопійовано
+Copied
+Kopiert
+
+Браузер не дал скопировать
+Браузер не дав скопіювати
+The browser did not allow copying
+Der Browser hat das Kopieren nicht erlaubt
+
+Закрыть запись
+Закрити запис
+Close the entry
+Eintrag schließen
+
+Скопировать формулу в LaTeX
+Скопіювати формулу в LaTeX
+Copy the formula as LaTeX
+Formel als LaTeX kopieren
+
+Пример из урока
+Приклад з уроку
+Example from the lesson
+Beispiel aus der Lektion
+
+Открыть урок
+Відкрити урок
+Open the lesson
+Lektion öffnen
+
+Опыт
+Дослід
+Experiment
+Experiment
+
+Формула, слово или тема
+Формула, слово або тема
+Formula, word or topic
+Formel, Wort oder Thema
+
+Найти в энциклопедии
+Знайти в енциклопедії
+Search the encyclopedia
+In der Enzyklopädie suchen
+
+Искать {0}
+Шукати {0}
+Search for {0}
+{0} suchen
+
+Каталог
+Каталог
+Catalogue
+Katalog
+
+Таблицы
+Таблиці
+Tables
+Tabellen
+
+Справочные
+Довідкові
+Reference
+Nachschlagewerk
+
+Все уроки
+Усі уроки
+All lessons
+Alle Lektionen
+
+Показать списком
+Показати списком
+Show as a list
+Als Liste zeigen
+
+Показать листом
+Показати аркушем
+Show as a sheet
+Als Blatt zeigen
+
+Справочные материалы
+Довідкові матеріали
+Reference materials
+Nachschlagewerk
+
+Здесь будут записи, которые ты отметишь звёздочкой
+Тут будуть записи, які ти позначиш зірочкою
+Entries that you mark with a star will be here
+Hier stehen Einträge, die du mit einem Stern markierst
+
+Ничего не нашлось. Попробуй другое слово
+Нічого не знайшлося. Спробуй інше слово
+Nothing found. Try another word
+Nichts gefunden. Versuche ein anderes Wort
+
+Найти опыт
+Знайти дослід
+Find an experiment
+Experiment suchen
+
+Разделы
+Розділи
+Sections
+Bereiche
+
+Все
+Усі
+All
+Alle
+
+Такого опыта нет. Попробуй другое слово.
+Такого досліду немає. Спробуй інше слово.
+There is no such experiment. Try another word.
+Dieses Experiment gibt es nicht. Versuche ein anderes Wort.
+
+Наведи на подраздел, чтобы увидеть путь к нему
+Наведи на підрозділ, щоб побачити шлях до нього
+Point at a subsection to see the path to it
+Zeige auf einen Unterbereich, um den Weg dorthin zu sehen
+
+«{0}»: можно начинать сразу
+«{0}»: можна починати відразу
+“{0}”: you can start right away
+„{0}“: du kannst sofort anfangen
+
+Путь: {0}
+Шлях: {0}
+Path: {0}
+Weg: {0}
+
+s-элементы
+s-елементи
+s-elements
+s-Elemente
+
+p-элементы
+p-елементи
+p-elements
+p-Elemente
+
+d-элементы
+d-елементи
+d-elements
+d-Elemente
+
+f-элементы
+f-елементи
+f-elements
+f-Elemente
+
+Высшие оксиды
+Вищі оксиди
+Highest oxides
+Höchste Oxide
+
+Летучие соединения с водородом
+Леткі сполуки з воднем
+Volatile hydrogen compounds
+Flüchtige Wasserstoffverbindungen

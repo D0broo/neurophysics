@@ -1,0 +1,589 @@
+Шарик на пружине ходит вверх-вниз, а рядом по кругу равномерно едет точка. Их высота всегда одинакова! Колебание – это тень кругового движения. Если тянуть бумагу под шариком, он нарисует косинусоиду.
+Кулька на пружині ходить угору-вниз, а поруч по колу рівномірно їде точка. Їхня висота завжди однакова! Коливання – це тінь колового руху. Якщо тягнути папір під кулькою, вона намалює косинусоїду.
+A ball on a spring goes up and down, and beside it a point moves steadily round a circle. Their height is always the same! An oscillation is the shadow of circular motion. If paper is pulled under the ball, it draws a cosine curve.
+Eine Kugel an einer Feder geht auf und ab, daneben läuft ein Punkt gleichmäßig im Kreis. Ihre Höhe ist immer gleich! Eine Schwingung ist der Schatten einer Kreisbewegung. Zieht man Papier unter der Kugel hindurch, zeichnet sie eine Kosinuskurve.
+
+Так колеблются струна, ток в розетке, атомы в кристалле и вода у причала.
+Так коливаються струна, струм у розетці, атоми в кристалі й вода біля причалу.
+A string, the current in a socket, atoms in a crystal and water at a pier oscillate like this.
+So schwingen eine Saite, der Strom in der Steckdose, Atome im Kristall und das Wasser am Steg.
+
+Больше размах
+Більший розмах
+Greater swing
+Größerer Ausschlag
+
+Амплитуда выросла, а период остался прежним: 2 секунды.
+Амплітуда зросла, а період залишився таким самим: 2 секунди.
+The amplitude has grown, but the period is still the same: 2 seconds.
+Die Amplitude wuchs, die Periode blieb gleich: 2 Sekunden.
+
+Чаще
+Частіше
+More often
+Öfter
+
+Частота втрое больше. На бумаге втрое больше волн.
+Частота втричі більша. На папері втричі більше хвиль.
+The frequency is three times greater. There are three times more waves on the paper.
+Die Frequenz ist dreimal größer. Auf dem Papier sind dreimal mehr Wellen.
+
+Сдвиг фазы
+Зсув фази
+Phase shift
+Phasenverschiebung
+
+Фаза 90°: движение то же, но начинается с середины. Косинус превратился в минус синус.
+Фаза 90°: рух той самий, але починається із середини. Косинус перетворився на мінус синус.
+Phase 90°: the motion is the same but starts from the middle. Cosine turned into minus sine.
+Phase 90°: Die Bewegung ist dieselbe, beginnt aber in der Mitte. Kosinus wurde zu minus Sinus.
+
+Амплитуда
+Амплітуда
+Amplitude
+Amplitude
+
+мм
+мм
+mm
+mm
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+Гц
+Гц
+Hz
+Hz
+
+Начальная фаза
+Початкова фаза
+Initial phase
+Anfangsphase
+
+T = {0} с
+T = {0} с
+T = {0} s
+T = {0} s
+
+Смещение
+Зміщення
+Displacement
+Verschiebung
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+м/с
+м/с
+m/s
+m/s
+
+Период
+Період
+Period
+Periode
+
+с
+с
+s
+s
+
+Круговая частота
+Колова частота
+Angular frequency
+Kreisfrequenz
+
+рад/с
+рад/с
+rad/s
+rad/s
+
+Период маятника зависит только от длины нити и притяжения планеты. Масса не важна: тяжёлый шар тянет сильнее, но его и труднее разогнать. Потяни шарик в сторону и отпусти.
+Період маятника залежить тільки від довжини нитки і притягання планети. Маса не важлива: важка куля тягне сильніше, але її і важче розігнати. Потягни кульку вбік і відпусти.
+The period of a pendulum depends only on the length of its thread and the attraction of the planet. Mass does not matter: a heavy ball pulls harder, but it is also harder to speed up. Pull the ball aside and let go.
+Die Periode eines Pendels hängt nur von der Fadenlänge und der Anziehung des Planeten ab. Die Masse ist egal: Eine schwere Kugel zieht stärker, ist aber auch schwerer zu beschleunigen. Zieh die Kugel zur Seite und lass los.
+
+Маятник держит ход часов. По изменению его периода геологи находят под землёй руду и пустоты.
+Маятник тримає хід годинника. За зміною його періоду геологи знаходять під землею руду і порожнини.
+A pendulum keeps a clock going. From changes in its period geologists find ore and hollows under the ground.
+Ein Pendel hält eine Uhr in Gang. An Änderungen seiner Periode findet man in der Geologie Erz und Hohlräume unter der Erde.
+
+Тяжёлый шар
+Важка куля
+Heavy ball
+Schwere Kugel
+
+Масса в 5 раз больше, а период тот же самый: 2 секунды.
+Маса в 5 разів більша, а період той самий: 2 секунди.
+The mass is 5 times greater, but the period is the same: 2 seconds.
+Die Masse ist 5-mal größer, die Periode aber gleich: 2 Sekunden.
+
+Вдвое длиннее
+Удвічі довша
+Twice as long
+Doppelt so lang
+
+Нить вдвое длиннее, период в √2 = 1,41 больше. Чтобы удвоить период, нужна нить вчетверо длиннее.
+Нитка вдвічі довша, період у √2 = 1,41 раза більший. Щоб подвоїти період, потрібна нитка вчетверо довша.
+The thread is twice as long, the period √2 = 1.41 times greater. To double the period, a thread four times longer is needed.
+Der Faden ist doppelt so lang, die Periode √2 = 1,41-mal größer. Für die doppelte Periode braucht man einen viermal längeren Faden.
+
+На Луне
+На Місяці
+On the Moon
+Auf dem Mond
+
+Притяжение в 6 раз слабее, маятник качается в 2,5 раза медленнее.
+Притягання в 6 разів слабше, маятник гойдається у 2,5 раза повільніше.
+The attraction is 6 times weaker, the pendulum swings 2.5 times slower.
+Die Anziehung ist 6-mal schwächer, das Pendel schwingt 2,5-mal langsamer.
+
+Длина нити
+Довжина нитки
+Length of the thread
+Fadenlänge
+
+м
+м
+m
+m
+
+Масса
+Маса
+Mass
+Masse
+
+кг
+кг
+kg
+kg
+
+Отклонение
+Відхилення
+Shift
+Auslenkung
+
+Где
+Де
+Where
+Wo
+
+Земля
+Земля
+Earth
+Erde
+
+Луна
+Місяць
+Moon
+Mond
+
+Юпитер
+Юпітер
+Jupiter
+Jupiter
+
+l, м
+l, м
+l, m
+l, m
+
+T, с
+T, с
+T, s
+T, s
+
+качаний: {0}
+гойдань: {0}
+swings: {0}
+Schwingungen: {0}
+
+Период по формуле
+Період за формулою
+Period by the formula
+Periode nach Formel
+
+Период при таком размахе
+Період за такого розмаху
+Period at this swing
+Periode bei diesem Ausschlag
+
+Скорость внизу
+Швидкість унизу
+Speed at the bottom
+Geschwindigkeit unten
+
+Чем тяжелее груз, тем ленивее он разгоняется, и период растёт. Чем жёстче пружина, тем сильнее она возвращает груз, и период падает. От размаха и даже от планеты период не зависит.
+Чим важчий вантаж, тим лінивіше він розганяється, і період зростає. Чим жорсткіша пружина, тим сильніше вона повертає вантаж, і період падає. Від розмаху і навіть від планети період не залежить.
+The heavier the load, the more lazily it speeds up, and the period grows. The stiffer the spring, the harder it brings the load back, and the period falls. The period does not depend on the swing or even on the planet.
+Je schwerer die Last, desto träger wird sie schneller, und die Periode wächst. Je härter die Feder, desto stärker holt sie die Last zurück, und die Periode sinkt. Vom Ausschlag und sogar vom Planeten hängt die Periode nicht ab.
+
+Так подбирают подвеску автомобиля. А на орбите, где весов нет, космонавта взвешивают на пружинном кресле по периоду колебаний.
+Так добирають підвіску автомобіля. А на орбіті, де ваги немає, космонавтів зважують на пружинному кріслі за періодом коливань.
+This is how car suspension is chosen. And in orbit, where there is no weight, astronauts are weighed on a spring chair by the period of its oscillations.
+So wählt man die Federung eines Autos. Und in der Umlaufbahn, wo es kein Gewicht gibt, wiegt man Astronauten auf einem Federstuhl anhand der Schwingungsperiode.
+
+Масса вчетверо больше
+Маса вчетверо більша
+Four times the mass
+Vierfache Masse
+
+Период вдвое больше: масса стоит под корнем.
+Період удвічі більший: маса стоїть під коренем.
+The period is twice as great: mass is under the root.
+Die Periode ist doppelt so groß: Die Masse steht unter der Wurzel.
+
+Жёсткая пружина
+Жорстка пружина
+Stiff spring
+Harte Feder
+
+Жёсткость вчетверо больше, период вдвое меньше.
+Жорсткість учетверо більша, період удвічі менший.
+The stiffness is four times greater, the period half as great.
+Die Federkonstante ist viermal größer, die Periode halb so groß.
+
+Больший размах
+Більший розмах
+Wider swing
+Weiterer Ausschlag
+
+Идти дальше, но и скорость больше. Период тот же: 0,63 с.
+Іти далі, але й швидкість більша. Період той самий: 0,63 с.
+There is farther to go, but the speed is greater too. The period is the same: 0.63 s.
+Der Weg ist weiter, die Geschwindigkeit aber auch größer. Die Periode ist gleich: 0,63 s.
+
+Жёсткость
+Жорсткість
+Stiffness
+Federkonstante
+
+Н/м
+Н/м
+N/m
+N/m
+
+Размах
+Розмах
+Swing
+Weite
+
+см
+см
+cm
+cm
+
+{0} кг
+{0} кг
+{0} kg
+{0} kg
+
+равновесие
+рівновага
+equilibrium
+Gleichgewicht
+
+t, с
+t, с
+t, s
+t, s
+
+x, см
+x, см
+x, cm
+x, cm
+
+Сила пружины
+Сила пружини
+Force of the spring
+Kraft der Feder
+
+Н
+Н
+N
+N
+
+Наибольшая скорость
+Найбільша швидкість
+Greatest speed
+Größte Geschwindigkeit
+
+Энергия всё время переливается: по краям вся она в пружине, посередине вся в движении. Сумма не меняется, пока нет трения. Включи трение, и энергия понемногу уйдёт в тепло.
+Енергія весь час переливається: по краях уся вона в пружині, посередині вся в русі. Сума не змінюється, поки немає тертя. Увімкни тертя, і енергія потроху піде в тепло.
+Energy flows over all the time: at the edges all of it is in the spring, in the middle all of it is in the motion. The sum does not change while there is no friction. Switch friction on, and the energy will slowly go into heat.
+Energie fließt ständig hin und her: An den Rändern steckt sie ganz in der Feder, in der Mitte ganz in der Bewegung. Die Summe ändert sich ohne Reibung nicht. Schalte Reibung ein, und die Energie geht langsam in Wärme über.
+
+Амортизатор машины нарочно забирает эту энергию, иначе она качалась бы после каждой кочки.
+Амортизатор машини навмисно забирає цю енергію, інакше вона гойдалася б після кожної купини.
+A car’s shock absorber takes this energy away on purpose, otherwise the car would swing after every bump.
+Der Stoßdämpfer eines Autos nimmt diese Energie absichtlich weg, sonst würde es nach jeder Bodenwelle schaukeln.
+
+Без трения
+Без тертя
+Without friction
+Ohne Reibung
+
+Общий столбик стоит на месте, качание вечное.
+Загальний стовпчик стоїть на місці, гойдання вічне.
+The total bar stands still, the swinging is eternal.
+Die Gesamtsäule bleibt stehen, die Schwingung ist ewig.
+
+Вдвое больше размах
+Удвічі більший розмах
+Twice the swing
+Doppelter Ausschlag
+
+Энергия зависит от квадрата амплитуды: вчетверо больше.
+Енергія залежить від квадрата амплітуди: учетверо більша.
+The energy depends on the square of the amplitude: it is four times greater.
+Die Energie hängt vom Quadrat der Amplitude ab: Sie ist viermal größer.
+
+С трением
+З тертям
+With friction
+Mit Reibung
+
+Каждое качание меньше предыдущего. Энергия стала теплом.
+Кожне гойдання менше за попереднє. Енергія стала теплом.
+Each swing is smaller than the last. The energy became heat.
+Jede Schwingung ist kleiner als die vorige. Die Energie wurde zu Wärme.
+
+Трение
+Тертя
+Friction
+Reibung
+
+вся энергия
+уся енергія
+all the energy
+ganze Energie
+
+пружина
+пружина
+spring
+Feder
+
+движ.
+рух
+motion
+Beweg.
+
+тепло
+тепло
+heat
+Wärme
+
+всего
+усього
+total
+gesamt
+
+Энергия пружины
+Енергія пружини
+Energy of a spring
+Energie einer Feder
+
+Дж
+Дж
+J
+J
+
+Энергия движения
+Енергія руху
+Energy of motion
+Bewegungsenergie
+
+Ушло в тепло
+Пішло в тепло
+Gone into heat
+In Wärme übergegangen
+
+Было сначала
+Було спочатку
+At the start
+Am Anfang
+
+Мотор раскачивает верхнюю планку, а на ней висит маятник. Если толкать не в такт, он почти не отвечает. Но попади в его собственную частоту, и каждый толчок добавит размаха.
+Мотор розгойдує верхню планку, а на ній висить маятник. Якщо штовхати не в такт, він майже не відповідає. Але влуч у його власну частоту, і кожен поштовх додасть розмаху.
+A motor swings the upper bar, and a pendulum hangs on it. If the pushes are out of step, it hardly responds. But hit its natural frequency, and every push adds to the swing.
+Ein Motor schaukelt die obere Leiste, an der ein Pendel hängt. Stößt man nicht im Takt, antwortet es kaum. Triffst du aber seine Eigenfrequenz, vergrößert jeder Stoß den Ausschlag.
+
+Из-за резонанса солдаты не идут по мосту в ногу. Зато он помогает настроить радио, раскачать качели и увидеть органы на МРТ.
+Через резонанс солдати не йдуть по мосту в ногу. Зате він допомагає налаштувати радіо, розгойдати гойдалку і побачити органи на МРТ.
+Because of resonance soldiers do not march in step over a bridge. But it helps to tune a radio, set a swing going and see organs in an MRI scan.
+Wegen der Resonanz marschieren Soldaten nicht im Gleichschritt über eine Brücke. Sie hilft aber, ein Radio einzustellen, eine Schaukel in Schwung zu bringen und im MRT Organe zu sehen.
+
+Слишком медленно
+Надто повільно
+Too slow
+Zu langsam
+
+Маятник просто едет вместе с планкой.
+Маятник просто їде разом із планкою.
+The pendulum simply moves together with the bar.
+Das Pendel fährt einfach mit der Leiste mit.
+
+В такт
+У такт
+In step
+Im Takt
+
+Частота совпала с собственной, размах вырос во много раз.
+Частота збіглася з власною, розмах зріс у багато разів.
+The frequency matched the natural one, the swing has grown many times.
+Die Frequenz stimmt mit der Eigenfrequenz überein, der Ausschlag wuchs vielfach.
+
+В такт, но в масле
+У такт, але в олії
+In step but in oil
+Im Takt, aber in Öl
+
+Трение съедает энергию толчков, и пик на графике низкий и широкий.
+Тертя з’їдає енергію поштовхів, і пік на графіку низький і широкий.
+Friction eats the energy of the pushes, and the peak on the graph is low and wide.
+Reibung frisst die Energie der Stöße, und der Gipfel im Graphen ist niedrig und breit.
+
+Частота толчков
+Частота поштовхів
+Frequency of the pushes
+Frequenz der Stöße
+
+ν, Гц
+ν, Гц
+ν, Hz
+ν, Hz
+
+размах, см
+розмах, см
+swing, cm
+Ausschlag, cm
+
+Собственная частота
+Власна частота
+Natural frequency
+Eigenfrequenz
+
+Размах толчков
+Розмах поштовхів
+Swing of the pushes
+Ausschlag der Stöße
+
+Установится размах
+Установиться розмах
+Final swing
+Endausschlag
+
+Усиление
+Підсилення
+Amplification
+Verstärkung
+
+x = x_1 + x_2, \qquad \nu_б = |\nu_1 - \nu_2|
+x = x_1 + x_2, \qquad \nu_б = |\nu_1 - \nu_2|
+x = x_1 + x_2, \qquad \nu_{b} = |\nu_1 - \nu_2|
+x = x_1 + x_2, \qquad \nu_{S} = |\nu_1 - \nu_2|
+
+Два колебания складываются в каждый момент: где оба вверх, там сумма большая, где навстречу – почти ноль. Если частоты чуть разные, звук то усиливается, то затихает. Это биения. А под прямым углом колебания рисуют фигуру Лиссажу.
+Два коливання додаються в кожний момент: де обидва вгору, там сума велика, де назустріч – майже нуль. Якщо частоти трохи різні, звук то підсилюється, то стихає. Це биття. А під прямим кутом коливання малюють фігуру Ліссажу.
+Two oscillations add up at every instant: where both go up, the sum is large, where they go opposite ways, almost zero. If the frequencies differ slightly, the sound now grows, now fades. These are beats. And at a right angle oscillations draw a Lissajous figure.
+Zwei Schwingungen addieren sich in jedem Augenblick: Wo beide nach oben gehen, ist die Summe groß, wo sie gegeneinander gehen, fast null. Sind die Frequenzen etwas verschieden, wird der Ton bald lauter, bald leiser. Das sind Schwebungen. Und im rechten Winkel zeichnen Schwingungen eine Lissajous-Figur.
+
+По биениям настраивают гитару: когда они пропали, струны звучат одинаково.
+За биттям налаштовують гітару: коли воно зникло, струни звучать однаково.
+Beats are used to tune a guitar: when they are gone, the strings sound the same.
+Mit Schwebungen stimmt man eine Gitarre: Sind sie weg, klingen die Saiten gleich.
+
+Биения
+Биття
+Beats
+Schwebung
+
+Разница 0,3 Гц: звук усиливается и затихает каждые 3,3 секунды.
+Різниця 0,3 Гц: звук підсилюється і стихає кожні 3,3 секунди.
+A difference of 0.3 Hz: the sound grows and fades every 3.3 seconds.
+Unterschied 0,3 Hz: Der Ton wird alle 3,3 Sekunden lauter und leiser.
+
+В противофазе
+У протифазі
+In antiphase
+In Gegenphase
+
+Одинаковые частоты навстречу: сумма ноль. Так работают наушники с шумоподавлением.
+Однакові частоти назустріч: сума нуль. Так працюють навушники з шумозаглушенням.
+Equal frequencies against each other: the sum is zero. Noise-cancelling headphones work like this.
+Gleiche Frequenzen gegeneinander: Die Summe ist null. So arbeiten Kopfhörer mit Lärmunterdrückung.
+
+Лиссажу 2 : 3
+Ліссажу 2 : 3
+Lissajous 2 : 3
+Lissajous 2 : 3
+
+Одно колебание по горизонтали, другое по вертикали. Отношение частот видно по числу петель.
+Одне коливання по горизонталі, інше по вертикалі. Відношення частот видно за кількістю петель.
+One oscillation is horizontal, the other vertical. The number of loops shows the ratio of the frequencies.
+Eine Schwingung ist waagerecht, die andere senkrecht. Das Verhältnis der Frequenzen sieht man an der Zahl der Schleifen.
+
+Частота первого
+Частота першого
+Frequency of the first
+Frequenz der ersten
+
+Частота второго
+Частота другого
+Frequency of the second
+Frequenz der zweiten
+
+Сложить
+Додати
+Add up
+Addieren
+
+Вдоль одной прямой
+Уздовж однієї прямої
+Along one line
+Entlang einer Geraden
+
+Под прямым углом
+Під прямим кутом
+At a right angle
+Im rechten Winkel
+
+первое
+перше
+first
+erste
+
+второе
+друге
+second
+zweite
+
+сумма
+сума
+sum
+Summe
+
+Частота биений
+Частота биття
+Beat frequency
+Schwebungsfrequenz
+
+Усиление каждые
+Підсилення кожні
+Grows every
+Lauter alle
+
+не меняется
+не змінюється
+does not change
+ändert sich nicht
+
+Сумма сейчас
+Сума зараз
+Sum now
+Summe jetzt

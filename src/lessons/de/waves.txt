@@ -1,0 +1,2048 @@
+# oscillations/1 Harmonische Schwingungen
+< mechanics/kinematics/6
+Schwingungen sind Bewegungen, die sich in gleichen Zeitabständen wiederholen. Die einfachsten sind harmonisch: Die Koordinate ändert sich wie ein Kosinus oder Sinus.
+$ x = A \cos(\omega t + \varphi_0) | $A$ ist die Amplitude, die größte Auslenkung, m; $\varphi_0$ die Anfangsphase
+$ \omega = 2 \pi \nu = \frac{2 \pi}{T} | $\omega$ ist die Kreisfrequenz, rad/s; $T$ die Periode, s
+Harmonische Schwingungen entstehen, wenn eine Kraft den Körper zum Gleichgewicht zurückführt und proportional zur Auslenkung ist.
+Die Geschwindigkeit ist in der Gleichgewichtslage am größten und an den Endpunkten null. Bei der Beschleunigung ist es umgekehrt: Sie ist an den Endpunkten am größten.
+$ v_{max} = A \omega, \qquad a_{max} = A \omega^2 | größte Geschwindigkeit und Beschleunigung
+* Welche Schwingungen es gibt
+Stoße eine Schaukel einmal an, und sie schwingt von selbst: Das sind freie Schwingungen. Stoße sie ständig an, und die Schwingungen werden erzwungen. Das Pendel einer Uhr holt sich selbst kleine Energieportionen von einem Gewicht oder einer Feder: Das sind selbsterregte Schwingungen.
+* Was Schwingungen brauchen
+Erstens eine Kraft, die den Körper zum Gleichgewicht zurückführt. Zweitens Trägheit: Durch sie läuft der Körper über die Mitte hinaus. Drittens wenig Reibung. In zähem Honig kehrt eine Last an einer Feder einfach an ihren Platz zurück.
+* Woher der Kosinus kommt
+Nimm eine beliebige Kraft der Form $F = -kx$. Das zweite newtonsche Gesetz gibt eine Beschleunigung, die immer gegen die Auslenkung gerichtet ist. Das erfüllen nur Sinus und Kosinus: Ihre zweite Ableitung ist dieselbe Funktion mit umgekehrtem Vorzeichen.
+$ a = -\omega^2 x | Hauptmerkmal harmonischer Schwingungen
+* Sinus oder Kosinus
+Der Körper wurde ausgelenkt und losgelassen: Die Zählung beginnt am Endpunkt, der Kosinus passt. Der Körper wurde aus dem Gleichgewicht angestoßen: Der Sinus passt. Es ist dieselbe Kurve, um eine Viertelperiode verschoben.
+* Was Phase ist
+Die Phase zeigt, welcher Teil der Schwingung schon vorbei ist. Eine volle Schwingung ist $2\pi$, eine halbe $\pi$. Zwei Schaukeln mit der Phasendifferenz $\pi$ bewegen sich einander entgegen.
+* Wer wem vorauseilt
+Die Geschwindigkeit erreicht ihren Höchstwert eine Viertelperiode früher als die Koordinate: Ihre Phase ist um $\frac{\pi}{2}$ größer. Die Beschleunigung eilt der Koordinate um $\pi$ voraus, zeigt also immer in die Gegenrichtung.
+* Der halbe Weg ist nicht die halbe Zeit
+Vom Gleichgewicht bis $\frac{A}{2}$ fliegt der Körper schnell, in $\frac{T}{12}$. Die zweite Hälfte bis zum Endpunkt dauert doppelt so lang, $\frac{T}{6}$. Zusammen ergibt das eine Viertelperiode.
+* Die Weite ändert die Periode nicht
+Lenke die Last stärker aus: Der Weg wird länger, aber auch die Geschwindigkeit wächst um denselben Faktor. Deshalb hängt die Periode harmonischer Schwingungen nicht von der Amplitude ab. Darauf beruhen Uhren und Musikinstrumente.
+! In einer Periode legt der Körper vier Amplituden zurück, nicht zwei.
+@ 23, 38, 49 | 32
+& Größen der Schwingung
+| T = \frac{t}{N} | Periode: Dauer einer Schwingung; $N$ ist die Zahl der Schwingungen in der Zeit $t$
+| \nu = \frac{N}{t} = \frac{1}{T} | Frequenz, Hz
+| \omega = 2 \pi \nu = \frac{2 \pi}{T} | Kreisfrequenz, rad/s
+| \varphi = \omega t + \varphi_0 | Phase der Schwingung, rad
+& Gleichungen
+| x = A \cos(\omega t + \varphi_0) | Koordinate; $A$ ist die Amplitude
+| v = -A \omega \sin(\omega t + \varphi_0) | die Geschwindigkeit ist die Ableitung der Koordinate
+| a = -A \omega^2 \cos(\omega t + \varphi_0) | die Beschleunigung ist die Ableitung der Geschwindigkeit
+| a = -\omega^2 x | die Beschleunigung zeigt immer zum Gleichgewicht
+& Größte Werte
+| v_{max} = A \omega | in der Gleichgewichtslage
+| a_{max} = A \omega^2 | an den Endpunkten
+| F_{max} = m A \omega^2 | größte Rückstellkraft
+& Weg und Zeit
+| s = 4 A N | Weg in $N$ vollen Schwingungen
+| t = \frac{T}{12} | vom Gleichgewicht bis zur halben Amplitude
+| t = \frac{T}{6} | von der halben Amplitude bis zum Endpunkt
+~ Wie erfährt man aus der Gleichung alles über eine Schwingung?
+: Es sei $x = 0,02 \cos\left(10\pi t + \frac{\pi}{3}\right)$. Vergleiche mit der allgemeinen Form: Amplitude 0,02 m, $\omega = 10\pi \text{rad}/\text{s}$, Anfangsphase $\frac{\pi}{3}$.
+: Frequenz $\nu = \frac{10\pi}{2\pi} = 5\ \text{Hz}$, Periode 0,2 s. Am Anfang ist $x = 0,02 \cos\frac{\pi}{3} = 0,01\ \text{m}$: Der Körper steht bei der halben Amplitude.
+~ Wie hängen Auslenkung, Geschwindigkeit und Beschleunigung in einem Moment zusammen?
+: Die Auslenkung eines Punkts ist 4 cm, seine Beschleunigung 1 m/s². Aus $a = \omega^2 x$ erhalten wir $\omega = \sqrt{\frac{1}{0,04}} = 5\ \text{rad}/\text{s}$.
+: Ein Zahlenpaar genügte, um die Frequenz zu finden. Kennt man auch die Geschwindigkeit in diesem Moment, findet man die Amplitude.
+? Die Koordinate ändert sich nach $x = 0,05 \cos(4t)$ in SI-Einheiten. Finde die größte Geschwindigkeit.
+= 0,2 m/s
+> Aus der Formel sieht man: $A = 0,05\ \text{m}$, $\omega = 4\ \text{rad}/\text{s}$.
+> $v_{max} = A \omega = 0,05 \cdot 4 = 0,2\ \text{m}/\text{s}$
+? Ein Schwimmer machte in 30 s 15 Schwingungen. Finde die Periode.
+= 2 s
+> $T = \frac{30}{15} = 2\ \text{s}$
+? Die Amplitude ist 3 cm. Welchen Weg legt der Körper in 5 vollen Schwingungen zurück? Gib die Antwort in Zentimetern an.
+= 60 cm
+> In einer Schwingung legt der Körper vier Amplituden zurück: $s = 5 \cdot 4 \cdot 3 = 60\ \text{cm}$.
+? An welchem Punkt ist die Geschwindigkeit eines schwingenden Körpers am größten?
++ In der Gleichgewichtslage
+- Am Endpunkt
+- Sie ist überall gleich
+> In diesem Moment ist die ganze Energie kinetisch.
+? Die Periode ist 2,4 s. In welcher kürzesten Zeit gelangt der Körper vom Endpunkt zur halben Amplitude?
+= 0,4 s
+> Vom Endpunkt: $\cos \omega t = \frac{1}{2}$, also $\omega t = \frac{\pi}{3}$.
+> $t = \frac{T}{6} = \frac{2,4}{6} = 0,4\ \text{s}$
+? Ein Körper von 200 g schwingt nach $x = 0,1 \cos(5t)$. Finde die größte Kraft, die auf ihn wirkt.
+= 0,5 N
+> $a_{max} = A \omega^2 = 0,1 \cdot 5^2 = 2,5\ \text{m}/\text{s}^2$
+> $F = ma = 0,2 \cdot 2,5 = 0,5\ \text{N}$
+
+# oscillations/2 Mathematisches Pendel
+Ein mathematisches Pendel ist ein kleines Gewicht an einem langen leichten Faden. Bei kleinen Auslenkungen hängt seine Periode nur von der Fadenlänge und der Fallbeschleunigung ab.
+$ T = 2 \pi \sqrt{\frac{l}{g}} | $l$ ist die Fadenlänge, m
+Weder die Masse des Gewichts noch die Amplitude beeinflussen die Periode. Das bemerkte schon Galilei, daher wurde das Pendel zum Herzen der Uhr.
+Aus der Periode eines Pendels findet man $g$ an jedem Ort. Wo die Anziehung schwächer ist, schwingt das Pendel langsamer.
+* Welche Kraft das Gewicht zurückführt
+Zerlege die Schwerkraft in zwei Teile. Der entlang des Fadens spannt ihn nur. Der entlang des Bogens zieht das Gewicht zurück. Bei kleinem Winkel ist er proportional zur Auslenkung, daher sind die Schwingungen harmonisch.
+$ F = -mg \sin \alpha \approx -\frac{mg}{l} x | Rückstellkraft, N
+* Warum die Masse nicht wichtig ist
+Ein schweres Gewicht zieht stärker, ist aber auch schwerer zu beschleunigen. Die Masse steht auf beiden Seiten des zweiten newtonschen Gesetzes und kürzt sich, wie beim freien Fall.
+* Wie klein der Winkel sein muss
+Bei 10° ist der Fehler der Formel kleiner als 0,2 %. Bei 90° ist die wahre Periode schon 18 % größer. Je weiter das Pendel schwingt, desto langsamer ist es.
+* Pendel in Aufzug und Rakete
+Für das Pendel zählt nicht $g$ selbst, sondern wie stark das Gewicht den Faden spannt. Der Aufzug beschleunigt nach oben: Das Gewicht ist schwerer, das Pendel geht vor. Der Aufzug fällt frei: Es gibt kein Gewicht, und das Pendel schwingt gar nicht.
+* Pendel im Zug
+Der Wagen beschleunigt, und der Faden neigt sich nach hinten. Das Gewicht schwingt um eine neue Lage, und statt $g$ steht in der Formel die Summe zweier senkrechter Beschleunigungen.
+$ g^* = \sqrt{g^2 + a^2} | die Beschleunigung des Wagens ist waagerecht
+* Faden mit Hindernis
+Schlage unter dem Aufhängepunkt einen Nagel ein. Die halbe Zeit schwingt das Pendel am ganzen Faden, die halbe am kurzen. Die Periode besteht aus zwei halben Perioden.
+$ T = \frac{T_1 + T_2}{2} | $T_1$ und $T_2$ sind die Perioden mit langem und kurzem Faden
+* Sekundenpendel
+Ein Pendel mit der Periode 2 s kommt in genau einer Sekunde von Rand zu Rand. Es ist fast einen Meter lang, 99,4 cm. Einst wollte man so den Meter festlegen, aber $g$ ist am Pol und am Äquator verschieden.
+* Foucaultsches Pendel
+1851 hängte Léon Foucault im Pariser Panthéon ein Gewicht an ein 67 m langes Seil. Die Schwingungsebene drehte sich langsam, obwohl niemand sie berührte. In Wirklichkeit drehte sich die Erde unter dem Pendel.
+! Die Formel gilt, solange der Winkel klein ist, etwa bis 10 Grad. Die Länge misst man bis zur Mitte des Gewichts.
+@ 34, 45 | 32
+& Periode und Frequenz
+| T = 2 \pi \sqrt{\frac{l}{g}} | nur bei kleinen Winkeln
+| \nu = \frac{1}{2 \pi} \sqrt{\frac{g}{l}} | Frequenz, Hz
+| \omega = \sqrt{\frac{g}{l}} | Kreisfrequenz, rad/s
+& Folgerungen
+| g = \frac{4 \pi^2 l}{T^2} | so misst man mit einem Pendel die Fallbeschleunigung
+| l = \frac{g T^2}{4 \pi^2} | Fadenlänge für die gewünschte Periode
+| \frac{T_1}{T_2} = \sqrt{\frac{l_1}{l_2}} | zwei Pendel am selben Ort
+& Pendel mit Beschleunigung
+| T = 2 \pi \sqrt{\frac{l}{g + a}} | der Aufzug beschleunigt nach oben
+| T = 2 \pi \sqrt{\frac{l}{g - a}} | der Aufzug beschleunigt nach unten, $a < g$
+| T = 2 \pi \sqrt{\frac{l}{\sqrt{g^2 + a^2}}} | die Beschleunigung ist waagerecht
+& Pendeluhr
+| \Delta t = t \frac{h}{R + h} | Nachgehen in der Zeit $t$ in der Höhe $h$; $R$ ist der Erdradius
+| \Delta t \approx t \frac{\Delta l}{2 l} | Nachgehen, wenn der Faden um $\Delta l$ länger wurde
+~ Geht eine Uhr auf einem Berg nach?
+: In der Höhe ist die Anziehung schwächer und die Periode größer. Für einen Berg von 3,2 km bei einem Erdradius von 6400 km: $\Delta t = 86400 \cdot \frac{3,2}{6403,2} \approx 43\ \text{s}$ pro Tag.
+: Fast eine Minute am Tag. Deshalb stellt man Pendeluhren am Ort ein: Man senkt oder hebt das Gewicht am Stab.
+~ Wie findet man mit einem Pendel Hohlräume unter der Erde?
+: Über einem Hohlraum oder leichtem Öl ist $g$ etwas kleiner, über Eisenerz etwas größer. Die Periode ändert sich um Millionstel.
+: Misst man Tausende Schwingungen hintereinander, ist der Unterschied zu bemerken. So suchten Geologen Lagerstätten, bis genauere Gravimeter aufkamen.
+? Finde die Periode eines 2,5 m langen Pendels. Nimm $g = 10\ \text{m}/\text{s}^2$, runde auf Hundertstel.
+= 3,14 s
+> $T = 2 \cdot 3,14 \cdot \sqrt{\frac{2,5}{10}} = 3,14\ \text{s}$
+? Die Länge eines Pendels wurde auf das 9-Fache vergrößert. Auf das Wievielfache wuchs die Periode?
+= 3
+> Die Periode ist proportional zur Wurzel der Länge: $\sqrt{9} = 3$.
+? Die Periode eines Pendels auf der Erde ist 2 s. Wie groß ist sie auf einem Planeten mit 4-mal schwächerer Anziehung?
+= 4 s
+> Die Periode wuchs auf das $\sqrt{4} = 2$-Fache: $T = 2 \cdot 2 = 4\ \text{s}$.
+? Eine Pendeluhr geht im Sommer nach. Warum?
++ Das Pendel wurde durch Wärme länger
+- Die Luft wurde schwerer
+- Die Anziehung der Erde nahm ab
+> Beim Erwärmen wird der Pendelstab länger, und die Periode wird größer.
+? Auf der Startrampe ist die Periode eines Pendels 1,2 s, in der startenden Rakete 1 s. Finde die Beschleunigung der Rakete. Nimm $g = 10\ \text{m}/\text{s}^2$.
+= 4,4 m/s²
+> $\left(\frac{T_0}{T}\right)^2 = \frac{g + a}{g} = 1,2^2 = 1,44$
+> $a = 0,44 \cdot 10 = 4,4\ \text{m}/\text{s}^2$
+? Ein Pendelfaden ist 1,6 m lang. 1,2 m unter dem Aufhängepunkt steckt ein Nagel. Finde die Periode. Nimm $g = 10\ \text{m}/\text{s}^2$, runde auf Hundertstel.
+= 1,88 s
+> $T_1 = 2 \cdot 3,14 \cdot \sqrt{\frac{1,6}{10}} = 2,51\ \text{s}$
+> Hinter dem Nagel bleiben 0,4 m: $T_2 = 2 \cdot 3,14 \cdot \sqrt{\frac{0,4}{10}} = 1,26\ \text{s}$.
+> $T = \frac{2,51 + 1,26}{2} = 1,88\ \text{s}$
+
+# oscillations/3 Federpendel
+Eine Last an einer Feder schwingt unter der elastischen Kraft. Je steifer die Feder und je leichter die Last, desto häufiger die Schwingungen.
+$ T = 2 \pi \sqrt{\frac{m}{k}} | $m$ ist die Masse der Last, kg; $k$ die Steifigkeit, N/m
+$ \omega = \sqrt{\frac{k}{m}} | Kreisfrequenz, rad/s
+Die Periode hängt weder von der Amplitude noch von $g$ ab. Deshalb wiegt man Astronauten im Orbit mit einer Feder: Aus der Periode ergibt sich die Masse.
+Hängt die Feder senkrecht, ändert sich nur die Gleichgewichtslage, die Periode bleibt gleich.
+* Woher die Formel kommt
+Nach dem hookeschen Gesetz ist die Kraft $-kx$, nach dem newtonschen $ma$. Also $a = -\frac{k}{m}x$. Vergleiche mit $a = -\omega^2 x$, und die Kreisfrequenz ist fertig.
+* Warum das Gewicht nicht stört
+Eine angehängte Last dehnt die Feder um $\frac{mg}{k}$ und kommt zur Ruhe. Um diesen Punkt schwingt sie. Die Schwerkraft ist schon ausgeglichen, daher führt nur die zusätzliche Dehnung die Last zurück.
+* Periode aus der Dehnung
+Ein Lineal genügt, um die Periode zu finden: Miss, wie weit die Last die Feder dehnte. Die Formel ist wie beim Fadenpendel, nur steht statt der Länge die Dehnung.
+$ T = 2\pi\sqrt{\frac{\Delta l}{g}} | $\Delta l$ ist die Dehnung durch das Gewicht der Last, m
+* Zerschnittene Feder
+Eine halbe Feder ist doppelt so steif wie die ganze: Auf jede Windung wirkt dieselbe Kraft, es gibt aber weniger Windungen. Eine Last an der halben Feder schwingt $\sqrt{2}$-mal so oft.
+* Zwei Federn
+Eine Last zwischen zwei Federn oder an zweien nebeneinander spürt die Summe der Steifigkeiten. Hängen die Federn hintereinander, addieren sich die Dehnungen, und das System wird weicher.
+* Jede Elastizität ist eine Feder
+Ein Schwimmer im Wasser, Wasser in einem gebogenen Rohr, ein Lastkahn auf dem Fluss verhalten sich ebenso. Drücke den Schwimmer tiefer, und das Wasser drückt ihn mit einer Kraft proportional zur Eintauchtiefe hinaus. Die Rolle der Steifigkeit spielt $\rho g S$.
+$ T = 2\pi\sqrt{\frac{m}{\rho g S}} | Schwimmer; $S$ ist die Querschnittsfläche, m²; $\rho$ die Dichte des Wassers
+* Autofedern
+Auch eine Karosserie auf Federn ist eine Last an einer Feder. Ein beladenes Auto schaukelt langsam und weich, ein leerer Lastwagen rüttelt häufig. Damit das Schaukeln schnell abklingt, sitzt neben der Feder ein Stoßdämpfer mit Öl.
+* Quarz in der Uhr
+Ein Quarzkristall schwingt wie eine winzige steife Feder, 32 768-mal pro Sekunde. Die Elektronik halbiert diese Frequenz fünfzehnmal und erhält genau einen Schlag pro Sekunde.
+! Vergleiche die zwei Pendel: Beim Federpendel ist die Masse wichtig, beim Fadenpendel nicht.
+@ 32, 44 | 32
+& Periode und Frequenz
+| T = 2 \pi \sqrt{\frac{m}{k}} | die Periode hängt nicht von der Amplitude ab
+| \nu = \frac{1}{2 \pi} \sqrt{\frac{k}{m}} | Frequenz, Hz
+| \omega = \sqrt{\frac{k}{m}} | Kreisfrequenz, rad/s
+& Kraft und Beschleunigung
+| F_x = -k x | Rückstellkraft
+| a_x = -\frac{k}{m} x | Beschleunigung der Last
+& Senkrechte Feder
+| \Delta l = \frac{m g}{k} | Dehnung in der Gleichgewichtslage
+| T = 2 \pi \sqrt{\frac{\Delta l}{g}} | Periode über diese Dehnung
+& Zwei Federn
+| k = k_1 + k_2 | parallel
+| \frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2} | in Reihe
+| k_n = n k | einer von $n$ gleichen Teilen der Feder
+& Ähnliche Schwingungen
+| T = 2 \pi \sqrt{\frac{m}{\rho g S}} | Schwimmer in einer Flüssigkeit
+| T = 2 \pi \sqrt{\frac{L}{2 g}} | Flüssigkeit im U-Rohr; $L$ ist die Länge der ganzen Säule
+| T = 2 \pi \sqrt{\frac{R}{g}} | Scheibe in einer glatten Schale vom Radius $R$
+~ Wie findet man die Periode zweier Federn, ohne die Steifigkeiten zu kennen?
+: Mit der ersten Feder ist die Periode der Last 3 s, mit der zweiten 4 s. Die Masse ist gleich, daher $T^2 \sim \frac{1}{k}$.
+: In Reihe addieren sich $\frac{1}{k}$, also die Quadrate der Perioden: $T = \sqrt{3^2 + 4^2} = 5\ \text{s}$. Parallel addieren sich die Steifigkeiten: $\frac{1}{T^2} = \frac{1}{9} + \frac{1}{16}$, daraus $T = 2,4\ \text{s}$.
+~ Wie wiegt man einen Astronauten?
+: Eine Waage zeigt im Orbit null. Deshalb setzt sich der Astronaut in einen Stuhl auf Federn und wird leicht angestoßen. Ein Gerät misst die Periode.
+: Die Steifigkeit sei 700 N/m, die Periode 2 s. Dann ist $m = \frac{kT^2}{4\pi^2} = \frac{700 \cdot 4}{39,5} \approx 71\ \text{kg}$. Von dieser Zahl zieht man die Masse des Stuhls ab.
+? Eine Last von 0,4 kg schwingt an einer Feder mit 40 N/m. Finde die Periode, runde auf Hundertstel.
+= 0,63 s
+> $T = 2 \cdot 3,14 \cdot \sqrt{\frac{0,4}{40}} = 0,63\ \text{s}$
+? Finde die Kreisfrequenz einer Last von 2 kg an einer Feder mit 200 N/m.
+= 10 rad/s
+> $\omega = \sqrt{\frac{200}{2}} = 10\ \text{rad}/\text{s}$
+? Eine Last wurde durch eine andere ersetzt, und die Periode verdoppelte sich. Wievielmal größer ist die Masse der neuen Last?
+= 4
+> Die Periode ist proportional zur Wurzel der Masse, daher ist die Masse $2^2 = 4$-mal so groß.
+? Ein Federpendel wurde von der Erde zum Mond gebracht. Wie änderte sich die Periode?
++ Er blieb gleich
+- Sie wuchs
+- Er nahm ab
+> In der Formel stehen nur Masse und Steifigkeit.
+? Eine Last dehnte eine Feder um 10 cm. Mit welcher Periode schwingt sie? Nimm $g = 10\ \text{m}/\text{s}^2$, runde auf Hundertstel.
+= 0,63 s
+> $T = 2 \cdot 3,14 \cdot \sqrt{\frac{0,1}{10}} = 0,63\ \text{s}$
+? Zu einer Last kamen 300 g hinzu, und die Periode verdoppelte sich. Finde die Anfangsmasse der Last in Gramm.
+= 100 g
+> Die Masse wuchs auf das $2^2 = 4$-Fache: $m + 300 = 4m$.
+> $m = \frac{300}{3} = 100\ \text{g}$
+
+# oscillations/4 Energie der Schwingungen
+Bei Schwingungen geht Energie ständig von potentieller in kinetische über und zurück. Ohne Reibung ist ihre Summe konstant.
+$ E = \frac{k A^2}{2} = \frac{m v_{max}^2}{2} | Gesamtenergie eines Federpendels, J
+Am Endpunkt ist die ganze Energie potentiell, in der Gleichgewichtslage ganz kinetisch. In einer Periode erreicht jede zweimal ihren größten Wert.
+$ \frac{k x^2}{2} + \frac{m v^2}{2} = \frac{k A^2}{2} | Erhaltungssatz für einen beliebigen Punkt
+In Wirklichkeit nimmt Reibung nach und nach Energie weg, die Amplitude wird kleiner, und die Schwingungen klingen ab.
+* Energie über die Frequenz
+Setze die größte Geschwindigkeit $A\omega$ in die kinetische Energie ein. Das ergibt eine Formel für alle harmonischen Schwingungen, nicht nur für die Feder.
+$ E = \frac{m \omega^2 A^2}{2} | wächst mit dem Quadrat von Amplitude und Frequenz
+* Doppelt so oft
+Der Energie ist es gleich, in welche Richtung die Last fliegt. Deshalb ändern sich kinetische und potentielle Energie mit doppelter Frequenz: die Last mit 5 Hz, die Energie mit 10 Hz.
+* Wann die Energien gleich sind
+Kinetische und potentielle Energie sind nicht auf halbem Weg gleich, sondern weiter vom Gleichgewicht entfernt, bei $x = \frac{A}{\sqrt{2}} \approx 0,71A$. Zum ersten Mal geschieht das nach einer Achtelperiode.
+* Geschwindigkeit an jedem Punkt
+Aus dem Erhaltungssatz folgt sofort die Geschwindigkeit bei jeder Auslenkung, die Zeit braucht man nicht. Im Abstand $0,6A$ vom Gleichgewicht ist sie $0,8v_{max}$, im Abstand $0,8A$ schon $0,6v_{max}$.
+$ v = v_{max}\sqrt{1 - \frac{x^2}{A^2}} | Betrag der Geschwindigkeit bei der Auslenkung $x$
+* Zwei Wege zur Frequenz
+Der Weg über Kräfte: Finde die Rückstellkraft und vergleiche sie mit $-m\omega^2 x$. Der Weg über Energie: Schreibe beide Energien auf und teile den Faktor bei $x^2$ durch den Faktor bei $v^2$. Der zweite ist bequem, wenn sich mehrere Körper zugleich bewegen.
+$ \omega = \sqrt{\frac{k_{\text{eff}}}{m_{\text{eff}}}} | $E_\text{pot} = \frac{k_{\text{eff}}x^2}{2}$, $E_\text{kin} = \frac{m_{\text{eff}}v^2}{2}$
+* Wasser im Rohr
+In einem U-Rohr bewegt sich das ganze Wasser, aber nur eine kleine Säule steigt über den Pegel. Der Weg über die Energie gibt sofort die Periode $2\pi\sqrt{\frac{L}{2g}}$. Die Dichte kürzt sich: Quecksilber und Wasser schwingen gleich.
+* Wie Schwingungen abklingen
+Bei jeder Schwingung nimmt die Reibung meist denselben Anteil der Energie weg. Deshalb sinkt die Amplitude nicht geradlinig, sondern immer langsamer. Halbierte sie sich in einer Minute, halbiert sie sich in der nächsten wieder.
+! Die Energie ist proportional zum Quadrat der Amplitude. Halbierte sich die Amplitude, bleibt ein Viertel der Energie.
+@ 57, 63 | 32
+& Gesamtenergie
+| E = \frac{k A^2}{2} | über die Amplitude
+| E = \frac{m v_{max}^2}{2} | über die größte Geschwindigkeit
+| E = \frac{m \omega^2 A^2}{2} | über die Frequenz
+& Zusammenhang von Geschwindigkeit und Koordinate
+| \frac{k x^2}{2} + \frac{m v^2}{2} = \frac{k A^2}{2} | an jedem Punkt ist die Summe dieselbe
+| v = \omega \sqrt{A^2 - x^2} | Betrag der Geschwindigkeit im Punkt $x$
+| v_{max} = A \sqrt{\frac{k}{m}} | Geschwindigkeit in der Gleichgewichtslage
+& Fadenpendel
+| m g h = \frac{m v_{max}^2}{2} | $h$ ist die Höhe über dem tiefsten Punkt
+| h = l (1 - \cos \alpha) | $\alpha$ ist der Auslenkwinkel des Fadens
+& Energie und Zeit
+| E_\text{pot} = E \cos^2 \omega t | die Zählung beginnt am Endpunkt
+| E_\text{kin} = E \sin^2 \omega t | die Summe ist immer $E$
+| x = \frac{A}{\sqrt{2}} | die Energien sind gleich
+& Abklingen
+| \frac{E_2}{E_1} = \left(\frac{A_2}{A_1}\right)^2 | Energie und Amplitude
+| Q = E_1 - E_2 | durch Reibung entstandene Wärme
+~ Wie viel Energie hat das Pendel noch?
+: Die Amplitude sank in einer Minute von 10 auf 8 cm. Die Energie ist proportional zum Quadrat: $\left(\frac{8}{10}\right)^2 = 0,64$.
+: 64 % der Energie sind geblieben, 36 % wurden zu Wärme, obwohl die Weite nur um ein Fünftel abnahm.
+~ Wie groß ist die kinetische Energie nach einer Sechstelperiode?
+: Die Last wurde am Endpunkt losgelassen. Die Phase ist $\frac{2\pi}{6} = \frac{\pi}{3}$, die Auslenkung die halbe Amplitude.
+: Die potentielle Energie ist $\left(\frac{1}{2}\right)^2 = \frac{1}{4}$ der gesamten, für die kinetische bleiben $\frac{3}{4}$. Die kinetische ist schon dreimal so groß.
+? Eine Last an einer Feder mit 200 N/m schwingt mit der Amplitude 10 cm. Finde ihre kinetische Energie im Abstand 6 cm vom Gleichgewicht.
+= 0,64 J
+> Gesamtenergie: $E = \frac{200 \cdot 0,1^2}{2} = 1\ \text{J}$.
+> Potentielle: $E_\text{pot} = \frac{200 \cdot 0,06^2}{2} = 0,36\ \text{J}$.
+> $E_\text{kin} = 1 - 0,36 = 0,64\ \text{J}$
+? Finde die Gesamtenergie der Schwingung: Steifigkeit 100 N/m, Amplitude 20 cm.
+= 2 J
+> $E = \frac{100 \cdot 0,2^2}{2} = 2\ \text{J}$
+? Die Gesamtenergie eines Pendels ist 0,5 J, die Masse der Last 1 kg. Finde die größte Geschwindigkeit.
+= 1 m/s
+> $v = \sqrt{\frac{2 \cdot 0,5}{1}} = 1\ \text{m}/\text{s}$
+? Die Amplitude wurde verdreifacht. Wie änderte sich die Energie?
++ Sie wuchs auf das 9-Fache
+- Sie wuchs auf das 3-Fache
+- Sie blieb gleich
+> $E = \frac{kA^2}{2}$, und $3^2 = 9$.
+? Die größte Geschwindigkeit einer Last ist 50 cm/s, die Amplitude 13 cm. Wie groß ist die Geschwindigkeit 5 cm vom Gleichgewicht? Gib die Antwort in cm/s an, runde auf Zehntel.
+= 46,2 cm/s
+> $v = v_{max}\sqrt{1 - \frac{x^2}{A^2}} = 50 \cdot \sqrt{1 - \frac{25}{169}}$
+> $v = 50 \cdot \frac{12}{13} = 46,2\ \text{cm}/\text{s}$
+? Die Amplitude sank auf ein Drittel, und es wurden 16 mJ Wärme frei. Wie viele Millijoule Energie gab es am Anfang?
+= 18 mJ
+> Es blieben $\frac{1}{9}$ der Energie, $\frac{8}{9}$ wurden frei.
+> $E = \frac{16 \cdot 9}{8} = 18\ \text{mJ}$
+
+# oscillations/5 Resonanz
+Freie Schwingungen klingen ab. Damit sie weitergehen, muss eine äußere Kraft den Körper immer wieder anstoßen. Solche Schwingungen heißen erzwungen, ihre Frequenz ist gleich der Frequenz der Kraft.
+Stimmt die Frequenz der Kraft mit der Eigenfrequenz des Körpers überein, wächst die Amplitude stark. Das ist Resonanz.
+$ \nu_{\text{Kraft}} = \nu_0 | Resonanzbedingung
+Genau so bringt man eine Schaukel in Schwung: Man stößt sie im Takt an. Resonanz hilft in Musikinstrumenten und im Radio, schadet aber Brücken und Maschinen. Je weniger Reibung, desto höher und schärfer die Resonanzspitze.
+* Wessen Frequenz der Körper folgt
+Gleich nach dem Start schwingt der Körper unregelmäßig: Seine Eigenfrequenz streitet mit der Frequenz der Kraft. Die Eigenschwingung klingt ab, und die Kraft gewinnt. Danach folgt der Körper gehorsam ihrer Frequenz, nur die Weite ändert sich.
+* Warum im Takt
+Bei Resonanz wirkt die Kraft immer in Bewegungsrichtung. Sie gibt nur Energie dazu und nimmt nie welche weg. Bei anderer Frequenz treffen manche Stöße gegen die Bewegung.
+* Wovon die Weite abhängt
+Einer sehr langsamen Kraft kann der Körper einfach folgen. Auf eine sehr schnelle reagiert er kaum: Die Trägheit hindert ihn. Die Spitze liegt dazwischen.
+$ A = \frac{F_0}{m\sqrt{(\omega_0^2 - \omega^2)^2 + 4\alpha^2\omega^2}} | $F_0$ ist die Amplitude der Kraft; $\alpha$ der Abklingkoeffizient, 1/s
+* Güte
+Sie zeigt, wievielmal Resonanz die Weite gegenüber einer gleich großen konstanten Kraft verstärkt. Eine Schaukel hat eine Güte von einigen zehn, eine Stimmgabel von Tausenden, ein Saphirkristall im Vakuum bis zu einer Milliarde.
+$ Q = \frac{A_{\text{res}}}{A_0} \approx \frac{\omega_0}{\Delta\omega} | $\Delta\omega$ ist die Breite der Spitze bei 0,7 ihrer Höhe
+* Wer worauf antwortet
+Hänge mehrere Pendel verschiedener Länge an eine Schnur und stoße eines an. Stark schwingt nur das mit derselben Länge mit: Sie haben die gleiche Frequenz. Die übrigen bewegen sich kaum.
+* Die Brücke in Angers
+Am 16. April 1850 ging ein Bataillon über eine Hängebrücke in der französischen Stadt Angers. Die Soldaten sollten nicht im Gleichschritt gehen, aber es stürmte, die Brücke schwankte, und die Menschen gingen ungewollt in ihrem Takt. Die Seile hielten nicht.
+* Wie man Resonanz bekämpft
+Es gibt drei Wege: die Eigenfrequenz weit wegschieben, Reibung hinzufügen oder die periodische Kraft beseitigen. Autoräder wuchtet man aus, unter Maschinen legt man Gummi, und im Hochhaus Taipei 101 hängt eine Kugel von 660 Tonnen, die das Schwanken dämpft.
+* Wo man sie braucht
+Der Körper einer Gitarre verstärkt den Klang der Saite, der Schwingkreis eines Empfängers wählt den Sender. Im MRT-Gerät antworten Wasserstoffatome nur auf eine Radiowelle ihrer eigenen Frequenz, und der Arzt sieht, wo im Körper Wasser ist.
+! Eine große Kraft allein ergibt keine Resonanz. Wichtig ist, dass die Frequenzen übereinstimmen.
+@ 91, 98, 103 | 32
+& Resonanz
+| \nu_{\text{Kraft}} = \nu_0 | die Frequenz der Kraft ist gleich der Eigenfrequenz
+| T_{\text{Kraft}} = T_0 | dasselbe über die Periode
+| \omega_{\text{res}} = \sqrt{\omega_0^2 - 2\alpha^2} | genaue Lage der Spitze; bei kleiner Reibung fast $\omega_0$
+& Weite
+| A_0 = \frac{F_0}{k} | sehr langsame Kraft
+| A_{\text{res}} \approx \frac{F_0}{2 m \alpha \omega_0} | an der Spitze bei kleiner Reibung
+| A \approx \frac{F_0}{m \omega^2} | sehr schnelle Kraft
+& Güte
+| Q = \frac{A_{\text{res}}}{A_0} | wievielmal die Weite verstärkt ist
+| Q \approx \frac{\omega_0}{\Delta\omega} = \frac{\nu_0}{\Delta\nu} | Schärfe der Spitze
+| \Delta\omega = 2\alpha | Breite der Spitze
+& Gefährliche Geschwindigkeit
+| v = \frac{L}{T_0} | Wagen an Schienenstößen; $L$ ist die Länge einer Schiene
+| v = \frac{d}{T_0} | Mensch mit Eimer; $d$ ist die Schrittlänge
+~ Warum kann ein Kind einen Erwachsenen auf der Schaukel in Schwung bringen?
+: Ein Stoß gibt wenig Energie. Stößt man aber im Takt, sammelt sie sich: Jeder Stoß kommt zu den früheren hinzu.
+: Die Weite wächst, bis die Verluste einer Schwingung gleich dem sind, was ein Stoß gibt. Bei der Güte 30 wird sie 30-mal so groß wie beim bloßen Drücken mit derselben Kraft.
+~ Kann man ein Glas mit der Stimme zerbrechen?
+: Ja, wenn man genau den Ton singt, mit dem das Glas beim Anschnippen klingt. Glas hat eine sehr hohe Güte: Schon eine Abweichung von Bruchteilen eines Prozents genügt nicht mehr.
+: Kristallglas mit 600 Hz und der Güte 1000 antwortet in einem Band von $\frac{600}{1000} = 0,6\ \text{Hz}$. Deshalb braucht man einen lauten und sehr gleichmäßigen Ton.
+? Ein Eisenbahnwagen schwingt auf seinen Federn mit der Periode 0,5 s. Eine Schiene ist 12,5 m lang. Bei welcher Geschwindigkeit bringen die Stöße an den Fugen den Wagen am stärksten zum Schwingen?
+= 25 m/s
+> Die Stöße müssen sich nach einer Periode wiederholen: $v = \frac{L}{T} = \frac{12,5}{0,5} = 25\ \text{m}/\text{s}$.
+? Die Eigenperiode einer Schaukel ist 4 s. Mit welcher Frequenz muss man sie für Resonanz anstoßen?
+= 0,25 Hz
+> $\nu = \frac{1}{T} = \frac{1}{4} = 0,25\ \text{Hz}$
+? Ein Mensch trägt einen Eimer, das Wasser darin schwingt mit 1,6 Hz. Die Schrittlänge ist 0,5 m. Bei welcher Geschwindigkeit schwappt das Wasser am stärksten?
+= 0,8 m/s
+> $v = d \nu = 0,5 \cdot 1,6 = 0,8\ \text{m}/\text{s}$
+? Warum sollen Soldaten auf einer Brücke nicht im Gleichschritt gehen?
++ Um keine Resonanz der Brücke hervorzurufen
+- Um das Gewicht der Truppe zu verringern
+- Um schneller zu gehen
+> Schritte im Takt können mit der Eigenfrequenz der Brücke übereinstimmen und sie stark aufschaukeln.
+? Die Resonanzfrequenz einer Stimmgabel ist 440 Hz, die Breite der Spitze 0,4 Hz. Finde die Güte.
+= 1100
+> $Q = \frac{\nu_0}{\Delta\nu} = \frac{440}{0,4} = 1100$
+? Eine konstante Kraft lenkt eine Last um 2 mm aus. Wie groß wird die Weite bei Resonanz durch eine Kraft gleicher Amplitude, wenn die Güte 25 ist? Gib die Antwort in Zentimetern an.
+= 5 cm
+> $A_{\text{res}} = Q A_0 = 25 \cdot 2 = 50\ \text{mm}$, also 5 cm.
+
+# oscillations/6 Überlagerung von Schwingungen
+< waves/oscillations/1
+Ein Körper kann an mehreren Schwingungen zugleich teilnehmen. Ein Reiter wippt im Sattel, und der Sattel wippt mit dem Pferd. Die Auslenkungen addieren sich einfach.
+$ x = x_1 + x_2 | Auslenkung in jedem Moment
+Sind die Frequenzen gleich, entsteht wieder eine harmonische Schwingung derselben Frequenz. Ihre Weite hängt von der Phasenverschiebung ab.
+$ A^2 = A_1^2 + A_2^2 + 2 A_1 A_2 \cos \Delta\varphi | $\Delta\varphi$ ist die Phasendifferenz
+In Phase addieren sich die Amplituden, in Gegenphase subtrahieren sie sich.
+* Schwingung als Schatten
+Eine kleine Kugel laufe gleichmäßig im Kreis, und von der Seite scheine eine Lampe. Der Schatten an der Wand bewegt sich harmonisch. Der Kreisradius ist die Amplitude, der Drehwinkel die Phase.
+* Zeigerdiagramm
+Jede Schwingung zeichnet man als Pfeil: Die Länge ist die Amplitude, der Winkel die Anfangsphase. Die Pfeile addiert man wie gewöhnliche Vektoren. So lassen sich zwei oder auch zehn Schwingungen ohne lange Trigonometrie addieren.
+$ \tg\varphi = \frac{A_1 \sin\varphi_1 + A_2 \sin\varphi_2}{A_1 \cos\varphi_1 + A_2 \cos\varphi_2} | Anfangsphase der Summe
+* Verschiebung um eine Viertelperiode
+Sind die Schwingungen um $\frac{\pi}{2}$ verschoben, stehen die Pfeile senkrecht. Die Amplitude findet man mit dem Satz des Pythagoras: 3 cm und 4 cm ergeben zusammen 5 cm und nicht 7.
+* Völlige Stille
+Zwei gleiche Pfeile in Gegenrichtung ergeben null. Drei gleiche Pfeile unter 120° schließen sich ebenfalls zu einem Dreieck. Darauf beruht das Drehstromnetz: Die Summe der Ströme darin ist null.
+* Schwebung
+Addiere zwei nahe Frequenzen, und die Weite wächst und sinkt langsam. Der Klang zweier fast gleicher Saiten scheint zu atmen. Der Klavierstimmer hört diese Lautstärkewellen und spannt die Saite, bis sie verschwinden.
+$ \nu_\text{S} = |\nu_1 - \nu_2| | Schwebungsfrequenz, Hz
+* Vielfache Frequenzen
+Verhalten sich die Frequenzen wie 1 : 2 : 3, sieht die Summe nicht mehr wie eine Sinuskurve aus, wiederholt sich aber noch. Ihre Periode ist gleich der des langsamsten Summanden.
+* Fouriers Entdeckung
+Joseph Fourier zeigte das Umgekehrte: Fast jede sich wiederholende Schwingung lässt sich in Sinuskurven mit vielfachen Frequenzen zerlegen. Er untersuchte nicht den Schall, sondern wie Wärme durch einen Körper geht.
+$ x = A_1 \sin \omega t + A_2 \sin 2\omega t + \ldots | Zerlegung in Harmonische; jede kann ihre eigene Phase haben
+* Musik im Telefon
+Das Signal eines Mikrofons misst man 44 100-mal pro Sekunde, und eine Minute Stereo belegt etwa 10 MB. Das Format mp3 speichert nicht das Signal, sondern seine Harmonischen, und lässt die weg, die das Ohr nicht bemerkt. Ebenso komprimiert man Fotos und Videos.
+! Addieren darf man nur Auslenkungen. Amplituden addieren sich nur dann direkt, wenn die Schwingungen in Phase sind.
+@ 68, 74, 82 | 32
+& Eine Frequenz
+| A^2 = A_1^2 + A_2^2 + 2 A_1 A_2 \cos \Delta\varphi \quad | allgemeiner Fall
+| A = A_1 + A_2 | in Phase, $\Delta\varphi = 0$
+| A = |A_1 - A_2| | in Gegenphase, $\Delta\varphi = \pi$
+| A = \sqrt{A_1^2 + A_2^2} | Verschiebung um eine Viertelperiode
+& Vektoren
+| A_x = A \cos\varphi, \quad A_y = A \sin\varphi | Projektionen des Pfeils am Anfang
+| \tg\varphi = \frac{A_{1y} + A_{2y}}{A_{1x} + A_{2x}} | Anfangsphase der Summe
+& Schwebung
+| \nu_\text{S} = |\nu_1 - \nu_2| | wie oft pro Sekunde sich die Lautstärke ändert
+| T_\text{S} = \frac{1}{|\nu_1 - \nu_2|} | Zeit zwischen zwei Verstärkungen
+| \nu = \frac{\nu_1 + \nu_2}{2} | Frequenz, die das Ohr hört
+& Harmonische
+| \nu_n = n \nu_1 | Frequenzen der Harmonischen, $n = 1, 2, 3 \ldots$
+| T = \frac{1}{\nu_1} | Periode der ganzen Summe
+~ Wie groß ist die Amplitude der Summe zweier gleicher Schwingungen?
+: Beide Amplituden seien 10 cm, die Phasenverschiebung 60°. $A^2 = 100 + 100 + 2 \cdot 100 \cdot 0,5 = 300$, daraus $A \approx 17\ \text{cm}$.
+: Bei 120° ist der Kosinus $-0,5$, und $A^2 = 100$. Die Summe zweier Schwingungen von je 10 cm ergibt wieder genau 10 cm.
+~ Warum klingen Geige und Flöte beim selben Ton verschieden?
+: Die Frequenz der ersten Harmonischen ist gleich, daher ist es derselbe Ton. Die Stärke der übrigen ist aber verschieden, und damit auch die Form der Schwingung.
+: Ein Synthesizer macht das Umgekehrte: Er addiert Sinuskurven mit den nötigen Amplituden und erhält einen ähnlichen Klang.
+? Zwei Schwingungen gleicher Frequenz mit Amplituden von 6 cm und 8 cm, um eine Viertelperiode verschoben, wurden addiert. Finde die Amplitude der Summe.
+= 10 cm
+> Die Pfeile stehen senkrecht: $A = \sqrt{6^2 + 8^2} = 10\ \text{cm}$.
+? Die Amplituden zweier Schwingungen sind 5 cm und 3 cm, sie sind in Gegenphase. Finde die Amplitude der Summe.
+= 2 cm
+> $A = 5 - 3 = 2\ \text{cm}$
+? Zwei Saiten klingen mit 440 Hz und 443 Hz. Wie oft pro Sekunde ändert sich die Lautstärke?
+= 3
+> $\nu_\text{S} = 443 - 440 = 3$-mal pro Sekunde.
+? Man addiert Schwingungen mit 100, 200 und 300 Hz. Wie groß ist die Periode der Summe?
++ 10 ms
+- 5 ms
+- 3,3 ms
+> Die Summe wiederholt sich mit der kleinsten Frequenz: $\frac{1}{100} = 0,01\ \text{s}$, also 10 ms.
+? Die Amplituden zweier Schwingungen sind 3 cm und 5 cm, die Phasenverschiebung 60°. Finde die Amplitude der Summe.
+= 7 cm
+> $A^2 = 9 + 25 + 2 \cdot 3 \cdot 5 \cdot 0,5 = 49$
+> $A = \sqrt{49} = 7\ \text{cm}$
+? Eine Stimmgabel mit 512 Hz und eine Saite geben 4 Schwebungen pro Sekunde. Als man die Saite etwas spannte, wurden sie seltener. Welche Frequenz hatte die Saite?
+= 508 Hz
+> Die Saite konnte mit 508 oder 516 Hz klingen. Nach dem Spannen wuchs ihre Frequenz und näherte sich der Stimmgabel.
+> Also war sie niedriger: $512 - 4 = 508\ \text{Hz}$.
+
+# mechanical-waves/1 Quer- und Längswellen
+< waves/oscillations/1
+Eine Welle ist eine Schwingung, die sich in einem Medium ausbreitet. Sie trägt Energie, aber keinen Stoff: Ein Korken auf dem Wasser wippt auf und ab und schwimmt nicht der Welle nach.
+In einer Querwelle schwingen die Teilchen quer zu ihrer Bewegung, wie die Punkte eines gespannten Seils. In einer Längswelle entlang der Bewegung, wie die Windungen einer gestauchten Feder. Schall in Luft ist eine Längswelle.
+Querwellen gibt es dort, wo ein Stoff bei Scherung elastisch ist, also in Festkörpern. In Gasen und im Inneren von Flüssigkeiten sind nur Längswellen möglich.
+$ t = \frac{s}{v} | Zeit, in der eine Welle den Weg $s$ mit der Geschwindigkeit $v$ zurücklegt
+* Wie eine Welle entsteht
+Die Teilchen eines Mediums sind verbunden wie Menschen in einer Reihe, die sich an den Händen halten. Zieh am letzten, und der Ruck läuft weiter. Jedes Teilchen wiederholt die Bewegung des Nachbarn etwas verspätet. Diese Verspätung ist die laufende Welle.
+* Wellenberge und Verdichtungen
+Eine Querwelle erkennt man an Bergen und Tälern. Eine Längswelle an Verdichtungen und Verdünnungen: An manchen Stellen gibt es mehr Teilchen, an anderen weniger. Dehne eine Spielzeugfeder und stoße das Ende in Längsrichtung an, dann siehst du eine Verdichtung laufen.
+* Wellen auf dem Wasser
+Sie sind weder Quer- noch Längswellen: Die Wasserteilchen bewegen sich im Kreis. Zurück führt sie nicht Elastizität, sondern Schwerkraft und Oberflächenspannung. Tiefer als eine halbe Wellenlänge ist das Wasser fast ruhig, daher fürchtet ein U-Boot keinen Sturm.
+* Front und Strahl
+Verbinde alle Punkte, die gleich schwingen, und du erhältst eine Wellenfront. Ein Strahl zeigt, wohin die Welle läuft, und steht immer senkrecht zur Front. Von einem Stein im Wasser gehen Kreise aus, von einem langen Brett gerade Linien.
+* Ebene Wellen und Kugelwellen
+Eine kleine Quelle in Luft gibt eine Kugelwelle. Weit von ihr ist ein Stück der riesigen Kugel fast eben. Deshalb ist der Schall fernen Donners für dich eine ebene Welle.
+* Wie viel Energie eine Welle trägt
+Die Teilchen des Mediums bewegen sich und werden zusammengedrückt, also steckt in jedem Kubikmeter Energie. Sie wächst mit dem Quadrat der Amplitude und dem Quadrat der Frequenz. Die Energie, die pro Sekunde durch einen Quadratmeter geht, heißt Intensität.
+$ I = \frac{\rho \omega^2 A^2 v}{2} | $\rho$ ist die Dichte des Mediums, kg/m³; $I$ die Intensität, W/m²
+* Schwächer mit dem Abstand
+Eine Kugelwelle verteilt dieselbe Energie auf eine immer größere Kugel. Doppelt so weit bedeutet vierfache Fläche und ein Viertel der Intensität. Die Amplitude aber halbiert sich nur.
+* Wie man die Erde abhört
+Bei einem Erdbeben zeigen Geräte zuerst den Stoß der Längswelle, dann den stärkeren Schlag der Querwelle. Aus der Verzögerung findet man den Abstand. Drei Stationen genügen, um den Ort auf der Karte genau zu markieren.
+! Die Geschwindigkeit der Welle und die der Teilchen des Mediums sind verschiedene Größen. Die Welle läuft weit, ein Teilchen schwingt nur um seinen Platz.
+@ 225, 232, 261 | 33
+& Bewegung einer Welle
+| v = \frac{s}{t} | im homogenen Medium ist die Wellengeschwindigkeit konstant
+| s = v t | Weg der Welle in der Zeit $t$
+& Abstand zur Quelle
+| \Delta t = \frac{s}{v_{\text{quer}}} - \frac{s}{v_{\text{längs}}} | die Querwelle eines Erdbebens kommt später an
+| s = \frac{v_{\text{längs}} v_{\text{quer}}}{v_{\text{längs}} - v_{\text{quer}}} \Delta t | Abstand zum Herd
+& Energie einer Welle
+| w = \frac{\rho \omega^2 A^2}{2} | mittlere Energie pro Volumeneinheit, J/m³
+| I = w v | Intensität, W/m²
+| W = I S t | Energie durch die Fläche $S$ in der Zeit $t$
+& Kugelwelle
+| I = \frac{P}{4 \pi r^2} | $P$ ist die Leistung der Quelle, W
+| \frac{I_1}{I_2} = \left(\frac{r_2}{r_1}\right)^2 | Abstandsgesetz
+| \frac{A_1}{A_2} = \frac{r_2}{r_1} | die Amplitude sinkt langsamer
+~ Warum schwimmt ein Korken nicht der Welle nach?
+: Eine Welle überträgt nicht Wasser, sondern Bewegung. Jedes Teilchen beschreibt einen Kreis und kehrt zurück, und den nächsten Wellenberg bilden schon andere Teilchen.
+: Ans Ufer tragen Gegenstände nicht die Wellen, sondern Wind und Strömung. Direkt am Ufer bricht die Welle, und dann rollt das Wasser wirklich auf den Sand.
+~ Welcher Punkt des Seils bewegt sich gerade nach oben?
+: Stell dir vor, die Welle läuft nach rechts. Im nächsten Moment verschiebt sich das Bild nach rechts, und an die Stelle des Punkts kommt der Abschnitt, der links von ihm war.
+: Ist der linke Abschnitt höher, steigt der Punkt, ist er tiefer, sinkt er. Auf dem Berg und im Tal ist die Geschwindigkeit null.
+? Bei einem Erdbeben läuft die Längswelle mit 8 km/s, die Querwelle mit 4 km/s. Die Querwelle kam 30 s später an. Finde den Abstand zum Herd.
+= 240 km
+> Zeitunterschied: $\frac{s}{4} - \frac{s}{8} = 30$, also $\frac{s}{8} = 30$.
+> $s = 30 \cdot 8 = 240\ \text{km}$
+? Eine Welle läuft mit 5 m/s an einem Seil entlang. In wie vielen Sekunden legt sie 15 m zurück?
+= 3 s
+> $t = \frac{15}{5} = 3\ \text{s}$
+? Eine Querwelle läuft in Stahl mit 3,2 km/s. Wie viele Meter legt sie in 0,01 s zurück?
+= 32 m
+> $s = 3200 \cdot 0,01 = 32\ \text{m}$
+? Warum gehen Querwellen von Erdbeben nicht durch den äußeren Erdkern?
++ Er ist flüssig
+- Er ist zu heiß
+- Er besteht aus Eisen
+> Eine Flüssigkeit ist bei Scherung nicht elastisch, daher laufen in ihr keine Querwellen. So erfuhr man, dass der Kern flüssig ist.
+? Im Abstand 3 m von der Quelle einer Kugelwelle ist die Intensität 8 mW/m². Wie groß ist sie im Abstand 6 m? Gib die Antwort in mW/m² an.
+= 2 mW/m²
+> Der Abstand verdoppelte sich, die Intensität sank um den Faktor $2^2 = 4$: $\frac{8}{4} = 2\ \text{mW}/\text{m}^2$.
+? Im Abstand 2 m von der Quelle ist die Amplitude 6 µm. Wie groß ist sie im Abstand 8 m? Gib die Antwort in Mikrometern an.
+= 1,5 μm
+> Die Amplitude einer Kugelwelle ist umgekehrt proportional zum Abstand: $A = 6 \cdot \frac{2}{8} = 1,5\ \text{μm}$.
+
+# mechanical-waves/2 Wellenlänge und Geschwindigkeit
+Die Wellenlänge ist der Abstand zwischen zwei nächsten Punkten, die gleich schwingen. Zum Beispiel zwischen benachbarten Wellenbergen.
+$ v = \lambda \nu = \frac{\lambda}{T} | $\lambda$ ist die Wellenlänge, m; $\nu$ die Frequenz, Hz; $v$ die Geschwindigkeit, m/s
+In einer Periode legt die Welle genau eine Wellenlänge zurück.
+Die Frequenz bestimmt die Quelle, die Geschwindigkeit das Medium. Geht eine Welle in ein anderes Medium über, bleibt die Frequenz gleich, Geschwindigkeit und Wellenlänge ändern sich.
+* Wellengleichung
+Ein Punkt im Abstand $x$ wiederholt die Schwingung der Quelle mit der Verspätung $\frac{x}{v}$. Setze diese Verspätung in das Schwingungsgesetz ein, und du erhältst eine Formel für alle Punkte und alle Zeitpunkte zugleich.
+$ s = A \cos \omega\left(t - \frac{x}{v}\right) | Schwingung mit Verspätung
+$ s = A \cos(\omega t - k x) | $k = \frac{2\pi}{\lambda}$ ist die Wellenzahl, rad/m
+* Zwei Diagramme
+Fotografiere eine Welle, und du siehst die Abhängigkeit vom Ort: Der Abstand der Berge ist die Wellenlänge. Verfolge einen Punkt, und du siehst die Abhängigkeit von der Zeit: Der Abstand der Berge ist die Periode. Achte darauf, was an der Achse steht.
+* Phasendifferenz
+Punkte im Abstand einer ganzen Welle schwingen im Takt. Bei einer halben Welle in Gegenphase: Einer ist oben, der andere unten. Bei einer Viertelwelle um 90 Grad verschoben.
+$ \Delta\varphi = 2\pi\frac{\Delta x}{\lambda} | $\Delta x$ ist der Abstand der Punkte entlang des Strahls
+* Was Phasengeschwindigkeit ist
+So schnell muss man laufen, um immer auf einem Wellenberg zu bleiben. Aus der Gleichung findet man sie leicht: Teile $\omega$ durch $k$.
+* Welle in einer Saite
+Je straffer und leichter eine Saite, desto schneller die Welle. Deshalb stimmt man eine Gitarre mit Wirbeln, und Basssaiten umwickelt man mit Kupferdraht: Sie sind schwerer und klingen tiefer.
+$ v = \sqrt{\frac{F}{\rho_\text{l}}} | $F$ ist die Spannkraft, N; $\rho_\text{l}$ die Masse eines Meters der Saite, kg/m
+* Welle in einem Stab
+Im Festkörper hängt die Geschwindigkeit von Elastizität und Dichte ab. Stahl ist fast dreimal so schwer wie Aluminium, aber auch fast dreimal so steif, daher läuft Schall in beiden gleich schnell, mit etwa 5 km/s.
+$ v = \sqrt{\frac{E}{\rho}} | $E$ ist der Elastizitätsmodul, Pa; Längswelle in einem dünnen Stab
+* Wann die Frequenz die Geschwindigkeit beeinflusst
+Auf Wasser laufen lange Wellen schneller als kurze. Deshalb kommt von einem fernen Sturm zuerst die lange Dünung an. Eine solche Abhängigkeit heißt Dispersion. Bei Schall in Luft gibt es sie fast nicht.
+* Tsunami
+In einem 4 km tiefen Ozean läuft ein Tsunami mit etwa 200 m/s, wie ein Flugzeug. Am Ufer ist das Wasser flach, die Welle wird langsamer und wächst von einem halben Meter zu einer Wand. Die Frequenz bleibt, Geschwindigkeit und Länge werden kleiner.
+$ v = \sqrt{g h} | lange Welle in der Tiefe $h$, m
+! Um die Geschwindigkeit einer Welle zu ändern, muss man das Medium wechseln. Die Frequenz der Quelle beeinflusst sie nicht.
+@ 230, 238, 243, 249 | 33
+& Geschwindigkeit und Länge
+| v = \lambda \nu | Wellengeschwindigkeit
+| \lambda = \frac{v}{\nu} | Wellenlänge, m
+| \lambda = v T | in einer Periode legt die Welle eine Wellenlänge zurück
+| v = \frac{\omega}{k} | über die Wellenzahl
+& Zahl der Wellen
+| N = \frac{s}{\lambda} | wie viele Wellen auf den Abstand $s$ passen
+| \lambda = \frac{s}{n - 1} | $s$ ist der Abstand zwischen dem ersten und dem $n$-ten Wellenberg
+& Wellengleichung
+| s = A \cos(\omega t - k x) | Auslenkung des Punkts $x$ zum Zeitpunkt $t$
+| u_{max} = A \omega | größte Geschwindigkeit der Teilchen, nicht der Welle
+| \Delta \varphi = \frac{2 \pi \Delta x}{\lambda} | zwei Punkte im Abstand $\Delta x$ entlang der Welle
+& Geschwindigkeit in verschiedenen Medien
+| v = \sqrt{\frac{F}{\rho_\text{l}}} | Saite; $\rho_\text{l}$ ist die Masse pro Längeneinheit
+| v = \sqrt{\frac{E}{\rho}} | dünner Stab
+| v = \sqrt{g h} | lange Welle in flachem Wasser
+& Übergang in ein anderes Medium
+| \nu_1 = \nu_2 | die Frequenz ändert sich nicht
+| \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} | die Wellenlänge ändert sich mit der Geschwindigkeit
+~ Was erfährt man aus der Wellengleichung?
+: Es sei $s = 0,01 \cos(20\pi t - 4\pi x)$. Neben $t$ steht $\omega = 20\pi$, also $\nu = 10\ \text{Hz}$. Neben $x$ steht $k = 4\pi$, also $\lambda = \frac{2\pi}{4\pi} = 0,5\ \text{m}$.
+: Die Wellengeschwindigkeit ist $v = 0,5 \cdot 10 = 5\ \text{m}/\text{s}$. Die Teilchen aber bewegen sich viel langsamer: höchstens mit $0,01 \cdot 20\pi \approx 0,63\ \text{m}/\text{s}$.
+~ Wie findet man die Geschwindigkeit eines Motorboots aus den Schlägen der Wellen?
+: Die Wellen laufen mit 3 m/s, der Abstand der Berge ist 6 m. Das Boot fährt ihnen entgegen, und Wellenberge schlagen zweimal pro Sekunde an.
+: Relativ zum Boot legt die Welle $6 \cdot 2 = 12$ Meter pro Sekunde zurück. Also fährt das Boot selbst mit $12 - 3 = 9\ \text{m}/\text{s}$.
+? Ein Boot schaukelt auf Wellen mit der Periode 4 s, der Abstand der Berge ist 12 m. Finde die Wellengeschwindigkeit.
+= 3 m/s
+> $v = \frac{\lambda}{T} = \frac{12}{4} = 3\ \text{m}/\text{s}$
+? Die Frequenz einer Welle ist 50 Hz, die Geschwindigkeit 200 m/s. Finde die Wellenlänge.
+= 4 m
+> $\lambda = \frac{v}{\nu} = \frac{200}{50} = 4\ \text{m}$
+? Ein Angler zählte 10 Wellenberge am Schwimmer, vom ersten bis zum letzten vergingen 18 s. Der Abstand der Berge ist 1 m. Finde die Wellengeschwindigkeit.
+= 0,5 m/s
+> Zwischen 10 Bergen liegen 9 Perioden: $T = \frac{18}{9} = 2\ \text{s}$.
+> $v = \frac{1}{2} = 0,5\ \text{m}/\text{s}$
+? Schall ging von Luft in Wasser über, wo er schneller ist. Was geschah mit der Wellenlänge?
++ Sie nahm zu
+- Sie nahm ab
+- Sie blieb gleich
+> Die Frequenz ist gleich, die Geschwindigkeit wuchs, daher wuchs auch $\lambda = \frac{v}{\nu}$.
+? Eine Welle mit 5 Hz läuft mit 3 m/s. In welchem kleinsten Abstand schwingen Punkte in Gegenphase? Gib die Antwort in Metern an.
+= 0,3 m
+> $\lambda = \frac{3}{5} = 0,6\ \text{m}$
+> Gegenphase ist eine halbe Welle: $\frac{0,6}{2} = 0,3\ \text{m}$.
+? Eine Saite von 5 g und 0,5 m Länge ist mit 400 N gespannt. Finde die Wellengeschwindigkeit in ihr.
+= 200 m/s
+> Masse eines Meters: $\rho_\text{l} = \frac{0,005}{0,5} = 0,01\ \text{kg}/\text{m}$.
+> $v = \sqrt{\frac{400}{0,01}} = 200\ \text{m}/\text{s}$
+
+# mechanical-waves/3 Interferenz von Wellen
+Treffen sich zwei Wellen, addieren sich ihre Schwingungen. Arbeiten die Quellen mit derselben Frequenz und abgestimmt, sind die Schwingungen an manchen Stellen immer verstärkt, an anderen abgeschwächt. Das ist Interferenz.
+Das Ergebnis hängt vom Gangunterschied ab: um wie viel der Weg einer Welle länger ist.
+$ \Delta d = k \lambda | Verstärkung; $k = 0, 1, 2 \ldots$
+$ \Delta d = (2k + 1) \frac{\lambda}{2} | Abschwächung
+Im ersten Fall trifft Berg auf Berg, im zweiten Berg auf Tal. Energie verschwindet nicht, sie verteilt sich nur anders.
+* Wellen stören einander nicht
+Wirf zwei Steine in einen Teich. Die Kreise gehen durcheinander hindurch und laufen weiter, als wären sie sich nicht begegnet. Nur dort, wo sich die Wellen überdecken, addieren sich die Auslenkungen.
+* Kohärenz
+Damit das Bild nicht flimmert, müssen die Quellen dieselbe Frequenz und eine konstante Phasenverschiebung haben. Solche Quellen heißen kohärent. Zwei Lautsprecher an einem Verstärker passen, zwei singende Menschen nicht.
+* Woher die Bedingung kommt
+Ein zusätzlicher Weg von einer Wellenlänge ist eine Verspätung um eine ganze Periode. Berg kommt trotzdem mit Berg an. Eine halbe Wellenlänge mehr ist eine Verspätung um eine halbe Periode, und Berg trifft auf Tal.
+$ \Delta\varphi = \frac{2\pi \Delta d}{\lambda} | Phasendifferenz der beiden angekommenen Wellen
+* Linien der Verstärkung
+Markiere auf dem Wasser alle Punkte mit gleichem Gangunterschied. Es entstehen Kurven, Hyperbeln. In der Mitte zwischen den Quellen verläuft eine gerade Linie der Verstärkung: Die Wege zu ihr sind gleich.
+* Wohin die Energie geht
+Treffen sich Berge, ist die Amplitude doppelt und die Energie viermal so groß. Treffen Berg und Tal aufeinander, ist sie null. Im Mittel über das ganze Bild ergibt sich genau die Summe beider Wellen.
+* Verschiedene Amplituden
+Völlige Stille gibt es nur, wenn die Wellen gleich sind. Ist eine stärker, bleibt an den dunklen Stellen des Bildes die Differenz der Amplituden.
+* Kopfhörer mit Stille
+Ein Mikrofon hört das Brummen, und der Lautsprecher fügt sofort eine gleiche Welle in Gegenphase hinzu. Gut löscht sich das gleichmäßige tiefe Brummen eines Flugzeugs. Ein scharfer Knall ist schwer zu löschen: Die Elektronik ist zu langsam.
+* Richtantennen
+Stelle mehrere Antennen in eine Reihe und gib ihnen dasselbe Signal. Zur Seite löschen sich die Wellen aus, nach vorn verstärken sie sich. Durch Verschieben der Phasen dreht man den Strahl ganz ohne Bewegung. So arbeiten Radare und Router.
+! Diese Bedingungen gelten, wenn die Quellen in Phase schwingen. Zwei unabhängige Quellen geben kein stabiles Bild.
+@ 317, 319, 323 | 33
+& Gangunterschied
+| \Delta d = |d_2 - d_1| | Unterschied der Abstände von zwei Quellen zum Punkt
+| \Delta d = k \lambda | Verstärkung, $k = 0, 1, 2 \ldots$
+| \Delta d = (2k + 1) \frac{\lambda}{2} | Abschwächung
+& Amplitude
+| A_{max} = A_1 + A_2 | die Wellen kamen Berg auf Berg an
+| A_{min} = |A_1 - A_2| | ein Berg traf auf ein Tal
+| A = 2 A_1 \left|\cos \frac{\Delta\varphi}{2}\right| | zwei gleiche Wellen
+& Phasendifferenz
+| \Delta\varphi = \frac{2\pi \Delta d}{\lambda} | über den Gangunterschied
+| \Delta\varphi = 2\pi k | Verstärkung
+| \Delta\varphi = \pi(2k + 1) | Abschwächung
+& Energie
+| I_{max} = 4 I_1 | Verstärkung zweier gleicher Wellen
+| I_{min} = 0 | Abschwächung zweier gleicher Wellen
+~ Wie viele leise Stellen gibt es zwischen zwei Lautsprechern?
+: Die Lautsprecher sind 3 m voneinander entfernt, die Wellenlänge ist 2 m. Auf der Strecke dazwischen ändert sich der Gangunterschied von 0 bis 3 m.
+: Leise ist es, wo er 1 m oder 3 m beträgt. Punkte mit 1 m gibt es zwei, links und rechts von der Mitte. Die Punkte mit 3 m sind schon die Lautsprecher selbst.
+~ Warum bemerken wir keine Interferenz von zwei Lampen?
+: Die Atome einer Lampe blitzen unabhängig auf, und die Phasenverschiebung ändert sich Milliarden Mal pro Sekunde. Das Bild springt so schnell, dass das Auge gleichmäßiges Licht sieht.
+: Um Streifen zu sehen, teilt man einen Strahl und führt ihn wieder zusammen. Dann haben beide Teile dieselbe Phase in Erinnerung.
+? Zwei Lautsprecher in Phase geben Schall der Wellenlänge 0,8 m ab. Der Hörer ist 5 m vom ersten und 6,2 m vom zweiten entfernt. Wie viele halbe Wellen enthält der Gangunterschied? Überlege, was er hört.
+= 3
+> Gangunterschied: $\Delta d = 6,2 - 5 = 1,2\ \text{m}$.
+> Halbe Wellen: $\frac{1,2}{0,4} = 3$. Die Zahl ist ungerade, daher ist der Schall abgeschwächt.
+? Die Wellenlänge ist 2 cm. Bei welchem kleinsten Gangunterschied außer null verstärken sich die Wellen?
+= 2 cm
+> Man braucht eine ganze Welle: $\Delta d = 1 \cdot 2 = 2\ \text{cm}$.
+? Die Wellenlänge ist 6 cm. Bei welchem kleinsten Gangunterschied löschen sich die Wellen aus?
+= 3 cm
+> Man braucht eine halbe Welle: $\frac{6}{2} = 3\ \text{cm}$.
+? Wie beseitigen Kopfhörer mit Geräuschunterdrückung das Brummen?
++ Sie fügen eine gleiche Welle in Gegenphase hinzu
+- Sie schlucken den Schall mit Watte
+- Sie verstärken die Musik
+> Die Berge der zugefügten Welle treffen auf die Täler des Geräuschs, und die Schwingungen löschen sich aus.
+? Von zwei Lautsprechern zum Hörer sind es 4 m und 4,85 m. Finde die kleinste Frequenz, bei der der Schall abgeschwächt ist. Die Schallgeschwindigkeit ist 340 m/s.
+= 200 Hz
+> Zur kleinsten Frequenz gehört die längste Welle: $\frac{\lambda}{2} = 0,85\ \text{m}$, $\lambda = 1,7\ \text{m}$.
+> $\nu = \frac{340}{1,7} = 200\ \text{Hz}$
+? Die Amplituden zweier kohärenter Wellen sind 5 mm und 2 mm. Finde die Amplitude an der Stelle der größten Abschwächung.
+= 3 mm
+> Berg trifft auf Tal: $A = 5 - 2 = 3\ \text{mm}$.
+
+# mechanical-waves/4 Stehende Wellen
+Wird eine Welle reflektiert und addiert sich zur entgegenkommenden, entsteht eine stehende Welle. Sie läuft nirgendwohin: Manche Punkte ruhen ständig, andere schwingen am stärksten.
+Die ruhenden Punkte heißen Knoten, die am stärksten bewegten Bäuche. Zwischen benachbarten Knoten liegt eine halbe Wellenlänge.
+$ L = n \frac{\lambda}{2} | Saite der Länge $L$, an beiden Enden fest; $n = 1, 2, 3 \ldots$
+$ \nu_n = n \frac{v}{2L} | Frequenzen, mit denen sie klingen kann
+Die tiefste Frequenz heißt Grundton, die übrigen Obertöne. Ein Gitarrist drückt die Saite auf einen Bund, verkürzt sie, und der Ton wird höher.
+* Wie Knoten entstehen
+Zwei gleiche Wellen laufen einander entgegen. An manchen Punkten kommen sie immer in Gegenphase an und löschen sich aus. Das sind Knoten. In der Mitte dazwischen addieren sich die Wellen immer.
+$ s = 2A \cos kx \cdot \cos \omega t | jeder Punkt hat seine eigene Amplitude $2A|\cos kx|$
+* Alle im Takt
+In einer laufenden Welle hinken benachbarte Punkte einander nach. In einer stehenden gehen alle Punkte zwischen zwei Knoten gleichzeitig durch die Ruhelage. Jenseits des Knotens bewegen sie sich in Gegenrichtung.
+* Warum nicht jede Frequenz
+Das feste Ende einer Saite kann sich nicht bewegen, dort ist immer ein Knoten. Deshalb passt nur eine ganze Zahl halber Wellen auf die Saite. Die übrigen Frequenzen klingen schnell ab.
+* Was in einer Saite klingt
+Eine Saite schwingt mit vielen Frequenzen zugleich: der Grundfrequenz und ihren Vielfachen. Ihre Mischung ergibt die Klangfarbe. Berühre die Mitte der Saite, dann bleiben nur die geraden, und der Ton springt eine Oktave höher. Musiker nennen das Flageolett.
+* Stab und Glas
+Auch Stimmgabel, Xylophon und Glasrand sind stehende Wellen. Ein Stahlrohr hängt man an den Knoten auf: Dort bewegt es sich nicht, und der Faden dämpft den Klang nicht.
+* Beidseitig offene Pfeife
+Am offenen Ende bewegt sich die Luft frei, dort ist ein Bauch. Am geschlossenen ein Knoten. In eine offene Pfeife passt eine ganze Zahl halber Wellen, wie auf eine Saite.
+* Einseitig geschlossene Pfeife
+Hier passt eine ungerade Zahl von Viertelwellen hinein. Deshalb klingt eine geschlossene Pfeife eine Oktave tiefer als eine gleich lange offene. Blase in eine leere Flasche und gieße dann Wasser ein: Je kürzer die Säule, desto höher der Ton.
+* Mikrowelle
+Auch im Ofen stehen Wellen, und an den Knoten wird das Essen nicht warm. Deshalb dreht sich der Teller. Halte ihn an und schmilz Schokolade: Der Abstand der heißen Stellen ist eine halbe Wellenlänge, etwa 6 cm.
+! Eine stehende Welle trägt keine Energie entlang der Saite.
+@ 273, 281, 285 | 33
+& Knoten und Bäuche
+| \Delta x = \frac{\lambda}{2} | zwischen benachbarten Knoten
+| \Delta x = \frac{\lambda}{4} | vom Knoten zum nächsten Bauch
+| s = 2A \cos kx \cdot \cos \omega t | Summe zweier entgegenlaufender Wellen
+& Saite
+| L = n \frac{\lambda}{2} | beide Enden sind fest, $n = 1, 2, 3 \ldots$
+| \nu_1 = \frac{v}{2L} = \frac{1}{2L}\sqrt{\frac{F}{\rho_\text{l}}} | Grundton
+| \nu_n = n \nu_1 | Obertöne
+& Beidseitig offene Pfeife
+| L = n \frac{\lambda}{2} | wie bei einer Saite
+| \nu_1 = \frac{v}{2L} | Grundton
+& Einseitig geschlossene Pfeife
+| L = (2n - 1) \frac{\lambda}{4} | $n = 1, 2, 3 \ldots$
+| \nu_1 = \frac{v}{4L} | Grundton
+~ Wie lang muss eine Orgelpfeife sein?
+: Der tiefste Orgelton hat etwa 16 Hz. Die Wellenlänge in Luft ist $\frac{340}{16} \approx 21\ \text{m}$.
+: Eine offene Pfeife muss eine halbe Welle fassen, über 10 m. Einer geschlossenen genügt ein Viertel, etwa 5,3 m. Deshalb macht man Basspfeifen in kleinen Orgeln geschlossen.
+~ Wie misst man die Schallgeschwindigkeit mit einer Flasche?
+: Halte eine Stimmgabel mit 340 Hz an ein hohes Gefäß und gieße langsam Wasser ein. Bei einer bestimmten Höhe der Luftsäule wird der Ton plötzlich lauter: Eine Viertelwelle passt hinein.
+: Ist die Säule 25 cm hoch, dann $\lambda = 4 \cdot 0,25 = 1\ \text{m}$, und $v = 1 \cdot 340 = 340\ \text{m}/\text{s}$.
+? Eine 0,65 m lange Saite klingt mit ihrem Grundton. Die Wellengeschwindigkeit darin ist 429 m/s. Finde die Frequenz.
+= 330 Hz
+> $\nu = \frac{v}{2L} = \frac{429}{2 \cdot 0,65} = 330\ \text{Hz}$
+? Der Abstand benachbarter Knoten ist 15 cm. Finde die Wellenlänge.
+= 30 cm
+> $\lambda = 2 \cdot 15 = 30\ \text{cm}$
+? Eine 1,2 m lange Saite schwingt mit drei Bäuchen. Finde die Wellenlänge.
+= 0,8 m
+> $\lambda = \frac{2L}{n} = \frac{2 \cdot 1,2}{3} = 0,8\ \text{m}$
+? Eine Saite wurde halbiert. Was geschah mit dem Grundton?
++ Die Frequenz wuchs auf das 2-Fache
+- Die Frequenz sank auf die Hälfte
+- Die Frequenz änderte sich nicht
+> $\nu = \frac{v}{2L}$: Je kürzer die Saite, desto höher der Ton. Der Ton liegt nun eine Oktave höher.
+? Eine 0,5 m lange Pfeife ist an einem Ende geschlossen. Finde die Frequenz des Grundtons. Die Schallgeschwindigkeit ist 340 m/s.
+= 170 Hz
+> $\nu = \frac{v}{4L} = \frac{340}{4 \cdot 0,5} = 170\ \text{Hz}$
+? Die Spannkraft einer Saite wurde auf das 1,44-Fache erhöht. Auf das Wievielfache wuchs die Frequenz?
+= 1,2
+> Die Wellengeschwindigkeit ist proportional zur Wurzel der Spannkraft: $\sqrt{1,44} = 1,2$. Die Länge ist gleich, daher wuchs auch die Frequenz auf das 1,2-Fache.
+
+# mechanical-waves/5 Reflexion und Brechung von Wellen
+An der Grenze zweier Medien teilt sich eine Welle: Ein Teil kehrt zurück, ein Teil geht weiter und ändert die Richtung. All das erklärt ein Prinzip.
+Huygenssches Prinzip: Jeder Punkt, den die Welle erreicht, wird selbst zur Quelle einer kleinen Welle. Die gemeinsame Front ist die Linie, die alle diese Wellen berührt.
+$ \alpha = \gamma | der Einfallswinkel ist gleich dem Reflexionswinkel
+$ \frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} | Brechungsgesetz; $\beta$ ist der Brechungswinkel
+Winkel misst man vom Lot auf die Grenze. Wo die Welle langsamer ist, liegt der Strahl näher am Lot.
+* Wie das huygenssche Prinzip arbeitet
+Zeichne eine Front und um ihre Punkte kleine Halbkreise vom Radius $vt$. Ziehe die Tangente, das ist die Front nach der Zeit $t$. Bei einer ebenen Welle bleibt sie eben, bei einer Kreiswelle wird sie ein größerer Kreis.
+* Warum die Winkel gleich sind
+Eine schräge Front berührt die Wand nicht auf einmal. Während der rechte Rand noch unterwegs ist, läuft vom linken schon die reflektierte Welle mit gleicher Geschwindigkeit. In derselben Zeit entstehen gleiche Wege, daher sind auch die Winkel gleich.
+* Warum eine Welle abbiegt
+Stell dir eine Kolonne vor, die schräg vom Asphalt in Sand läuft. Wer zuerst ankam, geht schon langsamer, die anderen noch nicht. Die Kolonne dreht sich. Ebenso dreht sich eine Wellenfront.
+* Was sich ändert und was nicht
+Die Frequenz ist auf beiden Seiten der Grenze gleich: Wellen können sich weder stauen noch verschwinden. Es ändert sich die Geschwindigkeit und mit ihr die Wellenlänge.
+$ \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} | die Wellenlänge ist größer, wo die Welle schneller ist
+* Totalreflexion
+Geht eine Welle dorthin, wo sie schneller ist, ist der Brechungswinkel größer als der Einfallswinkel. Ab einem bestimmten Winkel gibt es gar keine gebrochene Welle, und die ganze Energie kehrt zurück.
+$ \sin\alpha_0 = \frac{v_1}{v_2} | Grenzwinkel, $v_1 < v_2$
+* Warum es unter Wasser still ist
+Schall läuft in Wasser 4,4-mal so schnell wie in Luft. Schon über 13° wird Schall aus der Luft am Wasser vollständig reflektiert. Aber auch bei senkrechtem Einfall dringt nur ein Tausendstel der Energie ein.
+* Eine Welle kippt um
+Schicke einen Buckel an einem Seil entlang, das an der Wand befestigt ist. Zurück kommt er auf dem Kopf: Die Wand zieht das Seil in Gegenrichtung. Ist das Ende frei, kommt der Buckel nicht umgedreht zurück.
+* Streit um das Licht
+Newton hielt Licht für einen Teilchenstrom, und nach seiner Theorie müsste es in Wasser schneller werden. Huygens hielt Licht für eine Welle, die in Wasser langsamer wird. 1850 maß Foucault die Geschwindigkeit: Huygens hatte recht.
+! Den Winkel misst man nicht von der Oberfläche, sondern vom Lot auf sie. Läuft ein Strahl unter 30° zum Wasser, ist der Einfallswinkel 60°.
+@ 329, 331, 333 | 33
+& Reflexion
+| \alpha = \gamma | Strahlen und Lot liegen in einer Ebene
+| \theta = 2\alpha | Winkel zwischen einfallendem und reflektiertem Strahl
+& Brechung
+| \frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} | $v_1$ ist die Geschwindigkeit vor der Grenze, $v_2$ danach
+| \frac{\sin\alpha}{\sin\beta} = \frac{\lambda_1}{\lambda_2} | dasselbe über die Wellenlängen
+| \nu_1 = \nu_2 | die Frequenz ändert sich nicht
+& Totalreflexion
+| \sin\alpha_0 = \frac{v_1}{v_2} | Grenzwinkel; nur möglich, wenn $v_2 > v_1$
+& Huygenssches Prinzip
+| r = v t | Radius der kleinen Welle in der Zeit $t$
+~ Warum kommen Wellen fast gerade ans Ufer?
+: Weit draußen können Wellen schräg laufen. Am Ufer aber ist es flach, und dort ist die Welle langsamer. Der Rand, der zuerst ins Flache kam, bleibt zurück.
+: Die Front dreht sich allmählich entlang des Ufers. Deshalb laufen Wellen am Strand fast immer gerade auf dich zu.
+~ Wie findet man Erdöl mit einer Explosion?
+: Geologen schlagen auf den Boden und hören die Reflexionen der Schichten. Die Ankunftszeit gibt die Tiefe, die Winkel geben die Neigung der Schichten.
+: Schichten mit verschiedener Schallgeschwindigkeit brechen die Welle verschieden. Ein Computer setzt Tausende solcher Aufzeichnungen zu einer Karte des Untergrunds zusammen.
+? Eine Welle geht unter 30° aus einem Medium mit 4 m/s in eines mit 2 m/s über. Finde den Sinus des Brechungswinkels.
+= 0,25
+> $\sin\beta = \sin\alpha \cdot \frac{v_2}{v_1}$
+> $\sin\beta = 0,5 \cdot \frac{2}{4} = 0,25$
+? Der Strahl einer Welle läuft unter 25° zur Wandfläche. Wie groß ist der Reflexionswinkel in Grad?
+= 65
+> Den Einfallswinkel misst man vom Lot: $90 - 25 = 65$ Grad. Der Reflexionswinkel ist gleich groß.
+? Die Wellenlänge ist vor der Grenze 12 cm, danach 8 cm. Die Geschwindigkeit vor der Grenze ist 3 m/s. Finde die Geschwindigkeit danach.
+= 2 m/s
+> $v_2 = v_1 \frac{\lambda_2}{\lambda_1} = 3 \cdot \frac{8}{12} = 2\ \text{m}/\text{s}$
+? Was ändert sich nicht, wenn eine Welle die Grenze zweier Medien überquert?
++ Die Frequenz
+- Geschwindigkeit
+- Die Wellenlänge
+> So viele Wellenberge pro Sekunde zur Grenze kommen, so viele verlassen sie.
+? Eine Welle fällt unter 30° ein und wird unter 45° gebrochen. Wievielmal schneller ist sie im zweiten Medium? Runde auf Hundertstel.
+= 1,41
+> $\frac{v_2}{v_1} = \frac{\sin 45°}{\sin 30°} = \frac{0,707}{0,5} = 1,41$
+? Die Wellengeschwindigkeit ist im ersten Medium 1,5 km/s, im zweiten 3 km/s. Bei welchem Einfallswinkel beginnt die Totalreflexion? Gib die Antwort in Grad an.
+= 30
+> $\sin\alpha_0 = \frac{1,5}{3} = 0,5$, also $\alpha_0 = 30°$.
+
+# mechanical-waves/6 Beugung und Refraktion
+Wellen können um die Ecke gehen. Du hörst einen Menschen hinter der Hauswand, obwohl du ihn nicht siehst. Dieses Umlaufen von Hindernissen heißt Beugung.
+Beugung ist stark, wenn die Größe des Hindernisses oder Spalts nahe an der Wellenlänge liegt.
+$ \lambda \gtrsim d | Bedingung für merkliche Beugung; $d$ ist die Größe von Spalt oder Hindernis, m
+Eine Welle kann sich auch ohne Hindernisse krümmen, wenn sich ihre Geschwindigkeit von Ort zu Ort stetig ändert. Das ist Refraktion: Der Strahl biegt dorthin ab, wo die Welle langsamer ist.
+* Warum Schall um Ecken geht und Licht nicht
+Die Wellenlänge einer Stimme ist etwa ein Meter, wie eine Tür oder ein Baum. Die Wellenlänge des Lichts ist ein halber Mikrometer. Für Licht ist eine Tür riesig, und es läuft geradeaus. In einem haardünnen Spalt aber läuft auch Licht merklich auseinander.
+* Erklärung von Huygens
+Die Punkte der Front im Spalt senden selbst Kreiswellen aus. An den Rändern löscht sie niemand mehr aus, und die Welle breitet sich zur Seite aus. Je schmaler der Spalt, desto mehr gleicht er einer Punktquelle.
+* Ergänzung von Fresnel
+Augustin Fresnel fügte das Wichtigste hinzu: Die kleinen Wellen muss man nicht nur zeichnen, sondern mit ihren Phasen addieren. Dann sieht man, dass hinter dem Rand eines Hindernisses nicht nur Schatten ist, sondern starke und schwache Stellen wechseln.
+* Wie weit eine Welle auseinanderläuft
+Hinter einem Spalt der Breite $b$ läuft die Welle vor allem in dem Winkel, in dem die Ränder die Mitte noch nicht auslöschen. Je länger die Welle und je schmaler der Spalt, desto breiter dieser Fächer.
+$ \sin\varphi = \frac{\lambda}{b} | Grenze des mittleren Fächers, $b > \lambda$
+* Sommertag und Abend
+Tagsüber ist die Luft am Boden heiß, und Schall ist dort schneller. Die Strahlen biegen sich nach oben, und einen Freund auf dem Feld hört man schlecht. Abends ist es am Boden kälter, die Strahlen biegen sich nach unten, und Stimmen vom anderen Seeufer klingen nah.
+* Schallkanal im Ozean
+In etwa einem Kilometer Tiefe läuft Schall am langsamsten: Darüber ist das Wasser wärmer, darunter der Druck größer. Die Strahlen biegen immer wieder zu dieser Tiefe zurück. In diesem Kanal hört man Wale und Explosionen Tausende Kilometer weit.
+* Die Sonne, die nicht da ist
+Die Luft am Boden ist dichter, und Licht ist in ihr etwas langsamer. Die Strahlen biegen sich zur Erde, daher sehen wir die Sonne noch ein paar Minuten, nachdem sie schon untergegangen ist.
+* Luftspiegelung
+Über einer glühenden Straße ist die Luft heiß, und Licht ist dort schneller. Ein Strahl vom Himmel biegt sich nach oben und kommt von unten ins Auge. Es scheint, als läge eine Pfütze auf dem Asphalt, dabei ist es ein Stück Himmel.
+! Beugung und Refraktion sind nicht dasselbe. Bei der ersten lenkt der Rand eines Hindernisses die Welle ab, bei der zweiten die Änderung der Geschwindigkeit im Medium selbst.
+@ 338, 343, 348 | 33
+& Beugung
+| \lambda \gtrsim d | starkes Umlaufen
+| \lambda \ll d | die Welle läuft geradeaus, hinter dem Hindernis ist Schatten
+| \sin\varphi = \frac{\lambda}{b} | Rand des mittleren Fächers hinter einem Spalt der Breite $b$
+| r \approx \frac{b^2}{\lambda} | in diesem Abstand wird der Fächer merklich breiter als der Spalt
+& Refraktion
+| \frac{\sin\alpha}{v} = const | die Schichten sind parallel; $\alpha$ ist der Winkel zum Lot auf sie
+| v \approx 331 + 0,6 t_C | Schall in Luft, Temperatur in Grad Celsius
+& Die Wellenlänge
+| \lambda = \frac{v}{\nu} | mit ihr vergleicht man die Größe des Hindernisses
+~ Warum hört man Bass um die Ecke, hohe Töne aber nicht?
+: Die Wellenlänge eines Basses von 50 Hz ist $\frac{340}{50} = 6,8\ \text{m}$. Für sie ist ein Haus kein Hindernis. Ein Pfiff von 10 kHz hat eine Welle von nur 3,4 cm, und hinter der Ecke bleibt Schatten.
+: Deshalb hört man aus dem Nebenzimmer nur „bum-bum“, und einen Subwoofer kann man überall hinstellen: Die Richtung des Basses spürt das Ohr fast nicht.
+~ Kann man ein Atom in einem gewöhnlichen Mikroskop sehen?
+: Ein Atom ist 0,1 nm groß, eine Lichtwelle 500 nm, also fünftausendmal länger. Licht umfließt das Atom einfach und sagt nichts über es aus.
+: Man braucht eine Welle, die kürzer als der Gegenstand ist. Deshalb untersucht man Kristalle mit Röntgenstrahlen, und Atome sieht man im Elektronenmikroskop.
+? Eine Türöffnung ist 0,85 m breit. Bei welcher Frequenz ist die Schallwelle so lang wie die Öffnung breit? Die Schallgeschwindigkeit ist 340 m/s.
+= 400 Hz
+> $\nu = \frac{v}{\lambda} = \frac{340}{0,85} = 400\ \text{Hz}$
+> Tiefere Töne breiten sich hinter der Tür nach allen Seiten aus.
+? Eine Welle von 2 cm geht durch einen Spalt von 4 cm. Finde den Winkel, unter dem der Rand des mittleren Fächers liegt. Gib die Antwort in Grad an.
+= 30
+> $\sin\varphi = \frac{2}{4} = 0,5$, also $\varphi = 30°$.
+? Welcher Ton läuft besser um eine 20 cm dicke Säule herum?
++ 200 Hz
+- 5000 Hz
+- 15000 Hz
+> Die Wellenlänge bei 200 Hz ist 1,7 m, viel größer als die Säule.
+? Am Boden ist die Schallgeschwindigkeit 340 m/s, in der Höhe 330 m/s. Wohin biegt sich ein waagerechter Strahl?
++ Nach oben
+- Nach unten
+- Er läuft gerade
+> Der Strahl biegt dorthin ab, wo die Welle langsamer ist. Deshalb geht ferner Schall an heißen Tagen nach oben.
+? Schall tritt in eine warme Luftschicht ein: Die Geschwindigkeit wächst von 330 auf 340 m/s. Der Winkel zur Senkrechten war 60°. Finde den Sinus des neuen Winkels, runde auf Hundertstel.
+= 0,89
+> $\frac{\sin\alpha}{v}$ ändert sich nicht: $\sin\alpha_2 = 0,866 \cdot \frac{340}{330} = 0,89$.
+? Welche Ultraschallfrequenz braucht ein Delfin für eine Wellenlänge von 1 cm in Wasser? Die Schallgeschwindigkeit ist 1500 m/s. Gib die Antwort in Kilohertz an.
+= 150 kHz
+> $\nu = \frac{1500}{0,01} = 150000\ \text{Hz}$, also 150 kHz.
+
+# sound/1 Schallquellen
+< waves/mechanical-waves/1
+Schall entsteht, wenn etwas schwingt: eine Saite, die Membran eines Lautsprechers, Stimmbänder. Die Schwingungen verdichten und verdünnen die Luft, und die Welle erreicht das Ohr.
+$ 20\ \text{Hz} \le \nu \le 20000\ \text{Hz} | Frequenzen, die ein Mensch hört
+Mit dem Alter sinkt die obere Grenze. Hunde und Fledermäuse hören viel höhere Töne.
+Einen reinen Schall einer Frequenz nennt man Ton, eine Stimmgabel erzeugt ihn. Eine ungeordnete Mischung von Frequenzen ist Geräusch.
+Schall braucht ein Medium. Im leeren Raum breitet er sich nicht aus, daher ist es im Weltall still.
+* Verdichtungen und Verdünnungen
+Geht die Membran nach vorn, wird die Luft vor ihr verdichtet, geht sie zurück, verdünnt. Ein Luftteilchen verschiebt sich um weniger als eine Haaresbreite, aber der Stoß läuft weiter. Der Druck ändert sich dabei winzig: Selbst lauter Schall fügt dem Luftdruck weniger als ein Tausendstel hinzu.
+* Wie eine Stimme klingt
+Luft aus der Lunge lässt die Stimmbänder sich schließen und öffnen. Bei Männern 100- bis 150-mal pro Sekunde, bei Frauen und Kindern öfter. Mund und Nase wirken wie eine Pfeife: Indem du ihre Form änderst, machst du aus demselben Brummen ein „a“ oder „o“.
+* Stimmgabel
+Eine Stahlgabel auf einem Stiel gibt nach dem Anschlagen lange einen reinen Ton. Nach einer Stimmgabel mit 440 Hz stimmt man Instrumente. Stelle sie auf einen Holzkasten, und sie wird lauter: Die Luftsäule darin ist auf Resonanz abgestimmt.
+* Wozu eine Gitarre einen Körper hat
+Eine dünne Saite schneidet die Luft und stößt sie kaum an. Sie bringt die Decke zum Schwingen, und das große Brett bewegt viel Luft. Die Frequenz ist gleich, aber die Energie geht viel schneller in Schall über, daher ist der Ton lauter und kürzer.
+* Musik und Geräusch
+Bei einem musikalischen Klang wiederholen sich die Schwingungen, er hat eine Tonhöhe. Er besteht aus der Grundfrequenz und ihren Vielfachen. Ein Geräusch wie „sch-sch-sch“ enthält alle Frequenzen zugleich, und sein Ton lässt sich nicht benennen.
+* Wie das Ohr hört
+Das Trommelfell zittert mit der Luft, drei kleine Knöchelchen geben das Zittern weiter. Im Innenohr liegt die gewundene Schnecke: Jeder ihrer Abschnitte antwortet auf seine Frequenz. Das Ohr zerlegt Schall selbst in Harmonische.
+* Längen hörbarer Wellen
+Der tiefste Ton hat in Luft eine Welle von 17 m, wie ein fünfstöckiges Haus. Der höchste 17 mm, wie ein Fingernagel. Deshalb brummen große Instrumente, und kleine piepsen.
+! Nicht jede Schwingung hören wir. Das Pendel einer Uhr schwingt lautlos: Seine Frequenz ist zu klein, man hört nur das Klicken des Uhrwerks.
+@ 292, 294, 296 | 33
+& Frequenzen
+| \nu < 20\ \text{Hz} | Infraschall; die Grenze setzt man manchmal bei 16 Hz
+| 20\ \text{Hz} \le \nu \le 20 000\ \text{Hz} | hörbarer Schall
+| \nu > 20 000\ \text{Hz} | Ultraschall
+& Quelle
+| \nu = \frac{N}{t} | die Schallfrequenz ist gleich der Schwingungsfrequenz der Quelle
+| T = \frac{1}{\nu} | Umlaufzeit
+& Musikalischer Klang
+| \nu_n = n \nu_1 | Harmonische, $n = 1, 2, 3 \ldots$
+| \nu_2 = 2\nu_1 | eine Oktave höher
+& Welle in Luft
+| \lambda = \frac{v}{\nu} | von 17 mm bis 17 m
+~ Warum erkennst du deine Stimme auf einer Aufnahme nicht?
+: Gewöhnlich hörst du dich auf zwei Wegen: durch die Luft und durch die Schädelknochen. Knochen leiten tiefe Töne gut, und die Stimme wirkt voller.
+: Ein Mikrofon fängt nur auf, was durch die Luft kommt. Genau so hören dich die anderen immer.
+~ Warum summt eine Fliege, während ein Schmetterling leise fliegt?
+: Eine Fliege schlägt etwa 200-mal pro Sekunde mit den Flügeln, das ist hörbarer Schall. Ein Schmetterling etwa 10-mal, das ist Infraschall.
+: Die Luft schwingt in beiden Fällen, aber das Ohr bemerkt nur Frequenzen über 20 Hz.
+? Eine Mücke schlägt 600-mal pro Sekunde mit den Flügeln, eine Hummel 220-mal. Wievielmal größer ist die Periode der Hummel? Runde auf Zehntel.
+= 2,7
+> Die Periode ist der Kehrwert der Frequenz: $\frac{600}{220} = 2,7$.
+? Eine Saite machte in 2 s 880 Schwingungen. Finde die Schallfrequenz.
+= 440 Hz
+> $\nu = \frac{880}{2} = 440\ \text{Hz}$
+? Wie groß ist die Periode eines Schalls von 500 Hz? Gib die Antwort in Millisekunden an.
+= 2 ms
+> $T = \frac{1000}{500} = 2\ \text{ms}$
+? Unter einer Glasglocke wurde die Luft abgepumpt, darin läuft eine Klingel. Was hört man?
++ Der Schall ist fast verschwunden
+- Der Schall wurde lauter
+- Der Schall wurde höher
+> Ohne Luft kann nichts die Schwingungen weitergeben.
+? Eine Scheibe mit 40 Zähnen dreht sich und streift einen Karton. Er klingt mit 600 Hz. Wie viele Umdrehungen pro Sekunde macht die Scheibe?
+= 15
+> Bei einer Umdrehung bekommt der Karton 40 Schläge: $\frac{600}{40} = 15$ Umdrehungen pro Sekunde.
+? Der Grundton einer Saite ist 150 Hz. Finde die Frequenz ihrer vierten Harmonischen.
+= 600 Hz
+> $\nu_4 = 4 \cdot 150 = 600\ \text{Hz}$
+
+# sound/2 Schallgeschwindigkeit
+Schall läuft mit endlicher Geschwindigkeit. In Luft bei 20 °C sind es etwa 340 m/s, in Wasser etwa 1500 m/s, in Stahl ungefähr 5000 m/s.
+$ v = \lambda \nu | Zusammenhang der Geschwindigkeit mit Wellenlänge und Frequenz
+In Festkörpern sind die Teilchen stärker verbunden, daher ist Schall dort schneller. In warmer Luft ist er schneller als in kalter: Jedes Grad bringt etwa 0,6 m/s mehr.
+Fliegt ein Flugzeug schneller als der Schall, überholt es seine eigenen Wellen. Sie addieren sich zu einer Stoßwelle, die man am Boden als Knall hört.
+$ M = \frac{v}{v_{\text{S}}} | Mach-Zahl: wievielmal schneller als der Schall ein Körper ist
+* Wovon die Geschwindigkeit abhängt
+Zwei Eigenschaften streiten: Elastizität macht die Welle schneller, Dichte langsamer. Wasser ist 800-mal dichter als Luft, lässt sich aber 15-tausendmal schwerer zusammendrücken. Deshalb ist Schall in Wasser schneller.
+$ v = \sqrt{\frac{K}{\rho}} | $K$ ist der Kompressionsmodul, Pa; für Flüssigkeiten
+* Schall in einem Gas
+Die Moleküle tragen den Stoß selbst weiter, daher bewegt sich Schall fast mit ihrer Geschwindigkeit. Je heißer das Gas und je leichter die Moleküle, desto schneller ist er. Vom Druck hängt sie nicht ab: Im verdichteten Gas wachsen Elastizität und Dichte zugleich.
+$ v = \sqrt{\frac{\gamma R T}{M}} | $\gamma$ ist der Adiabatenexponent, für Luft 1,4; $M$ die molare Masse
+* Newtons Fehler
+Newton nahm an, dass sich die Lufttemperatur in der Welle nicht ändert, und erhielt 280 m/s statt 340. Laplace verstand: Die Verdichtung läuft so schnell, dass sich das Gas erwärmt. Diese Korrektur ergab den Faktor $\gamma$.
+* Stimme nach Helium
+In Helium ist Schall fast dreimal so schnell. Die Stimmbänder zittern mit derselben Frequenz, aber der Mund verstärkt nun höhere Harmonische. Die Stimme klingt wie im Zeichentrickfilm. Helium zu atmen ist gefährlich: Es enthält keinen Sauerstoff.
+* Wie weit das Gewitter ist
+Licht kommt sofort, Schall verspätet. Zähle die Sekunden zwischen Blitz und Donner und teile durch drei: Du erhältst Kilometer. Vergingen 6 Sekunden, schlug der Blitz zwei Kilometer entfernt ein.
+* Kegel hinter dem Flugzeug
+Jeder Punkt des Wegs sendet seine Welle aus. Das Flugzeug überholt sie, und alle berühren einen Kegel. Der Kegel läuft über den Boden, und jeder hört den Knall einmal, wenn der Rand vorbeizieht.
+$ \sin\alpha = \frac{v_{\text{S}}}{v} = \frac{1}{M} | $\alpha$ ist der halbe Öffnungswinkel des Kegels
+* Peitschenknall
+Die Spitze einer Peitsche ist schneller als der Schall, und der Knall ist eine kleine Stoßwelle. Auch eine Kugel zieht einen Kegel hinter sich her: Zuerst hört man den Knall der Kugel, dann den Schuss.
+! Die Schallgeschwindigkeit hängt nicht von der Lautstärke und kaum von der Frequenz ab. Sonst klänge ein fernes Orchester durcheinander.
+@ 249, 253, 255 | 33
+& Geschwindigkeit
+| v = \lambda \nu | Geschwindigkeit, Wellenlänge und Frequenz
+| v \approx 331 + 0,6 t_C | Luft; $t_C$ ist die Temperatur in Grad Celsius, $v$ in m/s
+& Über die Eigenschaften des Stoffs
+| v = \sqrt{\frac{\gamma R T}{M}} | Gas, $T$ in Kelvin
+| v = \sqrt{\frac{K}{\rho}} | Flüssigkeit
+| v = \sqrt{\frac{E}{\rho}} | dünner Stab
+| \frac{v_1}{v_2} = \sqrt{\frac{T_1}{T_2}} | ein Gas bei verschiedenen Temperaturen
+& Bewegung schneller als der Schall
+| M = \frac{v}{v_{\text{S}}} | Mach-Zahl
+| \sin \alpha = \frac{v_{\text{S}}}{v} | halber Winkel des Stoßwellenkegels
+| t = \frac{h}{v_{\text{S}}} \cos\alpha | nach welcher Zeit man ein Flugzeug hört, das in der Höhe $h$ über den Kopf flog
+& Entfernung zum Gewitter
+| s = v_{\text{S}} t | $t$ ist die Zeit zwischen Blitz und Donner
+~ Wie groß ist die Schallgeschwindigkeit bei Zimmertemperatur?
+: Setze $T = 293\ \text{K}$ und $M = 0,029\ \text{kg}/\text{mol}$ in die Formel ein: $v = \sqrt{\frac{1,4 \cdot 8,31 \cdot 293}{0,029}} \approx 343\ \text{m}/\text{s}$.
+: Bei Frost von $-20$ °C ergeben sich etwa 319 m/s. Im Winter ist Schall fast 10 % langsamer als im Sommer.
+~ Wie findet man aus zwei Schallsignalen die Entfernung einer Explosion?
+: Die Explosion geschah an der Wasseroberfläche. Im Wasser läuft Schall mit 1500 m/s, in Luft mit 340 m/s. Der Weg ist gleich, daher $s\left(\frac{1}{340} - \frac{1}{1500}\right) = \Delta t$.
+: Kam der zweite Schall 5 s später, dann $s = 5 \cdot \frac{340 \cdot 1500}{1500 - 340} \approx 2200\ \text{m}$.
+? Man schlug mit einem Hammer auf eine Schiene. In 1700 m Entfernung hörte man den Schall zweimal: durch Stahl und durch Luft. Finde den Zeitabstand bei Geschwindigkeiten von 5000 und 340 m/s.
+= 4,66 s
+> Durch Luft: $t_1 = \frac{1700}{340} = 5\ \text{s}$.
+> Durch Stahl: $t_2 = \frac{1700}{5000} = 0,34\ \text{s}$.
+> $\Delta t = 5 - 0,34 = 4,66\ \text{s}$
+? Finde die Wellenlänge eines Schalls von 170 Hz in Luft. Die Geschwindigkeit ist 340 m/s.
+= 2 m
+> $\lambda = \frac{340}{170} = 2\ \text{m}$
+? Ein Flugzeug fliegt mit 680 m/s. Finde die Mach-Zahl, wenn die Schallgeschwindigkeit 340 m/s ist.
+= 2
+> $M = \frac{680}{340} = 2$
+? Wo breitet sich Schall am schnellsten aus?
++ In Stahl
+- In Wasser
+- In Luft
+> Je stärker die Teilchen verbunden sind, desto schneller wird ein Stoß weitergegeben.
+? Ein Flugzeug fliegt mit doppelter Schallgeschwindigkeit in 6,8 km Höhe. Wie viele Sekunden nach dem Überflug hörst du es? Die Schallgeschwindigkeit ist 340 m/s, runde auf Zehntel.
+= 17,3 s
+> $\sin\alpha = \frac{1}{2}$, daher $\cos\alpha = 0,866$.
+> $t = \frac{6800}{340} \cdot 0,866 = 17,3\ \text{s}$
+? Ein Gewehr schoss senkrecht nach oben. Kugel und Schall erreichten gleichzeitig 510 m Höhe. Finde die Anfangsgeschwindigkeit der Kugel. Schallgeschwindigkeit 340 m/s, $g = 10\ \text{m}/\text{s}^2$, die Luft stört nicht.
+= 347,5 m/s
+> Zeit des Schalls: $t = \frac{510}{340} = 1,5\ \text{s}$.
+> $510 = v_0 \cdot 1,5 - \frac{10 \cdot 1,5^2}{2}$
+> $v_0 = \frac{510 + 11,25}{1,5} = 347,5\ \text{m}/\text{s}$
+
+# sound/3 Lautstärke und Tonhöhe
+Die Tonhöhe hängt von der Frequenz ab: Je größer sie ist, desto höher der Ton. Die Lautstärke hängt vor allem von der Amplitude ab: Je stärker die Schwingungen, desto lauter.
+Stimmen und Instrumente unterscheiden sich in der Klangfarbe. Denselben Ton färben Geige und Flöte mit verschiedenen Obertönen.
+Lautstärke misst man in Dezibel. Je 10 dB bedeuten die 10-fache Schallleistung.
+$ L = 10 \lg \frac{I}{I_0} | $L$ ist der Schallpegel, dB; $I$ die Intensität; $I_0 = 10^{-12}\ \text{W}/\text{m}^2$ die Hörschwelle
+Flüstern hat etwa 30 dB, ein Gespräch 60 dB, ein Konzert 110 dB. Dauerlärm über 85 dB schadet dem Gehör.
+* Töne und Frequenzen
+Eine Oktave ist eine Verdopplung der Frequenz. Man teilt sie in 12 Halbtöne, und jeder ist um denselben Faktor höher als der vorige, etwa 1,06. Deshalb rücken die Bünde einer Gitarre zum Körper hin zusammen.
+$ q = \sqrt[12]{2} \approx 1,06 | Frequenzverhältnis benachbarter Halbtöne
+* Woran man die Klangfarbe hört
+Die Klangfarbe ist ein Satz von Harmonischen und ihre Stärke. Aber nicht nur: Wichtig ist, wie ein Ton beginnt und verklingt. Spiele eine Klavieraufnahme rückwärts ab: Die Harmonischen sind gleich, das Instrument erkennt man nicht.
+* Der erstaunliche Bereich des Ohrs
+Der leiseste und der lauteste Schall, den das Ohr aushält, unterscheiden sich um das Tausendmilliardenfache. Stell dir eine Waage vor, die ein Staubkorn und einen Zug wiegt.
+* Wozu man Logarithmen braucht
+Das Ohr bemerkt nicht den Unterschied, sondern das Verhältnis. Ein 10-facher Zuwachs wirkt wie ein gleicher Schritt, ob du beim Flüstern oder beim Schreien beginnst. Deshalb ist die Skala logarithmisch: Aus Multiplikation wird Addition.
+* Lautstärkeleiter
+Blätterrauschen 10 dB, ein stilles Zimmer 30, ein Gespräch 60, eine belebte Straße 80, ein Konzert 110, ein startendes Flugzeug in der Nähe 130. Bei 120–130 dB beginnt der Schmerz.
+* Weiter weg ist leiser
+Bei einer kleinen Quelle sinkt die Intensität mit dem Quadrat des Abstands. Gehst du doppelt so weit weg, sinkt der Pegel um 6 dB. Zehnmal so weit, um 20 dB.
+$ \Delta L = 20 \lg \frac{r_2}{r_1} | um wie viele Dezibel der Schall leiser wurde
+* Dezibel sind nicht die ganze Lautstärke
+Das Ohr hört am besten von 1 bis 4 kHz, dort schreit ein Baby und klingelt ein Wecker. Ein Bass derselben Intensität wirkt leiser. Deshalb verliert Musik bei kleiner Lautstärke die Tiefen.
+* Schütze dein Gehör
+Die Haarzellen des Ohrs wachsen nicht nach. Bei 85 dB sind etwa 8 Stunden am Tag ungefährlich, bei 100 dB nur 15 Minuten. Kopfhörer in voller Lautstärke erreichen leicht 100 dB.
+! Pegel in Dezibel addiert man nicht direkt: Zwei Quellen mit je 60 dB ergeben zusammen etwa 63 dB und nicht 120.
+@ 295, 297, 300 | 33
+& Intensität
+| I = \frac{P}{S} | Schallleistung pro Flächeneinheit, W/m²
+| I = \frac{P}{4 \pi r^2} | Schall breitet sich von der Quelle nach allen Seiten aus
+& Stufe
+| L = 10 \lg \frac{I}{I_0} | Schallpegel, dB
+| I = I_0 \cdot 10^{L/10} | Intensität aus dem Pegel
+| \Delta L = 10 \lg \frac{I_2}{I_1} | Unterschied zweier Pegel
+| I_2 = 2 I_1: \quad \Delta L \approx 3\ \text{dB} | die Intensität verdoppelte sich
+| I_2 = 10 I_1: \quad \Delta L = 10\ \text{dB} | die Intensität wuchs auf das Zehnfache
+& Abstand
+| \Delta L = 20 \lg \frac{r_2}{r_1} | kleine Quelle im Freien
+| r_2 = 2 r_1: \quad \Delta L \approx 6\ \text{dB} | doppelt so weit
+& Tonhöhe
+| \nu_2 = 2 \nu_1 | der Ton liegt eine Oktave höher
+| \nu_2 = 2^{n/12} \nu_1 | der Ton liegt $n$ Halbtöne höher
+~ Um wie viel lauter sind zehn Geigen als eine?
+: Zehn gleiche Geigen geben die 10-fache Intensität. Der Pegel wächst um 10 dB: von 70 auf 80.
+: Für das Ohr ist das etwa doppelt so laut und nicht zehnmal. Deshalb braucht ein Orchester so viele Geigen.
+~ Wie viel Watt stecken in lautem Schall?
+: Bei 100 dB ist die Intensität $10^{-12} \cdot 10^{10} = 0,01\ \text{W}/\text{m}^2$. Im Abstand 2 m vom Lautsprecher ist die Kugelfläche $4\pi \cdot 4 \approx 50\ \text{m}^2$.
+: Der ganze Schall trägt etwa ein halbes Watt. Der Lautsprecher nimmt aus dem Netz viele Male mehr auf: Fast die ganze Energie erwärmt seine Spule.
+? Ein Schallpegel wuchs von 40 auf 70 dB. Auf das Wievielfache wuchs die Intensität?
+= 1000
+> Ein Unterschied von $70 - 40 = 30$ dB ist dreimal 10 dB.
+> $10^3 = 1000$
+? Die Schallintensität wuchs auf das 100-Fache. Um wie viele Dezibel wuchs der Pegel?
+= 20 dB
+> Das 10-Fache gibt 10 dB, und $100 = 10^2$: Wir erhalten $2 \cdot 10 = 20\ \text{dB}$.
+? Ein Ton eine Oktave höher hat die doppelte Frequenz. Welche Frequenz hat ein Ton zwei Oktaven über 220 Hz?
+= 880 Hz
+> $220 \cdot 2^2 = 880\ \text{Hz}$
+? Eine Saite wurde stärker angeschlagen. Was änderte sich?
++ Lautstärke
+- Tonhöhe
+- Schallgeschwindigkeit
+> Die Amplitude wuchs, die Frequenz der Saite blieb gleich.
+? Die Schallintensität ist $10^{-6}$ W/m². Finde den Pegel in Dezibel.
+= 60 dB
+> $\frac{I}{I_0} = \frac{10^{-6}}{10^{-12}} = 10^6$
+> $L = 10 \cdot 6 = 60\ \text{dB}$
+? Einen Meter von einem Motorrad ist der Schallpegel 90 dB. Wie groß ist er im Freien in 10 Metern?
+= 70 dB
+> Die Intensität sank um den Faktor $10^2 = 100$, das sind $20$ dB.
+> $90 - 20 = 70\ \text{dB}$
+
+# sound/4 Echo
+Schall wird von Wänden, Felsen und Wald reflektiert. Kommt die Reflexion merklich später als der Schall selbst, hören wir ein Echo.
+$ s = \frac{v t}{2} | Abstand zum Hindernis; $t$ ist die Zeit zwischen Schall und Echo, s
+Man teilt durch zwei, weil der Schall hin- und zurückläuft.
+Das Ohr unterscheidet zwei Laute, wenn mehr als 0,1 s dazwischenliegen. In einem kleinen Zimmer kommen die Reflexionen früher und verschmelzen mit dem Schall. Polstermöbel und Vorhänge schlucken sie, daher hallt ein leeres Zimmer.
+Ebenso arbeiten das Echolot eines Schiffs und eine jagende Fledermaus.
+* Woran Schall reflektiert wird
+An jeder Grenze, an der sich Dichte und Schallgeschwindigkeit ändern. Je schärfer der Unterschied, desto stärker die Reflexion. Von Beton kommt fast die ganze Energie zurück, von einem Vorhang weniger als die Hälfte.
+* Ein hallender Saal
+In einem großen Saal gibt es Tausende Reflexionen, und sie klingen nicht sofort ab. Die Zeit, in der der Schall um 60 dB schwächer wird, heißt Nachhallzeit. Für Sprache ist etwa eine Sekunde gut, für ein Orchester zwei, in einem Dom können es acht sein.
+* Der Ort, an dem man flüstert
+Unter einer elliptischen Kuppel hört man Flüstern von einem Punkt an einem anderen, Dutzende Meter weiter. Alle Strahlen aus einem Brennpunkt der Ellipse sammeln sich nach der Reflexion im zweiten und kommen gleichzeitig an.
+* Echolot
+Ein Gerät am Schiffsboden sendet ein Klicken und wartet. Die Rücklaufzeit gibt die Tiefe, ein schwaches frühes Echo einen Fischschwarm. Ein Fächer aus Hunderten solcher Strahlen zeichnet eine Karte des Meeresbodens.
+* Jagd im Dunkeln
+Eine Fledermaus piepst 10-mal pro Sekunde, nahe der Beute bis zu 200-mal. Aus der Verzögerung erkennt sie den Abstand, aus dem Unterschied zwischen den Ohren die Richtung. Das Gehirn braucht dafür Sekundenbruchteile.
+* Echo von einem fliegenden Gegenstand
+Bewegen sich Hindernis oder Quelle, sind Hin- und Rückweg verschieden. Statt einer Geschwindigkeit steht in der Formel eine Summe: Schall und Körper nähern sich an.
+$ s = \frac{(v + u)t}{2} | $u$ ist die Geschwindigkeit, mit der du zum Hindernis fährst
+* Der stille Raum
+Die Wände eines schalltoten Raums sind mit Keilen aus porösem Material bedeckt. Der Schall gerät dazwischen und verliert sich in den Poren. Drinnen hört man das eigene Herz, und vielen wird es schnell unheimlich.
+! Vergiss die Zwei nicht: In der Zeit $t$ legt der Schall den doppelten Abstand zurück.
+@ 329, 331 | 33
+& Abstand
+| s = \frac{v t}{2} | der Schall läuft hin und zurück
+| t = \frac{2 s}{v} | nach welcher Zeit das Echo zurückkommt
+| s_{min} = \frac{v \cdot 0,1\ \text{s}}{2} \approx 17\ \text{m} | näher als das verschmilzt das Echo mit dem Schall
+& Bewegung zum Hindernis
+| s = \frac{(v + u) t}{2} | $u$ ist die Annäherungsgeschwindigkeit, $s$ der Abstand beim Signal
+| s = \frac{(v - u) t}{2} | dasselbe, wenn du dich entfernst
+& Zwei Reflexionen
+| \Delta s = \frac{v \Delta t}{2} | Abstand zwischen Fisch und Grund; $\Delta t$ ist die Zeit zwischen beiden Echos
+~ Wie weit sind zwei Felsen voneinander entfernt, wenn du zwischen ihnen stehst?
+: Du hast in die Hände geklatscht. Das erste Echo kam nach 1 s, das zweite nach 1,6 s. Zum nahen Felsen sind es $\frac{340 \cdot 1}{2} = 170\ \text{m}$, zum fernen $\frac{340 \cdot 1,6}{2} = 272\ \text{m}$.
+: Zwischen den Felsen liegen $170 + 272 = 442\ \text{m}$. Danach kommt noch ein Schall, nach 2,6 s: Er wurde an beiden Felsen reflektiert.
+~ Warum wiederholt ein Echo nur das Ende eines Worts?
+: Eine Silbe dauert etwa 0,2 s. Während du das Wort zu Ende sprichst, erklingt das Echo des Anfangs schon, aber deine Stimme ist lauter und übertönt es.
+: Um ein ganzes Wort von einer halben Sekunde zu hören, muss der Fels mindestens $\frac{340 \cdot 0,5}{2} = 85\ \text{m}$ entfernt sein.
+? Ein Wanderer rief und hörte nach 1,5 s das Echo. Finde den Abstand zum Felsen. Die Schallgeschwindigkeit ist 340 m/s.
+= 255 m
+> $s = \frac{340 \cdot 1,5}{2} = 255\ \text{m}$
+? Ein Echolot empfing das Signal nach 0,4 s. Finde die Meerestiefe. Die Schallgeschwindigkeit in Wasser ist 1500 m/s.
+= 300 m
+> $s = \frac{1500 \cdot 0,4}{2} = 300\ \text{m}$
+? In welchem kleinsten Abstand von einer Wand hört man ein Echo, wenn 0,1 s Verzögerung nötig ist? Die Schallgeschwindigkeit ist 340 m/s.
+= 17 m
+> $s = \frac{340 \cdot 0,1}{2} = 17\ \text{m}$
+? Warum hallt ein leeres Zimmer, ein möbliertes aber nicht?
++ Möbel schlucken Schall
+- Möbel geben eigenen Schall ab
+- Es gibt weniger Luft
+> Weiche Flächen nehmen den Wellen Energie, und es gibt weniger Reflexionen.
+? Das Echo eines Fischschwarms kam 0,3 s früher als das vom Grund. Wie viele Meter über dem Grund ist der Schwarm? Die Schallgeschwindigkeit in Wasser ist 1500 m/s.
+= 225 m
+> $\Delta s = \frac{1500 \cdot 0,3}{2} = 225\ \text{m}$
+? Ein Auto fährt mit 20 m/s auf einen Felsen zu und hupt. Das Echo kam nach 2 s zurück. Wie weit war der Fels beim Signal entfernt? Die Schallgeschwindigkeit ist 340 m/s.
+= 360 m
+> Schall und Auto legten zusammen den doppelten Abstand zurück: $2s = (340 + 20) \cdot 2 = 720\ \text{m}$.
+> $s = 360\ \text{m}$
+
+# sound/5 Ultraschall und Infraschall
+Schall über 20 kHz heißt Ultraschall, unter 20 Hz Infraschall. Menschen hören ihn nicht.
+$ \lambda = \frac{v}{\nu} | je höher die Frequenz, desto kürzer die Welle
+Kurze Ultraschallwellen werden sogar von kleinen Gegenständen reflektiert. Deshalb untersucht man damit Organe, sucht Risse in Metall, und Fledermäuse und Delfine jagen damit.
+Infraschall entsteht bei Erdbeben, Stürmen und Explosionen. Er wird wenig geschluckt und läuft Tausende Kilometer weit. Elefanten und Wale verständigen sich damit.
+* Woher Ultraschall kommt
+Manche Kristalle ziehen sich unter Wechselspannung zusammen und dehnen sich aus. Das ist der umgekehrte Piezoeffekt. Derselbe Kristall fängt auch das Echo auf: Beim Zusammendrücken entsteht an ihm eine Spannung.
+* Wie Ultraschalluntersuchung sieht
+Ein Schallkopf sendet einen kurzen Impuls und hört die Reflexionen an Gewebegrenzen. Die Zeit gibt die Tiefe, die Stärke des Echos die Helligkeit eines Punkts. Tausende Punkte ergeben ein Bild, viele Male pro Sekunde.
+* Wozu man Gel braucht
+Zwischen Schallkopf und Haut ist immer Luft. An der Grenze von Luft und Körper werden 99,9 % des Schalls reflektiert, und fast nichts dringt ein. Gel verdrängt die Luft, ohne es bliebe der Bildschirm dunkel.
+* Flach oder tief
+Eine hohe Frequenz gibt ein scharfes Bild, wird aber schnell geschluckt. Für die Schilddrüse nimmt man 10 MHz, für die Leber etwa 3 MHz. Der Arzt wählt immer zwischen Schärfe und Tiefe.
+* Starker Ultraschall
+Starker Ultraschall erzeugt im Wasser Bläschen, die sofort zusammenfallen. Das ist Kavitation. Damit reinigt man Brillen und Uhrenteile, und ein gebündelter Impuls zertrümmert Nierensteine ohne Schnitt.
+* Schienenprüfung
+Ein Prüfwagen fährt und strahlt Ultraschall in die Schiene. Ist innen ein Riss, kommt das Echo früher als vom Schienenfuß. So findet man den Fehler, solange die Schiene noch ganz ist.
+* Stimme des Sturms
+Der Infraschall eines Sturms läuft in Wasser und Luft schneller als der Sturm selbst. Quallen spüren ihn und verlassen das Ufer Stunden vor dem Unwetter. Mit Infraschallstationen in aller Welt überwacht man auch Kernwaffentests.
+! Eine Welle läuft um Gegenstände herum, die kleiner als ihre Länge sind. Um ein kleines Detail zu sehen, braucht man eine hohe Frequenz.
+@ 293, 313 | 33
+& Die Wellenlänge
+| \lambda = \frac{v}{\nu} | je höher die Frequenz, desto kürzer die Welle
+| d_{min} \sim \lambda | das Gerät unterscheidet Details nicht kleiner als die Wellenlänge
+& Tiefenmesser
+| h = \frac{v t}{2} | Tiefe; in Wasser $v \approx 1500\ \text{m}/\text{s}$
+| t = \frac{2h}{v} | wann das Echo eines Fehlers in der Tiefe $h$ zurückkommt
+& Grenzen des Gehörs
+| \nu < 20\ \text{Hz} | Infraschall: Elefanten, Wale, Stürme
+| \nu > 20\ \text{kHz} | Ultraschall: Fledermäuse, Delfine, Untersuchungen
+& Impuls
+| N = \nu \tau | Zahl der Schwingungen in einem Impuls der Dauer $\tau$
+| l = v \tau | Länge des Impulses im Medium
+~ Wie kleine Details sieht eine Ultraschalluntersuchung?
+: Bei 3 MHz ist die Welle im Gewebe $\frac{1500}{3 \cdot 10^6} = 0,5\ \text{mm}$. Kleinere Details verschmelzen.
+: Um die Hornhaut des Auges zu betrachten, nimmt man 50 MHz, und die Welle ist nur 0,03 mm lang. Solcher Schall dringt aber nur wenige Millimeter ein.
+~ In welcher Zeit zeichnet ein Ultraschallgerät eine Linie?
+: Blickt man 15 cm tief, läuft der Impuls hin und zurück: $t = \frac{2 \cdot 0,15}{1500} = 0,2\ \text{ms}$.
+: Ein Bild aus 200 Linien braucht 40 ms. Das ergibt 25 Bilder pro Sekunde, wie im Kino, daher bewegt sich das Herz auf dem Bildschirm fließend.
+? Ein Ultraschallgerät arbeitet mit 3 MHz. Finde die Wellenlänge im Gewebe bei 1500 m/s. Gib die Antwort in Millimetern an.
+= 0,5 mm
+> $\lambda = \frac{1500}{3 \cdot 10^6} = 0,0005\ \text{m}$
+> Das sind $0,0005 \cdot 1000 = 0,5\ \text{mm}$.
+? Eine Fledermaus sendet Ultraschall von 68 kHz aus. Finde die Wellenlänge in Luft in Millimetern. Die Geschwindigkeit ist 340 m/s.
+= 5 mm
+> $\lambda = \frac{340 \cdot 1000}{68000} = 5\ \text{mm}$
+? Infraschall von 10 Hz läuft in Luft mit 340 m/s. Finde die Wellenlänge.
+= 34 m
+> $\lambda = \frac{340}{10} = 34\ \text{m}$
+? Warum nimmt man für Untersuchungen Ultraschall und keinen gewöhnlichen Schall?
++ Eine kurze Welle zeigt kleine Details
+- Er ist lauter
+- Er dringt nicht in den Körper ein
+> Die Wellenlänge gewöhnlichen Schalls ist zu groß, sie läuft um die Organe herum.
+? Ultraschall in einer Stahlschiene wurde an einem Riss reflektiert und kam nach 40 µs zurück. Die Schallgeschwindigkeit in Stahl ist 6000 m/s. In welcher Tiefe ist der Riss? Gib die Antwort in Zentimetern an.
+= 12 cm
+> $h = \frac{vt}{2} = \frac{6000 \cdot 40 \cdot 10^{-6}}{2} = 0,12\ \text{m}$, also 12 cm.
+? Der Impuls einer Fledermaus dauert 2 ms bei 50 kHz. Wie viele Schwingungen enthält er?
+= 100
+> $N = \nu\tau = 50000 \cdot 0,002 = 100$
+
+# sound/6 Dopplereffekt
+< waves/mechanical-waves/2
+Ein Krankenwagen fährt auf dich zu, und die Sirene klingt höher. Er fährt vorbei, und der Ton wird sofort tiefer. Die Sirene änderte sich nicht, nur die Bewegung. Das ist der Doppler-Effekt.
+$ \nu = \nu_0 \frac{v + u_\text{E}}{v - u_\text{Q}} | $v$ ist die Schallgeschwindigkeit; $u_\text{E}$ die Geschwindigkeit des Empfängers zur Quelle; $u_\text{Q}$ die der Quelle zum Empfänger
+Bei Annäherung wächst die Frequenz, beim Entfernen sinkt sie. Entfernt sich Quelle oder Empfänger, nimmt man die Geschwindigkeit mit anderem Vorzeichen.
+* Die Quelle bewegt sich
+Das Auto holt seine eigenen Wellen ein, und die Berge vor ihm rücken zusammen. Die Wellenlänge ist kürzer, die Frequenz höher. Dahinter sind die Berge gedehnt, und der Ton ist tiefer.
+$ \lambda = \frac{v - u_\text{Q}}{\nu_0} | Wellenlänge vor einer bewegten Quelle
+* Der Hörer bewegt sich
+Die Wellenlänge in der Luft bleibt gleich, aber du läufst den Bergen entgegen und triffst sie öfter. Deshalb gehen Quelle und Empfänger verschieden in die Formel ein.
+* Wer als ruhend gilt
+Beim Schall zählt die Bewegung relativ zur Luft. Laufe mit Schallgeschwindigkeit auf eine Sirene zu, und die Frequenz verdoppelt sich. Fliegt aber eine Sirene so schnell auf dich zu, addieren sich die Wellen zu einem Schlag.
+* Warum der Ton plötzlich fällt
+Solange das Auto weit weg ist, fährt es gerade auf dich zu, und die Frequenz ist fast konstant. Sie ändert sich in den Sekunden, in denen es vorbeifährt. Je näher du stehst, desto schärfer der Sprung.
+* Versuch mit Trompetern
+Christian Doppler beschrieb den Effekt 1842. Drei Jahre später prüfte man ihn auf der Eisenbahn: Musiker spielten auf einem offenen Wagen einen Ton, andere mit absolutem Gehör standen an den Schienen und notierten, was sie hörten.
+* Reflexion an einem bewegten Körper
+Das Auto fängt die Welle zuerst als Empfänger auf und wirft sie dann als Quelle zurück. Die Verschiebung ist doppelt. Addiere die reflektierte Welle zur ursprünglichen, und es entstehen Schwebungen, deren Frequenz sofort die Geschwindigkeit zeigt.
+$ \Delta\nu \approx \frac{2u}{v}\nu_0 | Verschiebung bei Reflexion, wenn $u$ viel kleiner als $v$ ist
+* Herz und Blut
+Ultraschall wird an bewegten Blutzellen reflektiert. Die Frequenzverschiebung liegt im hörbaren Bereich, und der Arzt hört den Strom buchstäblich. So findet man verengte Gefäße und prüft das Herz eines Kindes vor der Geburt.
+* Galaxien fliegen auseinander
+Das Licht ferner Galaxien ist zum roten Ende verschoben, also entfernen sie sich. Edwin Hubble bemerkte: Je weiter eine Galaxie, desto schneller. So erfuhr man, dass sich das Universum ausdehnt.
+! Die Tonhöhe hängt nicht vom Abstand ab, sondern von der Annäherungsgeschwindigkeit. Beim Näherkommen wird der Ton lauter, aber nicht immer höher.
+@ 303, 310, 313 | 33
+& Schall
+| \nu = \nu_0 \frac{v + u_\text{E}}{v - u_\text{Q}} | Annäherung
+| \nu = \nu_0 \frac{v - u_\text{E}}{v + u_\text{Q}} | Entfernung
+| \nu = \nu_0 \frac{v}{v \mp u_\text{Q}} | nur die Quelle bewegt sich: Minus beim Annähern
+| \nu = \nu_0 \frac{v \pm u_\text{E}}{v} | nur der Empfänger bewegt sich: Plus beim Annähern
+& Ein Zug fuhr vorbei
+| u = v \frac{\nu_1 - \nu_2}{\nu_1 + \nu_2} | $\nu_1$ ist die Frequenz vor der Begegnung, $\nu_2$ danach
+& Reflexion
+| \nu = \nu_0 \frac{v + u}{v - u} | der Körper bewegt sich auf ein ruhendes Gerät zu
+| \Delta\nu \approx \frac{2 u}{v} \nu_0 | kleine Geschwindigkeit; so messen Radar und Ultraschall
+& Licht
+| \frac{\Delta\lambda}{\lambda} \approx \frac{u}{c} | $u$ ist viel kleiner als die Lichtgeschwindigkeit
+~ Wie misst ein Polizeiradar die Geschwindigkeit?
+: Das Radar sendet eine Welle von 24 GHz. Von einem Auto mit 25 m/s kommt sie mit der Verschiebung $\Delta\nu = \frac{2 \cdot 25}{3 \cdot 10^8} \cdot 24 \cdot 10^9 = 4000\ \text{Hz}$ zurück.
+: Das ist nur ein Sechsmillionstel der Frequenz. Aber die Schwebungen mit der ursprünglichen Welle lassen sich leicht zählen, und der Fehler ist kleiner als 1 km/h.
+~ Um wie viele Töne fällt die Pfeife eines vorbeigefahrenen Zugs?
+: Die Pfeife hat 400 Hz, der Zug fährt 34 m/s. Vor ihm hört man $400 \cdot \frac{340}{306} \approx 444\ \text{Hz}$, hinter ihm $400 \cdot \frac{340}{374} \approx 364\ \text{Hz}$.
+: Das Verhältnis 1,22 sind mehr als drei Halbtöne. Ein Musiker bemerkt einen solchen Sprung leicht.
+? Eine Sirene klingt mit 640 Hz, das Auto fährt mit 20 m/s auf dich zu. Welche Frequenz hörst du? Die Schallgeschwindigkeit ist 340 m/s.
+= 680 Hz
+> $\nu = \nu_0 \frac{v}{v - u} = 640 \cdot \frac{340}{340 - 20}$
+> $\nu = 640 \cdot \frac{340}{320} = 680\ \text{Hz}$
+? Die Pfeife eines stehenden Zugs hat 500 Hz. Du fährst mit 17 m/s auf ihn zu. Welche Frequenz hörst du? Die Schallgeschwindigkeit ist 340 m/s.
+= 525 Hz
+> $\nu = 500 \cdot \frac{340 + 17}{340} = 525\ \text{Hz}$
+? Ein Zug mit einer Pfeife von 720 Hz entfernt sich mit 20 m/s. Welche Frequenz hört man dahinter? Die Schallgeschwindigkeit ist 340 m/s.
+= 680 Hz
+> $\nu = 720 \cdot \frac{340}{340 + 20} = 680\ \text{Hz}$
+? Die Linien im Spektrum eines Sterns sind zum roten Ende verschoben. Was tut er?
++ Er entfernt sich von uns
+- Er nähert sich uns
+- Er kühlt ab
+> Rotes Licht ist länger. Die Wellen sind gedehnt, also entfernt sich die Quelle.
+? Als ein Zug näher kam, hatte die Pfeife 360 Hz, beim Entfernen 320 Hz. Finde die Geschwindigkeit des Zugs. Die Schallgeschwindigkeit ist 340 m/s.
+= 20 m/s
+> $u = v \frac{\nu_1 - \nu_2}{\nu_1 + \nu_2} = 340 \cdot \frac{40}{680} = 20\ \text{m}/\text{s}$
+? Ultraschall von 5 MHz wurde an Blut reflektiert, das mit 0,3 m/s zum Schallkopf fließt. Finde die Frequenzverschiebung in Hertz. Die Schallgeschwindigkeit ist 1500 m/s.
+= 2000 Hz
+> $\Delta\nu = \frac{2 \cdot 0,3}{1500} \cdot 5 \cdot 10^6 = 2000\ \text{Hz}$
+
+# alternating-current/1 Schwingkreis
+< electrodynamics/induction/5
+Verbindet man einen geladenen Kondensator mit einer Spule, beginnen im Kreis elektrische Schwingungen. Der Kondensator entlädt sich, der Strom in der Spule wächst, dann lädt die Spule den Kondensator um, und alles wiederholt sich.
+$ T = 2 \pi \sqrt{L C} | Thomsonsche Formel: $L$ ist die Induktivität, H; $C$ die Kapazität, F
+Energie geht vom elektrischen Feld des Kondensators ins Magnetfeld der Spule über und zurück.
+$ \frac{q_{max}^2}{2C} = \frac{L I_{max}^2}{2} | Energieerhaltung in einem Schwingkreis ohne Widerstand
+Der Schwingkreis gleicht einem Pendel: Die Ladung verhält sich wie die Auslenkung, der Strom wie die Geschwindigkeit. Wegen des Widerstands der Drähte klingen die Schwingungen ab.
+* Das Rätsel der Nadeln
+Im 19. Jahrhundert magnetisierte man Stahlnadeln, indem man einen Kondensator über eine Spule entlud. Die Pole lagen mal auf der einen, mal auf der anderen Seite, obwohl die Ladung gleich war. Die Lösung: Die Entladung geht nicht in eine Richtung, der Strom wechselt sie viele Male.
+* Eine Schwingung in Vierteln
+Erstes Viertel: Der Kondensator entlädt sich, der Strom wächst. Zweites: Der Strom sinkt, die Platten laden sich umgekehrt auf. Drittes: Der Strom fließt zurück. Viertes: Alles kehrt zum Anfang zurück.
+* Warum der Strom nicht sofort aufhört
+Der Kondensator ist schon leer, der Strom aber am größten. Die Spule widersetzt sich jeder Änderung und lässt ihn nicht verschwinden. Selbstinduktion spielt die Rolle der Trägheit: Auch eine beschleunigte Last läuft über die Ruhelage hinaus.
+* Wörterbuch zweier Welten
+Ersetze Masse durch Induktivität und Steifigkeit durch $\frac{1}{C}$, und aus den Formeln des Pendels werden die des Schwingkreises. Auslenkung wird Ladung, Geschwindigkeit Strom, Reibung Widerstand.
+$ 2\pi\sqrt{\frac{m}{k}} \rightarrow 2\pi\sqrt{LC} | dieselbe Mathematik
+* Die Energie pulsiert doppelt so oft
+In einer Periode ist der Kondensator zweimal voll und zweimal leer, das Vorzeichen der Ladung ist für die Energie unwichtig. Deshalb schwingt die Energie des Feldes mit doppelter Frequenz.
+* Wie man die Frequenz ändert
+Schiebe einen Eisen- oder Ferritkern in die Spule: Die Induktivität wächst, die Frequenz sinkt. Ziehe die Kondensatorplatten auseinander: Die Kapazität sinkt, die Frequenz wächst. Das tat man mit dem Knopf eines alten Radios.
+* Wie man das Abklingen verhindert
+Ein Transistor öffnet im richtigen Moment und gibt dem Schwingkreis eine Energieportion aus der Batterie. Wann, sagt ihm eine zweite Spule, die mit der ersten gekoppelt ist. Das sind selbsterregte Schwingungen, der elektrische Verwandte der Pendeluhr.
+! Der Strom ist am größten, wenn der Kondensator ganz entladen ist.
+@ 114, 118, 123 | 34
+& Periode und Frequenz
+| T = 2 \pi \sqrt{L C} | Thomsonsche Formel
+| \nu = \frac{1}{2 \pi \sqrt{L C}} | Frequenz, Hz
+| \omega = \frac{1}{\sqrt{L C}} | Kreisfrequenz, rad/s
+& Schwingungen
+| q = q_{max} \cos \omega t | Ladung des Kondensators
+| u = U_{max} \cos \omega t | Spannung; $U_{max} = \frac{q_{max}}{C}$
+| i = -I_{max} \sin \omega t | Strom in der Spule
+| I_{max} = q_{max} \omega | größter Strom
+& Energie
+| W = \frac{q^2}{2C} + \frac{L i^2}{2} | Gesamtenergie zu jedem Zeitpunkt
+| \frac{C U_{max}^2}{2} = \frac{L I_{max}^2}{2} | Energie geht vom Feld des Kondensators ins Feld der Spule über
+| I_{max} = U_{max} \sqrt{\frac{C}{L}} | Zusammenhang von größtem Strom und größter Spannung
+| \frac{q^2}{q_{max}^2} + \frac{i^2}{I_{max}^2} = 1 | Ladung und Strom in einem Moment
+& Ähnlichkeit mit einer Feder
+| q \leftrightarrow x, \quad i \leftrightarrow v | Ladung und Auslenkung, Strom und Geschwindigkeit
+| L \leftrightarrow m, \quad \frac{1}{C} \leftrightarrow k | Trägheit und Elastizität
+| R \leftrightarrow \alpha | Widerstand und Reibung
+~ Wie groß ist die Ladung, wenn der Strom 80 % seines größten Werts hat?
+: Die Energie der Spule ist proportional zum Quadrat des Stroms: $0,8^2 = 0,64$ der gesamten. Für den Kondensator bleiben 0,36.
+: Die Energie des Kondensators ist proportional zum Quadrat der Ladung, daher ist die Ladung $\sqrt{0,36} = 0,6$ der größten. Ein bequemes Paar: 0,6 und 0,8.
+~ Wie viel Wärme gibt das Abklingen?
+: Ein Kondensator von 4 µF wurde auf 50 V geladen: $W = \frac{4 \cdot 10^{-6} \cdot 2500}{2} = 5\ \text{mJ}$. Die Spannung der Schwingung halbierte sich.
+: Es blieb ein Viertel der Energie, 1,25 mJ. Die übrigen 3,75 mJ erwärmten den Draht der Spule.
+? Finde die Periode eines Schwingkreises mit einer Spule von 0,1 H und einem Kondensator von 10 µF. Gib die Antwort in Millisekunden an, runde auf Hundertstel.
+= 6,28 ms
+> $LC = 0,1 \cdot 10 \cdot 10^{-6} = 10^{-6}\ \text{s}^2$
+> $T = 2 \cdot 3,14 \cdot \sqrt{10^{-6}} = 0,00628\ \text{s}$
+> Das sind $0,00628 \cdot 1000 = 6,28\ \text{ms}$.
+? Die Kapazität eines Schwingkreises wurde vervierfacht. Auf das Wievielfache wuchs die Periode?
+= 2
+> $T \sim \sqrt{C}$, daher $\sqrt{4} = 2$.
+? Ein Kondensator von 2 µF wurde auf 100 V geladen und an eine Spule von 0,02 H angeschlossen. Finde den größten Strom.
+= 1 A
+> Energie: $W = \frac{2 \cdot 10^{-6} \cdot 100^2}{2} = 0,01\ \text{J}$.
+> $I = \sqrt{\frac{2 \cdot 0,01}{0,02}} = 1\ \text{A}$
+? Wo steckt die Energie des Schwingkreises, wenn der Strom null ist?
++ Im elektrischen Feld des Kondensators
+- Im Magnetfeld der Spule
+- Je zur Hälfte in beiden
+> Ohne Strom gibt es kein Magnetfeld, und der Kondensator ist in diesem Moment ganz geladen.
+? Der größte Strom in einem Schwingkreis ist 10 mA, die größte Spannung 20 V. Finde die Spannung in dem Moment, in dem der Strom 6 mA ist.
+= 16 V
+> $\left(\frac{u}{20}\right)^2 = 1 - \left(\frac{6}{10}\right)^2 = 0,64$
+> $u = 20 \cdot 0,8 = 16\ \text{V}$
+? Die größte Ladung eines Kondensators ist 2 µC, der größte Strom 10 mA. Finde die Periode in Millisekunden, runde auf Hundertstel.
+= 1,26 ms
+> $\omega = \frac{I_{max}}{q_{max}} = \frac{0,01}{2 \cdot 10^{-6}} = 5000\ \text{rad}/\text{s}$
+> $T = \frac{2 \cdot 3,14}{5000} = 0,00126\ \text{s}$, also 1,26 ms.
+
+# alternating-current/2 Wechselstromgenerator
+Dreht man eine Schleife im Magnetfeld, ändert sich der Fluss durch sie ständig, und es entsteht eine EMK. Sie ändert sich wie ein Sinus und wechselt zweimal pro Umdrehung das Vorzeichen. So erhält man Wechselstrom.
+$ e = \mathcal{E}_{max} \sin \omega t, \qquad \mathcal{E}_{max} = N B S \omega | $N$ ist die Windungszahl; $S$ die Fläche der Schleife; $\omega$ die Winkelgeschwindigkeit, rad/s
+In Kraftwerken drehen Dampf, Wasser oder Wind die Schleife. In der Steckdose ist die Frequenz 50 Hz: Der Strom wechselt 100-mal pro Sekunde die Richtung.
+Ein Messgerät zeigt den Effektivwert. Das ist der Gleichstrom, der ebenso viel Wärme gibt.
+$ U = \frac{U_{max}}{\sqrt{2}}, \qquad I = \frac{I_{max}}{\sqrt{2}} | Effektivwerte von Spannung und Strom
+* Woher der Sinus kommt
+Der Fluss durch die Schleife ändert sich wie der Kosinus des Winkels. Die EMK ist die Änderungsrate des Flusses, und die ist am größten, wenn der Fluss selbst null ist und die Schleife entlang der Feldlinien steht. Deshalb hinkt die EMK dem Fluss um eine Viertelumdrehung nach.
+* Was in einem echten Generator steckt
+Eine Spule mit Tausenden Ampere zu drehen ist unbequem: Die Bürsten funken. Deshalb dreht sich innen ein Elektromagnet, der Rotor, und den Strom nimmt man von der festen Wicklung, dem Stator, ab. Der Magnet braucht nur kleinen Strom, den liefert ein kleiner Erregergenerator auf derselben Welle.
+* Viele Pole
+Eine Dampfturbine macht 50 Umdrehungen pro Sekunde, und ein Polpaar genügt. Eine Wasserturbine ist langsam, ein bis zwei Umdrehungen. Deshalb setzt man Dutzende Polpaare auf den Rotor: Jedes gibt pro Umdrehung seine eigene Schwingung.
+$ \nu = p n | $p$ ist die Zahl der Polpaare; $n$ die Umdrehungen pro Sekunde
+* Warum man durch Wurzel aus zwei teilt
+Die Leistung hängt vom Quadrat des Stroms ab, und der Mittelwert von $\sin^2$ ist ein Halb. Also heizt ein Wechselstrom mit der Amplitude $I_{max}$ halb so stark wie ein gleich großer Gleichstrom. Die Wurzel aus einem Halb gibt $\frac{1}{\sqrt{2}}$.
+* Eine Lampe flackert nicht
+Der Glühfaden kühlt 100-mal pro Sekunde etwas ab und wird wieder heiß. Das Auge sieht das nicht, eine Handykamera fängt manchmal Streifen ein. LED-Lampen ohne gutes Netzteil flackern stärker.
+* Stromkrieg
+Thomas Edison baute Gleichstromnetze, Nikola Tesla Wechselstromnetze. Der Wechselstrom siegte: Seine Spannung lässt sich leicht mit einem Transformator erhöhen und weit übertragen. 1896 lieferte das Kraftwerk am Niagara Strom in die über dreißig Kilometer entfernte Stadt Buffalo.
+* Drei Phasen
+Stelle drei Wicklungen unter 120° auf, und du erhältst drei Ströme, um eine Drittelperiode verschoben. Ihre Summe ist null, daher braucht man fast keinen Rückleiter. Außerdem erzeugen solche Ströme ein Drehfeld, das Motoren antreibt.
+! Die 220 V in der Steckdose sind der Effektivwert. Der größte Wert erreicht etwa 311 V.
+@ 129, 133, 136, 144 | 35
+& EMK
+| \Phi = B S \cos \omega t | Fluss durch die Schleife
+| e = \mathcal{E}_{max} \sin \omega t | EMK einer drehenden Schleife
+| \mathcal{E}_{max} = N B S \omega | größte EMK
+& Effektivwerte
+| I = \frac{I_{max}}{\sqrt{2}} | Strom
+| U = \frac{U_{max}}{\sqrt{2}} | Spannung; für das Netz $U = 230\ \text{V}$, $U_{max} \approx 325\ \text{V}$
+| P = I^2 R | mittlere Leistung an einem Widerstand
+& Frequenz eines Generators
+| \nu = p n | $p$ ist die Zahl der Polpaare; $n$ die Umdrehungen pro Sekunde
+| \omega = 2\pi\nu | für das 50-Hz-Netz 314 rad/s
+& Strom im Stromkreis
+| i = \frac{e}{R + r} | Momentanstrom, die Last ist ein ohmscher Widerstand
+| I_{max} = \frac{\mathcal{E}_{max}}{R + r} | größter Strom
+~ Welche Spannung muss ein Kondensator in der Steckdose aushalten?
+: Auf dem Gehäuse steht 250 V, im Netz sind 220 V. Es scheint eine Reserve zu geben. Aber zweimal pro Periode erreicht die Spannung $220 \cdot \sqrt{2} \approx 311\ \text{V}$.
+: Der Kondensator schlägt durch. Man braucht einen für mindestens 311 V, besser 400 V: Im Netz gibt es Spannungsspitzen.
+~ Wie lange leuchtet eine Lampe, die mehr als die halbe Amplitude braucht?
+: Eine Glimmlampe leuchtet, solange $|\sin\omega t| > \frac{1}{2}$. In einer halben Periode sind das die Phasen von 30° bis 150°, also 120 von 180 Grad.
+: Die Lampe leuchtet zwei Drittel der Zeit. Sie blitzt 100-mal pro Sekunde auf, und das Auge sieht gleichmäßiges Licht.
+? Eine Schleife mit 100 Windungen und 0,02 m² dreht sich in einem Feld von 0,5 T mit 100 rad/s. Finde die größte EMK.
+= 100 V
+> $\mathcal{E}_{max} = 100 \cdot 0,5 \cdot 0,02 \cdot 100 = 100\ \text{V}$
+? Die Frequenz eines Stroms ist 50 Hz. Finde seine Periode in Millisekunden.
+= 20 ms
+> $T = \frac{1000}{50} = 20\ \text{ms}$
+? Die größte Spannung ist 141 V. Finde den Effektivwert, runde auf Ganze.
+= 100 V
+> $U = \frac{141}{\sqrt{2}} = 100\ \text{V}$
+? Eine Schleife dreht sich nun doppelt so schnell. Was ändert sich?
++ EMK und Frequenz verdoppeln sich
+- Nur die Frequenz verdoppelt sich
+- Nur die EMK verdoppelt sich
+> $\omega$ steckt in der größten EMK und in der Frequenz.
+? Der Rotor eines Wasserkraftgenerators hat 20 Polpaare. Wie viele Umdrehungen pro Minute muss er machen, damit die Frequenz 50 Hz ist?
+= 150
+> $n = \frac{\nu}{p} = \frac{50}{20} = 2,5$ Umdrehungen pro Sekunde.
+> In einer Minute: $2,5 \cdot 60 = 150$.
+? Ein Strom ändert sich nach $i = 2 \sin(314t)$ und fließt durch einen Widerstand von 50 Ω. Finde die mittlere Leistung.
+= 100 W
+> Effektivstrom: $I = \frac{2}{\sqrt{2}}$, daher $I^2 = 2$.
+> $P = I^2 R = 2 \cdot 50 = 100\ \text{W}$
+
+# alternating-current/3 Widerstand, Spule, Kondensator
+Einen gewöhnlichen Widerstand nennt man Wirkwiderstand: In ihm wird Energie zu Wärme. Spule und Kondensator hemmen Wechselstrom auch, verbrauchen aber keine Energie, sondern speichern sie und geben sie zurück.
+$ X_L = \omega L | induktiver Widerstand, Ω
+$ X_C = \frac{1}{\omega C} | kapazitiver Widerstand, Ω
+Je höher die Frequenz, desto stärker hemmt die Spule und desto schwächer der Kondensator. Gleichstrom fließt durch einen Kondensator gar nicht.
+$ Z = \sqrt{R^2 + (X_L - X_C)^2} | Scheinwiderstand einer Reihenschaltung, Ω
+Wenn $X_L = X_C$, ist der Scheinwiderstand am kleinsten und der Strom am größten.
+* Widerstand
+Spannung und Strom wachsen und sinken gemeinsam. Das ohmsche Gesetz gilt in jedem Moment, und die Frequenz hat keinen Einfluss. So verhalten sich Glühlampe, Wasserkocher und Bügeleisen.
+* Wie Strom durch einen Kondensator fließt
+Die Elektronen springen nicht zwischen den Platten. Sie kommen auf eine Platte und gehen wieder, und in den Drähten fließt ständig Strom. Je öfter sich die Spannung ändert und je größer die Kapazität, desto mehr Ladung läuft hin und her.
+* Kondensator: Der Strom geht voran
+Zuerst fließt Strom, und erst dann sammeln sich Ladung und Spannung. Deshalb eilt der Strom der Spannung um eine Viertelperiode voraus. Am größten ist er, solange die Platten noch leer sind.
+* Spule: Der Strom kommt danach
+Eine Spule lässt den Strom nicht sofort wachsen. Die Spannung ist schon am Höchstwert, der Strom kommt erst in Fahrt. Deshalb hinkt er um eine Viertelperiode nach.
+* Zeigerdiagramm
+Zeichne den Strom als Pfeil nach rechts. Die Spannung am Widerstand zeigt ebenso, an der Spule nach oben, am Kondensator nach unten. Oben und unten subtrahieren sich, und mit dem rechten Pfeil addiert man nach dem Satz des Pythagoras.
+$ U^2 = U_R^2 + (U_L - U_C)^2 | Effektivspannungen an den Abschnitten
+* Phasenverschiebung
+Der Winkel zwischen den Pfeilen von Strom und Gesamtspannung zeigt, was stärker ist. Überwiegt die Spule, hinkt der Strom nach. Überwiegt der Kondensator, eilt er voraus.
+$ \tg\varphi = \frac{X_L - X_C}{R} | $\varphi$ zeigt, wie weit die Spannung dem Strom vorauseilt
+* Klangweiche in der Box
+Zum großen Lautsprecher fließt der Strom durch eine Spule: Sie lässt Bässe durch. Zum kleinen durch einen Kondensator: Er lässt Höhen durch. Zwei Bauteile teilen die Musik ganz ohne Elektronik.
+* Drossel statt Widerstand
+Um Wechselstrom zu begrenzen, kann man eine Spule nehmen. Ein Widerstand würde heiß, eine Spule fast nicht. So sind alte Leuchtstofflampen gebaut.
+! Die Größen $R$, $X_L$ und $X_C$ darf man nicht einfach addieren: Die Spannungen an ihnen sind nicht in Phase.
+@ 136, 148, 154, 170 | 35
+& Widerstände
+| X_L = \omega L = 2 \pi \nu L | Spule: wächst mit der Frequenz
+| X_C = \frac{1}{\omega C} = \frac{1}{2 \pi \nu C} | Kondensator: sinkt mit der Frequenz
+| Z = \sqrt{R^2 + (X_L - X_C)^2} | Scheinwiderstand bei Reihenschaltung
+& Ohmsches Gesetz
+| I = \frac{U}{Z} | für Effektivwerte
+| U = \sqrt{U_R^2 + (U_L - U_C)^2} | die Spannungen addieren sich als Vektoren
+| I = \frac{U}{\sqrt{R^2 + (X_L - X_C)^2}} | Strom in einer Reihenschaltung
+& Phasenverschiebung
+| \varphi = 0 | Widerstand: Strom und Spannung gemeinsam
+| \varphi = -\frac{\pi}{2} | Kondensator: Die Spannung hinkt dem Strom nach
+| \varphi = \frac{\pi}{2} | Spule: Die Spannung eilt dem Strom voraus
+| \tg\varphi = \frac{X_L - X_C}{R} | ganzer Stromkreis
+& Momentanwerte
+| u = U_{max} \cos \omega t | Spannung der Quelle
+| i = I_{max} \cos(\omega t - \varphi) | Strom im Stromkreis
+~ Warum zeigen Voltmeter eine seltsame Summe?
+: Am Widerstand 60 V, an der Spule 80 V, und die Quelle gibt nur 100 V. Das ist kein Fehler: Die Höchstwerte kommen zu verschiedenen Zeiten.
+: $\sqrt{60^2 + 80^2} = 100\ \text{V}$. Direkt addieren darf man Spannungen nur im selben Moment, das Gerät zeigt aber Effektivwerte.
+~ Wie findet man die Induktivität einer Spule mit Volt- und Amperemeter?
+: Schließe die Spule an 12 V Gleichspannung an: Der Strom ist 4 A, also $R = 3\ \text{Ω}$. Dann an 12 V Wechselspannung mit 50 Hz: Der Strom ist 2,4 A, also $Z = 5\ \text{Ω}$.
+: Der induktive Widerstand ist $\sqrt{5^2 - 3^2} = 4\ \text{Ω}$, daher $L = \frac{4}{314} \approx 0,013\ \text{H}$.
+? Ein Widerstand von 30 Ω, eine Spule mit 80 Ω und ein Kondensator mit 40 Ω liegen in Reihe. Finde den Scheinwiderstand.
+= 50 Ω
+> $Z = \sqrt{30^2 + (80 - 40)^2} = 50\ \text{Ω}$
+? Finde den Widerstand einer Spule von 0,1 H bei der Kreisfrequenz 300 rad/s.
+= 30 Ω
+> $X_L = 300 \cdot 0,1 = 30\ \text{Ω}$
+? Der Widerstand eines Kondensators ist bei 50 Hz 60 Ω. Wie groß ist er bei 150 Hz?
+= 20 Ω
+> Der Widerstand ist umgekehrt proportional zur Frequenz: $\frac{60 \cdot 50}{150} = 20\ \text{Ω}$.
+? Eine Lampe liegt in Reihe mit einem Kondensator an Gleichspannung. Was geschieht?
++ Die Lampe leuchtet nicht
+- Die Lampe leuchtet hell
+- Die Lampe blinkt
+> Ist der Kondensator geladen, fließt kein Gleichstrom: Zwischen den Platten ist ein Isolator.
+? Ein Kondensator von 100 µF liegt in einem Stromkreis mit der Kreisfrequenz 500 rad/s. Finde seinen Widerstand.
+= 20 Ω
+> $X_C = \frac{1}{500 \cdot 100 \cdot 10^{-6}} = 20\ \text{Ω}$
+? Ein Widerstand von 60 Ω und ein Kondensator mit 80 Ω liegen in Reihe, die Quelle hat 200 V. Finde den Strom.
+= 2 A
+> $Z = \sqrt{60^2 + 80^2} = 100\ \text{Ω}$
+> $I = \frac{200}{100} = 2\ \text{A}$
+
+# alternating-current/4 Spannungsresonanz
+Schalte Widerstand, Spule und Kondensator in Reihe und ändere die Frequenz der Quelle. Bei einer Frequenz wächst der Strom stark. Das ist elektrische Resonanz.
+$ \omega L = \frac{1}{\omega C}, \qquad \omega_0 = \frac{1}{\sqrt{L C}} | Resonanzbedingung und Resonanzfrequenz, rad/s
+Die Resonanzfrequenz ist gleich der Eigenfrequenz des Schwingkreises. Die Spannungen an Spule und Kondensator sind dann gleich groß und entgegengesetzt, sie heben sich auf.
+$ I_{max} = \frac{U_{max}}{R} | den Strom hemmt nur der Wirkwiderstand
+Deshalb wählt man durch Abstimmen des Schwingkreises einen von Hunderten Sendern aus.
+* Warum der Strom wächst
+Unterhalb der Resonanz hemmt der Kondensator, oberhalb die Spule. An der Grenze sind ihre Widerstände gleich und ergeben als Differenz null. Die Quelle sieht nur den Widerstand, als gäbe es Spule und Kondensator gar nicht.
+* Mehr Spannung als an der Quelle
+Der Strom ist groß, und an beiden Bauteilen entsteht eine große Spannung. Die Quelle gibt 10 V, am Kondensator können 500 liegen. Die Energie kommt nicht aus dem Nichts: Sie sammelte sich in vielen Schwingungen und wandert zwischen Spule und Kondensator.
+* Güte eines Schwingkreises
+Sie zeigt, wievielmal größer als die Eingangsspannung die Spannung am Kondensator bei Resonanz ist. Je kleiner der Widerstand des Drahts, desto höher die Güte und desto schärfer die Spitze.
+$ Q = \frac{U_C}{U} = \frac{\omega_0 L}{R} = \frac{1}{R}\sqrt{\frac{L}{C}} | Güte, ohne Einheit
+* Scharfe Spitze heißt genaue Abstimmung
+Ein Schwingkreis lässt nur ein schmales Frequenzband gut durch. Je höher die Güte, desto schmaler ist es. Zu schmal ist auch schlecht: Von der Musik bliebe nur ein Brummen, denn ein Sender belegt nicht eine Frequenz, sondern einen ganzen Streifen.
+$ \Delta\nu = \frac{\nu_0}{Q} | Bandbreite, Hz
+* Drehung der Phase
+Bei niedriger Frequenz eilt der Strom der Spannung voraus, bei hoher hinkt er nach. Bei Resonanz gibt es gar keine Verschiebung. Daran erkennt man Resonanz genauer als an der Größe des Stroms.
+* Ein Kern hilft
+Eine Spule mit Ferrit hat dieselbe Induktivität bei viel weniger Windungen. Der Draht ist kürzer, der Widerstand kleiner, die Güte höher.
+* Parallelschwingkreis
+Schaltet man Spule und Kondensator parallel, ist bei Resonanz alles umgekehrt: Der Strom aus der Quelle ist am kleinsten, im Kreis selbst fließt ein großer. Das ist Stromresonanz.
+* Metalldetektor und kontaktlose Karte
+Metall nahe einer Spule ändert ihre Induktivität, die Resonanz geht verloren, und das Gerät piepst. Eine U-Bahn-Karte ist ein Schwingkreis ohne Batterie: Das Feld des Terminals ist mit ihm in Resonanz und speist den Chip.
+! Bei Resonanz ist es gefährlich, Teile des Schwingkreises zu berühren: Die Spannung daran kann viele Male größer sein als an der Quelle.
+@ 161, 167, 176, 180 | 35
+& Bedingung
+| X_L = X_C | die Widerstände sind gleich
+| \omega_0 = \frac{1}{\sqrt{L C}} | Resonanzfrequenz, rad/s
+| \nu_0 = \frac{1}{2\pi\sqrt{L C}} | Resonanzfrequenz, Hz
+& Strom und Spannung
+| I_{max} = \frac{U_{max}}{R} | größter Strom
+| U_L = U_C = Q U | Spannungen an Spule und Kondensator
+| U_R = U | die Spannung am Widerstand ist gleich der Eingangsspannung
+& Güte
+| Q = \frac{1}{R}\sqrt{\frac{L}{C}} | über die Bauteile des Schwingkreises
+| Q = \frac{\nu_0}{\Delta\nu} | über die Breite der Spitze
+| \Delta\omega = \frac{R}{L} | Breite der Spitze, rad/s
+& Weit weg von der Resonanz
+| \omega < \omega_0 | der Kondensator bestimmt, der Strom eilt voraus
+| \omega > \omega_0 | die Spule bestimmt, der Strom hinkt nach
+~ Wie findet man die Resonanz, wenn der Kondensator nur einen Drehknopf hat?
+: Die Netzfrequenz ist 50 Hz, die Spule hat 0,1 H. Man braucht die Kapazität $C = \frac{1}{\omega^2 L} = \frac{1}{314^2 \cdot 0,1} \approx 100\ \text{μF}$.
+: Drehe den Knopf und beobachte die Lampe: Bis 100 µF wird sie heller, danach dunkler. Das hellste Licht ist die Resonanz.
+~ Warum verwechselt ein Empfänger benachbarte Sender nicht?
+: Die Sender liegen bei 100,0 und 100,4 MHz. Um sie zu trennen, muss das Band schmaler als 0,4 MHz sein, die Güte also höher als $\frac{100}{0,4} = 250$.
+: Für einen Schwingkreis ist das schwer. Deshalb setzt der Empfänger das Signal auf eine niedrigere Frequenz um und filtert erst dort. Eine solche Schaltung heißt Superheterodyn.
+? Ein Schwingkreis aus einer Spule von 0,1 H, einem Kondensator von 10 µF und einem Widerstand von 5 Ω liegt an 10 V und ist auf Resonanz abgestimmt. Finde die Spannung am Kondensator.
+= 200 V
+> Strom bei Resonanz: $I = \frac{10}{5} = 2\ \text{A}$.
+> Frequenz: $\omega_0 = \frac{1}{\sqrt{0,1 \cdot 10^{-5}}} = 1000\ \text{rad}/\text{s}$.
+> $U_C = \frac{I}{\omega_0 C} = \frac{2}{1000 \cdot 10^{-5}} = 200\ \text{V}$
+? Finde die Resonanz-Kreisfrequenz eines Schwingkreises mit 0,4 H und 2,5 µF.
+= 1000 rad/s
+> $LC = 0,4 \cdot 2,5 \cdot 10^{-6} = 10^{-6}\ \text{s}^2$
+> $\omega_0 = \frac{1}{\sqrt{10^{-6}}} = 1000\ \text{rad}/\text{s}$
+? Bei Resonanz fließen in einem Kreis mit 24 V 3 A. Finde den Wirkwiderstand.
+= 8 Ω
+> Spule und Kondensator hemmen nicht: $R = \frac{24}{3} = 8\ \text{Ω}$.
+? Die Frequenz der Quelle wurde langsam von sehr niedrig bis sehr hoch erhöht. Wie änderte sich der Strom in der Reihenschaltung?
++ Er wuchs zuerst und sank dann
+- Er wuchs die ganze Zeit
+- Er sank zuerst und wuchs dann
+> Der Strom wächst bis zur Resonanz und nimmt danach ab.
+? Die Güte eines Schwingkreises ist 50, die Spannung der Quelle 4 V. Wie groß ist die Spannung an der Spule bei Resonanz?
+= 200 V
+> $U_L = Q U = 50 \cdot 4 = 200\ \text{V}$
+? Die Resonanzfrequenz eines Schwingkreises ist 1 MHz, die Güte 80. Finde die Bandbreite in Kilohertz.
+= 12,5 kHz
+> $\Delta\nu = \frac{1000}{80} = 12,5\ \text{kHz}$
+
+# alternating-current/5 Leistung des Wechselstroms
+Leistung ist Spannung mal Strom. Im Wechselstromkreis ändern sich beide, und wichtig ist, ob ihre Höchstwerte zusammenfallen.
+$ P = U I \cos\varphi | mittlere Leistung, W; $U$ und $I$ sind Effektivwerte
+Der Faktor $\cos\varphi$ heißt Leistungsfaktor. Beim Wasserkocher ist er eins, beim Motor kleiner.
+$ \cos\varphi = \frac{R}{Z} | Anteil des Wirkwiderstands am Scheinwiderstand
+Spule und Kondensator verbrauchen selbst keine Energie: Eine Viertelperiode nehmen sie sie auf, eine geben sie sie zurück.
+* Leistung in jedem Moment
+Am Widerstand haben Strom und Spannung dasselbe Vorzeichen, die Leistung ist immer positiv. Sie pulsiert mit 100 Hz von null bis zum doppelten Mittelwert. Deshalb ist der Mittelwert die Hälfte des größten.
+* Wenn Energie zurückfließt
+Bei Phasenverschiebung gibt es Momente, in denen der Strom schon umgekehrt ist, die Spannung aber noch nicht. Ihr Produkt ist negativ: Der Kreis gibt Energie ans Netz zurück. Je größer die Verschiebung, desto länger diese Momente.
+* Reine Spule
+Bei 90 Grad Verschiebung fließt gleich viel Energie hin und zurück. Die mittlere Leistung ist null, der Zähler steht fast. Der Strom dabei ist aber echt.
+* Was an überflüssigem Strom schlecht ist
+Strom, der Energie hin- und herträgt, erwärmt unterwegs die Leitungen. Bei $\cos\varphi = 0,5$ ist er doppelt so groß wie nötig, und die Verluste in der Leitung sind viermal so groß. Das Kraftwerk heizt die Luft.
+* Wie man das korrigiert
+Motoren verhalten sich wie Spulen: Der Strom hinkt nach. Schließe daneben einen Kondensator an, sein Strom eilt voraus. Sie tauschen Energie untereinander aus und nicht mit dem fernen Kraftwerk.
+* Watt und Voltampere
+Auf einem Generator steht nicht Watt, sondern Voltampere: $S = UI$. Drähte und Eisen berechnet man für den Strom, auch wenn er wenig nützt. Watt erhält man erst nach Multiplikation mit $\cos\varphi$.
+$ S = U I, \qquad P = S\cos\varphi | Scheinleistung, V·A, und Wirkleistung, W
+* Resonanz und Leistung
+Bei Resonanz gibt es keine Verschiebung, $\cos\varphi = 1$, und der Kreis nimmt die größte Leistung aus der Quelle auf. Sie wird am Widerstand ganz zu Wärme.
+! Die mittlere Leistung $UI$ gilt nur für ohmsche Last. Sind Spule oder Kondensator im Kreis, multipliziere mit $\cos\varphi$.
+@ 184, 187, 190 | 35
+& Leistung
+| P = U I \cos\varphi | mittlere, über Effektivwerte
+| P = \frac{U_{max} I_{max}}{2} \cos\varphi | über die größten Werte
+| P = I^2 R | alle Wärme gibt der Wirkwiderstand ab
+& Leistungsfaktor
+| \cos\varphi = \frac{R}{Z} | über die Widerstände
+| \cos\varphi = \frac{U_R}{U} | über die Spannungen
+| \cos\varphi = \frac{P}{U I} | nach Messgeräten
+& Verschiedene Lasten
+| P = U I | Widerstand, $\varphi = 0$
+| P = 0 | ideale Spule oder idealer Kondensator
+| P_{max} = \frac{U^2}{R} | Reihenschwingkreis bei Resonanz
+& Scheinleistung
+| S = U I | Voltampere
+| Q = U I \sin\varphi | Blindleistung: läuft hin und her
+| S^2 = P^2 + Q^2 | Zusammenhang der drei Leistungen
+~ Wie findet man $\cos\varphi$ eines Motors mit Messgeräten?
+: Das Voltmeter zeigt 220 V, das Amperemeter 5 A, das Wattmeter 880 W. Die Scheinleistung ist $220 \cdot 5 = 1100$ Voltampere.
+: $\cos\varphi = \frac{880}{1100} = 0,8$. Ein Fünftel ging nicht verloren: Strom und Spannung waren nur nicht in Phase.
+~ Was ändert sich, wenn man eine Lampe über eine Diode anschließt?
+: Die Diode lässt nur eine Hälfte jeder Periode durch. Wärme entsteht die halbe Zeit, und die Leistung ist halb so groß, wenn der Widerstand gleich bleibt.
+: In Wirklichkeit wird der Faden kälter, sein Widerstand sinkt, und die Leistung ist etwas mehr als die Hälfte. Das Licht wird um ein Mehrfaches schwächer, dafür lebt die Lampe viel länger.
+? Ein Motor liegt an 220 V, der Strom ist 5 A, der Leistungsfaktor 0,8. Finde die Leistung.
+= 880 W
+> $P = U I \cos\varphi = 220 \cdot 5 \cdot 0,8 = 880\ \text{W}$
+? Der Wirkwiderstand eines Kreises ist 30 Ω, der Scheinwiderstand 50 Ω. Finde den Leistungsfaktor.
+= 0,6
+> $\cos\varphi = \frac{R}{Z} = \frac{30}{50} = 0,6$
+? Ein Motor mit 2,2 kW und dem Leistungsfaktor 0,5 liegt an 220 V. Finde den Strom.
+= 20 A
+> $I = \frac{P}{U\cos\varphi} = \frac{2200}{220 \cdot 0,5} = 20\ \text{A}$
+? Ans Netz wurde ein verlustfreier Kondensator angeschlossen. Wie groß ist seine mittlere Leistung?
++ Keine
+- Gleich $UI$
+- Gleich der Hälfte von $UI$
+> Eine Viertelperiode nimmt er Energie auf, die nächste gibt er sie zurück.
+? Der Leistungsfaktor einer Fabrik wurde von 0,6 auf 0,9 erhöht, die Leistung blieb gleich. Wievielmal kleiner wurden die Verluste in den Leitungen?
+= 2,25
+> Der Strom sank um den Faktor $\frac{0,9}{0,6} = 1,5$.
+> Die Verluste sind proportional zum Quadrat des Stroms: $1,5^2 = 2,25$.
+? Eine Spule mit 6 Ω Wirkwiderstand und 8 Ω induktivem Widerstand liegt an 100 V. Finde die Leistung.
+= 600 W
+> $Z = \sqrt{6^2 + 8^2} = 10\ \text{Ω}$, $I = \frac{100}{10} = 10\ \text{A}$.
+> $P = I^2 R = 10^2 \cdot 6 = 600\ \text{W}$
+
+# alternating-current/6 Transformator
+< electrodynamics/induction/2
+Ein Transformator ändert die Spannung von Wechselstrom. Er besteht aus zwei Spulen auf einem gemeinsamen Eisenkern. Der Strom in der ersten erzeugt einen Wechselfluss, und dieser induziert in der zweiten eine EMK.
+$ \frac{U_1}{U_2} = \frac{N_1}{N_2} = k | $N$ ist die Windungszahl; $k$ das Übersetzungsverhältnis
+Hat die zweite Spule mehr Windungen, wächst die Spannung, und der Strom sinkt um denselben Faktor. Energie entsteht nicht aus dem Nichts.
+$ U_1 I_1 \approx U_2 I_2 | die Verluste eines guten Transformators sind nur 1–2 %
+Vor der Fernleitung erhöht man die Spannung auf Hunderte Kilovolt, damit Strom und Verluste klein sind. Am Haus senkt man sie wieder.
+* Warum das Verhältnis der Windungen
+Der Kern führt denselben Fluss durch beide Spulen. In jeder Windung, wo sie auch ist, entsteht die gleiche EMK. So viele Windungen, so viele solche Portionen.
+* Leerlauf
+An die zweite Spule ist nichts angeschlossen. Die erste nimmt fast keinen Strom auf: Ihre eigene EMK der Selbstinduktion hält dem Netz das Gleichgewicht. Deshalb verbraucht ein Ladegerät ohne Handy sehr wenig.
+* Unter Last
+In der zweiten Spule fließt nun Strom, und sein Feld hat den Fluss geschwächt. Die erste nimmt sofort mehr aus dem Netz, um den Fluss wiederherzustellen. So „erfährt“ das Netz, dass du ein Gerät eingeschaltet hast.
+* Woraus der Kern besteht
+Eisen sammelt den Fluss, aber in einem massiven Stück würde er Wirbelströme induzieren, und das Eisen würde glühen. Deshalb setzt man den Kern aus dünnen, lackierten Blechen zusammen. In Netzteilen nimmt man Ferrit: Er ist magnetisch, leitet aber kaum Strom.
+* Warum er brummt
+Eisen ändert beim Magnetisieren ein wenig seine Größe. Das geschieht zweimal pro Periode, und die Bleche zittern mit 100 Hz. Einen schlecht verspannten Kern hört man von Weitem.
+* Eine Wicklung statt zwei
+Im Spartransformator nutzt der zweite Kreis einen Teil der Windungen des ersten. Er ist leichter und billiger, in Laboren ändert man damit stufenlos die Spannung. Aber es gibt eine Gefahr: Eingang und Ausgang sind durch Draht verbunden, und selbst bei 5 V kann man einen Netzschlag bekommen.
+* Wie man Leitungsverluste besiegt
+Man kann einen dickeren Draht nehmen, aber die Metallmasse wächst um denselben Faktor. Günstiger ist es, die Spannung zu erhöhen: 10-mal höher heißt 100-mal kleinere Verluste. Über einer Million Volt stört die Luft: Am Draht beginnt eine Koronaentladung.
+$ P_{\text{verl}} = \frac{P^2 R}{U^2} | $P$ ist die übertragene Leistung; $R$ der Widerstand der Drähte
+* Der Weg der Energie
+Ein Generator gibt etwa 11 kV. Das Kraftwerk erhöht auf 110–750 kV, vor der Stadt senkt man auf 6–10 kV, im Hof auf 220 V. Von der Turbine bis zum Wasserkocher durchläuft die Energie vier bis fünf Transformatoren.
+! Mit Gleichstrom arbeitet ein Transformator nicht: Der Fluss ändert sich nicht, und es entsteht keine EMK.
+@ 209, 212, 216, 219 | 35
+& Übersetzungsverhältnis
+| k = \frac{N_1}{N_2} | $k > 1$ abwärts, $k < 1$ aufwärts
+| \frac{U_1}{U_2} \approx k | Leerlauf
+| \frac{I_2}{I_1} \approx k | unter Last, die Verluste sind klein
+& EMK der Wicklung
+| \mathcal{E} = N \left|\frac{\Delta\Phi}{\Delta t}\right| | in jeder Windung gleich
+| \mathcal{E}_2 = I_2 (R + r_2) | $R$ ist die Last, $r_2$ der Widerstand der zweiten Wicklung
+& Wirkungsgrad
+| \eta = \frac{U_2 I_2}{U_1 I_1} \cdot 100 \% | Anteil der Leistung, der die Last erreicht; ohne Phasenverschiebung
+& Energieübertragung
+| P_{\text{verl}} = I^2 R = \frac{P^2 R}{U^2} | Verluste in der Leitung: 10-mal höhere Spannung, 100-mal kleinere Verluste
+| R = \rho \frac{2 l}{S} | die Leitung hat zwei Drähte der Länge $l$
+| \eta = 1 - \frac{P R}{U^2} | Wirkungsgrad der Leitung
+~ Wie viel Energie verliert eine Leitung?
+: Über eine Leitung mit 20 Ω werden 10 MW bei 200 kV übertragen. Der Strom ist $\frac{10^7}{2 \cdot 10^5} = 50\ \text{A}$, die Verluste sind $50^2 \cdot 20 = 50\ \text{kW}$. Das ist ein halbes Prozent.
+: Bei 20 kV wären es 500 A und 5 MW Verluste, die Hälfte der ganzen Energie. Deshalb sind ferne Kraftwerke ohne Transformatoren nutzlos.
+~ Wie erfährt man die Windungszahl, ohne den Transformator zu zerlegen?
+: Wickle über die Wicklungen einen eigenen Draht mit 10 Windungen und miss daran die Spannung. Es seien 2 V. Dann entfallen auf jede Windung 0,2 V.
+: Die Wicklung für 220 V hat $\frac{220}{0,2} = 1100$ Windungen, die für 12 V hat 60.
+? Die Primärspule hat 1100 Windungen, die Sekundärspule 60, am Eingang liegen 220 V. Finde die Spannung am Ausgang.
+= 12 V
+> $U_2 = \frac{220 \cdot 60}{1100} = 12\ \text{V}$
+? Die Spannung wurde von 220 auf 11 V gesenkt. In der Sekundärspule fließen 4 A. Finde den Strom in der Primärspule ohne Verluste.
+= 0,2 A
+> $I_1 = \frac{11 \cdot 4}{220} = 0,2\ \text{A}$
+? Die Spannung einer Leitung wurde bei gleicher Leistung verzehnfacht. Wievielmal kleiner wurden die Wärmeverluste?
+= 100
+> Der Strom sank auf ein Zehntel, und die Verluste sind proportional zu seinem Quadrat: $10^2 = 100$.
+? Ein Transformator wurde an eine Batterie angeschlossen. Welche Spannung liegt an der Sekundärspule?
++ Null
+- Erhöhte
+- Dieselbe wie an der Batterie
+> Gleichstrom erzeugt einen konstanten Fluss, und eine EMK entsteht nur bei seiner Änderung.
+? Die EMK der Sekundärwicklung ist 24 V, ihr Widerstand 0,5 Ω, die Last 5,5 Ω. Finde die Spannung an der Last.
+= 22 V
+> $I_2 = \frac{24}{5,5 + 0,5} = 4\ \text{A}$
+> $U = 4 \cdot 5,5 = 22\ \text{V}$
+? Über eine Leitung mit 40 Ω werden 2 MW bei 100 kV übertragen. Finde die Verluste in Kilowatt.
+= 16 kW
+> $I = \frac{2 \cdot 10^6}{10^5} = 20\ \text{A}$
+> $P_{\text{verl}} = 20^2 \cdot 40 = 16000\ \text{W}$, also 16 kW.
+
+# electromagnetic-waves/1 Wirbelfeld und Verschiebungsstrom
+< electrodynamics/induction/2
+Ein veränderliches Magnetfeld erzeugt um sich ein elektrisches, auch wenn weder Ladungen noch Drähte da sind. Die Linien dieses Feldes sind geschlossen, daher heißt es Wirbelfeld.
+$ \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | Arbeit des Wirbelfelds auf geschlossenem Weg pro Ladungseinheit, V
+Maxwell nahm auch das Umgekehrte an: Ein veränderliches elektrisches Feld erzeugt ein magnetisches. Seine Änderung nannte er Verschiebungsstrom.
+$ I_{\text{V}} = \varepsilon_0 S \frac{\Delta E}{\Delta t} | Verschiebungsstrom durch die Fläche $S$ im Vakuum, A
+Die zwei Hälften schlossen sich: Ein Feld erzeugt das andere, und gemeinsam können sie im leeren Raum laufen.
+* Wer die Elektronen im Ring schiebt
+Ein Magnet nähert sich einem ruhenden Ring, und darin fließt Strom. Ein Magnetfeld wirkt nicht auf ruhende Ladungen. Also schiebt sie ein elektrisches Feld, das von selbst entstand. Der Ring half nur, es zu bemerken.
+* Zwei verschiedene elektrische Felder
+Das Feld von Ladungen beginnt bei Plus und endet bei Minus. Gehst du im Kreis, ist die Arbeit null. Ein Wirbelfeld hat weder Anfang noch Ende: Jede Runde gibt der Ladung mehr Energie.
+* Das Rätsel des Kondensators
+Ein Kondensator lädt sich, in den Drähten fließt Strom, und um sie ist ein Magnetfeld. Zwischen den Platten sind keine Ladungen. Reißt das Feld dort wirklich ab? Nein: Zwischen den Platten wächst das elektrische Feld, und es erzeugt genau dasselbe Magnetfeld.
+* Strom ohne Ladungen
+Ein Verschiebungsstrom heizt nicht und trägt nichts. Es ist ein Name für ein sich änderndes Feld. Er ist genau so groß wie der Strom im Draht, daher ist der Stromkreis immer geschlossen, sogar durch den leeren Raum.
+* Maxwells vier Gesetze
+Ladungen erzeugen ein elektrisches Feld. Magnetische Ladungen gibt es nicht. Ein veränderliches Magnetfeld erzeugt ein elektrisches. Strom und ein veränderliches elektrisches Feld erzeugen ein magnetisches. In diesen vier Sätzen steckt die ganze Elektrodynamik.
+* Das Feld hängt vom Betrachter ab
+Neben dir liegt eine Ladung, und du siehst nur ein elektrisches Feld. Jemand fährt vorbei: Für ihn bewegt sich die Ladung, das ist ein Strom, und er sieht auch ein Magnetfeld. Das Feld ist eins, teilt sich aber verschieden in zwei Teile.
+* Vorhersage auf dem Papier
+Aus seinen Gleichungen erhielt Maxwell eine Welle und berechnete ihre Geschwindigkeit. Es kamen 300 Tausend km/s heraus, genau wie beim Licht. So wurde in den 1860er-Jahren klar, dass Licht eine elektromagnetische Welle ist.
+* Wo das wirkt
+Ein Induktionsherd induziert ein Wirbelfeld im Topfboden. Kabelloses Laden tut es in der Spule des Handys. Und im Betatron beschleunigt ein Wirbelfeld Elektronen im Kreis fast auf Lichtgeschwindigkeit.
+! Ein Wirbelfeld lässt sich nicht durch ein Potential beschreiben: Die Arbeit auf geschlossenem Weg ist darin nicht null.
+@ 354, 358, 362, 364 | 36
+& Elektrisches Wirbelfeld
+| \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | Arbeit längs der Schleife pro Ladungseinheit
+| A = q\mathcal{E} | Arbeit bei einem Umlauf
+| E = \frac{\mathcal{E}}{2\pi r} | Feld auf einem Kreis vom Radius $r$, wenn es überall gleich ist
+| E = \frac{r}{2} \cdot \frac{\Delta B}{\Delta t} | in einem homogenen Feld, $r$ ist der Abstand von der Achse
+& Verschiebungsstrom
+| I_{\text{V}} = \varepsilon_0 S \frac{\Delta E}{\Delta t} | zwischen Platten im Vakuum
+| I_{\text{V}} = I | gleich dem Strom in den Drähten des Kondensators
+| I = C \frac{\Delta U}{\Delta t} | über die Wachstumsrate der Spannung
+& Geschwindigkeit der Welle
+| c = \frac{1}{\sqrt{\varepsilon_0 \mu_0}} | aus den Maxwell-Gleichungen
+~ Wie unterscheiden sich die Felder einer Ladung und eines bewegten Magneten?
+: Nimm eine Ladung und gehe mit ihr im Feld einer ruhenden Ladung im Kreis. Die Arbeit hin und zurück hebt sich auf. So ist jedes Potentialfeld.
+: In einem Wirbelfeld bringt jede Runde die Energie $q\mathcal{E}$. Ein Elektron, das eine Million Runden zu je 100 V macht, erhält 100 Millionen Elektronenvolt. So arbeitet ein Betatron.
+~ Warum bemerkte man den Verschiebungsstrom lange nicht?
+: In einem Draht mit 1 A bewegt sich eine riesige Ladung, das Feld ändert sich aber langsam. Bei 50 Hz ist der Verschiebungsstrom in Kupferdraht $10^{16}$-mal kleiner als der gewöhnliche.
+: Wichtig ist er dort, wo es keinen gewöhnlichen Strom gibt: in Isolatoren und im leeren Raum. Und je schneller sich das Feld ändert, desto größer ist er.
+? Das Magnetfeld in einer Spule wächst um 4 T pro Sekunde. Finde das elektrische Wirbelfeld 10 cm von der Achse.
+= 0,2 V/m
+> $E = \frac{r}{2} \cdot \frac{\Delta B}{\Delta t} = \frac{0,1}{2} \cdot 4 = 0,2\ \text{V}/\text{m}$
+? Der magnetische Fluss durch eine Schleife wuchs in 0,1 s um 0,02 Wb. Finde den Betrag der EMK.
+= 0,2 V
+> $\mathcal{E} = \frac{0,02}{0,1} = 0,2\ \text{V}$
+? Ein Kondensator wird mit 2 A geladen. Wie groß ist der Verschiebungsstrom zwischen seinen Platten?
+= 2 A
+> Er ist genau gleich dem Strom in den Drähten, sonst risse das Magnetfeld an den Platten ab.
+? Wie unterscheiden sich die Linien eines elektrischen Wirbelfelds von denen des Feldes von Ladungen?
++ Sie sind geschlossen
+- Sie beginnen bei Plus
+- Sie sind immer gerade
+> Ein Wirbelfeld hat keine Ladungen als Quellen, also weder Anfang noch Ende.
+? Die Spannung an einem Kondensator von 5 µF wächst jede Sekunde um 200 V. Finde den Verschiebungsstrom in Milliampere.
+= 1 mA
+> $I = C\frac{\Delta U}{\Delta t} = 5 \cdot 10^{-6} \cdot 200 = 0,001\ \text{A}$, also 1 mA.
+? Die EMK eines Wirbelfelds auf einer Kreisbahn ist 30 V. Welche Energie erhält ein Elektron in 1000 Umläufen? Gib die Antwort in Kiloelektronenvolt an.
+= 30 keV
+> Pro Umlauf 30 eV, in tausend Umläufen $30 \cdot 1000 = 30000\ \text{eV}$, also 30 keV.
+
+# electromagnetic-waves/2 Abstrahlung von Wellen
+< waves/alternating-current/1
+Ein veränderliches elektrisches Feld erzeugt ein magnetisches und ein veränderliches magnetisches ein elektrisches. Sie erzeugen einander und laufen in den Raum hinaus. Das ist eine elektromagnetische Welle.
+Sie wird von beschleunigten Ladungen abgestrahlt, zum Beispiel von schwingenden in einer Antenne. Eine gleichförmig bewegte Ladung strahlt nicht.
+$ c = 3 \cdot 10^8\ \text{m}/\text{s} | Geschwindigkeit im Vakuum, für alle elektromagnetischen Wellen gleich
+$ \lambda = \frac{c}{\nu} = c T | Wellenlänge
+Maxwell sagte die Wellen voraus, Hertz erzeugte sie im Versuch. Die Felder in der Welle stehen senkrecht aufeinander und auf der Bewegungsrichtung, daher ist es eine Querwelle.
+* Nachricht von einer Ladung
+Verschiebe eine Ladung, und ihr Feld weit weg ändert sich nicht sofort. Die Nachricht läuft mit Lichtgeschwindigkeit. Verschwände die Sonne plötzlich, sähen wir sie noch 8 Minuten 20 Sekunden und flögen so lange weiter auf der Bahn.
+* Wozu man Beschleunigung braucht
+Das Feld einer gleichförmig fliegenden Ladung bewegt sich mit ihr wie ein Hut auf dem Kopf. Reiße die Ladung ruckartig an, und die Feldlinien bekommen einen Knick. Dieser Knick läuft davon und trägt Energie weg.
+* Vom Schwingkreis zur Antenne
+In einem gewöhnlichen Schwingkreis ist das Feld zwischen den Platten und in der Spule versteckt. Ziehe die Platten auseinander, biege die Spule gerade, und es bleibt ein gerader Draht. Das Feld ist nun außen, und der Kreis strahlt. Das ist eine Antenne.
+* Auf die Größe kommt es an
+Am besten strahlt ein Draht von einer halben Wellenlänge: Der Strom darin ist in Resonanz. Über dem Boden genügt ein Viertel, die andere Hälfte ersetzt die Spiegelung. Deshalb ist eine Handyantenne kürzer als ein Finger und ein Langwellenmast über hundert Meter hoch.
+$ l = \frac{\lambda}{2} | Länge einer Halbwellenantenne
+* Versuch von Hertz
+1886–1888 erzeugte Heinrich Hertz einen Funken zwischen zwei Stäben. Am anderen Ende des Zimmers sprang in der Lücke eines Drahtrings ein winziger Funke. Einen Draht dazwischen gab es nicht: Die Energie trug eine Welle.
+* Die hohe Frequenz entscheidet
+Die Strahlungsleistung wächst mit der vierten Potenz der Frequenz. Deshalb strahlt eine 50-Hz-Leitung mit Hunderten Ampere kaum, während die winzige Handyantenne leicht bis zum Mast reicht.
+$ P \sim \nu^4 | bei gleicher Schwingungsamplitude der Ladung
+* Die Felder gehen im Gleichschritt
+Elektrisches und magnetisches Feld wachsen und sinken gleichzeitig. Sie enthalten gleich viel Energie. Prüfe die Richtung: Drehe eine Schraube von $\vec{E}$ zu $\vec{B}$, und sie bewegt sich dorthin, wohin die Welle läuft.
+* Eine Welle drückt
+Eine Welle trägt nicht nur Energie, sondern auch Impuls. Sonnenlicht drückt auf einen Quadratmeter so schwach wie ein Sandkorn von einem halben Milligramm. Auf ein Sonnensegel im All wirkt das aber jahrelang und beschleunigt es ohne Treibstoff.
+! Diese Wellen brauchen kein Medium. Anders als Schall laufen sie bestens durch den leeren Raum.
+@ 367, 370, 373, 378 | 36
+& Geschwindigkeit und Länge
+| c = 3 \cdot 10^8\ \text{m}/\text{s} | im Vakuum
+| c = \frac{1}{\sqrt{\varepsilon_0 \mu_0}} | Geschwindigkeit aus elektrischer und magnetischer Feldkonstante
+| \lambda = \frac{c}{\nu} = c T | Wellenlänge
+& Felder in der Welle
+| \vec{E} \perp \vec{B}, \quad \vec{E} \perp \vec{c}, \quad \vec{B} \perp \vec{c} | es ist eine Querwelle
+| E = c B | Zusammenhang der Felder im Vakuum
+| E = E_{max} \cos(\omega t - k x) | Feld einer laufenden Welle; $k = \frac{2\pi}{\lambda}$
+& Energie
+| w = \varepsilon_0 E^2 | Energie pro Volumeneinheit, beide Felder zusammen
+| I = w c | Intensität, W/m²
+| w_{\text{el}} = w_{\text{mag}} | die Energien der Felder sind gleich
+& Antenne
+| l = \frac{\lambda}{2} | Halbwellendipol
+| l = \frac{\lambda}{4} | Stab über einer leitenden Fläche
+| P \sim \nu^4 | Leistung und Frequenz
+~ Wie lang ist die Antenne eines Routers?
+: WLAN arbeitet mit 2,4 GHz. Die Wellenlänge ist $\frac{3 \cdot 10^8}{2,4 \cdot 10^9} = 12,5\ \text{cm}$, ein Viertel davon etwa 3 cm.
+: Im langen Kunststoffstab steckt ein kurzer Leiter oder eine Kette davon. Für Radio mit einer Welle von 300 m wäre dieselbe Antenne 75 Meter lang.
+~ Wie stark ist das elektrische Feld des Sonnenlichts?
+: Auf den Boden fallen etwa 1000 W/m². Aus $I = c \varepsilon_0 E^2$ erhalten wir $E = \sqrt{\frac{1000}{3 \cdot 10^8 \cdot 8,85 \cdot 10^{-12}}} \approx 600\ \text{V}/\text{m}$.
+: Das Magnetfeld ist dabei $\frac{600}{3 \cdot 10^8} = 2\ \text{μT}$, 25-mal schwächer als das der Erde.
+? Ein Radiosender arbeitet mit 100 MHz. Finde die Wellenlänge.
+= 3 m
+> $\lambda = \frac{3 \cdot 10^8}{100 \cdot 10^6} = 3\ \text{m}$
+? Eine Wellenlänge ist 600 m. Finde die Frequenz in Kilohertz.
+= 500 kHz
+> $\nu = \frac{3 \cdot 10^8}{600} = 500000\ \text{Hz}$, also 500 kHz.
+? Wie viele Sekunden braucht ein Funksignal zum Mond? Der Abstand ist 390 Tausend km.
+= 1,3 s
+> $t = \frac{3,9 \cdot 10^8}{3 \cdot 10^8} = 1,3\ \text{s}$
+? Welche Ladung strahlt elektromagnetische Wellen ab?
++ Eine schwingende
+- Eine ruhende
+- Eine gleichförmig geradlinig bewegte
+> Für Strahlung braucht man Beschleunigung.
+? Wie lang muss ein Halbwellendipol für 150 MHz sein?
+= 1 m
+> $\lambda = \frac{3 \cdot 10^8}{1,5 \cdot 10^8} = 2\ \text{m}$
+> $l = \frac{2}{2} = 1\ \text{m}$
+? Das größte elektrische Feld einer Welle im Vakuum ist 600 V/m. Finde das größte Magnetfeld in Mikrotesla.
+= 2 μT
+> $B = \frac{E}{c} = \frac{600}{3 \cdot 10^8} = 2 \cdot 10^{-6}\ \text{T}$, also 2 µT.
+
+# electromagnetic-waves/3 Eigenschaften der Wellen
+Elektromagnetische Wellen werden reflektiert und gebrochen, laufen um Hindernisse und addieren sich wie alle anderen Wellen. Metall reflektiert sie, Isolatoren lassen sie durch.
+In einem Stoff läuft die Welle langsamer als im Vakuum. Die Frequenz ändert sich dabei nicht, die Wellenlänge wird kleiner.
+$ v = \frac{c}{n} | $n$ ist die Brechzahl des Stoffs
+Eine Welle trägt Energie. Von einer Punktquelle breitet sie sich auf eine immer größere Kugelfläche aus, daher sinkt die Intensität mit dem Quadrat des Abstands.
+$ I = \frac{P}{4 \pi r^2} | $I$ ist die Intensität, W/m²; $P$ die Leistung der Quelle, W
+Die Welle ist eine Querwelle, daher kann man sie polarisieren: das Feld in einer Ebene schwingen lassen.
+* Versuche mit Hornantennen
+Stelle Sender und Empfänger für Zentimeterwellen einander gegenüber. Papier dazwischen ändert nichts. Mit einem Aluminiumblech verstummt der Empfänger. Kippe das Blech wie einen Spiegel, und die Welle kommt unter gleichem Winkel an.
+* Warum Metall reflektiert
+Das Feld der Welle bringt freie Elektronen zum Schwingen. Sie strahlen selbst die gleiche Welle ab: nach vorn in Gegenphase, daher Stille hinter dem Blech, nach hinten als Reflexion. In Metall dringt die Welle nur Mikrometer tief ein.
+* Prisma aus Paraffin
+Paraffin ist für Radiowellen durchsichtig, bremst sie aber. Ein dreiseitiges Prisma daraus lenkt den Strahl ab wie ein Glasprisma das Licht. Hertz goss ein ähnliches Prisma aus Asphalt, es wog über eine halbe Tonne.
+* Ein Gitter aus Drähten
+Stelle der Welle einen Zaun aus Drähten in den Weg. Schwingt das Feld längs der Drähte, laufen die Elektronen frei, und die Welle wird reflektiert. Drehe das Gitter um 90 Grad, und die Welle geht durch. Also ist sie wirklich eine Querwelle.
+* Stehende Radiowelle
+Eine an der Wand reflektierte Welle addiert sich zur einfallenden. Hertz bewegte den Empfänger und fand die Knoten: Dort verschwand der Funke. Er maß den Abstand, multiplizierte mit der Frequenz und erhielt die Lichtgeschwindigkeit.
+* Umlaufen
+Lange Wellen gehen um Häuser und sogar Berge herum. Zentimeterwellen laufen fast wie Licht, und jede Wand wirft Schatten. Deshalb reicht WLAN mit 2,4 GHz zu Hause weiter als mit 5 GHz.
+* Absorption
+Wasser nimmt Mikrowellenenergie gern auf, seine Moleküle drehen sich mit dem Feld. Darauf beruht der Mikrowellenherd. Aus demselben Grund schwächt Starkregen das Satellitenfernsehen, und unter Wasser hört man Radio kaum.
+! In einer Metallkiste gibt es fast keinen Empfang: Metall reflektiert Wellen. Deshalb hat ein Handy im Aufzug schlechten Empfang.
+@ 379, 380, 382 | 36
+& Welle in einem Stoff
+| v = \frac{c}{n} | die Geschwindigkeit ist kleiner als im Vakuum
+| \lambda = \frac{\lambda_0}{n} | die Wellenlänge ist kleiner, die Frequenz gleich
+| n = \sqrt{\varepsilon \mu} | $\varepsilon$ und $\mu$ sind Permittivität und Permeabilität bei der Frequenz der Welle
+& Reflexion und Brechung
+| \alpha = \gamma | der Einfallswinkel ist gleich dem Reflexionswinkel
+| \frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} | Brechung
+| \Delta x = \frac{\lambda}{2} | zwischen den Knoten einer stehenden Welle
+& Intensität
+| I = \frac{W}{S t} | Energie durch eine Flächeneinheit pro Sekunde, W/m²
+| I = \frac{P}{4 \pi r^2} | Punktquelle
+| \frac{I_1}{I_2} = \frac{r_2^2}{r_1^2} | doppelt so weit heißt viermal schwächer
+| I \sim \nu^4 | bei gleicher Schwingungsamplitude der Ladung
+~ Ist ein Mobilfunkmast gefährlich?
+: Die Antenne strahlt etwa 40 W ab, meist in die Ferne, in einem schmalen Fächer. Selbst wenn in eine Richtung 30-mal mehr geht, kommen in 100 m $\frac{40 \cdot 30}{4\pi \cdot 100^2} \approx 0,01\ \text{W}/\text{m}^2$ an.
+: Der internationale Grenzwert sind einige Watt pro Quadratmeter, Hunderte Male mehr. Ein Handy am Ohr strahlt schwächer, ist aber viel näher und gibt mehr als der Mast.
+~ Warum hat ein Handy im Haus Empfang, obwohl die Wände fest sind?
+: Ziegel und trockener Beton sind Isolatoren, die Welle geht hindurch und verliert einen Teil der Energie. Stärker stört der Bewehrungsstahl.
+: Außerdem kommen Wellen durch Fenster, werden reflektiert und laufen um Ecken. Deshalb kommt das Signal auf vielen Wegen zugleich an.
+? Die Intensität ist 2 m von einer Quelle 9 W/m². Wie groß ist sie in 6 m Abstand?
+= 1 W/m²
+> Der Abstand wuchs auf das 3-Fache, die Intensität sank auf ein Neuntel: $I = \frac{9}{3^2} = 1\ \text{W}/\text{m}^2$.
+? Mit welcher Geschwindigkeit läuft eine Welle in einem Stoff mit der Brechzahl 1,5? Gib die Antwort in Tausend km/s an.
+= 200 Tsd. km/s
+> $v = \frac{300}{1,5} = 200$ Tausend km/s.
+? Eine Wellenlänge im Vakuum ist 12 cm. Wie groß ist sie in Wasser, wo die Welle 9-mal langsamer ist? Runde auf Hundertstel.
+= 1,33 cm
+> Die Frequenz ist gleich: $\lambda = \frac{12}{9} = 1,33\ \text{cm}$.
+? Warum ist an der Tür eines Mikrowellenherds ein Metallgitter?
++ Es reflektiert die Wellen nach innen
+- Es erwärmt das Essen
+- Es verstärkt die Wellen
+> Die Löcher des Gitters sind viel kleiner als die Wellenlänge, daher kommen die Wellen kaum hinaus, das Licht aber schon.
+? Eine Welle wurde an einer Wand reflektiert, die Knoten der stehenden Welle liegen 6 cm auseinander. Finde die Frequenz in Gigahertz.
+= 2,5 GHz
+> $\lambda = 2 \cdot 6 = 12\ \text{cm}$
+> $\nu = \frac{3 \cdot 10^8}{0,12} = 2,5 \cdot 10^9\ \text{Hz}$, also 2,5 GHz.
+? Ein Dielektrikum ist nicht magnetisch, seine Permittivität bei der Frequenz der Welle ist 4. Wievielmal langsamer ist die Welle darin als im Vakuum?
+= 2
+> $n = \sqrt{\varepsilon\mu} = \sqrt{4 \cdot 1} = 2$
+
+# electromagnetic-waves/4 Strahlungsspektrum
+Radiowellen, Infrarot, Licht, Ultraviolett, Röntgen- und Gammastrahlen sind dieselbe Erscheinung. Sie unterscheiden sich nur in Frequenz und Wellenlänge.
+$ \lambda \nu = c | je größer die Frequenz, desto kürzer die Welle
+Von lang nach kurz: Radiowellen von Kilometern bis Millimetern, Infrarot bis 0,78 µm, sichtbares Licht von 780 bis 380 nm, Ultraviolett bis 10 nm, Röntgenstrahlen bis etwa 0,01 nm, noch kürzer sind Gammastrahlen.
+Je größer die Frequenz, desto mehr Energie trägt jede Strahlungsportion. Deshalb bräunt Ultraviolett, und Röntgen- und Gammastrahlen sind für Zellen gefährlich.
+* Radiowellen
+Sie entstehen in Generatoren und Antennen. Von hundert Kilometern bis zu Bruchteilen eines Millimeters ist es der breiteste Bereich der Skala. Hier leben Radio, Fernsehen, Handys, WLAN und Radar.
+* Infrarotstrahlen
+Alles Warme sendet sie aus: du, ein Wasserkocher, die Erde. Eine Wärmebildkamera sieht einen Menschen in völliger Dunkelheit und findet undichte Fenster. Die Fernbedienung blinkt mit einer Infrarot-LED: Sieh sie dir durch die Handykamera an.
+* Sichtbares Licht
+Das Auge sieht ein winziges Stück der Skala, nur eine Oktave. Das ist kein Zufall: Gerade hier leuchtet die Sonne am hellsten, und Wasser und Luft sind durchsichtig.
+* Ultraviolett
+In kleinen Dosen hilft es der Haut, Vitamin D zu bilden, in großen verbrennt es sie. Es tötet Bakterien, daher desinfiziert man damit Krankenzimmer und Wasser. Den gefährlichsten Teil hält die Ozonschicht zurück.
+* Röntgenstrahlen
+Sie entstehen, wenn schnelle Elektronen auf Metall prallen. Weiches Gewebe ist für sie fast durchsichtig, Knochen halten sie stärker zurück. Mit ihnen erkennt man auch den Aufbau von Kristallen: Die Wellenlänge ist mit dem Atomabstand vergleichbar.
+* Gammastrahlen
+Sie entstehen in Kernen und bei Kernreaktionen. Sie durchdringen Zentimeter von Blei. Man sucht mit ihnen Fehler in dickem Metall, sterilisiert Spritzen und behandelt Tumoren.
+* Welle oder Teilchen
+Eine Radiowelle betrachtet man am besten als Welle: Ihre Portionen sind zu klein. Ein Gammaquant verhält sich wie eine Kugel: Der Zähler klickt bei jedem. Je kürzer die Welle, desto deutlicher die Teilcheneigenschaften.
+* Der Himmel in allen Strahlen
+Himmelskörper leuchten auf der ganzen Skala. Gas sieht man im Radiobereich, Staub im Infrarot und heiße Materie an Schwarzen Löchern im Röntgenlicht. Die Luft lässt nur Licht und Radio durch, daher bringt man andere Teleskope in die Umlaufbahn.
+! Die Grenzen zwischen den Arten sind Vereinbarung. Röntgen- und Gammastrahlen unterscheidet man eher nach der Quelle als nach der Wellenlänge.
+@ 385, 400 | 36
+& Wellenlängen
+| \lambda > 1\ \text{mm} | Radiowellen, zusammen mit Mikrowellen
+| 780\ \text{nm} < \lambda < 1\ \text{mm} | Infrarotstrahlung
+| 380\ \text{nm} < \lambda < 780\ \text{nm} | sichtbares Licht
+| 10\ \text{nm} < \lambda < 380\ \text{nm} | Ultraviolett
+| 0,01\ \text{nm} < \lambda < 10\ \text{nm} | Röntgenstrahlen; die Grenze zu Gammastrahlen ist Vereinbarung
+| \lambda < 0,01\ \text{nm} | Gammastrahlen
+& Zusammenhang der Größen
+| \lambda \nu = c | Wellenlänge und Frequenz
+| E = h \nu = \frac{h c}{\lambda} | je kürzer die Welle, desto größer die Energie des Quants
+| \lambda_{max} = \frac{b}{T} | wo ein Körper am stärksten strahlt; $b = 2,9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+& Woher sie kommt
+| \nu \sim 10^4 \ldots 10^{11}\ \text{Hz} | Ströme in Antennen und Generatoren
+| \nu \sim 10^{12} \ldots 10^{17}\ \text{Hz} | Atome und Moleküle
+| \nu > 10^{19}\ \text{Hz} | Atomkerne und schnelle Teilchen
+~ Warum leuchtest du nicht im Dunkeln?
+: Du leuchtest, aber infrarot. Ein Körper mit 310 K strahlt am stärksten bei $\lambda = \frac{2,9 \cdot 10^{-3}}{310} \approx 9,4\ \text{μm}$. Das Auge sieht nur bis 0,78 µm.
+: Damit ein Körper merklich rot glüht, braucht man etwa 800 K. So ist Eisen in der Schmiede.
+~ Warum ist ein Mikrowellenherd nicht gefährlicher als eine Lampe?
+: Ein Mikrowellenquant ist zweihunderttausendmal schwächer als ein Lichtquant. Es kann kein Molekül zerreißen, es wärmt nur.
+: Moleküle zu zerreißen beginnt erst Ultraviolett. Deshalb ist Sonnenbaden gefährlicher, als neben einem Router zu stehen.
+? Die Frequenz einer Strahlung ist $5 \cdot 10^{14}$ Hz. Finde die Wellenlänge in Nanometern.
+= 600 nm
+> $\lambda = \frac{3 \cdot 10^8}{5 \cdot 10^{14}} = 6 \cdot 10^{-7}\ \text{m}$, also 600 nm. Das ist sichtbares oranges Licht.
+? Die Wellenlänge eines Mikrowellenherds ist 12 cm. Finde die Frequenz in Gigahertz.
+= 2,5 GHz
+> $\nu = \frac{3 \cdot 10^8}{0,12} = 2,5 \cdot 10^9\ \text{Hz}$, also 2,5 GHz.
+? Wievielmal größer ist die Frequenz von Röntgenstrahlen mit 0,1 nm Wellenlänge als die von Licht mit 500 nm?
+= 5000
+> Die Frequenz ist umgekehrt proportional zur Wellenlänge: $\frac{500}{0,1} = 5000$.
+? Welche Strahlung sendet der menschliche Körper am stärksten aus?
++ Infrarot
+- Ultraviolett
+- Röntgenstrahlung
+> Bei etwa 310 K strahlen Körper vor allem Infrarotwellen ab. Eine Wärmebildkamera sieht sie.
+? Die Sonnenoberfläche hat eine Temperatur von 5800 K. Bei welcher Wellenlänge strahlt sie am stärksten? Gib die Antwort in Nanometern an.
+= 500 nm
+> $\lambda = \frac{2,9 \cdot 10^{-3}}{5800} = 5 \cdot 10^{-7}\ \text{m}$, also 500 nm.
+? Mit welcher Strahlung desinfiziert man die Luft in einem Krankenzimmer?
++ Mit Ultraviolett
+- Mit Infrarot
+- Mit Radiowellen
+> Ihre Quanten sind stark genug, um Moleküle von Bakterien und Viren zu zerstören.
+
+# electromagnetic-waves/5 Funkverbindung
+Schall kann man nicht einfach weit senden. Deshalb nimmt man eine hochfrequente Radiowelle und ändert ihre Amplitude oder Frequenz im Takt des Schalls. Das ist Modulation. Im Empfänger trennt man den Schall wieder heraus.
+Einen Empfänger stimmt man mit einem Schwingkreis auf einen Sender ab: Aus vielen Wellen verstärkt er die, die in Resonanz ist.
+$ \nu = \frac{1}{2 \pi \sqrt{L C}} | Frequenz, auf die der Schwingkreis abgestimmt ist
+Lange Wellen laufen um die Erde herum. Kurze werden an oberen Schichten der Atmosphäre reflektiert. Ultrakurze laufen geradeaus, daher baut man Masten hoch, und für weite Verbindungen braucht man Satelliten.
+* Die ersten Signale
+Am 7. Mai 1895 zeigte Alexander Popow ein Gerät, das bei fernen Blitzen klingelte. 1896 sendete Guglielmo Marconi ein Telegramm über 2 km, und 1901 überquerte ein Signal den Atlantik. Empfänger war ein Röhrchen mit Metallspänen: Durch die Welle klebten sie zusammen und leiteten Strom.
+* Warum man Schall nicht direkt sendet
+Eine Antenne für 1 kHz müsste 75 km lang sein. Zudem ist die Strahlung bei dieser Frequenz winzig, und alle Sender sprächen gleichzeitig auf denselben Frequenzen. Eine hohe Trägerfrequenz löst alle drei Probleme auf einmal.
+* Zwei Modulationen
+Bei der Amplitudenmodulation ändert der Schall die Höhe der Welle, bei der Frequenzmodulation die Frequenz. Blitze und Motoren stören vor allem die Höhe, daher klingt FM sauber, und AM knistert. Dafür hört man AM viel weiter.
+* Der Weg des Schalls
+Ein Mikrofon macht aus Schall Strom, ein Modulator prägt ihn der hohen Frequenz auf, eine Antenne strahlt. Im Empfänger wählt der Schwingkreis den Sender, der Detektor schneidet die halbe Schwingung ab, ein Kondensator glättet die hohe Frequenz. Der Schall bleibt übrig.
+* Empfänger ohne Batterie
+Antenne, Schwingkreis, Diode und Kopfhörer genügen, um einen starken Sender zu empfangen. Die Energie liefert die Welle selbst. Solche Detektorradios bauten Schüler vor hundert Jahren, und du kannst es auch.
+* Spiegel am Himmel
+In 60 bis 300 km Höhe schlägt Sonnenlicht Elektronen aus Molekülen. Diese Schicht, die Ionosphäre, reflektiert kurze Wellen. Sie springen zwischen Himmel und Erde und gehen um die ganze Welt. Nachts verschwindet die untere Schicht, und ferne Sender hört man besser.
+* Digitale Verbindung
+Ein Handy macht aus der Stimme Nullen und Einsen und verschiebt die Phase der Welle nach strengen Regeln. Eine Zahl wird erkannt oder nicht, daher hört man gar kein Rauschen. Und auf einer Frequenz sprechen viele zugleich, der Reihe nach.
+* Funkzellen
+Eine Stadt teilt man in Zellen, jede mit eigenem Mast. Die Frequenzen wiederholen sich in anderen Zellen und reichen so für Millionen Menschen. Fährst du im Auto, reichen dich die Masten unbemerkt weiter.
+! Eine Radiowelle ist kein Schall. Sie trägt Informationen über den Schall, den Schall selbst erzeugt der Lautsprecher des Empfängers.
+@ 386, 392, 396, 400 | 36
+& Abstimmung
+| \nu = \frac{1}{2 \pi \sqrt{L C}} | Frequenz des Schwingkreises
+| \lambda = 2 \pi c \sqrt{L C} | Wellenlänge, auf die er abgestimmt ist
+| C = \frac{1}{4 \pi^2 \nu^2 L} | welche Kapazität man braucht
+| \frac{\lambda_2}{\lambda_1} = \sqrt{\frac{C_2}{C_1}} | nur die Kapazität wurde geändert
+& Bereiche
+| 1 \ldots 10\ \text{km} | Langwelle: läuft um die Erde
+| 100\ \text{m} \ldots 1\ \text{km} | Mittelwelle: tags Hunderte Kilometer, nachts weiter
+| 10 \ldots 100\ \text{m} | Kurzwelle: wird an der Ionosphäre reflektiert
+| \lambda < 10\ \text{m} | Ultrakurzwelle: in Sichtweite
+& Reichweite
+| d \approx \sqrt{2 R h} | bis zum Horizont aus der Höhe $h$; $R$ ist der Erdradius
+| d \approx \sqrt{2 R h_1} + \sqrt{2 R h_2} | zwei Antennen
+~ Wie weit reicht ein Sendemast?
+: Der Mast ist 180 m hoch, der Erdradius 6400 km. Bis zum Horizont sind es $\sqrt{2 \cdot 6400 \cdot 0,18} = 48\ \text{km}$.
+: Eine Empfangsantenne auf einem 20 m hohen Dach sieht 16 km weiter. Zusammen 64 km. Weiter weg braucht man den nächsten Mast oder einen Satelliten.
+~ Warum verschwindet FM im Tunnel, und warum kommt ein Satellit nicht ins Zimmer?
+: Eine etwa 3 m lange FM-Welle kann etwas in den Tunnel hineinlaufen, verliert sich aber schnell in den Wänden. Ein Satellitensignal kommt aus 20–36 Tausend km Höhe und ist sehr schwach.
+: Deshalb braucht eine Satellitenantenne freien Himmel. Und ein Navi rechnet im Tunnel aus dem Gedächtnis weiter und nicht nach dem Signal.
+? Der Schwingkreis eines Empfängers besteht aus einer Spule von 2 µH und einem Kondensator von 50 pF. Auf welche Wellenlänge ist er abgestimmt? Nimm $\pi = 3$.
+= 18 m
+> $\sqrt{LC} = \sqrt{2 \cdot 10^{-6} \cdot 50 \cdot 10^{-12}} = 10^{-8}\ \text{s}$
+> $\lambda = 2 \cdot 3 \cdot 3 \cdot 10^8 \cdot 10^{-8} = 18\ \text{m}$
+? Ein Sender sendet auf der Welle 2,5 m. Auf welche Frequenz in Megahertz muss man den Empfänger einstellen?
+= 120 MHz
+> $\nu = \frac{3 \cdot 10^8}{2,5} = 1,2 \cdot 10^8\ \text{Hz}$, also 120 MHz.
+? Die Kapazität eines Empfängers wurde auf ein Neuntel verkleinert. Auf das Wievielfache wuchs die Frequenz?
+= 3
+> $\nu \sim \frac{1}{\sqrt{C}}$, daher $\sqrt{9} = 3$.
+? Warum baut man Fernsehtürme so hoch?
++ Ultrakurze Wellen laufen geradeaus
+- Oben ist weniger Luft
+- So sind die Leitungen kürzer
+> Solche Wellen laufen kaum um die Erde herum. Je höher die Antenne, desto weiter der Horizont.
+? Ein Empfänger ist auf die Welle 50 m abgestimmt. Parallel zum Kondensator schloss man einen zweiten mit dreifacher Kapazität an. Auf welche Welle ist er jetzt abgestimmt?
+= 100 m
+> Die Kapazität wurde $C + 3C = 4C$, daher wuchs die Wellenlänge auf das $\sqrt{4} = 2$-Fache.
+> $\lambda = 2 \cdot 50 = 100\ \text{m}$
+? Eine Antenne ist 45 m hoch. Wie weit ist von ihr der Horizont entfernt? Erdradius 6400 km, gib die Antwort in Kilometern an.
+= 24 km
+> $d = \sqrt{2 \cdot 6400 \cdot 0,045} = 24\ \text{km}$
+
+# electromagnetic-waves/6 Radar und Fernsehen
+Ein Radar sendet einen kurzen Radioimpuls und hört auf die Reflexion. Die Verzögerung gibt den Abstand, die Richtung der Antenne zeigt, wo das Ziel ist.
+$ R = \frac{c t}{2} | Abstand zum Ziel, m; $t$ ist die Zeit bis zum Echo
+Die Hälfte braucht man, weil die Welle hin- und zurücklief.
+Das Fernsehen überträgt ein Bild in Teilen: Ein Strahl oder Sensor geht es Zeile für Zeile durch, und die Helligkeit jedes Punkts wird zum Signal. Die Bilder wechseln so schnell, dass das Auge Bewegung sieht.
+* Warum kurze Wellen
+Gut reflektiert nur, was größer als die Wellenlänge ist. Ein Flugzeug sieht man mit Zentimeter- und Dezimeterwellen. Außerdem lässt sich eine kurze Welle mit einer Schüssel leicht zu einem schmalen Strahl bündeln.
+* Eine Antenne für zwei
+Ein starker Sender schaltet sich für eine Millionstelsekunde ein, dann hört die Antenne. Das Echo ist Milliarden Milliarden Mal schwächer als der Impuls. Während des Impulses ist der Empfänger aus, sonst brennt er durch.
+* Tote Zone
+Ist ein Ziel zu nah, kommt das Echo zurück, bevor der Impuls endet. Deshalb hat ein Radar eine kleinste Reichweite. Je kürzer der Impuls, desto kleiner ist sie.
+$ R_{min} = \frac{c\tau}{2} | $\tau$ ist die Dauer des Impulses, s
+* Grenze der Reichweite
+Den nächsten Impuls darf man erst senden, wenn das Echo des vorigen da ist. Sonst erscheint ein fernes Ziel nah. Seltene Impulse sehen daher weiter, häufige erneuern das Bild schneller.
+$ R_{max} = \frac{cT}{2} | $T$ ist die Zeit zwischen den Impulsen, s
+* Radar um uns herum
+Es lässt Flugzeuge im Nebel landen, misst die Geschwindigkeit von Autos, sieht Regen in hundert Kilometern. Ein Radar in der Stoßstange bremst selbst vor einem Hindernis. Und 1946 kam erstmals ein Radioecho vom Mond zurück.
+* Wie ein Bild zum Signal wird
+Im alten Fernseher zeichnete ein Elektronenstrahl 25-mal pro Sekunde 576 sichtbare Zeilen auf den Schirm. Der Schirm leuchtete nur an einem Punkt, und Auge und Leuchtstoff fügten die Punkte zum Bild.
+* Woher die Farbe kommt
+Sieh dir einen Bildschirm durch einen Wassertropfen an: Du siehst rote, grüne und blaue Streifen. Andere Farben gibt es dort nicht. Das Auge mischt sie selbst zu jedem Farbton, denn es hat drei Arten von Zapfen.
+* Wozu man Videos komprimiert
+Ein Full-HD-Bild hat zwei Millionen Punkte, 25 Bilder ergeben mehr als ein Gigabit pro Sekunde. Benachbarte Bilder sind aber fast gleich. Man überträgt nur die Änderungen, und der Datenstrom wird Hunderte Male kleiner.
+! Verwechsle zwei Zeiten nicht: $\tau$ ist die Dauer des Impulses, $T$ die Wartezeit bis zum nächsten. Die erste bestimmt die nahe Grenze, die zweite die ferne.
+@ 404, 407, 408 | 36
+& Abstand
+| R = \frac{c t}{2} | Abstand zum Ziel
+| R_{max} = \frac{c T}{2} | das Echo muss vor dem nächsten Impuls zurück sein; $T$ ist die Zeit zwischen den Impulsen
+| R_{min} = \frac{c \tau}{2} | $\tau$ ist die Dauer des Impulses
+& Impulse
+| N = \nu \tau | Schwingungen in einem Impuls
+| n = \frac{1}{T} | Impulse pro Sekunde
+| l = c \tau | Länge des Impulses im Raum
+& Leistung
+| P_0 = \frac{W_0}{\tau} | Leistung des Impulses; $W_0$ ist seine Energie
+| P = \frac{W_0}{T} | mittlere Leistung
+| \eta = \frac{P}{P_{\text{zu}}} \cdot 100 \% | Wirkungsgrad des Radars
+& Geschwindigkeit des Ziels
+| \Delta\nu \approx \frac{2 u}{c} \nu | Frequenzverschiebung, das Ziel bewegt sich mit $u$ zum Radar
+& Bild
+| f = N_{\text{Zeile}} n_{\text{Bild}} | Zeilen pro Sekunde
+~ Warum ist das Echo eines fernen Ziels so schwach?
+: Die Welle wird auf dem Hinweg mit dem Quadrat des Abstands schwächer und auf dem Rückweg noch einmal. Zusammen ergibt das die vierte Potenz.
+: Um ein Flugzeug doppelt so weit zu sehen, braucht man die 16-fache Leistung. Deshalb ist es günstiger, die Antenne größer und den Empfänger empfindlicher zu machen.
+~ Welche Leistung gibt ein Radar ab, das nur ein Kilowatt aus dem Netz nimmt?
+: In 1 µs strahlt es 0,1 J ab. Die Leistung des Impulses ist $\frac{0,1}{10^{-6}} = 100\ \text{kW}$.
+: Es sind tausend Impulse pro Sekunde, daher ist die mittlere Leistung nur $0,1 \cdot 1000 = 100\ \text{W}$. In der übrigen Zeit sammelt der Sender Energie.
+? Ein Radar empfing das reflektierte Signal nach 200 µs. Finde den Abstand zum Flugzeug in Kilometern.
+= 30 km
+> $R = \frac{3 \cdot 10^8 \cdot 200 \cdot 10^{-6}}{2} = 30000\ \text{m}$, also 30 km.
+? Ein Radarimpuls dauert 0,4 µs. Finde die kleinste Reichweite in Metern.
+= 60 m
+> $R_{min} = \frac{3 \cdot 10^8 \cdot 0,4 \cdot 10^{-6}}{2} = 60\ \text{m}$
+? Ein Radar sendet 2000 Impulse pro Sekunde. Finde die größte Reichweite in Kilometern.
+= 75 km
+> $T = \frac{1}{2000} = 0,0005\ \text{s}$
+> $R_{max} = \frac{3 \cdot 10^8 \cdot 0,0005}{2} = 75000\ \text{m}$, also 75 km.
+? Warum arbeitet ein Radar nicht mit langen Wellen?
++ Sie laufen um ein Flugzeug herum und werden kaum reflektiert
+- Sie sind langsamer als kurze
+- Sie gehen nicht durch Luft
+> Damit die Reflexion merklich ist, muss das Ziel größer als die Wellenlänge sein.
+? Ein Radar arbeitet mit einer Welle von 3 cm, ein Impuls dauert 0,2 µs. Wie viele Schwingungen enthält der Impuls?
+= 2000
+> $\nu = \frac{3 \cdot 10^8}{0,03} = 10^{10}\ \text{Hz}$
+> $N = 10^{10} \cdot 0,2 \cdot 10^{-6} = 2000$
+? Ein Radarimpuls hat 0,5 J, pro Sekunde sendet das Radar 1000 Impulse und nimmt 5 kW aus dem Netz. Finde den Wirkungsgrad in Prozent.
+= 10 %
+> Mittlere Leistung: $P = 0,5 \cdot 1000 = 500\ \text{W}$.
+> $\eta = \frac{500}{5000} \cdot 100 = 10 \%$

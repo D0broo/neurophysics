@@ -1,0 +1,649 @@
+Тепло передаётся тремя способами. По твёрдому телу – от атома к атому. В воде и воздухе – вместе с потоками: тёплое всплывает, холодное тонет. А излучение проходит даже через пустоту.
+Тепло передається трьома способами. По твердому тілу – від атома до атома. У воді й повітрі – разом із потоками: тепле спливає, холодне тоне. А випромінювання проходить навіть крізь порожнечу.
+Heat is passed on in three ways. Through a solid, from atom to atom. In water and air, together with currents: warm parts float up, cold ones sink. And radiation passes even through empty space.
+Wärme wird auf drei Arten übertragen. Im festen Körper von Atom zu Atom. In Wasser und Luft mit Strömungen: Warmes steigt auf, Kaltes sinkt. Und Strahlung geht sogar durch das Vakuum.
+
+Ручку кастрюли делают из пластика, батарею ставят под окном, а термос защищён сразу от всех трёх способов.
+Ручку каструлі роблять із пластику, батарею ставлять під вікном, а термос захищений одразу від усіх трьох способів.
+A pan handle is made of plastic, a radiator is put under a window, and a thermos flask is protected from all three ways at once.
+Topfgriffe macht man aus Kunststoff, Heizkörper stellt man unter das Fenster, und eine Thermosflasche schützt vor allen drei Arten zugleich.
+
+Медная палочка
+Мідна паличка
+Copper rod
+Kupferstab
+
+Медь проводит тепло в 8 раз лучше стали: шарики на воске отваливаются один за другим.
+Мідь проводить тепло у 8 разів краще за сталь: кульки на воску відпадають одна за одною.
+Copper conducts heat 8 times better than steel: the balls on wax drop off one after another.
+Kupfer leitet Wärme 8-mal besser als Stahl: Die Kugeln am Wachs fallen eine nach der anderen ab.
+
+Деревянная палочка
+Дерев’яна паличка
+Wooden rod
+Holzstab
+
+Дерево почти не проводит. Конец над огнём горячий, а другой можно держать рукой.
+Дерево майже не проводить. Кінець над вогнем гарячий, а інший можна тримати рукою.
+Wood hardly conducts. The end over the fire is hot, but the other can be held in the hand.
+Holz leitet fast nicht. Das Ende über dem Feuer ist heiß, das andere kann man in der Hand halten.
+
+Вода в кастрюле
+Вода в каструлі
+Water in a pan
+Wasser im Topf
+
+Греем только дно, но нагревается вся вода: её перемешивают сами потоки.
+Гріємо тільки дно, але нагрівається вся вода: її перемішують самі потоки.
+We heat only the bottom, but all the water gets hot: the currents themselves mix it.
+Wir heizen nur den Boden, aber das ganze Wasser wird warm: Die Strömungen mischen es selbst.
+
+Способ
+Спосіб
+Way
+Art
+
+По стержню
+По стрижню
+Along a rod
+Im Stab
+
+Потоками
+Потоками
+By currents
+Durch Strömung
+
+Излучением
+Випромінюванням
+By radiation
+Durch Strahlung
+
+Материал стержня
+Матеріал стрижня
+Material of the rod
+Material des Stabs
+
+Медь
+Мідь
+Copper
+Kupfer
+
+Сталь
+Сталь
+Steel
+Stahl
+
+Дерево
+Дерево
+Wood
+Holz
+
+медь
+мідь
+copper
+Kupfer
+
+сталь
+сталь
+steel
+Stahl
+
+дерево
+дерево
+wood
+Holz
+
+Теплопроводность
+Теплопровідність
+Thermal conductivity
+Wärmeleitfähigkeit
+
+{0} Вт/(м·К)
+{0} Вт/(м·К)
+{0} W/(m·K)
+{0} W/(m·K)
+
+Упало шариков
+Упало кульок
+Balls dropped
+Abgefallene Kugeln
+
+{0} из 8
+{0} із 8
+{0} of 8
+{0} von 8
+
+Середина стержня
+Середина стрижня
+Middle of the rod
+Mitte des Stabs
+
+горячая легче и всплывает
+гаряча легша і спливає
+hot water is lighter and floats up
+heißes ist leichter und steigt auf
+
+Средняя температура
+Середня температура
+Mean temperature
+Mittlere Temperatur
+
+Поток
+Потік
+Flow
+Strömung
+
+установился
+установився
+settled
+eingestellt
+
+разгоняется
+розганяється
+speeding up
+nimmt zu
+
+В невесомости
+У невагомості
+In weightlessness
+In der Schwerelosigkeit
+
+конвекции нет
+конвекції немає
+there is no convection
+keine Konvektion
+
+чёрная
+чорна
+black
+schwarz
+
+белая
+біла
+white
+weiß
+
+между ними может быть пустота
+між ними може бути порожнеча
+there may be empty space between them
+dazwischen kann Vakuum sein
+
+Чёрная пластина
+Чорна пластина
+Black plate
+Schwarze Platte
+
+Белая пластина
+Біла пластина
+White plate
+Weiße Platte
+
+Почему
+Чому
+Why
+Warum
+
+белая отражает лучи
+біла відбиває промені
+white reflects rays
+Weiß reflektiert die Strahlen
+
+На одинаковых плитках греются разные вещества. Плитка каждую секунду отдаёт одно и то же тепло, а температура растёт по-разному. Воде тепла нужно больше всех.
+На однакових плитках гріються різні речовини. Плитка щосекунди віддає те саме тепло, а температура зростає по-різному. Воді тепла потрібно найбільше.
+Different substances are heated on identical hotplates. A hotplate gives the same heat every second, but the temperature grows differently. Water needs the most heat.
+Auf gleichen Platten werden verschiedene Stoffe erhitzt. Die Platte gibt jede Sekunde dieselbe Wärme ab, die Temperatur steigt aber verschieden. Wasser braucht am meisten Wärme.
+
+Поэтому водой греют дома и охлаждают моторы, а у моря зимой теплее, чем в глубине материка.
+Тому водою гріють будинки й охолоджують мотори, а біля моря взимку тепліше, ніж у глибині материка.
+So water heats houses and cools engines, and by the sea winter is warmer than deep inside a continent.
+Deshalb heizt man mit Wasser Häuser und kühlt Motoren, und am Meer ist der Winter milder als tief im Kontinent.
+
+Вода
+Вода
+Water
+Wasser
+
+4200 Дж на каждый килограмм и градус. На нагрев на 80° уйдёт 336 кДж.
+4200 Дж на кожен кілограм і градус. На нагрівання на 80° піде 336 кДж.
+4200 J for every kilogram and degree. Heating by 80° will take 336 kJ.
+4200 J für jedes Kilogramm und Grad. Eine Erwärmung um 80° braucht 336 kJ.
+
+Масло
+Олія
+Oil
+Öl
+
+Теплоёмкость масла в 2,5 раза меньше, и оно нагревается во столько же раз быстрее.
+Теплоємність олії у 2,5 раза менша, і вона нагрівається в стільки ж разів швидше.
+The heat capacity of oil is 2.5 times smaller, and it heats up as many times faster.
+Die Wärmekapazität von Öl ist 2,5-mal kleiner, und es erwärmt sich entsprechend schneller.
+
+Железо
+Залізо
+Iron
+Eisen
+
+Железу нужно в 9 раз меньше тепла, чем воде. Поэтому сковорода раскаляется мгновенно.
+Залізу потрібно в 9 разів менше тепла, ніж воді. Тому сковорода розжарюється миттєво.
+Iron needs 9 times less heat than water. That is why a frying pan gets hot at once.
+Eisen braucht 9-mal weniger Wärme als Wasser. Deshalb wird eine Pfanne sofort heiß.
+
+Масса
+Маса
+Mass
+Masse
+
+кг
+кг
+kg
+kg
+
+Вещество
+Речовина
+Substance
+Stoff
+
+Мощность
+Потужність
+Power
+Leistung
+
+кВт
+кВт
+kW
+kW
+
+{0} кг
+{0} кг
+{0} kg
+{0} kg
+
+{0} кВт
+{0} кВт
+{0} kW
+{0} kW
+
+время, с
+час, с
+time, s
+Zeit, s
+
+Получено тепла
+Отримано тепла
+Heat received
+Erhaltene Wärme
+
+кДж
+кДж
+kJ
+kJ
+
+Нагрев на 1 °C
+Нагрівання на 1 °C
+Heating by 1 °C
+Erwärmung um 1 °C
+
+Время
+Час
+Time
+Zeit
+
+с
+с
+s
+s
+
+Q_{отдано} = Q_{получено}
+Q_{віддано} = Q_{отримано}
+Q_{out} = Q_{in}
+Q_{ab} = Q_{auf}
+
+Горячую воду вливают в холодную. Горячая отдаёт тепло, холодная получает ровно столько же, поэтому они встречаются на одной температуре. Она ближе к той воде, которой больше.
+Гарячу воду вливають у холодну. Гаряча віддає тепло, холодна отримує рівно стільки ж, тому вони зустрічаються на одній температурі. Вона ближча до тієї води, якої більше.
+Hot water is poured into cold. The hot water gives off heat, the cold one receives exactly as much, so they meet at one temperature. It is nearer to the water of which there is more.
+Heißes Wasser wird in kaltes gegossen. Das heiße gibt Wärme ab, das kalte erhält genau so viel, daher treffen sie sich bei einer Temperatur. Sie liegt näher an dem Wasser, von dem es mehr gibt.
+
+Так считают температуру ванны и измеряют теплоёмкость веществ в калориметре.
+Так рахують температуру ванни і вимірюють теплоємність речовин у калориметрі.
+This is how the temperature of a bath is calculated and the heat capacity of substances is measured in a calorimeter.
+So berechnet man die Badetemperatur und misst im Kalorimeter die Wärmekapazität von Stoffen.
+
+Поровну
+Порівну
+The same number
+Gleich viele
+
+Массы равны, и температура ровно посередине: 50 °C.
+Маси рівні, і температура рівно посередині: 50 °C.
+The masses are equal, and the temperature is exactly in the middle: 50 °C.
+Die Massen sind gleich, und die Temperatur liegt genau in der Mitte: 50 °C.
+
+Больше холодной
+Більше холодної
+More cold water
+Mehr kaltes
+
+Холодной втрое больше, и итог втрое ближе к ней: 35 °C.
+Холодної втричі більше, і підсумок утричі ближчий до неї: 35 °C.
+There is three times more cold water, and the result is three times nearer to it: 35 °C.
+Es gibt dreimal mehr kaltes Wasser, und das Ergebnis liegt dreimal näher daran: 35 °C.
+
+Капля кипятка
+Крапля окропу
+Drop of boiling water
+Tropfen kochendes Wasser
+
+Температура почти не изменилась: у капли высокая температура, но мало тепла.
+Температура майже не змінилася: у краплі висока температура, але мало тепла.
+The temperature has hardly changed: a drop has a high temperature but little heat.
+Die Temperatur änderte sich kaum: Ein Tropfen hat eine hohe Temperatur, aber wenig Wärme.
+
+Горячая
+Гаряча
+Hot
+Heißes
+
+Её температура
+Її температура
+Its temperature
+Seine Temperatur
+
+Холодная
+Холодна
+Cold
+Kaltes
+
+Её температура 
+Її температура 
+Its temperature 
+Seine Temperatur 
+
+{0} кг, {1} °C
+{0} кг, {1} °C
+{0} kg, {1} °C
+{0} kg, {1} °C
+
+время
+час
+time
+Zeit
+
+Общая температура
+Спільна температура
+Common temperature
+Gemeinsame Temperatur
+
+Горячая отдала
+Гаряча віддала
+Given by the hot water
+Vom heißen abgegeben
+
+Холодная получила
+Холодна отримала
+Received by the cold water
+Vom kalten erhalten
+
+Лёд греют, а его температура останавливается на нуле, пока он весь не растает. Тепло в это время не пропадает: оно рвёт связи между молекулами и разрушает кристалл.
+Лід гріють, а його температура зупиняється на нулі, поки він увесь не розтане. Тепло в цей час не пропадає: воно рве зв’язки між молекулами і руйнує кристал.
+Ice is heated, but its temperature stops at zero until all of it melts. The heat is not lost meanwhile: it tears the bonds between molecules and breaks up the crystal.
+Eis wird erhitzt, aber seine Temperatur bleibt bei null stehen, bis alles geschmolzen ist. Die Wärme geht dabei nicht verloren: Sie zerreißt die Bindungen zwischen den Molekülen und zerstört den Kristall.
+
+Поэтому лёд в стакане долго держит напиток ровно на 0 °C, а весной снег тает неделями.
+Тому лід у склянці довго тримає напій рівно на 0 °C, а навесні сніг тане тижнями.
+So ice in a glass long keeps a drink exactly at 0 °C, and in spring snow melts for weeks.
+Deshalb hält Eis im Glas ein Getränk lange genau auf 0 °C, und im Frühling taut Schnee wochenlang.
+
+Растопить лёд
+Розтопити лід
+Melt the ice
+Eis schmelzen
+
+На сам лёд уйдёт 334 кДж: столько же нужно, чтобы нагреть эту воду от 0 до 80 °C.
+На сам лід піде 334 кДж: стільки ж потрібно, щоб нагріти цю воду від 0 до 80 °C.
+The ice itself will take 334 kJ: as much as is needed to heat this water from 0 to 80 °C.
+Das Eis selbst braucht 334 kJ: so viel, wie man braucht, um dieses Wasser von 0 auf 80 °C zu erhitzen.
+
+Олово
+Олово
+Tin
+Zinn
+
+Связи слабее: 59 кДж, и полка на графике короткая. Зато плавится оно только при 232 °C.
+Зв’язки слабші: 59 кДж, і полиця на графіку коротка. Зате плавиться воно тільки за 232 °C.
+The bonds are weaker: 59 kJ, and the shelf on the graph is short. But it melts only at 232 °C.
+Die Bindungen sind schwächer: 59 kJ, und die Stufe im Graphen ist kurz. Es schmilzt aber erst bei 232 °C.
+
+Больше льда
+Більше льоду
+More ice
+Mehr Eis
+
+Льда втрое больше, полка втрое длиннее, но температура плавления та же.
+Льоду втричі більше, полиця втричі довша, але температура плавлення та сама.
+There is three times more ice, the shelf is three times longer, but the melting point is the same.
+Es gibt dreimal mehr Eis, die Stufe ist dreimal länger, aber die Schmelztemperatur ist dieselbe.
+
+Лёд
+Лід
+Ice
+Eis
+
+Свинец
+Свинець
+Lead
+Blei
+
+Q, кДж
+Q, кДж
+Q, kJ
+Q, kJ
+
+плавится
+плавиться
+melting
+schmilzt
+
+Расплавилось
+Розплавилося
+Melted
+Geschmolzen
+
+На плавление нужно
+На плавлення потрібно
+Needed for melting
+Nötig zum Schmelzen
+
+Температура плавления
+Температура плавлення
+Melting point
+Schmelztemperatur
+
+p_{нас}(t_{кип}) = p_{внеш}
+p_{нас}(t_{кип}) = p_{зовн}
+p_{sat}(t_{boil}) = p_{ext}
+p_{sat}(t_{Sied}) = p_{ext}
+
+Вода кипит, когда пар внутри пузырька может раздвинуть воду, то есть когда его давление сравнялось с внешним. Чем слабее давит воздух, тем раньше это случается.
+Вода кипить, коли пара всередині бульбашки може розсунути воду, тобто коли її тиск зрівнявся із зовнішнім. Чим слабше тисне повітря, тим раніше це стається.
+Water boils when the vapour inside a bubble can push the water apart, that is when its pressure equals the external one. The weaker the air presses, the sooner this happens.
+Wasser siedet, wenn der Dampf in einer Blase das Wasser verdrängen kann, also wenn sein Druck gleich dem äußeren ist. Je schwächer die Luft drückt, desto früher geschieht das.
+
+В горах еда варится дольше, потому что кипяток там прохладнее. А в скороварке давление больше, и вода кипит при 120 °C.
+У горах їжа вариться довше, бо окріп там прохолодніший. А в скороварці тиск більший, і вода кипить за 120 °C.
+In the mountains food takes longer to cook because boiling water there is cooler. And in a pressure cooker the pressure is greater, and water boils at 120 °C.
+Im Gebirge kocht Essen länger, weil kochendes Wasser dort kühler ist. Im Schnellkochtopf ist der Druck größer, und Wasser siedet bei 120 °C.
+
+Обычная кухня
+Звичайна кухня
+Ordinary kitchen
+Normale Küche
+
+При обычном давлении вода кипит при 100 °C.
+За звичайного тиску вода кипить за 100 °C.
+At ordinary pressure water boils at 100 °C.
+Bei gewöhnlichem Druck siedet Wasser bei 100 °C.
+
+На Эвересте
+На Евересті
+On Everest
+Auf dem Everest
+
+Кипит уже при 72 °C, и чай там не заваривается.
+Кипить уже за 72 °C, і чай там не заварюється.
+It boils already at 72 °C, and tea does not brew there.
+Es siedet schon bei 72 °C, und Tee zieht dort nicht richtig.
+
+Скороварка
+Скороварка
+Pressure cooker
+Schnellkochtopf
+
+Крышка держит пар: кипение только при 120 °C, и мясо готовится втрое быстрее.
+Кришка тримає пару: кипіння тільки за 120 °C, і м’ясо готується втричі швидше.
+The lid holds the steam: it boils only at 120 °C, and meat cooks three times faster.
+Der Deckel hält den Dampf: Es siedet erst bei 120 °C, und Fleisch gart dreimal schneller.
+
+Внешнее давление
+Зовнішній тиск
+External pressure
+Äußerer Druck
+
+кПа
+кПа
+kPa
+kPa
+
+воздух давит {0} кПа
+повітря тисне {0} кПа
+the air presses at {0} kPa
+die Luft drückt mit {0} kPa
+
+кипит
+кипить
+boiling
+siedet
+
+p пара, кПа
+p пари, кПа
+p of vapour, kPa
+p des Dampfs, kPa
+
+Температура кипения
+Температура кипіння
+Boiling point
+Siedetemperatur
+
+Давление пара
+Тиск пари
+Vapour pressure
+Dampfdruck
+
+Выкипело
+Википіло
+Boiled away
+Verdampft
+
+На 1 кг пара нужно
+На 1 кг пари потрібно
+Needed for 1 kg of steam
+Nötig für 1 kg Dampf
+
+2 260 кДж
+2 260 кДж
+2 260 kJ
+2 260 kJ
+
+\varphi = \frac{\rho}{\rho_{нас}} \cdot 100\%
+\varphi = \frac{\rho}{\rho_{нас}} \cdot 100\%
+\varphi = \frac{\rho}{\rho_{sat}} \cdot 100\%
+\varphi = \frac{\rho}{\rho_{sat}} \cdot 100\%
+
+Воздух может удержать только ограниченное количество пара, и чем он теплее, тем больше. Остуди его, не убирая пар, и влажность дойдёт до 100 %. Дальше лишний пар станет каплями росы.
+Повітря може втримати тільки обмежену кількість пари, і чим воно тепліше, тим більше. Охолоди його, не прибираючи пару, і вологість дійде до 100 %. Далі зайва пара стане краплями роси.
+Air can hold only a limited amount of vapour, and the warmer it is, the more. Cool it without taking the vapour away, and the humidity will reach 100 %. After that the extra vapour becomes drops of dew.
+Luft kann nur eine begrenzte Menge Dampf halten, und je wärmer sie ist, desto mehr. Kühle sie ab, ohne den Dampf zu entfernen, und die Feuchte erreicht 100 %. Danach wird der überzählige Dampf zu Tautropfen.
+
+Из-за этого потеют окна и очки с мороза, а утром трава покрыта росой.
+Через це пітніють вікна й окуляри з морозу, а вранці трава вкрита росою.
+Because of this windows mist up, and so do glasses after the frost, and in the morning grass is covered with dew.
+Deshalb beschlagen Fenster und Brillen aus der Kälte, und morgens liegt Tau auf dem Gras.
+
+Тёплая комната
+Тепла кімната
+Warm room
+Warmes Zimmer
+
+Пара 9,7 г в каждом кубометре, это половина возможного: влажность 50 %.
+Пари 9,7 г у кожному кубометрі, це половина можливого: вологість 50 %.
+There are 9.7 g of vapour in each cubic metre, half of what is possible: the humidity is 50 %.
+In jedem Kubikmeter sind 9,7 g Dampf, die Hälfte des Möglichen: Die Feuchte ist 50 %.
+
+Похолодало
+Похолодало
+It got cold
+Es wurde kälter
+
+Пара столько же, а холодный воздух удержит только 8,3 г. Лишнее осело на стекле.
+Пари стільки ж, а холодне повітря втримає тільки 8,3 г. Зайве осіло на склі.
+There is as much vapour, but the cold air holds only 8.3 g. The rest settled on the glass.
+Es ist gleich viel Dampf, die kalte Luft hält aber nur 8,3 g. Der Rest setzte sich am Glas ab.
+
+Зимний воздух дома
+Зимове повітря вдома
+Winter air at home
+Winterluft zu Hause
+
+Морозный воздух почти не содержит пара. Нагрели его, и влажность всего 15 %: сохнут губы и цветы.
+Морозне повітря майже не містить пари. Нагріли його, і вологість усього 15 %: сохнуть губи і квіти.
+Frosty air hardly contains any vapour. It was heated, and the humidity is only 15 %: lips and flowers dry up.
+Frostige Luft enthält fast keinen Dampf. Man erwärmte sie, und die Feuchte ist nur 15 %: Lippen und Blumen trocknen aus.
+
+Температура
+Температура
+Temperature
+Temperatur
+
+Пара в 1 м³
+Пари в 1 м³
+Vapour in 1 m³
+Dampf in 1 m³
+
+г
+г
+g
+g
+
+пара, г/м³
+пари, г/м³
+vapour, g/m³
+Dampf, g/m³
+
+роса
+роса
+dew
+Tau
+
+Влажность
+Вологість
+Humidity
+Feuchte
+
+Предел при этой температуре
+Межа за цієї температури
+Limit at this temperature
+Grenze bei dieser Temperatur
+
+г/м³
+г/м³
+g/m³
+g/m³
+
+Точка росы
+Точка роси
+Dew point
+Taupunkt
+
+Стало каплями
+Стало краплями
+Became drops
+Zu Tropfen geworden

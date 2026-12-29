@@ -1,0 +1,599 @@
+Шайбу толкнули и отпустили. Больше её никто не тянет, но она скользит дальше сама. Останавливает её только трение, и чем оно слабее, тем дольше шайба хранит свою скорость.
+Шайбу штовхнули і відпустили. Більше її ніхто не тягне, але вона ковзає далі сама. Зупиняє її тільки тертя, і чим воно слабше, тим довше шайба зберігає свою швидкість.
+A puck was pushed and let go. Nobody pulls it any more, but it slides on by itself. Only friction stops it, and the weaker it is, the longer the puck keeps its speed.
+Ein Puck wurde angestoßen und losgelassen. Niemand zieht ihn mehr, aber er gleitet von selbst weiter. Nur Reibung hält ihn an, und je schwächer sie ist, desto länger behält der Puck seine Geschwindigkeit.
+
+Из-за инерции пассажиры наклоняются вперёд при торможении, поэтому в машине нужны ремни.
+Через інерцію пасажири нахиляються вперед під час гальмування, тому в машині потрібні паски.
+Because of inertia passengers lean forward in braking, so a car needs seat belts.
+Wegen der Trägheit neigen sich Insassen beim Bremsen nach vorn, deshalb braucht ein Auto Gurte.
+
+Асфальт
+Асфальт
+Asphalt
+Asphalt
+
+Трение большое: скорость падает на 5 м/с каждую секунду. Кажется, что для движения нужна сила, но это работа трения.
+Тертя велике: швидкість падає на 5 м/с щосекунди. Здається, що для руху потрібна сила, але це робота тертя.
+Friction is large: the speed falls by 5 m/s every second. It seems that motion needs a force, but this is the work of friction.
+Die Reibung ist groß: Die Geschwindigkeit sinkt jede Sekunde um 5 m/s. Es scheint, als brauche Bewegung eine Kraft, aber das ist die Reibung.
+
+Лёд
+Лід
+Ice
+Eis
+
+Трение в 25 раз слабее, и та же шайба уезжает в 25 раз дальше.
+Тертя у 25 разів слабше, і та сама шайба їде у 25 разів далі.
+Friction is 25 times weaker, and the same puck goes 25 times farther.
+Die Reibung ist 25-mal schwächer, und derselbe Puck kommt 25-mal weiter.
+
+Без трения
+Без тертя
+Without friction
+Ohne Reibung
+
+Сил вдоль движения нет, скорость не меняется вообще. Это и есть первый закон Ньютона.
+Сил уздовж руху немає, швидкість не змінюється взагалі. Це і є перший закон Ньютона.
+There are no forces along the motion, the speed does not change at all. This is Newton’s first law.
+Längs der Bewegung wirken keine Kräfte, die Geschwindigkeit ändert sich gar nicht. Das ist das erste newtonsche Gesetz.
+
+Скорость толчка
+Швидкість поштовху
+Speed of the push
+Anfangsgeschwindigkeit
+
+м/с
+м/с
+m/s
+m/s
+
+Поверхность
+Поверхня
+Surface
+Oberfläche
+
+{0} м
+{0} м
+{0} m
+{0} m
+
+F тр
+F тер
+F fr
+F R
+
+t, с
+t, с
+t, s
+t, s
+
+v, м/с
+v, м/с
+v, m/s
+v, m/s
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+Проехала
+Проїхала
+Covered
+Zurückgelegt
+
+м
+м
+m
+m
+
+Остановится через
+Зупиниться через
+Stops in
+Bleibt stehen in
+
+с
+с
+s
+s
+
+никогда
+ніколи
+never
+nie
+
+Тележку тянут с постоянной силой. Чем больше сила, тем быстрее растёт скорость. Чем больше груза, тем труднее разогнать тележку той же силой.
+Візок тягнуть зі сталою силою. Чим більша сила, тим швидше зростає швидкість. Чим більше вантажу, тим важче розігнати візок тією самою силою.
+A trolley is pulled with a constant force. The greater the force, the faster the speed grows. The more load, the harder it is to speed up the trolley with the same force.
+Ein Wagen wird mit konstanter Kraft gezogen. Je größer die Kraft, desto schneller wächst die Geschwindigkeit. Je mehr Last, desto schwerer lässt sich der Wagen mit derselben Kraft beschleunigen.
+
+Так подбирают двигатель: гружёному грузовику для того же разгона нужна сила в несколько раз больше, чем пустому.
+Так добирають двигун: навантаженій вантажівці для того самого розгону потрібна сила в кілька разів більша, ніж порожній.
+This is how an engine is chosen: a loaded lorry needs several times more force for the same acceleration than an empty one.
+So wählt man einen Motor: Ein beladener Lastwagen braucht für dieselbe Beschleunigung mehrfach so viel Kraft wie ein leerer.
+
+Пустая тележка
+Порожній візок
+Empty trolley
+Leerer Wagen
+
+Ускорение 10 м/с²: каждую секунду скорость растёт на 10 м/с.
+Прискорення 10 м/с²: щосекунди швидкість зростає на 10 м/с.
+The acceleration is 10 m/s²: every second the speed grows by 10 m/s.
+Die Beschleunigung ist 10 m/s²: Jede Sekunde wächst die Geschwindigkeit um 10 m/s.
+
+Полная тележка
+Повний візок
+Full trolley
+Voller Wagen
+
+Масса в 5 раз больше, сила та же, поэтому ускорение в 5 раз меньше.
+Маса в 5 разів більша, сила та сама, тому прискорення в 5 разів менше.
+The mass is 5 times greater, the force is the same, so the acceleration is 5 times smaller.
+Die Masse ist 5-mal größer, die Kraft gleich, daher ist die Beschleunigung 5-mal kleiner.
+
+Прибавь силу
+Додай силу
+Add force
+Mehr Kraft
+
+Сила тоже выросла в 5 раз, и тележка снова разгоняется как пустая.
+Сила теж зросла в 5 разів, і візок знову розганяється як порожній.
+The force has also grown 5 times, and the trolley speeds up like an empty one again.
+Auch die Kraft wuchs auf das 5-Fache, und der Wagen beschleunigt wieder wie ein leerer.
+
+Сила
+Сила
+Force
+Kraft
+
+Н
+Н
+N
+N
+
+Масса
+Маса
+Mass
+Masse
+
+кг
+кг
+kg
+kg
+
+F = {0} Н
+F = {0} Н
+F = {0} N
+F = {0} N
+
+Ускорение
+Прискорення
+Acceleration
+Beschleunigung
+
+м/с²
+м/с²
+m/s²
+m/s²
+
+Пройдено
+Пройдено
+Covered
+Zurückgelegt
+
+Два человека на коньках отталкиваются друг от друга. Силы всегда одинаковы и направлены в разные стороны, кто бы ни толкал. А вот скорости разные: лёгкого та же сила разгоняет сильнее.
+Двоє людей на ковзанах відштовхуються одне від одного. Сили завжди однакові й напрямлені в різні боки, хто б не штовхав. А от швидкості різні: легкого та сама сила розганяє сильніше.
+Two people on skates push off from each other. The forces are always equal and point opposite ways, whoever pushes. But the speeds are different: the same force speeds up a light person more.
+Zwei Menschen auf Schlittschuhen stoßen sich voneinander ab. Die Kräfte sind immer gleich und entgegengesetzt, egal wer stößt. Die Geschwindigkeiten aber sind verschieden: Den Leichten macht dieselbe Kraft schneller.
+
+Ракета отталкивается от собственных газов, пловец – от воды, а мы при каждом шаге толкаем Землю назад.
+Ракета відштовхується від власних газів, плавець – від води, а ми з кожним кроком штовхаємо Землю назад.
+A rocket pushes off from its own gases, a swimmer from water, and with every step we push the Earth back.
+Eine Rakete stößt sich von ihren eigenen Gasen ab, beim Schwimmen stößt man sich vom Wasser ab, und mit jedem Schritt schieben wir die Erde zurück.
+
+Равные
+Рівні
+Equal
+Gleiche
+
+Массы одинаковы, силы одинаковы, и разъезжаются они с одинаковой скоростью.
+Маси однакові, сили однакові, і роз’їжджаються вони з однаковою швидкістю.
+The masses are equal, the forces are equal, and they part at equal speeds.
+Die Massen sind gleich, die Kräfte auch, und sie gleiten gleich schnell auseinander.
+
+Взрослый и ребёнок
+Дорослий і дитина
+Adult and child
+Erwachsener und Kind
+
+Силы равны, но масса ребёнка втрое меньше, поэтому его скорость втрое больше.
+Сили рівні, але маса дитини втричі менша, тому її швидкість утричі більша.
+The forces are equal, but the mass of the child is three times smaller, so the child’s speed is three times greater.
+Die Kräfte sind gleich, aber die Masse des Kindes ist dreimal kleiner, daher ist seine Geschwindigkeit dreimal größer.
+
+Толкнуть сильнее
+Штовхнути сильніше
+Push harder
+Stärker stoßen
+
+Обе силы выросли вместе. Нельзя толкнуть другого и не получить такой же толчок.
+Обидві сили зросли разом. Не можна штовхнути іншого і не отримати такого самого поштовху.
+Both forces grew together. You cannot push somebody and not get the same push.
+Beide Kräfte wuchsen zusammen. Man kann niemanden stoßen, ohne denselben Stoß zu bekommen.
+
+Масса левого
+Маса лівого
+Mass on the left
+Masse links
+
+Масса правого
+Маса правого
+Mass on the right
+Masse rechts
+
+Сила толчка
+Сила поштовху
+Force of the push
+Stoßkraft
+
+{0} кг
+{0} кг
+{0} kg
+{0} kg
+
+Сила на каждого
+Сила на кожного
+Force on each
+Kraft auf jeden
+
+Ускорение левого
+Прискорення лівого
+Acceleration on the left
+Beschleunigung links
+
+Ускорение правого
+Прискорення правого
+Acceleration on the right
+Beschleunigung rechts
+
+Скорости
+Швидкості
+Speeds
+Geschwindigkeiten
+
+{0} и {1} м/с
+{0} і {1} м/с
+{0} and {1} m/s
+{0} und {1} m/s
+
+F_{упр} = k|x|
+F_{пр} = k|x|
+F_{el} = k|x|
+F_{el} = k|x|
+
+Груз растягивает пружину, пока сила упругости не сравняется с силой тяжести. Потяни груз вниз: чем сильнее растянута пружина, тем больше красная стрелка.
+Вантаж розтягує пружину, поки сила пружності не зрівняється із силою тяжіння. Потягни вантаж униз: чим сильніше розтягнута пружина, тим більша червона стрілка.
+A load stretches a spring until the elastic force equals gravity. Pull the load down: the more the spring is stretched, the longer the red arrow.
+Eine Last dehnt die Feder, bis die Federkraft gleich der Schwerkraft ist. Zieh die Last nach unten: Je stärker die Feder gedehnt ist, desto länger der rote Pfeil.
+
+На законе Гука работают динамометры, кухонные весы и подвеска автомобиля.
+На законі Гука працюють динамометри, кухонні ваги й підвіска автомобіля.
+Spring balances, kitchen scales and car suspension work on Hooke’s law.
+Auf dem hookeschen Gesetz beruhen Kraftmesser, Küchenwaagen und die Federung des Autos.
+
+1 кг
+1 кг
+1 kg
+1 kg
+
+Пружина вытянулась на 9,8 см: именно при таком растяжении сила 100 Н/м · x равна весу груза.
+Пружина витягнулася на 9,8 см: саме за такого розтягу сила 100 Н/м · x дорівнює вазі вантажу.
+The spring stretched by 9.8 cm: at just this extension the force 100 N/m · x equals the weight of the load.
+Die Feder dehnte sich um 9,8 cm: Genau bei dieser Dehnung ist die Kraft 100 N/m · x gleich dem Gewicht der Last.
+
+2 кг
+2 кг
+2 kg
+2 kg
+
+Груз вдвое тяжелее, и растяжение вдвое больше. На графике это прямая линия.
+Вантаж удвічі важчий, і розтяг удвічі більший. На графіку це пряма лінія.
+The load is twice as heavy, and the extension twice as great. On the graph this is a straight line.
+Die Last ist doppelt so schwer und die Dehnung doppelt so groß. Im Graphen ist das eine Gerade.
+
+Жёсткая пружина
+Жорстка пружина
+Stiff spring
+Harte Feder
+
+Жёсткость втрое больше, поэтому то же усилие растягивает пружину втрое слабее.
+Жорсткість утричі більша, тому те саме зусилля розтягує пружину втричі слабше.
+The stiffness is three times greater, so the same force stretches the spring three times less.
+Die Federkonstante ist dreimal größer, daher dehnt dieselbe Kraft die Feder dreimal weniger.
+
+Масса груза
+Маса вантажу
+Mass of the load
+Masse der Last
+
+Жёсткость
+Жорсткість
+Stiffness
+Federkonstante
+
+Н/м
+Н/м
+N/m
+N/m
+
+без груза
+без вантажу
+no load
+ohne Last
+
+{0} см
+{0} см
+{0} cm
+{0} cm
+
+F упр
+F пр
+F el
+F el
+
+x, см
+x, см
+x, cm
+x, cm
+
+F, Н
+F, Н
+F, N
+F, N
+
+Растяжение
+Розтяг
+Extension
+Dehnung
+
+см
+см
+cm
+cm
+
+Сила упругости
+Сила пружності
+Elastic force
+Elastische Kraft
+
+Вес груза
+Вага вантажу
+Weight of the load
+Gewicht der Last
+
+В равновесии
+У рівновазі
+In equilibrium
+Im Gleichgewicht
+
+F_{тр} = \mu N
+F_{тер} = \mu N
+F_{fr} = \mu N
+F_{R} = \mu N
+
+Тяни ящик всё сильнее. Пока он стоит, трение покоя в точности равно твоей силе. Когда сила превысит μN, ящик сорвётся с места, и дальше трение уже не растёт.
+Тягни ящик дедалі сильніше. Поки він стоїть, тертя спокою точно дорівнює твоїй силі. Коли сила перевищить μN, ящик зірветься з місця, і далі тертя вже не зростає.
+Pull the box harder and harder. While it stands, static friction exactly equals your force. When the force exceeds μN, the box breaks away, and after that friction no longer grows.
+Zieh die Kiste immer stärker. Solange sie steht, ist die Haftreibung genau gleich deiner Kraft. Übersteigt die Kraft μN, reißt sich die Kiste los, und dann wächst die Reibung nicht mehr.
+
+Без трения нельзя ни ходить, ни затормозить: зимние шины и песок на льду увеличивают μ.
+Без тертя не можна ні ходити, ні загальмувати: зимові шини і пісок на льоду збільшують μ.
+Without friction we could neither walk nor brake: winter tyres and sand on ice increase μ.
+Ohne Reibung könnte man weder gehen noch bremsen: Winterreifen und Sand auf Eis vergrößern μ.
+
+На грани
+На межі
+At the limit
+An der Grenze
+
+Наибольшее трение здесь 98 Н, а ты тянешь с силой 100 Н: ящик чуть-чуть ползёт. Убавь на один шаг, и он встанет.
+Найбільше тертя тут 98 Н, а ти тягнеш із силою 100 Н: ящик ледь-ледь повзе. Зменш на один крок, і він зупиниться.
+The greatest friction here is 98 N, and you pull with a force of 100 N: the box barely creeps. Take off one step, and it will stop.
+Die größte Reibung ist hier 98 N, und du ziehst mit 100 N: Die Kiste kriecht kaum. Nimm eine Stufe weg, und sie bleibt stehen.
+
+На льду
+На льоду
+On ice
+Auf Eis
+
+Для льда μ в десять раз меньше, чем для дерева, поэтому и слабая сила сдвигает ящик.
+Для льоду μ у десять разів менше, ніж для дерева, тому й слабка сила зсуває ящик.
+For ice μ is ten times smaller than for wood, so even a weak force moves the box.
+Bei Eis ist μ zehnmal kleiner als bei Holz, daher bewegt schon eine schwache Kraft die Kiste.
+
+Тяжёлый ящик
+Важкий ящик
+Heavy box
+Schwere Kiste
+
+Давление на пол вдвое больше, трение тоже. Ящик стоит, хотя ты тянешь так же.
+Тиск на підлогу вдвічі більший, тертя теж. Ящик стоїть, хоча ти тягнеш так само.
+The pressure on the floor is twice as great, and so is friction. The box stands, though you pull just as hard.
+Der Druck auf den Boden ist doppelt so groß, die Reibung auch. Die Kiste steht, obwohl du gleich stark ziehst.
+
+Масса ящика
+Маса ящика
+Mass of the box
+Masse der Kiste
+
+Твоя сила
+Твоя сила
+Your force
+Deine Kraft
+
+Пол
+Підлога
+Floor
+Boden
+
+Металл
+Метал
+Metal
+Metall
+
+Дерево
+Дерево
+Wood
+Holz
+
+Резина
+Гума
+Rubber
+Gummi
+
+F тр = {0} Н
+F тер = {0} Н
+F fr = {0} N
+F R = {0} N
+
+сила F, Н
+сила F, Н
+force F, N
+Kraft F, N
+
+F тр, Н
+F тер, Н
+F fr, N
+F R, N
+
+Трение
+Тертя
+Friction
+Reibung
+
+Наибольшее трение μN
+Найбільше тертя μN
+Greatest friction μN
+Größte Reibung μN
+
+Ящик
+Ящик
+Box
+Kiste
+
+едет, {0} м/с
+їде, {0} м/с
+moves, {0} m/s
+fährt, {0} m/s
+
+стоит
+стоїть
+stands
+steht
+
+Это мысленный опыт Ньютона: пушка стоит на очень высокой горе. Медленный снаряд падает на Землю. При 7,5 км/с он всё время падает, но Земля уходит из-под него, и он становится спутником.
+Це уявний дослід Ньютона: гармата стоїть на дуже високій горі. Повільний снаряд падає на Землю. За 7,5 км/с він весь час падає, але Земля тікає з-під нього, і він стає супутником.
+This is Newton’s thought experiment: a cannon stands on a very high mountain. A slow shell falls to the Earth. At 7.5 km/s it falls all the time, but the Earth curves away under it, and it becomes a satellite.
+Das ist Newtons Gedankenexperiment: Eine Kanone steht auf einem sehr hohen Berg. Ein langsames Geschoss fällt auf die Erde. Bei 7,5 km/s fällt es ständig, aber die Erde weicht unter ihm zurück, und es wird zum Satelliten.
+
+Так летают спутники и МКС. Притяжение на её высоте почти такое же, как у нас, просто станция свободно падает вместе с космонавтами.
+Так літають супутники і МКС. Притягання на її висоті майже таке саме, як у нас, просто станція вільно падає разом із космонавтами.
+Satellites and the ISS fly like this. The attraction at its height is almost the same as here, the station simply falls freely together with its crew.
+So fliegen Satelliten und die ISS. Die Anziehung ist in ihrer Höhe fast wie bei uns, die Station fällt nur frei zusammen mit ihrer Besatzung.
+
+Слишком медленно
+Надто повільно
+Too slow
+Zu langsam
+
+Тяготение искривляет путь сильнее, чем изгибается поверхность Земли, и снаряд падает.
+Тяжіння викривляє шлях сильніше, ніж вигинається поверхня Землі, і снаряд падає.
+Gravity bends the path more than the surface of the Earth curves, and the shell falls.
+Die Schwerkraft krümmt den Weg stärker als die Erdoberfläche, und das Geschoss fällt.
+
+Спутник
+Супутник
+Satellite
+Satellit
+
+Это первая космическая скорость для такой высоты: орбита почти круглая.
+Це перша космічна швидкість для такої висоти: орбіта майже кругла.
+This is orbital velocity for such a height: the orbit is almost round.
+Das ist die erste kosmische Geschwindigkeit für diese Höhe: Die Bahn ist fast rund.
+
+Улететь навсегда
+Полетіти назавжди
+Fly away for ever
+Für immer weg
+
+Вторая космическая скорость в √2 раз больше первой. Тяготение слабеет быстрее, чем тормозит снаряд.
+Друга космічна швидкість у √2 разів більша за першу. Тяжіння слабшає швидше, ніж гальмує снаряд.
+Escape velocity is √2 times greater than orbital velocity. Gravity weakens faster than it slows the shell.
+Die zweite kosmische Geschwindigkeit ist √2-mal größer als die erste. Die Schwerkraft lässt schneller nach, als sie das Geschoss bremst.
+
+Скорость выстрела
+Швидкість пострілу
+Speed of the shot
+Geschwindigkeit des Schusses
+
+км/с
+км/с
+km/s
+km/s
+
+упал на Землю
+упав на Землю
+fell to the Earth
+auf die Erde gefallen
+
+улетел
+полетів
+flew away
+weggeflogen
+
+r, тыс. км
+r, тис. км
+r, thousand km
+r, Tsd. km
+
+g, м/с²
+g, м/с²
+g, m/s²
+g, m/s²
+
+Высота
+Висота
+Pitch
+Tonhöhe
+
+км
+км
+km
+km
+
+Притяжение
+Притягання
+Attraction
+Anziehung
+
+Для круга нужно
+Для кола потрібно
+Needed for a circle
+Nötig für einen Kreis
+
+Снаряд
+Снаряд
+The shell
+Das Geschoss
+
+улетает
+відлітає
+flies away
+fliegt weg
+
+летит
+летить
+flying
+fliegt

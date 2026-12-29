@@ -1,0 +1,574 @@
+Заряженный конденсатор соединили с катушкой. Он разряжается, ток растёт, и вся энергия переходит в магнитное поле. Но катушка не даёт току сразу исчезнуть, и он заряжает конденсатор наоборот. Это тот же груз на пружине, только электрический.
+Заряджений конденсатор з’єднали з котушкою. Він розряджається, струм зростає, і вся енергія переходить у магнітне поле. Але котушка не дає струму відразу зникнути, і він заряджає конденсатор навпаки. Це той самий вантаж на пружині, тільки електричний.
+A charged capacitor was connected to a coil. It discharges, the current grows, and all the energy goes into the magnetic field. But the coil does not let the current vanish at once, and it charges the capacitor the other way round. This is the same load on a spring, only electric.
+Ein geladener Kondensator wurde mit einer Spule verbunden. Er entlädt sich, der Strom wächst, und die ganze Energie geht ins Magnetfeld über. Die Spule lässt den Strom aber nicht sofort verschwinden, und er lädt den Kondensator umgekehrt auf. Das ist dieselbe Last an der Feder, nur elektrisch.
+
+Так радиоприёмник выбирает станцию: крутишь ручку, меняется ёмкость, и контур откликается на другую частоту.
+Так радіоприймач вибирає станцію: крутиш ручку, змінюється ємність, і контур відгукується на іншу частоту.
+This is how a radio chooses a station: you turn a knob, the capacitance changes, and the circuit responds to another frequency.
+So wählt ein Radio einen Sender: Du drehst am Knopf, die Kapazität ändert sich, und der Schwingkreis antwortet auf eine andere Frequenz.
+
+Вчетверо больше ёмкость
+Учетверо більша ємність
+Four times the capacitance
+Vierfache Kapazität
+
+Конденсатор перезаряжается дольше, период вдвое больше.
+Конденсатор перезаряджається довше, період удвічі більший.
+The capacitor takes longer to recharge, the period is twice as great.
+Der Kondensator lädt sich länger um, die Periode ist doppelt so groß.
+
+Меньше индуктивность
+Менша індуктивність
+Less inductance
+Kleinere Induktivität
+
+Ток нарастает быстрее, и колебания вдвое чаще.
+Струм наростає швидше, і коливання вдвічі частіші.
+The current grows faster, and the oscillations are twice as frequent.
+Der Strom wächst schneller, und die Schwingungen sind doppelt so häufig.
+
+С сопротивлением
+З опором
+With resistance
+Mit Widerstand
+
+Каждый проход тока немного греет провода. Колебания затухают.
+Кожен прохід струму трохи гріє дроти. Коливання згасають.
+Each passage of the current warms the wires a little. The oscillations die out.
+Jeder Stromdurchgang erwärmt die Drähte ein wenig. Die Schwingungen klingen ab.
+
+Ёмкость
+Ємність
+Capacitance
+Kapazität
+
+мкФ
+мкФ
+μF
+μF
+
+Индуктивность
+Індуктивність
+Inductance
+Induktivität
+
+мГн
+мГн
+mH
+mH
+
+Потери
+Втрати
+Losses
+Verluste
+
+электр.
+електр.
+electr.
+elektr.
+
+магнит.
+магніт.
+magn.
+magn.
+
+тепло
+тепло
+heat
+Wärme
+
+заряд и ток
+заряд і струм
+charge and current
+Ladung und Strom
+
+Период
+Період
+Period
+Periode
+
+мс
+мс
+ms
+ms
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+Гц
+Гц
+Hz
+Hz
+
+Показано
+Показано
+Shown
+Gezeigt
+
+в 800 раз медленнее
+у 800 разів повільніше
+800 times slower
+800-mal langsamer
+
+Рамку крутят в магнитном поле, поток через неё всё время меняется, и в ней рождается ток. За пол-оборота он меняет направление, и получается ровная синусоида.
+Рамку крутять у магнітному полі, потік крізь неї весь час змінюється, і в ній народжується струм. За пів оберта він змінює напрямок, і виходить рівна синусоїда.
+A loop is turned in a magnetic field, the flux through it changes all the time, and a current is born in it. Every half turn it changes direction, and an even sine curve comes out.
+Eine Leiterschleife wird im Magnetfeld gedreht, der Fluss durch sie ändert sich ständig, und in ihr entsteht Strom. Jede halbe Umdrehung wechselt er die Richtung, und es entsteht eine gleichmäßige Sinuskurve.
+
+На любой электростанции – от ветряка до атомной – крутится такой генератор. В розетке 50 полных колебаний в секунду.
+На будь-якій електростанції – від вітряка до атомної – крутиться такий генератор. У розетці 50 повних коливань за секунду.
+At any power station, from a windmill to a nuclear one, such a generator turns. In a socket there are 50 full oscillations a second.
+In jedem Kraftwerk, vom Windrad bis zum Kernkraftwerk, dreht sich so ein Generator. In der Steckdose gibt es 50 volle Schwingungen pro Sekunde.
+
+Крутить быстрее
+Крутити швидше
+Turn faster
+Schneller drehen
+
+Вдвое чаще: вдвое больше и частота, и напряжение.
+Удвічі частіше: удвічі більші і частота, і напруга.
+Twice as often: both the frequency and the voltage are twice as great.
+Doppelt so oft: Frequenz und Spannung sind beide doppelt so groß.
+
+Сильнее магнит
+Сильніший магніт
+Stronger magnet
+Stärkerer Magnet
+
+Поле вдвое больше, напряжение вдвое больше, а частота та же.
+Поле вдвічі більше, напруга вдвічі більша, а частота та сама.
+The field is twice as great, so is the voltage, but the frequency is the same.
+Das Feld ist doppelt so groß, die Spannung auch, die Frequenz aber gleich.
+
+Больше витков
+Більше витків
+More turns
+Mehr Windungen
+
+Каждый виток даёт своё напряжение, и они складываются.
+Кожен виток дає свою напругу, і вони додаються.
+Each turn gives its own voltage, and they add up.
+Jede Windung gibt ihre eigene Spannung, und sie addieren sich.
+
+Оборотов в секунду
+Обертів за секунду
+Turns per second
+Umläufe pro Sekunde
+
+Поле B
+Поле B
+Field B
+Feld B
+
+Тл
+Тл
+T
+T
+
+Витков
+Витків
+Turns
+Windungen
+
+{0} В
+{0} В
+{0} V
+{0} V
+
+t, с
+t, с
+t, s
+t, s
+
+ЭДС, В
+ЕРС, В
+EMF, V
+Spannung, V
+
+ЭДС сейчас
+ЕРС зараз
+EMF now
+Spannung jetzt
+
+В
+В
+V
+V
+
+Наибольшая
+Найбільша
+The greatest
+Die größte
+
+Действующая
+Діюча
+Effective value
+Effektivwert
+
+Резистор мешает любому току одинаково. Катушка тем сильнее, чем быстрее он меняется, а конденсатор наоборот. И ещё они сдвигают ток: в катушке он отстаёт от напряжения на четверть периода, в конденсаторе – опережает.
+Резистор заважає будь-якому струму однаково. Котушка тим сильніше, чим швидше він змінюється, а конденсатор навпаки. І ще вони зсувають струм: у котушці він відстає від напруги на чверть періоду, у конденсаторі – випереджає.
+A resistor hinders any current equally. A coil hinders it the more, the faster it changes, and a capacitor the other way round. Besides, they shift the current: in a coil it lags behind the voltage by a quarter of a period, in a capacitor it runs ahead.
+Ein Widerstand hemmt jeden Strom gleich. Eine Spule hemmt ihn umso mehr, je schneller er sich ändert, ein Kondensator umgekehrt. Außerdem verschieben sie den Strom: In der Spule bleibt er eine Viertelperiode hinter der Spannung zurück, im Kondensator eilt er voraus.
+
+Конденсатор пропускает писк к маленькому динамику, катушка – бас к большому. Так разделяют частоты в колонках.
+Конденсатор пропускає писк до маленького динаміка, котушка – бас до великого. Так розділяють частоти в колонках.
+A capacitor lets squeaks through to the small speaker, a coil lets bass through to the large one. This is how frequencies are separated in loudspeakers.
+Der Kondensator lässt hohe Töne zum kleinen Lautsprecher durch, die Spule den Bass zum großen. So trennt man Frequenzen in Boxen.
+
+Резистор
+Резистор
+Resistor
+Widerstand
+
+Ток и напряжение идут в такт. Частота ничего не меняет.
+Струм і напруга йдуть у такт. Частота нічого не змінює.
+The current and the voltage go in step. The frequency changes nothing.
+Strom und Spannung laufen im Takt. Die Frequenz ändert nichts.
+
+Катушка
+Котушка
+Coil
+Spule
+
+Частота втрое больше, и катушка мешает втрое сильнее: лампа почти погасла.
+Частота втричі більша, і котушка заважає втричі сильніше: лампа майже погасла.
+The frequency is three times greater, and the coil hinders three times more: the lamp has almost gone out.
+Die Frequenz ist dreimal größer, und die Spule hemmt dreimal stärker: Die Lampe ist fast aus.
+
+Конденсатор
+Конденсатор
+Capacitor
+Kondensator
+
+Конденсатору высокая частота нравится: лампа горит ярче.
+Конденсатору висока частота подобається: лампа горить яскравіше.
+A capacitor likes a high frequency: the lamp shines brighter.
+Ein Kondensator mag hohe Frequenz: Die Lampe leuchtet heller.
+
+Что включено
+Що ввімкнено
+What is connected
+Was angeschlossen ist
+
+60 Ом
+60 Ом
+60 Ω
+60 Ω
+
+{0} А
+{0} А
+{0} A
+{0} A
+
+периоды
+періоди
+periods
+Perioden
+
+u и i
+u та i
+u and i
+u und i
+
+X, Ом
+X, Ом
+X, Ω
+X, Ω
+
+Сопротивление
+Опір
+Resistance
+Widerstand
+
+Ом
+Ом
+Ω
+Ω
+
+Ток
+Струм
+Current
+Strom
+
+А
+А
+A
+A
+
+идёт в такт
+іде в такт
+goes in step
+läuft im Takt
+
+отстаёт на 90°
+відстає на 90°
+lags by 90°
+bleibt um 90° zurück
+
+опережает на 90°
+випереджає на 90°
+leads by 90°
+eilt um 90° voraus
+
+Напряжения катушки и конденсатора всегда смотрят в противоположные стороны. На резонансной частоте они равны и гасят друг друга. Остаётся только резистор, и ток вырастает до предела. При этом на самой катушке напряжение может быть в разы больше, чем у источника!
+Напруги котушки й конденсатора завжди дивляться в протилежні боки. На резонансній частоті вони рівні й гасять одна одну. Залишається тільки резистор, і струм зростає до межі. При цьому на самій котушці напруга може бути в рази більшою, ніж у джерела!
+The voltages of the coil and the capacitor always point opposite ways. At the resonant frequency they are equal and cancel each other. Only the resistor is left, and the current grows to its limit. The voltage across the coil itself may then be several times greater than that of the source!
+Die Spannungen von Spule und Kondensator zeigen immer entgegengesetzt. Bei der Resonanzfrequenz sind sie gleich und löschen sich aus. Nur der Widerstand bleibt, und der Strom wächst bis zur Grenze. An der Spule selbst kann die Spannung dabei mehrfach größer sein als an der Quelle!
+
+Так ловят радиостанцию. А в силовых сетях случайный резонанс пробивает изоляцию.
+Так ловлять радіостанцію. А в силових мережах випадковий резонанс пробиває ізоляцію.
+This is how a radio station is caught. But in power networks a chance resonance breaks down the insulation.
+So fängt man einen Radiosender ein. In Stromnetzen durchschlägt eine zufällige Resonanz aber die Isolierung.
+
+Ниже резонанса
+Нижче резонансу
+Below resonance
+Unter der Resonanz
+
+Конденсатор мешает сильнее катушки, ток маленький.
+Конденсатор заважає сильніше за котушку, струм маленький.
+The capacitor hinders more than the coil, the current is small.
+Der Kondensator hemmt stärker als die Spule, der Strom ist klein.
+
+Резонанс
+Резонанс
+Resonance
+Resonanz
+
+Векторы катушки и конденсатора сократились, ток наибольший.
+Вектори котушки й конденсатора скоротилися, струм найбільший.
+The vectors of the coil and the capacitor cancelled, the current is greatest.
+Die Zeiger von Spule und Kondensator hoben sich auf, der Strom ist am größten.
+
+Больше сопротивление
+Більший опір
+More resistance
+Mehr Widerstand
+
+Пик низкий и пологий: такой контур плохо отличает одну частоту от другой.
+Пік низький і пологий: такий контур погано відрізняє одну частоту від іншої.
+The peak is low and gentle: such a circuit tells one frequency from another badly.
+Der Gipfel ist niedrig und flach: So ein Kreis unterscheidet Frequenzen schlecht.
+
+{0} Ом
+{0} Ом
+{0} Ω
+{0} Ω
+
+ν, Гц
+ν, Гц
+ν, Hz
+ν, Hz
+
+I, А
+I, А
+I, A
+I, A
+
+Резонансная частота
+Резонансна частота
+Resonant frequency
+Resonanzfrequenz
+
+Напряжение на катушке
+Напруга на котушці
+Voltage across the coil
+Spannung an der Spule
+
+Напряжение источника
+Напруга джерела
+Voltage of the source
+Spannung der Quelle
+
+Сдвиг фаз
+Зсув фаз
+Phase shift
+Phasenverschiebung
+
+Мощность в каждый миг – это напряжение умножить на ток. Когда они в такт, она всегда положительна, и всё идёт в дело. Когда сдвинуты, часть времени энергия возвращается обратно в сеть: синие куски на графике.
+Потужність у кожну мить – це напруга, помножена на струм. Коли вони в такт, вона завжди додатна, і все йде в діло. Коли зсунуті, частину часу енергія повертається назад у мережу: сині шматки на графіку.
+The power at each instant is the voltage times the current. When they are in step, it is always positive, and everything is put to use. When they are shifted, part of the time energy goes back into the network: the blue pieces on the graph.
+Die Leistung in jedem Augenblick ist Spannung mal Strom. Laufen sie im Takt, ist sie immer positiv, und alles wird genutzt. Sind sie verschoben, geht zeitweise Energie ins Netz zurück: die blauen Stücke im Graphen.
+
+Заводы платят за сдвиг фаз, потому что лишний ток греет провода впустую. Его убирают конденсаторами.
+Заводи платять за зсув фаз, бо зайвий струм гріє дроти даремно. Його прибирають конденсаторами.
+Factories pay for a phase shift because the extra current heats wires for nothing. Capacitors remove it.
+Fabriken zahlen für die Phasenverschiebung, weil der zusätzliche Strom die Leitungen nutzlos heizt. Man beseitigt sie mit Kondensatoren.
+
+Чайник
+Чайник
+Kettle
+Wasserkocher
+
+Чистое сопротивление: cos φ = 1, вся мощность полезна.
+Чистий опір: cos φ = 1, уся потужність корисна.
+Pure resistance: cos φ = 1, all the power is useful.
+Reiner Widerstand: cos φ = 1, die ganze Leistung ist nutzbar.
+
+Мотор
+Мотор
+Motor
+Motor
+
+Тот же ток, а полезной мощности только 71 %.
+Той самий струм, а корисної потужності тільки 71 %.
+The same current, but only 71 % of the power is useful.
+Derselbe Strom, aber nur 71 % der Leistung sind nutzbar.
+
+Чистая катушка
+Чиста котушка
+A pure coil
+Reine Spule
+
+Энергия качается туда и обратно. Ток есть, а работы нет.
+Енергія гойдається туди й назад. Струм є, а роботи немає.
+Energy swings there and back. There is current but no work.
+Die Energie pendelt hin und her. Es gibt Strom, aber keine Arbeit.
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+средняя P
+середня P
+mean P
+mittleres P
+
+в дело
+у діло
+used
+genutzt
+
+обратно в сеть
+назад у мережу
+back into the network
+zurück ins Netz
+
+Вт
+Вт
+W
+W
+
+Полезная мощность
+Корисна потужність
+Useful power
+Nutzleistung
+
+Полная U·I
+Повна U·I
+Total U·I
+Gesamt U·I
+
+В·А
+В·А
+V·A
+V·A
+
+Амплитуда напряжения
+Амплітуда напруги
+Voltage amplitude
+Spannungsamplitude
+
+Переменный ток в первой обмотке создаёт в железе переменный поток. Он проходит и через вторую обмотку и в каждом её витке рождает одинаковое напряжение. Больше витков – больше вольт. С постоянным током поток не меняется, и на выходе ноль.
+Змінний струм у першій обмотці створює в залізі змінний потік. Він проходить і крізь другу обмотку і в кожному її витку народжує однакову напругу. Більше витків – більше вольтів. Із постійним струмом потік не змінюється, і на виході нуль.
+An alternating current in the first winding makes a changing flux in the iron. It passes through the second winding too and in each of its turns creates the same voltage. More turns, more volts. With direct current the flux does not change, and there is zero at the output.
+Wechselstrom in der ersten Wicklung erzeugt im Eisen einen wechselnden Fluss. Er geht auch durch die zweite Wicklung und erzeugt in jeder ihrer Windungen dieselbe Spannung. Mehr Windungen, mehr Volt. Bei Gleichstrom ändert sich der Fluss nicht, und am Ausgang ist null.
+
+По проводам гонят сотни киловольт: ток маленький и потерь мало. Перед домом трансформатор возвращает привычные 220 В.
+Дротами женуть сотні кіловольтів: струм маленький і втрат мало. Перед будинком трансформатор повертає звичні 220 В.
+Hundreds of kilovolts are sent along power lines: the current is small, and so are the losses. In front of the house a transformer brings back the usual 220 V.
+Durch Freileitungen schickt man Hunderte Kilovolt: Der Strom ist klein und die Verluste auch. Vor dem Haus stellt ein Transformator die üblichen 220 V wieder her.
+
+Повысить
+Підвищити
+Step up
+Erhöhen
+
+Витков вчетверо больше, и напряжение вчетверо больше: 880 В. Зато ток вчетверо меньше.
+Витків учетверо більше, і напруга вчетверо більша: 880 В. Зате струм учетверо менший.
+There are four times more turns, and the voltage is four times greater: 880 V. But the current is four times smaller.
+Es gibt viermal mehr Windungen, und die Spannung ist viermal größer: 880 V. Dafür ist der Strom viermal kleiner.
+
+Понизить
+Знизити
+Step down
+Senken
+
+Так зарядка делает из 220 В безопасные 11.
+Так зарядка робить із 220 В безпечні 11.
+This is how a charger makes a safe 11 V out of 220.
+So macht ein Ladegerät aus 220 V ungefährliche 11.
+
+Постоянный ток
+Постійний струм
+Direct current
+Gleichstrom
+
+Поток есть, но он не меняется. Вторая обмотка молчит, а первая сгорит от большого тока.
+Потік є, але він не змінюється. Друга обмотка мовчить, а перша згорить від великого струму.
+There is a flux, but it does not change. The second winding is silent, and the first will burn out from the large current.
+Es gibt einen Fluss, aber er ändert sich nicht. Die zweite Wicklung schweigt, und die erste brennt durch den großen Strom durch.
+
+Витков N₁
+Витків N₁
+Turns N₁
+Windungen N₁
+
+Витков N₂
+Витків N₂
+Turns N₂
+Windungen N₂
+
+Подаём
+Подаємо
+Supply
+Eingang
+
+Переменный 220 В
+Змінну 220 В
+Alternating 220 V
+Wechsel 220 V
+
+Постоянный
+Постійну
+Direct
+Gleich
+
+постоянный
+постійна
+direct
+Gleichspannung
+
+220 В
+220 В
+220 V
+220 V
+
+Напряжение на выходе
+Напруга на виході
+Output voltage
+Ausgangsspannung
+
+Коэффициент
+Коефіцієнт
+Ratio
+Verhältnis
+
+Ток лампы (200 Ом)
+Струм лампи (200 Ом)
+Lamp current (200 Ω)
+Lampenstrom (200 Ω)
+
+Ток из сети
+Струм із мережі
+Mains current
+Netzstrom
+
+очень большой
+дуже великий
+very large
+sehr groß

@@ -1,0 +1,913 @@
+/* The windows over the page are sheets of the same slime as the orb. */
+.panel {
+  --hue: #8dff1f;
+  --pad: 1.6em;
+  box-sizing: border-box;
+  width: min(41em, 94vw);
+  max-width: none;
+  max-height: min(90dvh, 62em);
+  margin: auto;
+  padding: 0 0 0.9em;
+  overflow: visible;
+  border: 0;
+  color: #eef3f7;
+  background: none;
+  font: 500 clamp(15px, 1.9vmin, 23px) / 1.4 var(--font);
+}
+
+.panel[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.panel::backdrop {
+  background: #01050290;
+  backdrop-filter: blur(5px);
+}
+
+.slime {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  filter: url(#sheet);
+}
+
+.slime s {
+  position: absolute;
+  inset: 1.4em 0 0;
+  border-radius: 2.2em 1.6em 2.4em 1.8em / 1.6em 2.2em 1.6em 2.4em;
+  background: #4fe06a;
+}
+
+/* The bump of the title is as wide as its letters. */
+.slime s + s {
+  inset: 0 auto auto 1.6em;
+  width: calc(var(--n) * 1.24em + 2.4em);
+  height: 4em;
+  border-radius: 1.5em 1.5em 0 0;
+}
+
+/* A change over the slime must not draw its slow filter again. */
+.panel > :is(header, .inside) {
+  will-change: transform;
+}
+
+.panel > header {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6em;
+  padding: 0.5em var(--pad) 0.9em calc(var(--pad) + 1.3em);
+}
+
+.panel > header .key {
+  flex: none;
+  margin-top: 1.6em;
+}
+
+.panel h2 {
+  align-self: flex-start;
+  margin: 0 auto 0 0;
+  color: #fff;
+  font-size: 1.75em;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.panel :is(h3, p) {
+  margin: 0;
+}
+
+.panel .dismiss,
+.panel .toggle {
+  width: 2.8em;
+  padding-inline: 0;
+}
+
+.dismiss:hover .icon {
+  rotate: 90deg;
+}
+
+.inside {
+  flex: 1;
+  min-height: 0;
+  padding: 0 var(--pad) 0.8em;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+}
+
+.panel :is(.inside, .results, .toc label + div, .frame) {
+  scrollbar-color: var(--hue) #0000;
+  scrollbar-width: thin;
+}
+
+.panel :where(button:not(.key), input, select) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  text-align: left;
+}
+
+.panel :where(button, select, a, input[type="range"]) {
+  cursor: pointer;
+}
+
+.panel :where(a:not(.key)) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.panel :is(a:not(.key), button:not(.key), input[type="range"], .frame):focus-visible {
+  outline: 2px solid var(--hue);
+  outline-offset: -2px;
+}
+
+.panel :is(small, .hint, .ends) {
+  color: var(--dim);
+  font-size: 0.85em;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6em;
+}
+
+/* The colour of the section changes inside a window, so this one is counted anew. */
+.panel,
+.rail,
+.lessons,
+.results .row {
+  content-visibility: auto;
+  contain-intrinsic-height: auto 3em;
+  --dim: color-mix(in srgb, var(--hue) 28%, #b4c0b6);
+}
+
+/* A line of a list lights up in steps of pixels, like the lists of the encyclopedia. */
+.panel .row {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 3em;
+  padding: 0.35em 0.8em 0.35em 0.5em;
+  line-height: 1.25;
+}
+
+.row > span {
+  flex: 1;
+  min-width: 0;
+}
+
+.row > em {
+  color: var(--dim);
+  font-size: 0.8em;
+  font-style: normal;
+}
+
+.row > .icon:last-child {
+  width: 0.85em;
+  color: var(--dim);
+}
+
+.panel :is(a, button).row:is([aria-pressed="true"], [aria-current], [data-focus], :hover) {
+  background: color-mix(in srgb, var(--hue) 26%, #0000);
+  clip-path: var(--cut);
+}
+
+.panel :is(a, button).row:is([aria-pressed="true"], [aria-current], [data-focus], :hover) > .icon {
+  color: #fff;
+}
+
+.row:hover > .drop {
+  scale: 1.14;
+}
+
+/* A dark hollow in the slime with pixel corners, for everything that is filled in or chosen. */
+.query,
+.picker,
+.toc label,
+.panel .reader footer input {
+  border: 3px solid color-mix(in srgb, var(--hue) 45%, #0000);
+  clip-path: var(--cut);
+  background: #0006;
+}
+
+.query:focus-within,
+.picker:is(:hover, :focus-within),
+.toc label:focus-within,
+.panel .reader footer input:focus {
+  border-color: var(--hue);
+}
+
+.panel :is(.query, .toc label, .reader footer) input {
+  outline: none;
+}
+
+.panel input::placeholder {
+  color: var(--dim);
+}
+
+/* The contents: sections above, their topics on the left, lessons on the right. */
+.panel.menu {
+  width: min(72em, 94vw);
+}
+
+.disciplines {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6em;
+}
+
+.disciplines .key {
+  justify-content: flex-start;
+  gap: 0.8em;
+  min-height: 3.7em;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.index {
+  display: grid;
+  grid-template-columns: 37% 1fr;
+  gap: 1.2em;
+  margin-top: 1.2em;
+}
+
+.rail {
+  min-width: 0;
+  padding-top: 0.9em;
+}
+
+.lessons {
+  min-width: 0;
+  padding: 0.9em 1em 1em;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 10%, #04120b99);
+}
+
+.rail .meta,
+.lessons .meta {
+  min-height: 3.3em;
+  padding: 0 0.5em 0.5em;
+}
+
+.rail .meta a {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+}
+
+.rail .meta a:hover {
+  color: #fff;
+}
+
+.lessons h3 {
+  font-size: 1.45em;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+/* The search. */
+.panel.search {
+  height: min(90dvh, 50em);
+}
+
+.search .inside {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.query {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.8em;
+  padding: 0 1em;
+}
+
+.panel .query input {
+  flex: 1;
+  min-width: 0;
+  height: 2.9em;
+  font-size: 1.1em;
+}
+
+.panel kbd {
+  color: color-mix(in srgb, var(--hue) 65%, #fff);
+  font: inherit;
+  white-space: nowrap;
+}
+
+.search .meta {
+  padding: 0.8em 0.5em 0.4em;
+}
+
+.results {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+}
+
+.results .row small {
+  display: block;
+  margin-top: 0.15em;
+}
+
+.results > p {
+  padding: 2em 0;
+  text-align: center;
+}
+
+.search footer {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.7em 0.5em 0;
+  color: var(--dim);
+  font-size: 0.85em;
+}
+
+.search footer kbd:not(:first-child) {
+  margin-left: 1em;
+}
+
+/* The settings. */
+.panel.settings {
+  width: min(31em, 94vw);
+  max-height: 95dvh;
+}
+
+.settings .inside {
+  display: grid;
+  gap: 0.35em;
+}
+
+/* The orb in the colour of the window. */
+.mood {
+  position: relative;
+  isolation: isolate;
+  height: clamp(60px, 15dvh, 150px);
+  margin-bottom: 0.4em;
+  overflow: hidden;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 55%, #04120b);
+}
+
+.mood div {
+  position: absolute;
+  inset: 0;
+  background: url("./mood.webp") center / cover;
+  mix-blend-mode: luminosity;
+}
+
+[data-day] .mood div {
+  filter: brightness(1.7);
+}
+
+.mood i {
+  position: absolute;
+  top: 24%;
+  left: 14%;
+  width: 6px;
+  height: 6px;
+  background: color-mix(in srgb, var(--hue) 50%, #fff);
+  animation: dust 5s -2s ease-in-out infinite alternate;
+}
+
+.mood i:nth-child(3) {
+  top: 45%;
+  left: 28%;
+}
+
+.mood i:nth-child(4) {
+  top: 32%;
+  left: 80%;
+}
+
+.mood i:nth-child(5) {
+  top: 66%;
+  left: 55%;
+}
+
+.mood i:nth-child(6) {
+  top: 70%;
+  left: 32%;
+}
+
+.mood i:nth-child(7) {
+  top: 35%;
+  left: 64%;
+}
+
+.mood i:nth-child(8) {
+  top: 15%;
+  left: 47%;
+}
+
+.mood i:nth-child(9) {
+  top: 63%;
+  left: 90%;
+}
+
+.mood i:nth-child(odd) {
+  width: 3px;
+  height: 3px;
+  animation-delay: -4s;
+}
+
+@keyframes dust {
+  to {
+    translate: 18px 14px;
+  }
+}
+
+/* A channel with a drop of slime that runs from end to end. */
+.switch s {
+  position: relative;
+  flex: none;
+  box-sizing: border-box;
+  width: 3.6em;
+  height: 1.8em;
+  border: 2px solid color-mix(in srgb, var(--hue) 45%, #04120b);
+  border-radius: 1em;
+  background: #0007;
+  transition: background 0.25s;
+}
+
+.switch s::before {
+  position: absolute;
+  top: 0.12em;
+  left: 0.15em;
+  width: 1.3em;
+  height: 1.3em;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--hue) 35%, #5d6b62);
+  content: "";
+  transition:
+    left 0.35s cubic-bezier(0.3, 1.5, 0.5, 1),
+    background 0.25s;
+}
+
+.switch[aria-checked="true"] s {
+  background: color-mix(in srgb, var(--hue) 40%, #04120b);
+}
+
+.switch[aria-checked="true"] s::before {
+  left: calc(100% - 1.45em);
+  background: radial-gradient(circle at 34% 28%, #fff 0 12%, #0000 22%), color-mix(in srgb, var(--hue) 85%, #fff);
+}
+
+.quality {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4em;
+}
+
+.quality p {
+  grid-column: 1 / -1;
+}
+
+.quality .key {
+  padding-inline: 0.3em;
+}
+
+.settings output {
+  margin-left: auto;
+}
+
+.settings .hint {
+  padding: 0.5em;
+}
+
+.settings .ends {
+  align-items: center;
+  padding-left: 0.5em;
+}
+
+/* The reader of the books. */
+.panel.library {
+  width: min(96vw, 84em);
+  height: min(95dvh, 70em);
+  max-height: none;
+}
+
+.library .inside {
+  padding-bottom: 0.3em;
+  overflow: hidden;
+}
+
+.shelf {
+  display: grid;
+  grid-template: minmax(0, 1fr) / clamp(16em, 26%, 22em) minmax(0, 1fr);
+  gap: 1em;
+  height: 100%;
+}
+
+.picker {
+  position: relative;
+  display: flex;
+  flex: 0 1 32em;
+  align-items: center;
+  gap: 0.8em;
+  box-sizing: border-box;
+  min-width: 0;
+  height: 2.7em;
+  padding: 0 1em;
+}
+
+.picker span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.picker .icon {
+  width: 0.9em;
+}
+
+.panel .picker select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+}
+
+.picker option {
+  color: #fff;
+  background: #0a1d12;
+}
+
+.panel .toggle {
+  display: none;
+}
+
+.toc,
+.reader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  min-width: 0;
+  min-height: 0;
+}
+
+.toc label {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.7em;
+  padding: 0 0.9em;
+}
+
+.panel .toc input {
+  flex: 1;
+  min-width: 0;
+  height: 2.5em;
+}
+
+.toc label + div {
+  flex: 1;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 25px;
+}
+
+.panel .toc div > button {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8em;
+  width: 100%;
+  padding: 0.55em 0.8em;
+  color: color-mix(in srgb, var(--hue) 28%, #fff);
+  font-size: 0.92em;
+  line-height: 1.3;
+}
+
+.panel .toc div > button:is([aria-current="true"], :hover) {
+  color: #fff;
+  background: color-mix(in srgb, var(--hue) 26%, #0000);
+  clip-path: var(--cut);
+}
+
+.panel .toc p {
+  display: flex;
+  gap: 1.2em;
+  padding: 0 0.95em 0.5em;
+  color: color-mix(in srgb, var(--hue) 70%, #fff);
+  font-size: 0.8em;
+}
+
+.toc p button:hover {
+  text-decoration: underline;
+}
+
+.now {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8em;
+  padding: 0.4em 0.6em 0;
+}
+
+.now small {
+  white-space: nowrap;
+}
+
+.reader {
+  position: relative;
+}
+
+.frame {
+  flex: 1;
+  min-height: 0;
+  padding: 1em;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 9%, #0006);
+  scrollbar-gutter: stable both-edges;
+}
+
+.frame .sheet {
+  position: relative;
+  width: fit-content;
+  margin: auto;
+}
+
+.paper {
+  position: relative;
+  background: #fff;
+  box-shadow: 0 8px 25px #0005;
+  transition: opacity 0.2s;
+}
+
+.paper canvas,
+.leaf canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.leaf {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.leaf canvas {
+  transform-origin: left;
+  backface-visibility: hidden;
+}
+
+.leaf[data-back="true"] canvas {
+  transform-origin: right;
+}
+
+/* A page that is ready quickly turns over without a flash of the loader. */
+.frame[aria-busy="true"] .paper {
+  opacity: 0.07;
+  transition-delay: 0.25s;
+}
+
+.frame [role="alert"] {
+  padding: 20vh 10%;
+  text-align: center;
+}
+
+.wait {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  display: grid;
+  gap: 20px;
+  justify-items: center;
+  white-space: nowrap;
+  pointer-events: none;
+  translate: -50% -50%;
+}
+
+.sheet:has(canvas) + .wait {
+  animation: show 0.2s 0.25s backwards;
+}
+
+/* A little book whose pages turn over. */
+.wait span {
+  position: relative;
+  width: 108px;
+  height: 72px;
+  background: linear-gradient(90deg, #f8fcfd 36%, #b9d0d9 50%, #f8fcfd 64%);
+  outline: 6px solid var(--hue);
+}
+
+.wait i {
+  position: absolute;
+  inset: 0 0 0 50%;
+  background:
+    repeating-linear-gradient(#35677666 0 2px, transparent 2px 10px) 9px 12px / 36px 50px no-repeat,
+    linear-gradient(90deg, #b9d0d9, #f8fcfd 28%);
+  transform-origin: left;
+  animation: flip 2.1s infinite cubic-bezier(0.45, 0.05, 0.4, 1) backwards;
+}
+
+.wait i:nth-child(2) {
+  animation-delay: 0.7s;
+}
+
+.wait i:nth-child(3) {
+  animation-delay: 1.4s;
+}
+
+@keyframes flip {
+  from {
+    transform: perspective(420px) rotateY(0);
+  }
+  45%,
+  to {
+    transform: perspective(420px) rotateY(-180deg);
+  }
+}
+
+/* The words of the page lie over its picture, so that they can be selected. */
+.paper .text {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  line-height: 1;
+  word-spacing: normal;
+  --min-font-size: 1;
+  --scale-round-x: 1px;
+  --scale-round-y: 1px;
+}
+
+.paper .text .markedContent {
+  display: contents;
+}
+
+.paper .text :is(span, br) {
+  position: absolute;
+  color: #0000;
+  font-size: calc(var(--total-scale-factor) * var(--font-height, 0px));
+  white-space: pre;
+  cursor: text;
+  transform: rotate(var(--rotate, 0deg)) scaleX(var(--scale-x, 1));
+  transform-origin: 0 0;
+}
+
+.paper .text ::selection {
+  color: #0000;
+  background: #58a5b75c;
+}
+
+.reader footer,
+.reader footer > div,
+.reader footer label {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.reader footer {
+  justify-content: space-between;
+}
+
+.reader footer label {
+  white-space: nowrap;
+}
+
+.reader footer .key {
+  width: 2.7em;
+  padding-inline: 0;
+}
+
+.panel .reader footer input {
+  width: 3.6em;
+  padding: 0.35em 0;
+  text-align: center;
+  appearance: textfield;
+}
+
+.reader footer input::-webkit-inner-spin-button {
+  appearance: none;
+}
+
+.reader footer div > button:not(.key) {
+  min-width: 3.4em;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .panel {
+    --pad: 1em;
+    width: 95vw;
+    max-height: 94dvh;
+  }
+
+  .slime s + s {
+    left: 0.8em;
+  }
+
+  .panel > header {
+    gap: 0.35em;
+    padding-left: 1.7em;
+  }
+
+  .panel h2 {
+    font-size: min(1.75em, 6.4vw);
+  }
+
+  .panel > header .key,
+  .lessons .meta .key {
+    flex: none;
+    width: 2.6em;
+    padding-inline: 0;
+  }
+
+  .panel > header .key span,
+  .lessons .meta .key span,
+  .disciplines .drop,
+  .search footer {
+    display: none;
+  }
+
+  .panel.menu,
+  .panel.library {
+    width: 95vw;
+  }
+
+  .disciplines {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.4em;
+  }
+
+  .disciplines .key {
+    gap: 0.5em;
+    padding-inline: 0.6em;
+    font-size: clamp(11.5px, 3.3vw, 15px);
+  }
+
+  .index {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6em;
+    margin-top: 0.6em;
+  }
+
+  .panel .row {
+    min-height: 2.8em;
+  }
+
+  .panel.library {
+    height: 96dvh;
+    max-height: none;
+  }
+
+  .library > header {
+    flex-wrap: wrap;
+  }
+
+  .picker {
+    flex: 1 0 100%;
+    order: 1;
+  }
+
+  .panel .toggle {
+    display: inline-flex;
+  }
+
+  .shelf {
+    display: flex;
+  }
+
+  .toc,
+  .reader {
+    flex: 1;
+  }
+
+  .shelf[data-list="false"] .toc,
+  .shelf[data-list="true"] .reader {
+    display: none;
+  }
+
+  .frame {
+    padding: 0.4em;
+    border-radius: 0.8em;
+    scrollbar-gutter: auto;
+  }
+
+  .reader footer,
+  .reader footer > div {
+    gap: 0.35em;
+  }
+
+  .reader footer label span {
+    display: none;
+  }
+}

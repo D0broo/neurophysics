@@ -1,0 +1,724 @@
+Любой звук начинается с дрожания. Струна толкает воздух, он сжимается и разрежается, и эти толчки бегут к уху. Короткая и натянутая струна дрожит чаще, и звук выше. Откачай воздух – и толкать станет нечего.
+Будь-який звук починається з тремтіння. Струна штовхає повітря, воно стискається і розріджується, і ці поштовхи біжать до вуха. Коротка й натягнута струна тремтить частіше, і звук вищий. Відкачай повітря – і штовхати стане нічого.
+Any sound begins with trembling. A string pushes the air, the air gets denser and thinner, and these pushes run to the ear. A short and tight string trembles more often, and the sound is higher. Pump out the air, and there will be nothing to push.
+Jeder Schall beginnt mit einem Zittern. Die Saite stößt die Luft, sie verdichtet und verdünnt sich, und diese Stöße laufen zum Ohr. Eine kurze, gespannte Saite zittert öfter, und der Ton ist höher. Pumpe die Luft ab, und es gibt nichts mehr zu stoßen.
+
+Гитарист зажимает струну и делает её короче. А в космосе тишина: звуку не в чем идти.
+Гітарист затискає струну і робить її коротшою. А в космосі тиша: звуку немає в чому йти.
+A guitarist presses a string and makes it shorter. And in space there is silence: sound has nothing to travel in.
+Beim Gitarrespielen drückt man die Saite und macht sie kürzer. Und im Weltall ist es still: Der Schall hat nichts, worin er laufen könnte.
+
+Зажать на половине
+Затиснути на половині
+Press at the half
+In der Mitte drücken
+
+Струна вдвое короче, частота вдвое выше: на целую октаву.
+Струна вдвічі коротша, частота вдвічі вища: на цілу октаву.
+The string is half as long, the frequency twice as high: a whole octave.
+Die Saite ist halb so lang, die Frequenz doppelt so hoch: eine ganze Oktave.
+
+Подтянуть колок
+Підтягнути кілок
+Tighten the peg
+Wirbel anziehen
+
+Натяжение больше, и звук выше.
+Натяг більший, і звук вищий.
+The tension is greater, and the sound is higher.
+Die Spannkraft ist größer und der Ton höher.
+
+Откачать воздух
+Відкачати повітря
+Pump out the air
+Luft abpumpen
+
+Струна дрожит по-прежнему, но до уха ничего не доходит.
+Струна тремтить, як і раніше, але до вуха нічого не доходить.
+The string trembles as before, but nothing reaches the ear.
+Die Saite zittert wie zuvor, aber nichts erreicht das Ohr.
+
+Длина струны
+Довжина струни
+Length of the string
+Länge der Saite
+
+см
+см
+cm
+cm
+
+Натяжение
+Натяг
+Tension
+Spannkraft
+
+Н
+Н
+N
+N
+
+Вокруг
+Навколо
+Around it
+Ringsum
+
+Воздух
+Повітря
+Air
+Luft
+
+Пустота
+Порожнеча
+Vacuum
+Vakuum
+
+пустота
+порожнеча
+empty space
+Vakuum
+
+Гц
+Гц
+Hz
+Hz
+
+Частота
+Частота
+Frequency
+Die Frequenz
+
+Скорость волны в струне
+Швидкість хвилі у струні
+Wave speed in the string
+Wellengeschwindigkeit in der Saite
+
+м/с
+м/с
+m/s
+m/s
+
+Длина волны в воздухе
+Довжина хвилі в повітрі
+Wavelength in air
+Wellenlänge in Luft
+
+звука нет
+звуку немає
+no sound
+kein Schall
+
+м
+м
+m
+m
+
+v = \frac{s}{t}, \qquad v_{возд} \approx 331 + 0{,}6t
+v = \frac{s}{t}, \qquad v_{пов} \approx 331 + 0{,}6t
+v = \frac{s}{t}, \qquad v_{air} \approx 331 + 0.6t
+v = \frac{s}{t}, \qquad v_{Luft} \approx 331 + 0{,}6t
+
+По трём дорожкам одновременно пускают толчок. Звук передаётся от частицы к частице. В стали атомы связаны крепко, и толчок проскакивает почти мгновенно, а в воздухе молекулам надо ещё долететь друг до друга.
+Трьома доріжками одночасно пускають поштовх. Звук передається від частинки до частинки. У сталі атоми зв’язані міцно, і поштовх проскакує майже миттєво, а в повітрі молекулам треба ще долетіти одна до одної.
+A push is sent along three tracks at once. Sound passes from particle to particle. In steel atoms are bound tightly, and the push slips through almost at once, but in air molecules still have to fly to each other.
+Auf drei Bahnen schickt man gleichzeitig einen Stoß los. Schall wird von Teilchen zu Teilchen weitergegeben. In Stahl sind die Atome fest gebunden, und der Stoß huscht fast sofort hindurch, in Luft müssen die Moleküle erst zueinander fliegen.
+
+Увидел молнию, считай секунды до грома: каждые три секунды – один километр. А по рельсу поезд слышно раньше, чем по воздуху.
+Побачив блискавку, рахуй секунди до грому: кожні три секунди – один кілометр. А по рейці поїзд чути раніше, ніж у повітрі.
+When you see lightning, count the seconds to the thunder: every three seconds is one kilometre. And a train is heard along the rail sooner than through the air.
+Siehst du einen Blitz, zähle die Sekunden bis zum Donner: Je drei Sekunden sind ein Kilometer. Und in der Schiene hört man einen Zug früher als in der Luft.
+
+Гроза
+Гроза
+Thunderstorm
+Gewitter
+
+До грозы километр: гром придёт через 3 секунды.
+До грози кілометр: грім прийде через 3 секунди.
+The storm is a kilometre away: thunder will come in 3 seconds.
+Das Gewitter ist einen Kilometer entfernt: Der Donner kommt in 3 Sekunden.
+
+Мороз
+Мороз
+Frost
+Frost
+
+Холодные молекулы летят медленнее, и звук отстаёт сильнее.
+Холодні молекули летять повільніше, і звук відстає сильніше.
+Cold molecules fly slower, and the sound falls farther behind.
+Kalte Moleküle fliegen langsamer, und der Schall bleibt weiter zurück.
+
+Стадион
+Стадіон
+Stadium
+Stadion
+
+Стометровку звук выстрела проходит за 0,3 с. Поэтому стартовый сигнал дают через динамики у каждой дорожки.
+Стометрівку звук пострілу проходить за 0,3 с. Тому стартовий сигнал дають через динаміки біля кожної доріжки.
+The sound of the shot covers a hundred metres in 0.3 s. So the starting signal is given through speakers at every lane.
+Hundert Meter schafft der Schall des Schusses in 0,3 s. Deshalb gibt man das Startsignal über Lautsprecher an jeder Bahn.
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+Температура воздуха
+Температура повітря
+Air temperature
+Lufttemperatur
+
+воздух
+повітря
+air
+Luft
+
+вода
+вода
+water
+Wasser
+
+сталь
+сталь
+steel
+Stahl
+
+с
+с
+s
+s
+
+{0} м
+{0} м
+{0} m
+{0} m
+
+в настоящем времени
+у справжньому часі
+in real time
+in Echtzeit
+
+показано в {0} раз медленнее
+показано в {0} разів повільніше
+shown {0} times slower
+{0}-mal langsamer gezeigt
+
+Скорость в воздухе
+Швидкість у повітрі
+Speed in air
+Geschwindigkeit in Luft
+
+По воздуху
+У повітрі
+Through air
+Durch Luft
+
+По воде
+У воді
+Through water
+Durch Wasser
+
+По стали
+У сталі
+Through steel
+Durch Stahl
+
+\text{высота} \sim \nu, \qquad L = 10\lg\frac{I}{I_0}
+\text{висота} \sim \nu, \qquad L = 10\lg\frac{I}{I_0}
+\text{pitch} \sim \nu, \qquad L = 10\lg\frac{I}{I_0}
+\text{Tonhöhe} \sim \nu, \qquad L = 10\lg\frac{I}{I_0}
+
+Чем чаще колебания, тем звук выше. Чем больше их размах, тем громче. Это разные вещи: можно громко гудеть басом и тихо пищать. Нажми «Звук» и послушай сам.
+Чим частіші коливання, тим вищий звук. Чим більший їхній розмах, тим гучніше. Це різні речі: можна гучно гудіти басом і тихо пищати. Натисни «Звук» і послухай сам.
+The more frequent the vibrations, the higher the sound. The greater their swing, the louder it is. These are different things: one can hum loudly in a bass and squeak quietly. Press “Sound” and listen yourself.
+Je häufiger die Schwingungen, desto höher der Ton. Je größer ihr Ausschlag, desto lauter. Das ist zweierlei: Man kann laut im Bass brummen und leise piepsen. Drücke „Ton“ und höre selbst.
+
+Каждые 10 децибел – это в 10 раз больше энергии. Громче 85 дБ долго слушать вредно, наушники легко выдают 100.
+Кожні 10 децибелів – це в 10 разів більше енергії. Гучніше за 85 дБ довго слухати шкідливо, навушники легко видають 100.
+Every 10 decibels mean 10 times more energy. It is harmful to listen long to more than 85 dB, and headphones easily give 100.
+Je 10 Dezibel bedeuten 10-mal mehr Energie. Mehr als 85 dB lange zu hören schadet, Kopfhörer schaffen leicht 100.
+
+Нота ля
+Нота ля
+Note A
+Kammerton a
+
+440 герц: по этой ноте настраивают оркестр.
+440 герців: за цією нотою налаштовують оркестр.
+440 hertz: an orchestra tunes to this note.
+440 Hertz: Nach diesem Ton stimmt sich ein Orchester.
+
+Октавой выше
+Октавою вище
+An octave higher
+Eine Oktave höher
+
+Частота ровно вдвое больше. Ухо слышит ту же ноту, только выше.
+Частота рівно вдвічі більша. Вухо чує ту саму ноту, тільки вище.
+The frequency is exactly twice as great. The ear hears the same note, only higher.
+Die Frequenz ist genau doppelt so groß. Das Ohr hört denselben Ton, nur höher.
+
+Громче на 20 дБ
+Гучніше на 20 дБ
+20 dB louder
+20 dB lauter
+
+Энергии в 100 раз больше, а уху кажется, что громче примерно вчетверо.
+Енергії в 100 разів більше, а вуху здається, що гучніше приблизно вчетверо.
+There is 100 times more energy, but to the ear it seems about four times louder.
+Die Energie ist 100-mal größer, dem Ohr scheint es etwa viermal lauter.
+
+Громкость
+Гучність
+Loudness
+Lautstärke
+
+дБ
+дБ
+dB
+dB
+
+10 мс
+10 мс
+10 ms
+10 ms
+
+порог слуха
+поріг слуху
+just audible
+Hörschwelle
+
+шёпот
+шепіт
+whisper
+Flüstern
+
+библиотека
+бібліотека
+library
+Bibliothek
+
+разговор
+розмова
+talk
+Gespräch
+
+пылесос
+пилосос
+hoover
+Staubsauger
+
+концерт
+концерт
+concert
+Konzert
+
+больно
+боляче
+painful
+schmerzhaft
+
+до
+до
+C
+c
+
+до♯
+до♯
+C♯
+cis
+
+ре
+ре
+D
+d
+
+ре♯
+ре♯
+D♯
+dis
+
+ми
+мі
+E
+e
+
+фа
+фа
+F
+f
+
+фа♯
+фа♯
+F♯
+fis
+
+соль
+соль
+G
+g
+
+соль♯
+соль♯
+G♯
+gis
+
+ля
+ля
+A
+a
+
+ля♯
+ля♯
+A♯
+ais
+
+си
+сі
+B
+h
+
+Ближайшая нота
+Найближча нота
+Nearest note
+Nächster Ton
+
+Длина волны
+Довжина хвилі
+Wavelength
+Die Wellenlänge
+
+Энергия звука
+Енергія звуку
+Energy of the sound
+Schallenergie
+
+Вт/м²
+Вт/м²
+W/m²
+W/m²
+
+В сравнении с порогом
+Порівняно з порогом
+Compared with the threshold
+Verglichen mit der Schwelle
+
+Звук дошёл до преграды, отразился и вернулся. Он прошёл путь туда и обратно, поэтому время делим пополам. Если стена ближе 17 метров, эхо возвращается быстрее 0,1 с, и ухо не отличает его от крика.
+Звук дійшов до перешкоди, відбився і повернувся. Він пройшов шлях туди й назад, тому час ділимо навпіл. Якщо стіна ближча за 17 метрів, відлуння повертається швидше ніж за 0,1 с, і вухо не відрізняє його від крику.
+The sound reached an obstacle, was reflected and came back. It went there and back, so we divide the time by two. If the wall is nearer than 17 metres, the echo returns sooner than in 0.1 s, and the ear cannot tell it from the shout.
+Der Schall erreichte ein Hindernis, wurde reflektiert und kam zurück. Er lief hin und zurück, daher teilen wir die Zeit durch zwei. Ist die Wand näher als 17 Meter, kommt das Echo schneller als in 0,1 s zurück, und das Ohr unterscheidet es nicht vom Ruf.
+
+Так летучая мышь ловит бабочек в темноте, корабль измеряет глубину, а врач видит ребёнка на УЗИ.
+Так кажан ловить метеликів у темряві, корабель вимірює глибину, а лікар бачить дитину на УЗД.
+This is how a bat catches moths in the dark, a ship measures depth and a doctor sees a baby in an ultrasound scan.
+So fängt eine Fledermaus Falter im Dunkeln, misst ein Schiff die Tiefe, und so sieht man im Ultraschall ein Baby.
+
+Комната
+Кімната
+Room
+Zimmer
+
+Отражение приходит через 0,03 с и сливается с голосом. Пустая комната просто гулкая.
+Відбиття приходить через 0,03 с і зливається з голосом. Порожня кімната просто гучна.
+The reflection comes in 0.03 s and merges with the voice. An empty room is simply boomy.
+Die Reflexion kommt nach 0,03 s und verschmilzt mit der Stimme. Ein leeres Zimmer hallt einfach.
+
+Горы
+Гори
+Mountains
+Berge
+
+Крик вернётся через 2 секунды: можно успеть сказать целое слово.
+Крик повернеться через 2 секунди: можна встигнути сказати ціле слово.
+The shout will come back in 2 seconds: there is time to say a whole word.
+Der Ruf kommt nach 2 Sekunden zurück: Man kann ein ganzes Wort sagen.
+
+Эхолот
+Ехолот
+Echo sounder
+Echolot
+
+В воде звук быстрее в 4 с лишним раза, эхо приходит меньше чем за полсекунды.
+У воді звук швидший у понад 4 рази, відлуння приходить менш ніж за пів секунди.
+In water sound is over 4 times faster, the echo comes in less than half a second.
+Im Wasser ist Schall über 4-mal schneller, das Echo kommt in weniger als einer halben Sekunde.
+
+До преграды
+До перешкоди
+To the obstacle
+Bis zum Hindernis
+
+Где
+Де
+Where
+Wo
+
+Вода
+Вода
+Water
+Wasser
+
+Эй!
+Гей!
+Hey!
+Hey!
+
+эй...
+гей...
+hey...
+hey...
+
+туда
+туди
+there
+hin
+
+обратно
+назад
+back
+zurück
+
+вернулось
+повернулося
+came back
+zurückgekommen
+
+Эхо вернётся через
+Відлуння повернеться через
+The echo returns in
+Das Echo kommt zurück nach
+
+Звук прошёл
+Звук пройшов
+The sound covered
+Der Schall legte zurück
+
+Ухо
+Вухо
+The ear
+Das Ohr
+
+не отличит от крика
+не відрізнить від крику
+cannot tell it from the shout
+hört keinen Unterschied zum Ruf
+
+услышит отдельно
+почує окремо
+hears it separately
+hört es getrennt
+
+\text{слышим: } 20\ \text{Гц} \le \nu \le 20\,000\ \text{Гц}
+\text{чуємо: } 20\ \text{Гц} \le \nu \le 20\,000\ \text{Гц}
+\text{we hear: } 20\ \text{Hz} \le \nu \le 20\,000\ \text{Hz}
+\text{wir hören: } 20\ \text{Hz} \le \nu \le 20\,000\ \text{Hz}
+
+Мы слышим только кусочек звуков. Ниже 20 Гц – инфразвук, выше 20 кГц – ультразвук. Двигай частоту и смотри, кто её слышит. Чем выше частота, тем короче волна и тем мельче детали можно рассмотреть.
+Ми чуємо тільки шматочок звуків. Нижче 20 Гц – інфразвук, вище 20 кГц – ультразвук. Рухай частоту і дивися, хто її чує. Чим вища частота, тим коротша хвиля і тим дрібніші деталі можна розгледіти.
+We hear only a small piece of all sounds. Below 20 Hz is infrasound, above 20 kHz ultrasound. Move the frequency and see who hears it. The higher the frequency, the shorter the wave and the finer the details that can be seen.
+Wir hören nur ein Stückchen aller Töne. Unter 20 Hz ist Infraschall, über 20 kHz Ultraschall. Verschiebe die Frequenz und sieh, wer sie hört. Je höher die Frequenz, desto kürzer die Welle und desto feinere Einzelheiten kann man erkennen.
+
+Ультразвуком смотрят органы, чистят украшения и ищут трещины. Слоны переговариваются инфразвуком за километры.
+Ультразвуком дивляться органи, чистять прикраси і шукають тріщини. Слони перемовляються інфразвуком за кілометри.
+Ultrasound is used to look at organs, clean jewellery and find cracks. Elephants talk in infrasound over kilometres.
+Mit Ultraschall sieht man Organe, reinigt Schmuck und sucht Risse. Elefanten verständigen sich mit Infraschall über Kilometer.
+
+Слон
+Слон
+Elephant
+Elefant
+
+16 герц: нам не слышно, а слон слышит другого за несколько километров.
+16 герців: нам не чути, а слон чує іншого за кілька кілометрів.
+16 hertz: we do not hear it, but an elephant hears another one several kilometres away.
+16 Hertz: Wir hören es nicht, ein Elefant hört aber einen anderen mehrere Kilometer weit.
+
+Свисток для собаки
+Свисток для собаки
+Dog whistle
+Hundepfeife
+
+25 кГц: человек слышит тишину, собака прибегает.
+25 кГц: людина чує тишу, собака прибігає.
+25 kHz: a person hears silence, a dog comes running.
+25 kHz: Ein Mensch hört Stille, ein Hund kommt gelaufen.
+
+Летучая мышь
+Кажан
+Bat
+Fledermaus
+
+80 кГц: волна всего 4 мм, поэтому мышь замечает комара.
+80 кГц: хвиля всього 4 мм, тому кажан помічає комара.
+80 kHz: the wave is only 4 mm, so a bat notices a mosquito.
+80 kHz: Die Welle ist nur 4 mm lang, daher bemerkt die Fledermaus eine Mücke.
+
+Частота, степень 10
+Частота, степінь 10
+Frequency, power of 10
+Frequenz, Potenz von 10
+
+слон
+слон
+elephant
+Elefant
+
+человек
+людина
+person
+Mensch
+
+кошка
+кішка
+cat
+Katze
+
+собака
+собака
+dog
+Hund
+
+мышь летучая
+кажан
+bat
+Fledermaus
+
+дельфин
+дельфін
+dolphin
+Delfin
+
+инфразвук
+інфразвук
+infrasound
+Infraschall
+
+слышимый звук
+чутний звук
+audible sound
+hörbarer Schall
+
+ультразвук
+ультразвук
+ultrasound
+Ultraschall
+
+1 тыс.
+1 тис.
+1 000
+1 Tsd.
+
+10 тыс.
+10 тис.
+10 000
+10 Tsd.
+
+100 тыс.
+100 тис.
+100 000
+100 Tsd.
+
+кГц
+кГц
+kHz
+kHz
+
+мм
+мм
+mm
+mm
+
+Что это
+Що це
+What it is
+Was es ist
+
+Слышат
+Чують
+Heard by
+Es hören
+
+{0} из 6
+{0} із 6
+{0} of 6
+{0} von 6
+
+Машина едет и сигналит. Впереди она догоняет свои волны, они сжимаются, и звук выше. Сзади волны растянуты, и звук ниже. Если обогнать звук, все волны сложатся в один конус – это ударная волна.
+Машина їде і сигналить. Попереду вона наздоганяє свої хвилі, вони стискаються, і звук вищий. Позаду хвилі розтягнуті, і звук нижчий. Якщо обігнати звук, усі хвилі складуться в один конус – це ударна хвиля.
+A car drives and sounds its horn. In front it catches up with its own waves, they are squeezed, and the sound is higher. Behind, the waves are stretched, and the sound is lower. If you outrun sound, all the waves add up into one cone: this is a shock wave.
+Ein Auto fährt und hupt. Vorn holt es seine eigenen Wellen ein, sie werden gestaucht, und der Ton ist höher. Hinten sind die Wellen gestreckt, und der Ton ist tiefer. Überholt man den Schall, sammeln sich alle Wellen in einem Kegel: Das ist eine Stoßwelle.
+
+По этому сдвигу полиция измеряет скорость машин, врачи – скорость крови, а астрономы узнали, что Вселенная расширяется.
+За цим зсувом поліція вимірює швидкість машин, лікарі – швидкість крові, а астрономи дізналися, що Всесвіт розширюється.
+This shift lets the police measure the speed of cars and doctors the speed of blood, and it showed astronomers that the Universe is expanding.
+Mit dieser Verschiebung misst die Polizei das Tempo von Autos, die Medizin das des Bluts, und die Astronomie erfuhr, dass sich das Weltall ausdehnt.
+
+Скорая помощь
+Швидка допомога
+Ambulance
+Rettungswagen
+
+108 км/ч: впереди почти 767 Гц, сзади 644. Поэтому звук «падает», когда машина проехала мимо.
+108 км/год: попереду майже 767 Гц, позаду 644. Тому звук «падає», коли машина проїхала повз.
+108 km/h: almost 767 Hz in front, 644 behind. That is why the sound “falls” when the car has gone past.
+108 km/h: vorn fast 767 Hz, hinten 644. Deshalb „fällt“ der Ton, wenn der Wagen vorbeigefahren ist.
+
+Стоит
+Стоїть
+At rest
+In Ruhe
+
+Источник стоит, круги ровные, и всем слышно одно и то же.
+Джерело стоїть, кола рівні, і всім чути те саме.
+The source stands, the circles are even, and everybody hears the same.
+Die Quelle steht, die Kreise sind gleichmäßig, und alle hören dasselbe.
+
+Быстрее звука
+Швидше за звук
+Faster than sound
+Schneller als Schall
+
+Самолёт опережает собственный звук. Сначала он пролетит, и только потом придёт хлопок.
+Літак випереджає власний звук. Спочатку він пролетить, і тільки потім прийде удар.
+The plane outruns its own sound. First it flies past, and only then comes the bang.
+Das Flugzeug überholt seinen eigenen Schall. Zuerst fliegt es vorbei, und erst dann kommt der Knall.
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+Частота сигнала
+Частота сигналу
+Frequency of the signal
+Frequenz des Signals
+
+пока тихо
+поки тихо
+quiet so far
+noch still
+
+Впереди слышно
+Попереду чути
+Heard in front
+Vorn hört man
+
+ничего
+нічого
+nothing
+nichts
+
+Сзади слышно
+Позаду чути
+Heard behind
+Hinten hört man
+
+км/ч
+км/год
+km/h
+km/h
+
+Число Маха
+Число Маха
+Mach number
+Mach-Zahl

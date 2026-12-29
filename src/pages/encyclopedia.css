@@ -1,0 +1,735 @@
+/* The catalogue on the left, the sheet of formulas in the middle, one record on the right. */
+.encyclopedia {
+  grid-template: auto minmax(0, 1fr) / 17em minmax(0, 1fr);
+}
+
+.encyclopedia > header {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+}
+
+.encyclopedia :is(.query, .picker) {
+  box-sizing: border-box;
+  height: 2.7em;
+  color: #fff;
+}
+
+.encyclopedia .query input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  outline: none;
+}
+
+.encyclopedia :where(.query button, .pick) {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.encyclopedia .query button {
+  min-width: 1.6em;
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+}
+
+.encyclopedia .query button:is(:hover, :focus-visible) {
+  color: #fff;
+}
+
+.encyclopedia .picker {
+  flex: 1 1 0;
+  cursor: pointer;
+}
+
+.encyclopedia .picker select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.encyclopedia optgroup {
+  color: #a8c4a0;
+  background: #0a1d12;
+}
+
+.encyclopedia :is(nav, .rows, .detail) {
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--hue) #0000;
+  scrollbar-width: thin;
+}
+
+.encyclopedia nav button {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.3em 0.8em 0.3em 0.4em;
+  line-height: 1.2;
+}
+
+.encyclopedia nav span {
+  flex: 1;
+  min-width: 0;
+}
+
+.encyclopedia nav small {
+  color: color-mix(in srgb, var(--hue) 28%, #b4c0b6);
+}
+
+.encyclopedia nav .drop {
+  width: 2em;
+  height: 2em;
+}
+
+.encyclopedia nav button:hover .drop {
+  scale: 1.14;
+}
+
+.encyclopedia nav svg:not(.icon) {
+  width: 1.25em;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.encyclopedia nav .dots {
+  fill: #fff;
+  stroke: none;
+}
+
+.encyclopedia nav .picker {
+  margin: 0.6em 0.3em 0 0;
+}
+
+.encyclopedia nav h2 {
+  padding: 1em 0.5em 0.35em;
+  color: var(--hue);
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+.encyclopedia .catalog {
+  display: none;
+}
+
+.encyclopedia .index {
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
+  gap: 0.8em 1.2em;
+  margin: 0;
+  min-height: 0;
+}
+
+.encyclopedia .index[data-detail="true"] {
+  grid-template-columns: minmax(0, 1fr) clamp(18em, 30%, 26em);
+}
+
+.scope {
+  grid-area: 1 / 1;
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+}
+
+.scope [hidden] {
+  display: none;
+}
+
+.scope output {
+  margin-left: auto;
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+}
+
+.scope .key {
+  width: 2.8em;
+  padding-inline: 0;
+}
+
+/* Its own layer, so that scrolling does not paint the page again. */
+.rows {
+  grid-area: 2 / 1;
+  will-change: transform;
+}
+
+.rows > h2 {
+  margin: 0.3em 0 0.8em;
+  color: #fff;
+  font-size: 1.25em;
+  text-align: center;
+}
+
+.rows > p {
+  padding: 2em 0;
+  text-align: center;
+}
+
+.rows > .note {
+  margin: 0 0 1.2em;
+  padding: 0 0.8em;
+  text-align: left;
+}
+
+.rows section {
+  margin-bottom: 1.8em;
+}
+
+/* The name of a chapter stands in a strip of slime that drips. */
+.rows h3 {
+  position: relative;
+  isolation: isolate;
+  margin: 0 0.4em 1em;
+  padding: 0.55em 1em 0.6em;
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.rows h3 s {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: 1.2em 0.9em 1.3em 1em;
+  background: var(--hue);
+  filter: url(#sheet);
+}
+
+.sheets .columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(23em, 100%), 1fr));
+  gap: 1.4em 1.6em;
+}
+
+/* What is out of sight costs nothing. */
+.block,
+.grid {
+  content-visibility: auto;
+}
+
+.block {
+  min-width: 0;
+}
+
+.block h4,
+.grid h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  margin: 0 0 0.3em;
+  padding: 0.25em 0.9em 0.25em 0.3em;
+  border-radius: 1.2em 1em 1.3em 1.1em;
+  color: #fff;
+  background: color-mix(in srgb, var(--hue) 20%, #0004);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.block h4 .drop {
+  width: 1.9em;
+  height: 1.9em;
+}
+
+.block h4[data-plain],
+.grid h4 {
+  padding-left: 0.9em;
+}
+
+.line {
+  position: relative;
+}
+
+/* A little square before the name of a group, as in the tables of the lessons. */
+.line h5 {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0;
+  padding: 0.55em 0.7em 0.15em;
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+  font-size: 0.82em;
+  font-weight: 500;
+}
+
+.line h5::before {
+  width: 0.45em;
+  height: 0.45em;
+  background: var(--hue);
+  content: "";
+}
+
+.encyclopedia .pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1em;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.25em 2.4em 0.25em 0.8em;
+  border-radius: 1.2em 0.9em 1.3em 1em;
+  text-align: left;
+  outline: none;
+}
+
+.pick:is(:hover, :focus-visible),
+.line[aria-current] .pick {
+  background: color-mix(in srgb, var(--hue) 20%, #0000);
+}
+
+.line[aria-current] .pick {
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--hue) 65%, #0000);
+}
+
+.pick .formula {
+  padding-right: 0.35em;
+  max-width: 100%;
+  overflow: visible;
+}
+
+/* Hundreds of little scroll areas are slow, only the long formulas get one. */
+.pick .formula[data-long] {
+  overflow: auto hidden;
+}
+
+.pick .katex-display {
+  margin: 0;
+  padding: 0.3em 0;
+}
+
+.pick .katex {
+  font-size: 1.12em;
+}
+
+.pick p {
+  margin: 0;
+  color: #a9b8ae;
+  font-size: 0.8em;
+  line-height: 1.3;
+}
+
+.pick b {
+  font-weight: 500;
+}
+
+/* Values of a table: a name on the left, a number on the right. */
+.sheets .line:not([data-kind="formula"]) .pick {
+  justify-content: space-between;
+}
+
+.rows:not(.sheets) .pick {
+  flex-direction: column;
+  align-items: flex-start;
+  padding-block: 0.7em;
+  background: color-mix(in srgb, var(--hue) 9%, #0004);
+}
+
+.rows:not(.sheets) .line {
+  margin-bottom: 0.45em;
+}
+
+.rows:not(.sheets) .pick:is(:hover, :focus-visible),
+.rows:not(.sheets) [aria-current] .pick {
+  background: color-mix(in srgb, var(--hue) 24%, #0004);
+}
+
+.star {
+  padding: 0.3em;
+  border: 0;
+  color: #9fb0a5;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.star:is(:hover, :focus-visible) {
+  color: #fff;
+}
+
+.star .icon {
+  display: block;
+}
+
+.star[aria-pressed="true"] {
+  color: #ffd84a;
+}
+
+.line .star {
+  position: absolute;
+  right: 0.4em;
+  bottom: 0.35em;
+}
+
+@media (hover: hover) {
+  .line:not(:hover, :focus-within, [aria-current]) .star[aria-pressed="false"] {
+    opacity: 0;
+  }
+}
+
+/* Wide tables are laid of little drops. */
+.grids {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.4em 1.6em;
+}
+
+.grid {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.grids .grid {
+  flex: 1 1 auto;
+}
+
+.across {
+  margin-bottom: 1.8em;
+}
+
+.grid:not(.across),
+.across > div,
+.periodic .scroll {
+  overflow: auto hidden;
+  scrollbar-color: var(--hue) #0000;
+  scrollbar-width: thin;
+}
+
+.grid table {
+  width: 100%;
+  border-spacing: 0.25em;
+}
+
+.grid :is(td, th) {
+  padding: 0.35em 0.5em;
+  border-radius: 0.9em 0.7em 1em 0.8em;
+  background: color-mix(in srgb, var(--hue) 13%, #0004);
+  font-weight: 500;
+  text-align: center;
+}
+
+.across :is(td, th) {
+  white-space: nowrap;
+}
+
+.grid th {
+  color: #fff;
+  background: color-mix(in srgb, var(--hue) 34%, #04120b);
+}
+
+.grid tbody th:has(.pick) {
+  padding: 0;
+}
+
+.grid .pick {
+  padding: 0.35em 0.7em;
+}
+
+.grid tr:is(:hover, [aria-current]) td,
+.grid td:hover {
+  background: color-mix(in srgb, var(--hue) 30%, #0004);
+}
+
+.grid tr td:hover {
+  background: color-mix(in srgb, var(--hue) 55%, #0004);
+}
+
+/* The table of Mendeleev: every element is a drop in the colour of its kind. */
+.periodic {
+  margin-bottom: 1.8em;
+}
+
+.periodic ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4em 1.4em;
+  margin: 0.4em 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+.periodic li {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.periodic li::before {
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 0.35em;
+  background: var(--kind);
+  content: "";
+}
+
+.periodic [data-kind="s"] {
+  --kind: #ff7a5c;
+}
+
+.periodic [data-kind="p"] {
+  --kind: #4fe06a;
+}
+
+.periodic [data-kind="d"] {
+  --kind: #57b6ff;
+}
+
+.periodic [data-kind="f"] {
+  --kind: #c58bff;
+}
+
+.periodic .main,
+.periodic .extra {
+  display: grid;
+  gap: 0.3em;
+  box-sizing: border-box;
+  min-width: 62em;
+  padding: 0.15em;
+}
+
+.periodic .main {
+  grid-template-columns: 2em repeat(10, minmax(0, 1fr));
+}
+
+.periodic .extra {
+  grid-template-columns: 2em repeat(7, minmax(0, 1fr));
+}
+
+.periodic .extra .element:nth-of-type(7n + 1) {
+  grid-column: 2;
+}
+
+.periodic h4 {
+  grid-column: 1 / -1;
+  margin: 0.9em 0.4em 0.1em;
+  color: #fff;
+  font-weight: 500;
+}
+
+.periodic :is(strong, em) {
+  display: grid;
+  place-items: center;
+  padding: 0.3em;
+  border-radius: 0.9em 0.7em 1em 0.8em;
+  color: #fff;
+  background: color-mix(in srgb, var(--hue) 26%, #04120b);
+  font-style: normal;
+  font-weight: 500;
+}
+
+.encyclopedia .element {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.1em 0.5em;
+  padding: 0.4em 0.6em 0.45em;
+  border: 0;
+  border-radius: 1em 0.8em 1.1em 0.9em;
+  color: #fff;
+  background: color-mix(in srgb, var(--kind) 24%, #04120b);
+  box-shadow: inset 0 2px 0 -1px color-mix(in srgb, var(--kind) 70%, #0000);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+
+.element b {
+  font-size: 1.25em;
+  font-weight: 500;
+}
+
+.element small {
+  grid-area: 1 / 2;
+  color: color-mix(in srgb, var(--kind) 55%, #fff);
+  text-align: right;
+}
+
+.element :is(span, i) {
+  grid-column: 1 / -1;
+  font-size: 0.62em;
+  font-style: normal;
+  line-height: 1.25;
+}
+
+.element i {
+  color: color-mix(in srgb, var(--kind) 40%, #fff);
+}
+
+.element:is(:hover, :focus-visible, [aria-current]) {
+  background: color-mix(in srgb, var(--kind) 55%, #04120b);
+}
+
+.element[data-off] {
+  opacity: 0.25;
+}
+
+/* One record. */
+.detail {
+  grid-row: 1 / -1;
+  grid-column: 2;
+  box-sizing: border-box;
+  padding: 0.9em 1.1em 1em;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 10%, #04120b99);
+}
+
+.detail .tools {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.detail .tools small {
+  flex: 1;
+}
+
+.detail .tools .key {
+  width: 2.8em;
+  padding-inline: 0;
+}
+
+.detail small {
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+}
+
+.detail h2 {
+  margin: 0.7em 0 0.5em;
+  color: #fff;
+}
+
+.detail h3 {
+  margin: 0.2em 0 0.7em;
+  font-size: 1.05em;
+  font-weight: 500;
+}
+
+.detail .big {
+  padding: 0.5em 0.8em;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 20%, #0005);
+}
+
+.detail summary {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  color: color-mix(in srgb, var(--hue) 60%, #fff);
+  list-style: none;
+  cursor: pointer;
+}
+
+.detail details[open] summary .icon {
+  rotate: 180deg;
+}
+
+.detail ol {
+  padding-left: 1.4em;
+}
+
+.detail ol p {
+  margin: 0.5em 0;
+}
+
+.detail .advice {
+  margin: 1.1em 0;
+  padding: 0.8em 1.1em;
+  border-radius: 1.4em 1.1em 1.6em 1.2em;
+  background: color-mix(in srgb, var(--hue) 18%, #0000);
+}
+
+.advice small {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.advice p {
+  margin: 0.4em 0 0;
+}
+
+.ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+}
+
+@media (max-width: 860px), (max-aspect-ratio: 1) {
+  .page.encyclopedia {
+    grid-template: auto auto minmax(0, 1fr) / minmax(0, 1fr);
+    align-content: stretch;
+    gap: 0.7em;
+    overflow: hidden;
+  }
+
+  .encyclopedia > header {
+    gap: 0.6em;
+  }
+
+  .encyclopedia .catalog {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .catalog .icon ~ .icon {
+    margin-left: auto;
+  }
+
+  .catalog[aria-expanded="true"] .icon ~ .icon {
+    rotate: 180deg;
+  }
+
+  .encyclopedia > :is(nav, .index) {
+    grid-area: 3 / 1;
+  }
+
+  .encyclopedia nav:not([data-open="true"]) {
+    display: none;
+  }
+
+  .encyclopedia nav[data-open="true"] ~ .index,
+  .index[data-detail="true"] > :not(.detail) {
+    visibility: hidden;
+  }
+
+  .encyclopedia .index[data-detail="true"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail {
+    grid-column: 1;
+  }
+
+  .encyclopedia .picker {
+    order: 0;
+  }
+
+  .query input:placeholder-shown ~ button {
+    display: none;
+  }
+
+  .scope {
+    gap: 0.4em;
+  }
+
+  .scope .picker {
+    flex: 1 1 0;
+    order: 0;
+    padding: 0 0.6em;
+  }
+}

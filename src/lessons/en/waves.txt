@@ -1,0 +1,2048 @@
+# oscillations/1 Harmonic oscillations
+< mechanics/kinematics/6
+Oscillations are motions that repeat at equal intervals of time. The simplest of them are harmonic: the coordinate changes as a cosine or a sine.
+$ x = A \cos(\omega t + \varphi_0) | $A$ is the amplitude, the greatest displacement, m; $\varphi_0$ is the initial phase
+$ \omega = 2 \pi \nu = \frac{2 \pi}{T} | $\omega$ is the angular frequency, rad/s; $T$ is the period, s
+Harmonic oscillations arise when a force returns a body to equilibrium and is proportional to the displacement.
+The speed is greatest at the equilibrium position and zero at the end points. The acceleration is the opposite: greatest at the end points.
+$ v_{max} = A \omega, \qquad a_{max} = A \omega^2 | greatest speed and acceleration
+* What oscillations there are
+Push a swing once, and it swings by itself: these are free oscillations. Keep pushing it, and the oscillations become forced. The pendulum of a clock takes energy from a weight or a spring itself in small portions: these are self-sustained oscillations.
+* What is needed for oscillations
+First, a force that returns the body to equilibrium. Second, inertia: because of it the body runs past the middle. Third, low friction. In thick honey a load on a spring will simply go back to its place.
+* Where the cosine comes from
+Take any force of the form $F = -kx$. Newton’s second law gives an acceleration that is always directed against the displacement. Only the sine and cosine satisfy this: their second derivative is the same function with the opposite sign.
+$ a = -\omega^2 x | the main sign of harmonic oscillations
+* Sine or cosine
+The body was pulled aside and released: the count began at an end point, the cosine is convenient. The body was pushed from equilibrium: the sine is convenient. It is the same curve shifted by a quarter of a period.
+* What phase is
+Phase shows what part of an oscillation has already passed. A full oscillation is $2\pi$, a half is $\pi$. Two swings with a phase difference of $\pi$ move towards each other.
+* What is ahead of what
+The speed reaches its peak a quarter of a period earlier than the coordinate: its phase is greater by $\frac{\pi}{2}$. The acceleration is ahead of the coordinate by $\pi$, that is it always points the opposite way.
+* Half the path is not half the time
+From equilibrium to $\frac{A}{2}$ the body flies quickly, in $\frac{T}{12}$. The second half of the path, to the end point, takes it twice as long, $\frac{T}{6}$. Together this is a quarter of a period.
+* The swing does not change the period
+Pull the load farther aside: the path will be longer, but the speed will grow as many times too. So the period of harmonic oscillations does not depend on the amplitude. Clocks and musical instruments rest on this.
+! In one period a body covers a path of four amplitudes, not two.
+@ 23, 38, 49 | 32
+& Quantities of oscillations
+| T = \frac{t}{N} | period: the time of one oscillation; $N$ is the number of oscillations in the time $t$
+| \nu = \frac{N}{t} = \frac{1}{T} | frequency, Hz
+| \omega = 2 \pi \nu = \frac{2 \pi}{T} | angular frequency, rad/s
+| \varphi = \omega t + \varphi_0 | phase of the oscillations, rad
+& Equations
+| x = A \cos(\omega t + \varphi_0) | coordinate; $A$ is the amplitude
+| v = -A \omega \sin(\omega t + \varphi_0) | velocity is the derivative of the coordinate
+| a = -A \omega^2 \cos(\omega t + \varphi_0) | acceleration is the derivative of the velocity
+| a = -\omega^2 x | the acceleration is always directed to equilibrium
+& Greatest values
+| v_{max} = A \omega | at the equilibrium position
+| a_{max} = A \omega^2 | at the end points
+| F_{max} = m A \omega^2 | greatest restoring force
+& Path and time
+| s = 4 A N | path in $N$ full oscillations
+| t = \frac{T}{12} | from equilibrium to half the amplitude
+| t = \frac{T}{6} | from half the amplitude to the end point
+~ How to learn everything about an oscillation from its equation?
+: Let $x = 0.02 \cos\left(10\pi t + \frac{\pi}{3}\right)$. Compare with the general form: the amplitude is 0.02 m, $\omega = 10\pi \text{rad}/\text{s}$, the initial phase is $\frac{\pi}{3}$.
+: The frequency is $\nu = \frac{10\pi}{2\pi} = 5\ \text{Hz}$, the period is 0.2 s. At the first moment $x = 0.02 \cos\frac{\pi}{3} = 0.01\ \text{m}$: the body is at half the amplitude.
+~ How are displacement, velocity and acceleration connected at one moment?
+: The displacement of a point is 4 cm, and its acceleration is 1 m/s². From $a = \omega^2 x$ we get $\omega = \sqrt{\frac{1}{0.04}} = 5\ \text{rad}/\text{s}$.
+: One pair of numbers was enough to find the frequency. If the speed at this moment is known too, the amplitude can be found.
+? The coordinate changes as $x = 0.05 \cos(4t)$ in SI units. Find the greatest speed.
+= 0.2 m/s
+> The formula shows: $A = 0.05\ \text{m}$, $\omega = 4\ \text{rad}/\text{s}$.
+> $v_{max} = A \omega = 0.05 \cdot 4 = 0.2\ \text{m}/\text{s}$
+? A float made 15 oscillations in 30 s. Find the period.
+= 2 s
+> $T = \frac{30}{15} = 2\ \text{s}$
+? The amplitude of oscillations is 3 cm. What path will the body cover in 5 full oscillations? Give the answer in centimetres.
+= 60 cm
+> In one oscillation the body covers four amplitudes: $s = 5 \cdot 4 \cdot 3 = 60\ \text{cm}$.
+? At what point is the speed of an oscillating body greatest?
++ At the equilibrium position
+- At an end point
+- It is the same everywhere
+> All the energy at this moment is kinetic.
+? The period of oscillations is 2.4 s. What is the shortest time in which the body goes from an end point to half the amplitude?
+= 0.4 s
+> From an end point: $\cos \omega t = \frac{1}{2}$, so $\omega t = \frac{\pi}{3}$.
+> $t = \frac{T}{6} = \frac{2.4}{6} = 0.4\ \text{s}$
+? A body with a mass of 200 g oscillates as $x = 0.1 \cos(5t)$. Find the greatest force acting on it.
+= 0.5 N
+> $a_{max} = A \omega^2 = 0.1 \cdot 5^2 = 2.5\ \text{m}/\text{s}^2$
+> $F = ma = 0.2 \cdot 2.5 = 0.5\ \text{N}$
+
+# oscillations/2 Simple pendulum
+A simple pendulum is a small weight on a long light thread. At small angles its period depends only on the length of the thread and the free-fall acceleration.
+$ T = 2 \pi \sqrt{\frac{l}{g}} | $l$ is the length of the thread, m
+Neither the mass of the weight nor the amplitude affects the period. Galileo already noticed this, so the pendulum became the heart of clocks.
+The period of a pendulum gives $g$ at any place. Where gravity is weaker, the pendulum swings more slowly.
+* What force returns the weight
+Divide the force of gravity into two parts. The one along the thread only stretches it. The one along the arc pulls the weight back. At a small angle it is proportional to the displacement, so the oscillations are harmonic.
+$ F = -mg \sin \alpha \approx -\frac{mg}{l} x | restoring force, N
+* Why mass does not matter
+A heavy weight pulls harder, but it is also harder to speed up. The mass stands on both sides of Newton’s second law and cancels, as in free fall.
+* How small the angle must be
+At 10° the error of the formula is less than 0.2 %. At 90° the real period is already 18 % greater. The wider the swing, the slower the pendulum.
+* A pendulum in a lift and a rocket
+What matters to a pendulum is not $g$ itself but how strongly the weight pulls the thread. The lift speeds up upwards, the weight is heavier, and the pendulum hurries. The lift falls freely, there is no weight, and the pendulum does not swing at all.
+* A pendulum in a train
+The carriage speeds up, and the thread leans back. The weight swings about a new position, and instead of $g$ the formula has the sum of two perpendicular accelerations.
+$ g^* = \sqrt{g^2 + a^2} | the acceleration of the carriage is horizontal
+* A thread with an obstacle
+Drive a nail below the point of suspension. Half the time the pendulum swings on the full thread, half on the short one. The period is made up of two half-periods.
+$ T = \frac{T_1 + T_2}{2} | $T_1$ and $T_2$ are the periods with the long and short thread
+* Seconds pendulum
+A pendulum with a period of 2 s goes from edge to edge in exactly a second. It is almost a metre long, 99.4 cm. People once wanted to define the metre in this way, but $g$ is different at the pole and at the equator.
+* Foucault pendulum
+In 1851 Léon Foucault hung a weight on a cable 67 m long in the Panthéon in Paris. The plane of the swings turned slowly although nobody touched it. In fact the Earth was turning under the pendulum.
+! The formula is true while the angle is small, up to about 10 degrees. The length is counted to the centre of the weight.
+@ 34, 45 | 32
+& Period and frequency
+| T = 2 \pi \sqrt{\frac{l}{g}} | only at small angles
+| \nu = \frac{1}{2 \pi} \sqrt{\frac{g}{l}} | frequency, Hz
+| \omega = \sqrt{\frac{g}{l}} | angular frequency, rad/s
+& Consequences
+| g = \frac{4 \pi^2 l}{T^2} | this is how a pendulum measures the free-fall acceleration
+| l = \frac{g T^2}{4 \pi^2} | length of the thread for the period needed
+| \frac{T_1}{T_2} = \sqrt{\frac{l_1}{l_2}} | two pendulums in one place
+& Pendulum with acceleration
+| T = 2 \pi \sqrt{\frac{l}{g + a}} | the acceleration of the lift is directed upwards
+| T = 2 \pi \sqrt{\frac{l}{g - a}} | the acceleration of the lift is directed downwards, $a < g$
+| T = 2 \pi \sqrt{\frac{l}{\sqrt{g^2 + a^2}}} | the acceleration is horizontal
+& Pendulum clock
+| \Delta t = t \frac{h}{R + h} | delay in the time $t$ at the height $h$; $R$ is the radius of the Earth
+| \Delta t \approx t \frac{\Delta l}{2 l} | delay if the thread became longer by $\Delta l$
+~ Will a clock lose time on a mountain?
+: At a height gravity is weaker, and the period is greater. For a mountain of 3.2 km with an Earth radius of 6400 km: $\Delta t = 86400 \cdot \frac{3.2}{6403.2} \approx 43\ \text{s}$ a day.
+: Almost a minute a day. So pendulum clocks are adjusted on the spot: the weight on the rod is lowered or raised.
+~ How can a pendulum find hollows under the ground?
+: Above a hollow or light oil $g$ is slightly smaller, above iron ore slightly greater. The period of a pendulum changes by millionths.
+: If thousands of swings in a row are measured, this difference can be noticed. Geologists looked for deposits in this way until more exact gravimeters appeared.
+? Find the period of a pendulum 2.5 m long. Take $g = 10\ \text{m}/\text{s}^2$, round to hundredths.
+= 3.14 s
+> $T = 2 \cdot 3.14 \cdot \sqrt{\frac{2.5}{10}} = 3.14\ \text{s}$
+? The length of a pendulum was increased 9 times. How many times did the period grow?
+= 3
+> The period is proportional to the root of the length: $\sqrt{9} = 3$.
+? The period of a pendulum on the Earth is 2 s. What will it be on a planet where gravity is 4 times weaker?
+= 4 s
+> The period grew $\sqrt{4} = 2$ times: $T = 2 \cdot 2 = 4\ \text{s}$.
+? A pendulum clock loses time in summer. Why?
++ The pendulum became longer from heat
+- The air became heavier
+- The Earth’s gravity became weaker
+> When heated, the rod of the pendulum becomes longer, and the period grows.
+? On the launch pad the period of a pendulum is 1.2 s, and in a rocket taking off it is 1 s. Find the acceleration of the rocket. Take $g = 10\ \text{m}/\text{s}^2$.
+= 4.4 m/s²
+> $\left(\frac{T_0}{T}\right)^2 = \frac{g + a}{g} = 1.2^2 = 1.44$
+> $a = 0.44 \cdot 10 = 4.4\ \text{m}/\text{s}^2$
+? The thread of a pendulum is 1.6 m. A nail is driven in 1.2 m below the point of suspension. Find the period. Take $g = 10\ \text{m}/\text{s}^2$, round to hundredths.
+= 1.88 s
+> $T_1 = 2 \cdot 3.14 \cdot \sqrt{\frac{1.6}{10}} = 2.51\ \text{s}$
+> Beyond the nail 0.4 m is left: $T_2 = 2 \cdot 3.14 \cdot \sqrt{\frac{0.4}{10}} = 1.26\ \text{s}$.
+> $T = \frac{2.51 + 1.26}{2} = 1.88\ \text{s}$
+
+# oscillations/3 Spring pendulum
+A load on a spring oscillates under the elastic force. The stiffer the spring and the lighter the load, the more frequent the oscillations.
+$ T = 2 \pi \sqrt{\frac{m}{k}} | $m$ is the mass of the load, kg; $k$ is the stiffness, N/m
+$ \omega = \sqrt{\frac{k}{m}} | angular frequency, rad/s
+The period does not depend on the amplitude or on $g$. So in orbit astronauts are weighed with a spring: the period gives the mass.
+If the spring hangs vertically, only the equilibrium position changes, and the period is the same.
+* Where the formula comes from
+By Hooke’s law the force is $-kx$, by Newton’s law it is $ma$. So $a = -\frac{k}{m}x$. Compare with $a = -\omega^2 x$, and the angular frequency is ready.
+* Why weight does not get in the way
+A hung load stretches the spring by $\frac{mg}{k}$ and comes to rest. It oscillates about this point. Gravity is already balanced, so only the additional extension returns the load.
+* Period from the extension
+A ruler is enough to find the period: measure how much the load stretched the spring. The formula is like that of a pendulum on a thread, only with the extension instead of the length.
+$ T = 2\pi\sqrt{\frac{\Delta l}{g}} | $\Delta l$ is the extension under the weight of the load, m
+* A cut spring
+Half of a spring is twice as stiff as the whole: every turn takes the same force, but there are fewer turns. A load on half of a spring oscillates $\sqrt{2}$ times as often.
+* Two springs
+A load between two springs or on two side by side feels the sum of the stiffnesses. If springs hang in a chain one after another, the extensions add up, and the system becomes softer.
+* Any elasticity is a spring
+A float in water, water in a bent tube, a barge on a river behave in the same way. Push a float deeper, and the water pushes it out with a force proportional to the immersion. $\rho g S$ plays the part of stiffness.
+$ T = 2\pi\sqrt{\frac{m}{\rho g S}} | float; $S$ is the cross-section area, m²; $\rho$ is the density of water
+* Car springs
+A car body on springs is also a load on a spring. A loaded car sways slowly and softly, an empty lorry shakes often. A shock absorber with oil is put next to the spring so that the swaying dies out quickly.
+* Quartz in a watch
+A quartz crystal oscillates like a tiny stiff spring, 32 768 times a second. Electronics halve this frequency fifteen times and get exactly one beat a second.
+! Compare the two pendulums: mass matters for the spring one and does not matter for the thread one.
+@ 32, 44 | 32
+& Period and frequency
+| T = 2 \pi \sqrt{\frac{m}{k}} | the period does not depend on the amplitude
+| \nu = \frac{1}{2 \pi} \sqrt{\frac{k}{m}} | frequency, Hz
+| \omega = \sqrt{\frac{k}{m}} | angular frequency, rad/s
+& Force and acceleration
+| F_x = -k x | restoring force
+| a_x = -\frac{k}{m} x | acceleration of the load
+& Vertical spring
+| \Delta l = \frac{m g}{k} | extension at the equilibrium position
+| T = 2 \pi \sqrt{\frac{\Delta l}{g}} | period through this extension
+& Two springs
+| k = k_1 + k_2 | in parallel
+| \frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2} | in series
+| k_n = n k | one of $n$ equal parts of a spring
+& Similar oscillations
+| T = 2 \pi \sqrt{\frac{m}{\rho g S}} | float in a liquid
+| T = 2 \pi \sqrt{\frac{L}{2 g}} | liquid in a U-shaped tube; $L$ is the length of the whole column
+| T = 2 \pi \sqrt{\frac{R}{g}} | puck in a smooth bowl of radius $R$
+~ How to find the period of two springs without knowing the stiffnesses?
+: With the first spring the period of a load is 3 s, with the second 4 s. The mass is the same, so $T^2 \sim \frac{1}{k}$.
+: In series $\frac{1}{k}$ add up, that is the squares of the periods: $T = \sqrt{3^2 + 4^2} = 5\ \text{s}$. In parallel the stiffnesses add up: $\frac{1}{T^2} = \frac{1}{9} + \frac{1}{16}$, hence $T = 2.4\ \text{s}$.
+~ How is an astronaut weighed?
+: Scales in orbit show zero. So the astronaut sits in a chair on springs and is gently swung. An instrument measures the period.
+: Let the stiffness be 700 N/m and the period 2 s. Then $m = \frac{kT^2}{4\pi^2} = \frac{700 \cdot 4}{39.5} \approx 71\ \text{kg}$. The mass of the chair is subtracted from this number.
+? A load with a mass of 0.4 kg oscillates on a spring with a stiffness of 40 N/m. Find the period, round to hundredths.
+= 0.63 s
+> $T = 2 \cdot 3.14 \cdot \sqrt{\frac{0.4}{40}} = 0.63\ \text{s}$
+? Find the angular frequency of a load with a mass of 2 kg on a spring with a stiffness of 200 N/m.
+= 10 rad/s
+> $\omega = \sqrt{\frac{200}{2}} = 10\ \text{rad}/\text{s}$
+? A load was replaced with another, and the period grew 2 times. How many times greater is the mass of the new load?
+= 4
+> The period is proportional to the root of the mass, so the mass is $2^2 = 4$ times greater.
+? A spring pendulum was taken from the Earth to the Moon. How did the period change?
++ It did not change
+- It grew
+- It fell
+> The formula contains only the mass and the stiffness.
+? A load stretched a spring by 10 cm. With what period will it oscillate? Take $g = 10\ \text{m}/\text{s}^2$, round to hundredths.
+= 0.63 s
+> $T = 2 \cdot 3.14 \cdot \sqrt{\frac{0.1}{10}} = 0.63\ \text{s}$
+? Another 300 g was added to a load, and the period grew 2 times. Find the initial mass of the load in grams.
+= 100 g
+> The mass grew $2^2 = 4$ times: $m + 300 = 4m$.
+> $m = \frac{300}{3} = 100\ \text{g}$
+
+# oscillations/4 Energy of oscillations
+In oscillations energy keeps passing from potential to kinetic and back. Without friction their sum is constant.
+$ E = \frac{k A^2}{2} = \frac{m v_{max}^2}{2} | total energy of a spring pendulum, J
+At an end point all the energy is potential, at the equilibrium position it is all kinetic. In one period each of them reaches its greatest value twice.
+$ \frac{k x^2}{2} + \frac{m v^2}{2} = \frac{k A^2}{2} | law of conservation for any point
+In reality friction gradually takes energy away, the amplitude decreases, and the oscillations die out.
+* Energy through the frequency
+Substitute the greatest speed $A\omega$ into the kinetic energy. You get a formula that suits any harmonic oscillations, not only a spring.
+$ E = \frac{m \omega^2 A^2}{2} | grows with the square of both the amplitude and the frequency
+* Twice as often
+Energy does not care which way the load flies. So the kinetic and potential energies change at twice the frequency: the load at 5 Hz, the energy at 10 Hz.
+* When the energies are equal
+The kinetic energy equals the potential one not in the middle of the path but farther from equilibrium, at $x = \frac{A}{\sqrt{2}} \approx 0.71A$. This first happens after an eighth of a period.
+* Speed at any point
+The law of conservation gives the speed at any displacement at once, and the time is not needed. At the distance $0.6A$ from equilibrium it is $0.8v_{max}$, at the distance $0.8A$ it is already $0.6v_{max}$.
+$ v = v_{max}\sqrt{1 - \frac{x^2}{A^2}} | magnitude of the velocity at the displacement $x$
+* Two ways to the frequency
+The way of forces: find the restoring force and compare it with $-m\omega^2 x$. The way of energy: write both energies and divide the factor at $x^2$ by the factor at $v^2$. The second is convenient when several bodies move at once.
+$ \omega = \sqrt{\frac{k_{\text{eff}}}{m_{\text{eff}}}} | $E_\text{p} = \frac{k_{\text{eff}}x^2}{2}$, $E_\text{k} = \frac{m_{\text{eff}}v^2}{2}$
+* Water in a tube
+In a U-shaped tube all the water moves, but only a small column rises above the level. The energy method gives the period at once: $2\pi\sqrt{\frac{L}{2g}}$. The density cancels: mercury and water swing alike.
+* How oscillations die out
+In every oscillation friction usually takes the same share of energy. So the amplitude falls not in a straight line but more and more slowly. If the swing halved in a minute, it will halve again in the next minute.
+! The energy is proportional to the square of the amplitude. If the amplitude has halved, a quarter of the energy is left.
+@ 57, 63 | 32
+& Total energy
+| E = \frac{k A^2}{2} | through the amplitude
+| E = \frac{m v_{max}^2}{2} | through the greatest speed
+| E = \frac{m \omega^2 A^2}{2} | through the frequency
+& Connection of speed and coordinate
+| \frac{k x^2}{2} + \frac{m v^2}{2} = \frac{k A^2}{2} | the sum is the same at any point
+| v = \omega \sqrt{A^2 - x^2} | magnitude of the velocity at the point $x$
+| v_{max} = A \sqrt{\frac{k}{m}} | speed at the equilibrium position
+& Pendulum on a thread
+| m g h = \frac{m v_{max}^2}{2} | $h$ is the height above the lowest point
+| h = l (1 - \cos \alpha) | $\alpha$ is the angle of the thread
+& Energy and time
+| E_\text{p} = E \cos^2 \omega t | the count begins at an end point
+| E_\text{k} = E \sin^2 \omega t | the sum always equals $E$
+| x = \frac{A}{\sqrt{2}} | the energies are equal
+& Damping
+| \frac{E_2}{E_1} = \left(\frac{A_2}{A_1}\right)^2 | energy and amplitude
+| Q = E_1 - E_2 | heat released by friction
+~ How much energy does the pendulum have left?
+: In a minute the amplitude fell from 10 to 8 cm. The energy is proportional to the square: $\left(\frac{8}{10}\right)^2 = 0.64$.
+: 64 % of the energy is left, and 36 % became heat, although the swing decreased by only a fifth.
+~ What is the kinetic energy after a sixth of a period?
+: The load was released from an end point. The phase is $\frac{2\pi}{6} = \frac{\pi}{3}$, the displacement is half the amplitude.
+: The potential energy is $\left(\frac{1}{2}\right)^2 = \frac{1}{4}$ of the total, and $\frac{3}{4}$ is left for the kinetic one. The kinetic energy is already three times greater.
+? A load on a spring of 200 N/m oscillates with an amplitude of 10 cm. Find its kinetic energy at a distance of 6 cm from equilibrium.
+= 0.64 J
+> Total energy: $E = \frac{200 \cdot 0.1^2}{2} = 1\ \text{J}$.
+> Potential: $E_\text{p} = \frac{200 \cdot 0.06^2}{2} = 0.36\ \text{J}$.
+> $E_\text{k} = 1 - 0.36 = 0.64\ \text{J}$
+? Find the total energy of oscillations: the stiffness is 100 N/m, the amplitude is 20 cm.
+= 2 J
+> $E = \frac{100 \cdot 0.2^2}{2} = 2\ \text{J}$
+? The total energy of a pendulum is 0.5 J, the mass of the load is 1 kg. Find the greatest speed.
+= 1 m/s
+> $v = \sqrt{\frac{2 \cdot 0.5}{1}} = 1\ \text{m}/\text{s}$
+? The amplitude of oscillations was increased 3 times. How did the energy change?
++ It grew 9 times
+- It grew 3 times
+- It did not change
+> $E = \frac{kA^2}{2}$, and $3^2 = 9$.
+? The greatest speed of a load is 50 cm/s, the amplitude is 13 cm. What is the speed 5 cm from equilibrium? Give the answer in cm/s, round to tenths.
+= 46.2 cm/s
+> $v = v_{max}\sqrt{1 - \frac{x^2}{A^2}} = 50 \cdot \sqrt{1 - \frac{25}{169}}$
+> $v = 50 \cdot \frac{12}{13} = 46.2\ \text{cm}/\text{s}$
+? The amplitude of oscillations fell 3 times, and 16 mJ of heat was released. How many millijoules of energy were there at first?
+= 18 mJ
+> $\frac{1}{9}$ of the energy is left, $\frac{8}{9}$ was released.
+> $E = \frac{16 \cdot 9}{8} = 18\ \text{mJ}$
+
+# oscillations/5 Resonance
+Free oscillations die out. To keep them going, an outside force must push the body again and again. Such oscillations are called forced, their frequency equals that of the force.
+If the frequency of the force matches the body’s own frequency, the amplitude grows sharply. This is resonance.
+$ \nu_{\text{force}} = \nu_0 | condition of resonance
+A swing is set going in just this way, by pushing in time. Resonance helps in musical instruments and radio but harms bridges and machine tools. The less friction there is, the higher and sharper the resonance peak.
+* Whose frequency the body obeys
+Right after the start the body moves irregularly: its own frequency argues with that of the force. Its own oscillations die out, and the force wins. After that the body obediently repeats its frequency, and only the swing changes.
+* Why in time
+At resonance the force is always directed the way the body moves. It only adds energy and never takes it away. At another frequency some of the pushes come against the motion.
+* What the swing depends on
+To a very slow force the body simply has time to respond. To a very fast one it hardly reacts: inertia gets in the way. The peak lies between these ends.
+$ A = \frac{F_0}{m\sqrt{(\omega_0^2 - \omega^2)^2 + 4\alpha^2\omega^2}} | $F_0$ is the amplitude of the force; $\alpha$ is the damping coefficient, 1/s
+* Quality factor
+It shows how many times resonance increases the swing compared with a constant force of the same size. The quality factor of a swing is tens, of a tuning fork thousands, of a sapphire crystal in a vacuum up to a billion.
+$ Q = \frac{A_{\text{res}}}{A_0} \approx \frac{\omega_0}{\Delta\omega} | $\Delta\omega$ is the width of the peak at 0.7 of its height
+* What responds to what
+Hang several pendulums of different lengths on one string and swing one of them. Only the one of the same length will swing strongly: they have a common frequency. The others will hardly move.
+* The bridge in Angers
+On 16 April 1850 a battalion was crossing a suspension bridge in the French town of Angers. The soldiers were told not to march in step, but there was a storm, the bridge swayed, and people unwillingly stepped in time with it. The cables gave way.
+* How resonance is fought
+There are three ways: move the natural frequency far away, add friction or remove the periodic force itself. Car wheels are balanced, rubber is put under machine tools, and in the Taipei 101 skyscraper hangs a ball with a mass of 660 tonnes that damps the swaying.
+* Where it is needed
+The body of a guitar strengthens the sound of a string, the circuit of a receiver picks a station. In an MRI scanner hydrogen atoms respond to a radio wave of only their own frequency, and the doctor sees where there is water in the body.
+! A large force does not give resonance by itself. What matters is the match of frequencies.
+@ 91, 98, 103 | 32
+& Resonance
+| \nu_{\text{force}} = \nu_0 | the frequency of the force equals the natural one
+| T_{\text{force}} = T_0 | the same through the period
+| \omega_{\text{res}} = \sqrt{\omega_0^2 - 2\alpha^2} | exact place of the peak; at low friction almost $\omega_0$
+& Swing
+| A_0 = \frac{F_0}{k} | very slow force
+| A_{\text{res}} \approx \frac{F_0}{2 m \alpha \omega_0} | at the peak with low friction
+| A \approx \frac{F_0}{m \omega^2} | very fast force
+& Quality factor
+| Q = \frac{A_{\text{res}}}{A_0} | how many times the swing is increased
+| Q \approx \frac{\omega_0}{\Delta\omega} = \frac{\nu_0}{\Delta\nu} | sharpness of the peak
+| \Delta\omega = 2\alpha | width of the peak
+& Dangerous speed
+| v = \frac{L}{T_0} | carriage on rail joints; $L$ is the length of a rail
+| v = \frac{d}{T_0} | person with a bucket; $d$ is the length of a step
+~ Why can a child set an adult swinging on a swing?
+: One push gives little energy. But if you push in time, energy gathers: every push is added to the earlier ones.
+: The swing grows until the losses in one oscillation equal what a push gives. With a quality factor of 30 the swing will be 30 times greater than from simply pressing with the same force.
+~ Can a glass be broken with the voice?
+: Yes, if you sing exactly the note with which the glass rings when flicked. Glass has a very high quality factor: being off even by a fraction of a per cent no longer works.
+: Crystal with a frequency of 600 Hz and a quality factor of 1000 responds in a band of $\frac{600}{1000} = 0.6\ \text{Hz}$. So the sound must be both loud and very steady.
+? A train carriage sways on its springs with a period of 0.5 s. The length of a rail is 12.5 m. At what speed will the jolts at the joints sway the carriage most?
+= 25 m/s
+> The jolts must repeat after a period: $v = \frac{L}{T} = \frac{12.5}{0.5} = 25\ \text{m}/\text{s}$.
+? The natural period of a swing is 4 s. With what frequency must it be pushed for resonance?
+= 0.25 Hz
+> $\nu = \frac{1}{T} = \frac{1}{4} = 0.25\ \text{Hz}$
+? A person carries a bucket, the water in it oscillates with a frequency of 1.6 Hz. The length of a step is 0.5 m. At what speed will the water splash most?
+= 0.8 m/s
+> $v = d \nu = 0.5 \cdot 1.6 = 0.8\ \text{m}/\text{s}$
+? Why are soldiers on a bridge ordered not to march in step?
++ So as not to cause resonance of the bridge
+- To reduce the weight of the unit
+- To go faster
+> Steps in time can match the natural frequency of the bridge and make it sway strongly.
+? The resonance frequency of a tuning fork is 440 Hz, the width of the peak is 0.4 Hz. Find the quality factor.
+= 1100
+> $Q = \frac{\nu_0}{\Delta\nu} = \frac{440}{0.4} = 1100$
+? A constant force displaces a load by 2 mm. What will the swing be at resonance from a force with the same amplitude if the quality factor is 25? Give the answer in centimetres.
+= 5 cm
+> $A_{\text{res}} = Q A_0 = 25 \cdot 2 = 50\ \text{mm}$, that is 5 cm.
+
+# oscillations/6 Adding oscillations
+< waves/oscillations/1
+A body can take part in several oscillations at once. A rider sways in the saddle, and the saddle sways with the horse. The displacements simply add up.
+$ x = x_1 + x_2 | displacement at every moment
+If the frequencies are equal, the result is again a harmonic oscillation of the same frequency. Its swing depends on the phase shift.
+$ A^2 = A_1^2 + A_2^2 + 2 A_1 A_2 \cos \Delta\varphi | $\Delta\varphi$ is the phase difference
+In phase the amplitudes add up, in antiphase they are subtracted.
+* An oscillation as a shadow
+Let a small ball go round a circle evenly with a lamp shining from the side. The shadow on the wall moves harmonically. The radius of the circle is the amplitude, the angle of turn is the phase.
+* Vector diagram
+Each oscillation is drawn as an arrow: its length is the amplitude, its angle the initial phase. The arrows are added like ordinary vectors. Two oscillations or ten can be added like this, without long trigonometry.
+$ \tg\varphi = \frac{A_1 \sin\varphi_1 + A_2 \sin\varphi_2}{A_1 \cos\varphi_1 + A_2 \cos\varphi_2} | initial phase of the sum
+* A shift of a quarter of a period
+If the oscillations are shifted by $\frac{\pi}{2}$, the arrows are perpendicular. The amplitude is found by the Pythagorean theorem: 3 cm and 4 cm together give 5 cm, not 7.
+* Complete silence
+Two equal arrows in opposite directions give zero. Three equal arrows at angles of 120° also close into a triangle. The three-phase supply is built on this: the sum of the currents in it is zero.
+* Beats
+Add two close frequencies, and the swing will slowly grow and fall. The sound of two almost equal strings seems to breathe. A tuner listens to these waves of loudness and tightens the string until they disappear.
+$ \nu_\text{b} = |\nu_1 - \nu_2| | frequency of beats, Hz
+* Multiple frequencies
+If the frequencies are as 1 : 2 : 3, the sum is no longer like a sine curve, but it still repeats. Its period equals that of the slowest term.
+* Fourier’s discovery
+Joseph Fourier showed the reverse: almost any repeating oscillation can be split into sine curves with multiple frequencies. He was studying not sound but how heat goes through a body.
+$ x = A_1 \sin \omega t + A_2 \sin 2\omega t + \ldots | splitting into harmonics; each can have its own phase
+* Music in a phone
+The signal of a microphone is measured 44 100 times a second, and a minute of stereo takes about 10 MB. The mp3 format keeps not the signal but its harmonics, and it throws out those the ear will not notice. Photos and videos are compressed in the same way.
+! Only displacements can be added. Amplitudes add up directly only when the oscillations are in phase.
+@ 68, 74, 82 | 32
+& One frequency
+| A^2 = A_1^2 + A_2^2 + 2 A_1 A_2 \cos \Delta\varphi \quad | general case
+| A = A_1 + A_2 | in phase, $\Delta\varphi = 0$
+| A = |A_1 - A_2| | in antiphase, $\Delta\varphi = \pi$
+| A = \sqrt{A_1^2 + A_2^2} | a shift of a quarter of a period
+& Vectors
+| A_x = A \cos\varphi, \quad A_y = A \sin\varphi | projections of the arrow at the first moment
+| \tg\varphi = \frac{A_{1y} + A_{2y}}{A_{1x} + A_{2x}} | initial phase of the sum
+& Beats
+| \nu_\text{b} = |\nu_1 - \nu_2| | how many times a second the loudness changes
+| T_\text{b} = \frac{1}{|\nu_1 - \nu_2|} | time between two maxima
+| \nu = \frac{\nu_1 + \nu_2}{2} | frequency the ear hears
+& Harmonics
+| \nu_n = n \nu_1 | frequencies of the harmonics, $n = 1, 2, 3 \ldots$
+| T = \frac{1}{\nu_1} | period of the whole sum
+~ What is the amplitude of the sum of two equal oscillations?
+: Let both amplitudes be 10 cm and the phase shift 60°. $A^2 = 100 + 100 + 2 \cdot 100 \cdot 0.5 = 300$, hence $A \approx 17\ \text{cm}$.
+: At a shift of 120° the cosine is $-0.5$, and $A^2 = 100$. The sum of two oscillations of 10 cm again gives exactly 10 cm.
+~ Why do a violin and a flute sound different on one note?
+: The frequency of their first harmonic is the same, so the note is the same. But the strength of the other harmonics is different, and so is the shape of the oscillations.
+: A synthesiser does the reverse: it adds sine curves with the right amplitudes and gets a similar sound.
+? Two oscillations of one frequency with amplitudes of 6 cm and 8 cm shifted by a quarter of a period were added. Find the amplitude of the sum.
+= 10 cm
+> The arrows are perpendicular: $A = \sqrt{6^2 + 8^2} = 10\ \text{cm}$.
+? The amplitudes of two oscillations are 5 cm and 3 cm, they are in antiphase. Find the amplitude of the sum.
+= 2 cm
+> $A = 5 - 3 = 2\ \text{cm}$
+? Strings sound at frequencies of 440 Hz and 443 Hz. How many times a second does the loudness change?
+= 3
+> $\nu_\text{b} = 443 - 440 = 3$ times a second.
+? Oscillations with frequencies of 100, 200 and 300 Hz are added. What is the period of the sum?
++ 10 ms
+- 5 ms
+- 3.3 ms
+> The sum repeats with the lowest frequency: $\frac{1}{100} = 0.01\ \text{s}$, that is 10 ms.
+? The amplitudes of two oscillations are 3 cm and 5 cm, the phase shift is 60°. Find the amplitude of the sum.
+= 7 cm
+> $A^2 = 9 + 25 + 2 \cdot 3 \cdot 5 \cdot 0.5 = 49$
+> $A = \sqrt{49} = 7\ \text{cm}$
+? A tuning fork of 512 Hz and a string give 4 beats a second. When the string was tightened slightly, the beats became rarer. What was the frequency of the string?
+= 508 Hz
+> The string could sound at 508 or 516 Hz. After tightening its frequency grew and came closer to the tuning fork.
+> So it was lower: $512 - 4 = 508\ \text{Hz}$.
+
+# mechanical-waves/1 Transverse and longitudinal waves
+< waves/oscillations/1
+A wave is an oscillation that spreads through a medium. It carries energy but not substance: a cork on water bobs up and down and does not float after the wave.
+In a transverse wave the particles oscillate across its motion, like the points of a stretched rope. In a longitudinal one they oscillate along it, like the turns of a compressed spring. Sound in air is a longitudinal wave.
+Transverse waves go where there is elasticity in shear, that is in solids. In gases and inside liquids only longitudinal ones are possible.
+$ t = \frac{s}{v} | time in which a wave covers the path $s$ at the speed $v$
+* How a wave is born
+The particles of a medium are linked like people in a line holding hands. Tug the last one, and the jerk will travel on. Each particle repeats the motion of its neighbour with a small delay. This delay is the running wave.
+* Crests and compressions
+A transverse wave is known by its crests and troughs. A longitudinal one by compressions and rarefactions: in some places there are more particles, in others fewer. Stretch a toy spring and push its end along it, and you will see a compression run.
+* Waves on water
+They are neither transverse nor longitudinal: the particles of water move in circles. What returns them is not elasticity but gravity and surface tension. Deeper than half a wavelength the water is almost calm, so a submarine does not fear a storm.
+* Front and ray
+Join all the points that oscillate alike, and you get a wavefront. A ray shows where the wave runs and is always perpendicular to the front. From a stone in water the fronts are circles, from a long board they are straight lines.
+* Plane and spherical
+A small source in air gives a spherical wave. Far from it a piece of the huge sphere is almost flat. So the sound of distant thunder is a plane wave for you.
+* How much energy a wave carries
+The particles of the medium move and are compressed, so there is energy in every cubic metre. It grows with the square of the amplitude and the square of the frequency. The energy that passes through a square metre in a second is called intensity.
+$ I = \frac{\rho \omega^2 A^2 v}{2} | $\rho$ is the density of the medium, kg/m³; $I$ is the intensity, W/m²
+* Weaker with distance
+A spherical wave stretches the same energy over a larger and larger sphere. Twice as far, the area is four times larger and the intensity four times smaller. But the amplitude only halves.
+* How the Earth is listened to
+In an earthquake instruments first show the push of the longitudinal wave, then the stronger blow of the transverse one. The delay gives the distance. Three stations are enough to mark the place exactly on a map.
+! The speed of a wave and the speed of the particles of the medium are different quantities. The wave runs far, and a particle only swings about its place.
+@ 225, 232, 261 | 33
+& Motion of a wave
+| v = \frac{s}{t} | the speed of a wave is constant in a uniform medium
+| s = v t | path of the wave in the time $t$
+& Distance to the source
+| \Delta t = \frac{s}{v_{\text{tr}}} - \frac{s}{v_{\text{long}}} | the transverse wave of an earthquake comes later
+| s = \frac{v_{\text{long}} v_{\text{tr}}}{v_{\text{long}} - v_{\text{tr}}} \Delta t | distance to the focus
+& Energy of a wave
+| w = \frac{\rho \omega^2 A^2}{2} | average energy in a unit of volume, J/m³
+| I = w v | intensity, W/m²
+| W = I S t | energy through the area $S$ in the time $t$
+& Spherical wave
+| I = \frac{P}{4 \pi r^2} | $P$ is the power of the source, W
+| \frac{I_1}{I_2} = \left(\frac{r_2}{r_1}\right)^2 | inverse square law
+| \frac{A_1}{A_2} = \frac{r_2}{r_1} | the amplitude falls more slowly
+~ Why does a cork not float after a wave?
+: A wave passes on not water but motion. Each particle goes round a circle and returns to its place, and the next crest is made of other particles.
+: Things are carried to the shore not by the wave itself but by wind and currents. At the very shore the wave breaks, and then the water really does roll onto the sand.
+~ Which of the points of a rope is going up now?
+: Imagine that the wave runs to the right. In a moment the picture will shift to the right, and the part that was to the left of the point will take its place.
+: If the part on the left is higher, the point goes up, if lower, it goes down. At a crest and in a trough the speed is zero.
+? In an earthquake the longitudinal wave travels at 8 km/s, the transverse one at 4 km/s. The transverse one came 30 s later. Find the distance to the focus.
+= 240 km
+> Difference of the times: $\frac{s}{4} - \frac{s}{8} = 30$, that is $\frac{s}{8} = 30$.
+> $s = 30 \cdot 8 = 240\ \text{km}$
+? A wave goes along a rope at 5 m/s. In how many seconds will it cover 15 m?
+= 3 s
+> $t = \frac{15}{5} = 3\ \text{s}$
+? A transverse wave in steel travels at 3.2 km/s. How many metres will it cover in 0.01 s?
+= 32 m
+> $s = 3200 \cdot 0.01 = 32\ \text{m}$
+? Why do the transverse waves of earthquakes not pass through the Earth’s outer core?
++ It is liquid
+- It is too hot
+- It consists of iron
+> A liquid has no elasticity in shear, so transverse waves do not go through it. This is how scientists learned that the core is liquid.
+? At a distance of 3 m from the source of a spherical wave the intensity is 8 mW/m². What is it at a distance of 6 m? Give the answer in mW/m².
+= 2 mW/m²
+> The distance doubled, the intensity fell $2^2 = 4$ times: $\frac{8}{4} = 2\ \text{mW}/\text{m}^2$.
+? At a distance of 2 m from a source the amplitude of a wave is 6 µm. What is it at a distance of 8 m? Give the answer in micrometres.
+= 1.5 μm
+> The amplitude of a spherical wave is inversely proportional to the distance: $A = 6 \cdot \frac{2}{8} = 1.5\ \text{μm}$.
+
+# mechanical-waves/2 Wavelength and wave speed
+A wavelength is the distance between the two nearest points that oscillate alike. For example, between neighbouring crests.
+$ v = \lambda \nu = \frac{\lambda}{T} | $\lambda$ is the wavelength, m; $\nu$ is the frequency, Hz; $v$ is the speed, m/s
+In one period a wave covers exactly one wavelength.
+The frequency is set by the source, the speed by the medium. When a wave passes into another medium, the frequency stays the same, and the speed and wavelength change.
+* Equation of a wave
+A point at the distance $x$ repeats the oscillations of the source with the delay $\frac{x}{v}$. Put this delay into the law of oscillations, and you get one formula for all points and all moments at once.
+$ s = A \cos \omega\left(t - \frac{x}{v}\right) | oscillations with a delay
+$ s = A \cos(\omega t - k x) | $k = \frac{2\pi}{\lambda}$ is the wavenumber, rad/m
+* Two graphs
+Take a photo of a wave and you will see how it depends on the coordinate, and the distance between crests is the wavelength. Follow one point and you will see how it depends on time, and the distance between crests is the period. Look at what is written on the axis.
+* Phase difference
+Points a whole wavelength apart oscillate in time. Half a wavelength apart they are in antiphase: one is up, the other down. A quarter apart means a shift of 90 degrees.
+$ \Delta\varphi = 2\pi\frac{\Delta x}{\lambda} | $\Delta x$ is the distance between the points along the ray
+* What phase velocity is
+You must run at this speed to stay on a crest all the time. It is easy to find from the equation: divide $\omega$ by $k$.
+* A wave in a string
+The tighter and lighter a string, the faster the wave. So a guitar is tuned with pegs, and bass strings are wound with copper wire: they are heavier and sound lower.
+$ v = \sqrt{\frac{F}{\rho_\text{l}}} | $F$ is the tension, N; $\rho_\text{l}$ is the mass of a metre of the string, kg/m
+* A wave in a rod
+In a solid the speed depends on elasticity and density. Steel is almost three times as heavy as aluminium but also almost three times as stiff, so sound runs in them equally fast, at about 5 km/s.
+$ v = \sqrt{\frac{E}{\rho}} | $E$ is Young’s modulus, Pa; a longitudinal wave in a thin rod
+* When the frequency affects the speed
+On water long waves run faster than short ones. So the long swell is the first to come from a distant storm. Such a dependence is called dispersion. Sound in air has almost none.
+* Tsunami
+In an ocean 4 km deep a tsunami runs at about 200 m/s, like a plane. Near the shore the water is shallow, the wave slows down and grows from half a metre into a wall. The frequency is the same, the speed and length have become smaller.
+$ v = \sqrt{g h} | a long wave at the depth $h$, m
+! To change the speed of a wave, the medium must be changed. The frequency of the source does not affect the speed.
+@ 230, 238, 243, 249 | 33
+& Speed and length
+| v = \lambda \nu | speed of a wave
+| \lambda = \frac{v}{\nu} | wavelength, m
+| \lambda = v T | in a period a wave covers one wavelength
+| v = \frac{\omega}{k} | through the wavenumber
+& Number of waves
+| N = \frac{s}{\lambda} | how many waves fit into the distance $s$
+| \lambda = \frac{s}{n - 1} | $s$ is the distance between crest 1 and crest $n$
+& Equation of a wave
+| s = A \cos(\omega t - k x) | displacement of the point $x$ at the moment $t$
+| u_{max} = A \omega | greatest speed of the particles, not of the wave
+| \Delta \varphi = \frac{2 \pi \Delta x}{\lambda} | two points at the distance $\Delta x$ along the wave
+& Speed in different media
+| v = \sqrt{\frac{F}{\rho_\text{l}}} | string; $\rho_\text{l}$ is the mass of a unit of length
+| v = \sqrt{\frac{E}{\rho}} | thin rod
+| v = \sqrt{g h} | long wave in shallow water
+& Passing into another medium
+| \nu_1 = \nu_2 | the frequency does not change
+| \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} | the wavelength changes together with the speed
+~ What can be learned from the equation of a wave?
+: Let $s = 0.01 \cos(20\pi t - 4\pi x)$. Next to $t$ there is $\omega = 20\pi$, so $\nu = 10\ \text{Hz}$. Next to $x$ there is $k = 4\pi$, so $\lambda = \frac{2\pi}{4\pi} = 0.5\ \text{m}$.
+: The speed of the wave is $v = 0.5 \cdot 10 = 5\ \text{m}/\text{s}$. But the particles move much more slowly: not faster than $0.01 \cdot 20\pi \approx 0.63\ \text{m}/\text{s}$.
+~ How to find the speed of a motorboat from the blows of the waves?
+: The waves run at 3 m/s, the distance between crests is 6 m. The boat goes towards them, and crests hit the side twice a second.
+: Relative to the boat the wave covers $6 \cdot 2 = 12$ metres a second. So the boat itself goes at $12 - 3 = 9\ \text{m}/\text{s}$.
+? A boat rocks on waves with a period of 4 s, the distance between crests is 12 m. Find the speed of the waves.
+= 3 m/s
+> $v = \frac{\lambda}{T} = \frac{12}{4} = 3\ \text{m}/\text{s}$
+? The frequency of a wave is 50 Hz, the speed is 200 m/s. Find the wavelength.
+= 4 m
+> $\lambda = \frac{v}{\nu} = \frac{200}{50} = 4\ \text{m}$
+? A fisherman counted 10 crests passing the float, 18 s went by from the first to the last. The distance between crests is 1 m. Find the speed of the wave.
+= 0.5 m/s
+> There are 9 periods between 10 crests: $T = \frac{18}{9} = 2\ \text{s}$.
+> $v = \frac{1}{2} = 0.5\ \text{m}/\text{s}$
+? Sound passed from air into water, where it is faster. What happened to the wavelength?
++ It increased
+- It decreased
+- It did not change
+> The frequency is the same, the speed grew, so $\lambda = \frac{v}{\nu}$ grew too.
+? A wave with a frequency of 5 Hz runs at 3 m/s. At what smallest distance do points oscillate in antiphase? Give the answer in metres.
+= 0.3 m
+> $\lambda = \frac{3}{5} = 0.6\ \text{m}$
+> Antiphase is half a wavelength: $\frac{0.6}{2} = 0.3\ \text{m}$.
+? A string with a mass of 5 g and a length of 0.5 m is stretched with a force of 400 N. Find the speed of a wave in it.
+= 200 m/s
+> Mass of a metre: $\rho_\text{l} = \frac{0.005}{0.5} = 0.01\ \text{kg}/\text{m}$.
+> $v = \sqrt{\frac{400}{0.01}} = 200\ \text{m}/\text{s}$
+
+# mechanical-waves/3 Interference of waves
+When two waves meet, their oscillations add up. If the sources work at one frequency and in agreement, the oscillations are always stronger in some places and weaker in others. This is interference.
+The result depends on the path difference: how much longer the path of one wave is.
+$ \Delta d = k \lambda | strengthening; $k = 0, 1, 2 \ldots$
+$ \Delta d = (2k + 1) \frac{\lambda}{2} | weakening
+In the first case a crest meets a crest, in the second a crest meets a trough. Energy does not disappear but is shared out differently.
+* Waves do not disturb each other
+Throw two stones into a pond. The circles will pass through each other and run on as if they had not met. Only the displacements add up where the waves cover each other.
+* Coherence
+For the picture not to flicker, the sources must have one frequency and a constant phase shift. Such sources are called coherent. Two loudspeakers from one amplifier will do, two singing people will not.
+* Where the condition comes from
+An extra path of one wavelength is a delay of a whole period. A crest still arrives together with a crest. An extra half wavelength is a delay of half a period, and a crest falls on a trough.
+$ \Delta\varphi = \frac{2\pi \Delta d}{\lambda} | phase difference of the two waves that arrived
+* Lines of strengthening
+Mark all the points on the water with the same path difference. You get curves, hyperbolas. A straight line of strengthening goes midway between the sources: the paths to it are equal.
+* Where the energy went
+Where crests meet, the amplitude is twice as great and the energy four times. Where a crest meets a trough, it is zero. On average over the whole picture it is exactly the sum of the two waves.
+* Different amplitudes
+There is complete silence only if the waves are equal. If one is stronger, the difference of the amplitudes remains in the dark places of the picture.
+* Headphones with silence
+A microphone hears a hum, and a speaker at once adds an equal wave in antiphase. The even low hum of a plane is cancelled well. A sharp clap is hard to cancel: the electronics are not quick enough.
+* Directional antennas
+Put several antennas in a row and give them one signal. Sideways the waves cancel, forwards they strengthen each other. By shifting the phases the beam is turned without any motion. Radars and routers work like this.
+! These conditions are true if the sources oscillate in phase. Two independent sources do not give a steady picture.
+@ 317, 319, 323 | 33
+& Path difference
+| \Delta d = |d_2 - d_1| | difference of the distances from two sources to a point
+| \Delta d = k \lambda | strengthening, $k = 0, 1, 2 \ldots$
+| \Delta d = (2k + 1) \frac{\lambda}{2} | weakening
+& Amplitude
+| A_{max} = A_1 + A_2 | the waves arrived crest to crest
+| A_{min} = |A_1 - A_2| | a crest arrived at a trough
+| A = 2 A_1 \left|\cos \frac{\Delta\varphi}{2}\right| | two equal waves
+& Phase difference
+| \Delta\varphi = \frac{2\pi \Delta d}{\lambda} | through the path difference
+| \Delta\varphi = 2\pi k | strengthening
+| \Delta\varphi = \pi(2k + 1) | weakening
+& Energy
+| I_{max} = 4 I_1 | strengthening of two equal waves
+| I_{min} = 0 | weakening of two equal waves
+~ How many quiet places are there between two loudspeakers?
+: The loudspeakers are 3 m apart, the wavelength is 2 m. On the segment between them the path difference changes from 0 to 3 m.
+: It is quiet where it equals 1 m or 3 m. There are two points with a difference of 1 m, to the left and right of the middle. The points with a difference of 3 m are the loudspeakers themselves.
+~ Why do we not notice interference from two lamps?
+: The atoms of a lamp flash on their own, and the phase shift changes billions of times a second. The picture jumps so fast that the eye sees even light.
+: To see bands, a beam is split in two and brought together. Then both parts remember the same phase.
+? Two loudspeakers in phase give sound with a wavelength of 0.8 m. The listener is 5 m from the first and 6.2 m from the second. How many half-wavelengths are there in the path difference? Think what the listener will hear.
+= 3
+> Path difference: $\Delta d = 6.2 - 5 = 1.2\ \text{m}$.
+> Half-wavelengths: $\frac{1.2}{0.4} = 3$. The number is odd, so the sound is weakened.
+? The wavelength is 2 cm. At what smallest path difference other than zero will the waves strengthen each other?
+= 2 cm
+> A whole wavelength is needed: $\Delta d = 1 \cdot 2 = 2\ \text{cm}$.
+? The wavelength is 6 cm. At what smallest path difference will the waves cancel each other?
+= 3 cm
+> Half a wavelength is needed: $\frac{6}{2} = 3\ \text{cm}$.
+? How do noise-cancelling headphones remove a hum?
++ They add an equal wave in antiphase
+- They absorb the sound with cotton wool
+- They make the music louder
+> The crests of the added wave fall on the troughs of the noise, and the oscillations cancel.
+? It is 4 m and 4.85 m from two loudspeakers to a listener. Find the lowest frequency at which the sound is weakened. The speed of sound is 340 m/s.
+= 200 Hz
+> The lowest frequency goes with the longest wave: $\frac{\lambda}{2} = 0.85\ \text{m}$, $\lambda = 1.7\ \text{m}$.
+> $\nu = \frac{340}{1.7} = 200\ \text{Hz}$
+? The amplitudes of two coherent waves are 5 mm and 2 mm. Find the amplitude at the place of greatest weakening.
+= 3 mm
+> A crest meets a trough: $A = 5 - 2 = 3\ \text{mm}$.
+
+# mechanical-waves/4 Standing waves
+If a wave is reflected and added to the one coming towards it, there is a standing wave. It does not run anywhere: some points never move, others oscillate most of all.
+The points that never move are called nodes, the ones that move most are antinodes. Neighbouring nodes are half a wavelength apart.
+$ L = n \frac{\lambda}{2} | string $L$ long, fixed at both ends; $n = 1, 2, 3 \ldots$
+$ \nu_n = n \frac{v}{2L} | frequencies at which it can sound
+The lowest frequency is called the fundamental tone, the others are overtones. A guitarist presses a string to a fret, shortens it, and the sound becomes higher.
+* How nodes appear
+Two equal waves run towards each other. At some points they always arrive in antiphase and cancel. These are nodes. Midway between them the waves always add up.
+$ s = 2A \cos kx \cdot \cos \omega t | every point has its own amplitude $2A|\cos kx|$
+* All in time
+In a running wave neighbouring points lag behind each other. In a standing one all the points between two nodes pass equilibrium at the same time. On the other side of a node they move the opposite way.
+* Why not any frequency
+A fixed end of a string cannot move, there is always a node there. So only a whole number of half-wavelengths fits on a string. The other frequencies die out quickly.
+* What sounds in a string
+A string oscillates at many frequencies at once: the fundamental one and its multiples. Their mixture creates the timbre. Touch the middle of the string, only the even ones remain, and the sound jumps up an octave. Musicians call this a flageolet.
+* A rod and a glass
+A tuning fork, a xylophone and the rim of a glass are standing waves too. A steel tube is hung by its nodes: it does not move there, and the thread does not deaden the sound.
+* A pipe open at both ends
+At an open end the air moves freely, there is an antinode. At a closed one there is a node. A whole number of half-wavelengths fits in an open pipe, as in a string.
+* A pipe closed at one end
+An odd number of quarter-wavelengths fits here. So a closed pipe sounds an octave lower than an open one of the same length. Blow into an empty bottle, then pour in water: the shorter the column, the higher the note.
+* Microwave oven
+There are standing waves in an oven too, and food at the nodes is not heated. That is why the plate turns. Stop it and melt some chocolate: the distance between the hot spots is half a wavelength, about 6 cm.
+! A standing wave does not carry energy along the string.
+@ 273, 281, 285 | 33
+& Nodes and antinodes
+| \Delta x = \frac{\lambda}{2} | between neighbouring nodes
+| \Delta x = \frac{\lambda}{4} | from a node to the nearest antinode
+| s = 2A \cos kx \cdot \cos \omega t | sum of two waves running towards each other
+& String
+| L = n \frac{\lambda}{2} | both ends are fixed, $n = 1, 2, 3 \ldots$
+| \nu_1 = \frac{v}{2L} = \frac{1}{2L}\sqrt{\frac{F}{\rho_\text{l}}} | fundamental tone
+| \nu_n = n \nu_1 | overtones
+& A pipe open at both ends
+| L = n \frac{\lambda}{2} | as in a string
+| \nu_1 = \frac{v}{2L} | fundamental tone
+& A pipe closed at one end
+| L = (2n - 1) \frac{\lambda}{4} | $n = 1, 2, 3 \ldots$
+| \nu_1 = \frac{v}{4L} | fundamental tone
+~ How long must an organ pipe be?
+: The lowest sound of an organ is about 16 Hz. The wavelength in air is $\frac{340}{16} \approx 21\ \text{m}$.
+: An open pipe must hold half a wavelength, more than 10 m. A quarter is enough for a closed one, about 5.3 m. So in small organs the bass pipes are made closed.
+~ How to measure the speed of sound with a bottle?
+: Hold a tuning fork of 340 Hz over a tall vessel and slowly pour in water. At some height of the air column the sound suddenly gets louder: a quarter of a wavelength fits in it.
+: If the height of the column is 25 cm, then $\lambda = 4 \cdot 0.25 = 1\ \text{m}$, and $v = 1 \cdot 340 = 340\ \text{m}/\text{s}$.
+? A string 0.65 m long sounds at its fundamental tone. The speed of a wave in it is 429 m/s. Find the frequency.
+= 330 Hz
+> $\nu = \frac{v}{2L} = \frac{429}{2 \cdot 0.65} = 330\ \text{Hz}$
+? The distance between neighbouring nodes is 15 cm. Find the wavelength.
+= 30 cm
+> $\lambda = 2 \cdot 15 = 30\ \text{cm}$
+? A string 1.2 m long oscillates with three antinodes. Find the wavelength.
+= 0.8 m
+> $\lambda = \frac{2L}{n} = \frac{2 \cdot 1.2}{3} = 0.8\ \text{m}$
+? A string was made half as long. What happened to the fundamental tone?
++ The frequency grew 2 times
+- The frequency fell 2 times
+- The frequency did not change
+> $\nu = \frac{v}{2L}$: the shorter the string, the higher the sound. The note is an octave higher.
+? A pipe 0.5 m long is closed at one end. Find the frequency of the fundamental tone. The speed of sound is 340 m/s.
+= 170 Hz
+> $\nu = \frac{v}{4L} = \frac{340}{4 \cdot 0.5} = 170\ \text{Hz}$
+? The tension of a string was increased 1.44 times. How many times did the frequency grow?
+= 1.2
+> The speed of the wave is proportional to the root of the tension: $\sqrt{1.44} = 1.2$. The length is the same, so the frequency also grew 1.2 times.
+
+# mechanical-waves/5 Reflection and refraction of waves
+At the boundary of two media a wave divides: part comes back, part goes on and changes direction. One principle explains all this.
+Huygens’ principle: every point a wave has reached becomes the source of a small wave itself. The common front is the line that touches all these waves.
+$ \alpha = \gamma | the angle of incidence equals the angle of reflection
+$ \frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} | law of refraction; $\beta$ is the angle of refraction
+Angles are counted from the perpendicular to the boundary. Where the wave is slower, the ray is closer to the perpendicular.
+* How Huygens’ principle works
+Draw a front and small semicircles of radius $vt$ round its points. Draw the tangent, and this is the front after the time $t$. For a plane wave it stays flat, for a circular one it becomes a larger circle.
+* Why the angles are equal
+A slanting front does not touch the wall all at once. While the right edge is still on its way, the reflected wave already runs from the left one at the same speed. Equal paths are covered in the same time, so the angles are equal.
+* Why a wave turns
+Imagine a column of people walking at a slant from asphalt onto sand. Those who got there first already go slower, the others do not yet. The column turns. A wavefront turns in the same way.
+* What changes and what does not
+The frequency is the same on both sides of the boundary: waves can neither pile up nor vanish. The speed changes, and the wavelength with it.
+$ \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} | the wavelength is greater where the wave is faster
+* Total reflection
+If a wave goes where it is faster, the angle of refraction is greater than the angle of incidence. From a certain angle there is no refracted wave at all, and all the energy comes back.
+$ \sin\alpha_0 = \frac{v_1}{v_2} | critical angle, $v_1 < v_2$
+* Why it is quiet under water
+Sound runs 4.4 times faster in water than in air. At an angle of more than 13° sound from the air is already totally reflected by the water. But even when it falls straight down, only a thousandth of the energy goes in.
+* A wave turns over
+Send a hump along a rope tied to a wall. It will come back upside down: the wall pulls the rope the opposite way. If the end is free, the hump comes back the same way up.
+* The dispute about light
+Newton thought light was a stream of particles, and by his theory light should speed up in water. Huygens thought light was a wave that slows down in water. In 1850 Foucault measured the speed, and Huygens proved to be right.
+! The angle is counted not from the surface but from the perpendicular to it. If a ray goes at 30° to the water, the angle of incidence is 60°.
+@ 329, 331, 333 | 33
+& Reflection
+| \alpha = \gamma | the rays and the perpendicular lie in one plane
+| \theta = 2\alpha | angle between the incident and reflected rays
+& Refraction
+| \frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} | $v_1$ is the speed before the boundary, $v_2$ after it
+| \frac{\sin\alpha}{\sin\beta} = \frac{\lambda_1}{\lambda_2} | the same through the wavelengths
+| \nu_1 = \nu_2 | the frequency does not change
+& Total reflection
+| \sin\alpha_0 = \frac{v_1}{v_2} | critical angle; possible only if $v_2 > v_1$
+& Huygens’ principle
+| r = v t | radius of the small wave in the time $t$
+~ Why do waves come to the shore almost straight?
+: Far out at sea waves can go at a slant. But near the shore it is shallow, and the wave is slower there. The edge that reached the shallows first lags behind.
+: The front gradually turns along the shore. So on a beach waves almost always run straight at you.
+~ How to find oil with an explosion?
+: Geologists strike the ground and listen to reflections from the layers. The time of arrival gives the depth, the angles give the slope of the layers.
+: Layers with different speeds of sound refract the wave differently. A computer gathers thousands of such records into a map of the depths.
+? A wave passes from a medium with a speed of 4 m/s into one with a speed of 2 m/s at an angle of 30°. Find the sine of the angle of refraction.
+= 0.25
+> $\sin\beta = \sin\alpha \cdot \frac{v_2}{v_1}$
+> $\sin\beta = 0.5 \cdot \frac{2}{4} = 0.25$
+? The ray of a wave goes at an angle of 25° to the surface of a wall. What is the angle of reflection in degrees?
+= 65
+> The angle of incidence is counted from the perpendicular: $90 - 25 = 65$ degrees. The angle of reflection is the same.
+? The wavelength is 12 cm before the boundary and 8 cm after it. The speed before the boundary is 3 m/s. Find the speed after it.
+= 2 m/s
+> $v_2 = v_1 \frac{\lambda_2}{\lambda_1} = 3 \cdot \frac{8}{12} = 2\ \text{m}/\text{s}$
+? What does not change when a wave crosses the boundary of media?
++ Frequency
+- Velocity
+- Wavelength
+> As many crests leave the boundary in a second as come to it.
+? A wave falls at an angle of 30° and is refracted at an angle of 45°. How many times faster is it in the second medium? Round to hundredths.
+= 1.41
+> $\frac{v_2}{v_1} = \frac{\sin 45°}{\sin 30°} = \frac{0.707}{0.5} = 1.41$
+? The speed of a wave is 1.5 km/s in the first medium and 3 km/s in the second. At what angle of incidence will total reflection begin? Give the answer in degrees.
+= 30
+> $\sin\alpha_0 = \frac{1.5}{3} = 0.5$, so $\alpha_0 = 30°$.
+
+# mechanical-waves/6 Diffraction and bending of waves
+Waves can go round a corner. You hear a person behind the wall of a house although you cannot see them. Bending round obstacles is called diffraction.
+Diffraction is strong when the size of an obstacle or slit is close to the wavelength.
+$ \lambda \gtrsim d | condition of noticeable diffraction; $d$ is the size of the slit or obstacle, m
+A wave can bend without obstacles too, if its speed changes smoothly from place to place. This is gradual refraction: the ray turns to where the wave is slower.
+* Why sound bends round and light does not
+The wavelength of a voice is about a metre, like a door or a tree. The wavelength of light is half a micrometre. For light a door is huge, and it goes straight. But in a slit as thin as a hair light spreads noticeably too.
+* Huygens’ explanation
+The points of the front in the slit send out circular waves themselves. Nothing cancels them at the edges of the slit any more, and the wave spreads sideways. The narrower the slit, the more it is like one point source.
+* Fresnel’s addition
+Augustin Fresnel added the main thing: the small waves must not only be drawn but added with their phases. Then we see that behind the edge of an obstacle there is not only a shadow but also strong and weak places in turn.
+* How far a wave spreads
+Behind a slit of width $b$ the wave goes mostly inside the angle where the edges do not yet cancel the middle. The longer the wave and the narrower the slit, the wider this fan.
+$ \sin\varphi = \frac{\lambda}{b} | boundary of the central fan, $b > \lambda$
+* Summer day and evening
+By day the air near the ground is hot, and sound is faster there. The rays bend upwards, and a friend in a field is hard to hear. In the evening it is colder near the ground, the rays bend down, and voices from the other shore of a lake sound close by.
+* Sound channel in the ocean
+At a depth of about a kilometre sound runs slowest: above it the water is warmer, below it the pressure is higher. The rays keep turning back to this depth. Along this channel whales and explosions are heard thousands of kilometres away.
+* The Sun that is not there
+The air near the ground is denser, and light in it is slightly slower. The rays bend towards the ground, so we see the Sun for a couple of minutes after it has already gone below the horizon.
+* Mirage
+Above a scorching road the air is hot, and light is faster there. A ray from the sky bends upwards and enters the eye from below. It looks like a puddle on the asphalt, but it is a piece of the sky.
+! Diffraction and refraction are not the same. In the first the wave is bent by the edge of an obstacle, in the second by a change of speed in the medium itself.
+@ 338, 343, 348 | 33
+& Diffraction
+| \lambda \gtrsim d | strong bending
+| \lambda \ll d | the wave goes straight, there is a shadow behind the obstacle
+| \sin\varphi = \frac{\lambda}{b} | edge of the central fan behind a slit of width $b$
+| r \approx \frac{b^2}{\lambda} | at this distance the fan becomes noticeably wider than the slit
+& Gradual refraction
+| \frac{\sin\alpha}{v} = const | the layers are parallel; $\alpha$ is the angle with the perpendicular to them
+| v \approx 331 + 0.6 t_C | sound in air, the temperature in degrees Celsius
+& Wavelength
+| \lambda = \frac{v}{\nu} | the size of an obstacle is compared with it
+~ Why is a bass heard round a corner but high sounds are not?
+: The wavelength of a bass of 50 Hz is $\frac{340}{50} = 6.8\ \text{m}$. For it a house is not an obstacle. A whistle of 10 kHz has a wave of only 3.4 cm, and there is a shadow behind the corner.
+: So only “boom-boom” is heard from the next room, and a subwoofer can be put anywhere: the ear hardly feels the direction of a bass.
+~ Can an atom be seen in an ordinary microscope?
+: The size of an atom is 0.1 nm, and a light wave is 500 nm, five thousand times longer. Light simply flows round the atom and tells nothing about it.
+: A wave shorter than the object is needed. So the structure of crystals is studied with X-rays, and atoms are seen with an electron microscope.
+? A doorway is 0.85 m wide. At what frequency does the wavelength of sound equal the width of the doorway? The speed of sound is 340 m/s.
+= 400 Hz
+> $\nu = \frac{v}{\lambda} = \frac{340}{0.85} = 400\ \text{Hz}$
+> Lower sounds will spread behind the door in all directions.
+? A wave 2 cm long passes through a slit of 4 cm. Find the angle at which the edge of the central fan lies. Give the answer in degrees.
+= 30
+> $\sin\varphi = \frac{2}{4} = 0.5$, so $\varphi = 30°$.
+? Which sound will bend better round a post 20 cm thick?
++ 200 Hz
+- 5000 Hz
+- 15000 Hz
+> The wavelength at 200 Hz is 1.7 m, much greater than the post.
+? The speed of sound is 340 m/s near the ground and 330 m/s at a height. Which way does a horizontal ray bend?
++ Up
+- Down
+- It goes straight
+> The ray turns to where the wave is slower. So on a hot day distant sound goes up.
+? Sound enters a warm layer of air: its speed grows from 330 to 340 m/s. The angle with the vertical was 60°. Find the sine of the new angle, round to hundredths.
+= 0.89
+> $\frac{\sin\alpha}{v}$ does not change: $\sin\alpha_2 = 0.866 \cdot \frac{340}{330} = 0.89$.
+? What frequency of ultrasound does a dolphin need for a wavelength of 1 cm in water? The speed of sound is 1500 m/s. Give the answer in kilohertz.
+= 150 kHz
+> $\nu = \frac{1500}{0.01} = 150000\ \text{Hz}$, that is 150 kHz.
+
+# sound/1 Sources of sound
+< waves/mechanical-waves/1
+Sound is born when something oscillates: a string, the cone of a loudspeaker, vocal cords. The oscillations compress and rarefy the air, and the wave reaches the ear.
+$ 20\ \text{Hz} \le \nu \le 20000\ \text{Hz} | frequencies a person hears
+The upper limit falls with age. Dogs and bats hear much higher sounds.
+A pure sound of one frequency is called a tone, a tuning fork gives it. A disorderly mixture of frequencies is noise.
+Sound needs a medium. It does not spread in empty space, so it is quiet in space.
+* Compressions and rarefactions
+The cone goes forward and the air in front of it is compressed, it goes back and the air is rarefied. A particle of air shifts by less than the thickness of a hair, but the push runs on. The pressure changes very little: even a loud sound adds less than a thousandth to the atmospheric pressure.
+* How a voice sounds
+Air from the lungs makes the cords close and open. For men this is 100–150 times a second, for women and children more often. The mouth and nose work as a pipe: by changing their shape you turn one and the same hum into “ah” or “oh”.
+* Tuning fork
+A steel fork on a stem gives one pure tone for a long time after a blow. Instruments are tuned to a fork of 440 Hz. Put it on a wooden box and it gets louder: the air column inside is chosen for resonance.
+* Why a guitar has a body
+A thin string cuts the air and hardly pushes it. It sets the soundboard swinging, and a large board moves a lot of air. The frequency is the same, but the energy goes into sound much faster, so the note is louder and shorter.
+* Music and noise
+In a musical sound the oscillations repeat, so it has a pitch. It consists of a fundamental frequency and its multiples. A noise like “sh-sh-sh” has all frequencies at once, and its note cannot be named.
+* How the ear hears
+The eardrum trembles after the air, three small bones pass the trembling on. In the inner ear there is a coiled cochlea: each part of it responds to its own frequency. The ear splits sound into harmonics by itself.
+* Lengths of audible waves
+The lowest sound in air has a wave of 17 m, like a five-storey house. The highest has 17 mm, like a fingernail. So large instruments boom and small ones squeak.
+! We do not hear every oscillation. The pendulum of a clock swings silently: its frequency is too low, and only the click of the mechanism is heard.
+@ 292, 294, 296 | 33
+& Frequencies
+| \nu < 20\ \text{Hz} | infrasound; the limit is sometimes put at 16 Hz
+| 20\ \text{Hz} \le \nu \le 20 000\ \text{Hz} | audible sound
+| \nu > 20 000\ \text{Hz} | ultrasound
+& Source
+| \nu = \frac{N}{t} | the frequency of sound equals the frequency of the source
+| T = \frac{1}{\nu} | period
+& Musical sound
+| \nu_n = n \nu_1 | harmonics, $n = 1, 2, 3 \ldots$
+| \nu_2 = 2\nu_1 | an octave up
+& Wave in air
+| \lambda = \frac{v}{\nu} | from 17 mm to 17 m
+~ Why do you not recognise your voice in a recording?
+: Usually you hear yourself in two ways: through the air and through the bones of the skull. Bones conduct low sounds well, and the voice seems fuller.
+: A microphone catches only what comes through the air. This is how others always hear you.
+~ Why does a fly buzz while a butterfly flies quietly?
+: A fly beats its wings about 200 times a second, this is an audible sound. A butterfly does it about 10 times, this is infrasound.
+: The air oscillates in both cases, but the ear notices only frequencies above 20 Hz.
+? A mosquito beats its wings 600 times a second and a bumblebee 220 times. How many times greater is the bumblebee’s period? Round to tenths.
+= 2.7
+> The period is the reciprocal of the frequency: $\frac{600}{220} = 2.7$.
+? A string made 880 oscillations in 2 s. Find the frequency of the sound.
+= 440 Hz
+> $\nu = \frac{880}{2} = 440\ \text{Hz}$
+? What is the period of a sound with a frequency of 500 Hz? Give the answer in milliseconds.
+= 2 ms
+> $T = \frac{1000}{500} = 2\ \text{ms}$
+? The air was pumped out from under a glass bell with a ringing alarm inside. What is heard?
++ The sound has almost disappeared
+- The sound has become louder
+- The sound has become higher
+> Without air there is nothing to pass on the oscillations.
+? A disc with 40 teeth turns and touches a card. The card sounds at a frequency of 600 Hz. How many turns does the disc make in a second?
+= 15
+> In one turn the card gets 40 blows: $\frac{600}{40} = 15$ turns a second.
+? The fundamental tone of a string is 150 Hz. Find the frequency of its fourth harmonic.
+= 600 Hz
+> $\nu_4 = 4 \cdot 150 = 600\ \text{Hz}$
+
+# sound/2 Speed of sound
+Sound travels at a finite speed. In air at 20 °C it is about 340 m/s, in water about 1500 m/s, in steel about 5000 m/s.
+$ v = \lambda \nu | connection of speed with wavelength and frequency
+In solids the particles are bound more strongly, so sound is faster there. In warm air it is faster than in cold: each degree adds about 0.6 m/s.
+If a plane flies faster than sound, it outruns its own waves. They add up into a shock wave, which is heard from the ground as a bang.
+$ M = \frac{v}{v_{\text{s}}} | Mach number: how many times faster than sound a body is
+* What the speed depends on
+Two properties argue: elasticity speeds a wave up, density slows it down. Water is 800 times denser than air but 15 thousand times harder to compress. So sound is faster in water.
+$ v = \sqrt{\frac{K}{\rho}} | $K$ is the bulk modulus, Pa; for liquids
+* Sound in a gas
+The molecules carry the push themselves, so sound moves almost at their speed. The hotter the gas and the lighter the molecules, the faster it is. The speed does not depend on pressure: in a compressed gas both elasticity and density grow.
+$ v = \sqrt{\frac{\gamma R T}{M}} | $\gamma$ is the adiabatic index, 1.4 for air; $M$ is the molar mass
+* Newton’s mistake
+Newton thought that the temperature of the air in a wave does not change and got 280 m/s instead of 340. Laplace understood: compression goes so fast that the gas heats up. The correction for this gave the factor $\gamma$.
+* A voice after helium
+In helium sound is almost three times faster. The cords tremble at the same frequency, but the mouth now strengthens higher harmonics. The voice becomes like a cartoon. Breathing helium is dangerous: there is no oxygen in it.
+* How far the storm is
+Light comes at once, sound with a delay. Count the seconds between the flash and the thunder and divide by three: you get kilometres. 6 seconds passed, so the lightning struck two kilometres away.
+* The cone behind a plane
+Every point of the path sends out its own wave. The plane outruns them, and they all touch one cone. The cone runs over the ground, and everyone hears the bang once, when its edge passes by.
+$ \sin\alpha = \frac{v_{\text{s}}}{v} = \frac{1}{M} | $\alpha$ is half the angle of the cone
+* The crack of a whip
+The tip of a whip moves faster than sound, and the crack is a small shock wave. A bullet also draws a cone behind it: first the bang of the bullet is heard, then the shot.
+! The speed of sound does not depend on loudness and hardly depends on frequency. Otherwise an orchestra far away would sound out of time.
+@ 249, 253, 255 | 33
+& Velocity
+| v = \lambda \nu | speed, wavelength and frequency
+| v \approx 331 + 0.6 t_C | air; $t_C$ is the temperature in degrees Celsius, $v$ in m/s
+& Through the properties of the substance
+| v = \sqrt{\frac{\gamma R T}{M}} | gas, $T$ in kelvins
+| v = \sqrt{\frac{K}{\rho}} | liquid
+| v = \sqrt{\frac{E}{\rho}} | thin rod
+| \frac{v_1}{v_2} = \sqrt{\frac{T_1}{T_2}} | one gas at different temperatures
+& Motion faster than sound
+| M = \frac{v}{v_{\text{s}}} | Mach number
+| \sin \alpha = \frac{v_{\text{s}}}{v} | half the angle of the shock-wave cone
+| t = \frac{h}{v_{\text{s}}} \cos\alpha | after what time a plane that flew overhead at the height $h$ is heard
+& Distance to a storm
+| s = v_{\text{s}} t | $t$ is the time between the flash and the thunder
+~ What is the speed of sound at room temperature?
+: Substitute $T = 293\ \text{K}$ and $M = 0.029\ \text{kg}/\text{mol}$ into the formula: $v = \sqrt{\frac{1.4 \cdot 8.31 \cdot 293}{0.029}} \approx 343\ \text{m}/\text{s}$.
+: For a frost of $-20$ °C it is about 319 m/s. In winter sound is almost 10 % slower than in summer.
+~ How to find the distance to an explosion from two sounds?
+: The explosion was at the surface of water. In water sound runs at 1500 m/s, in air at 340 m/s. The path is the same, so $s\left(\frac{1}{340} - \frac{1}{1500}\right) = \Delta t$.
+: If the second sound came 5 s later, then $s = 5 \cdot \frac{340 \cdot 1500}{1500 - 340} \approx 2200\ \text{m}$.
+? A rail was struck with a hammer. At a distance of 1700 m the sound was heard twice: through steel and through air. Find the interval if the speeds are 5000 and 340 m/s.
+= 4.66 s
+> Through air: $t_1 = \frac{1700}{340} = 5\ \text{s}$.
+> Through steel: $t_2 = \frac{1700}{5000} = 0.34\ \text{s}$.
+> $\Delta t = 5 - 0.34 = 4.66\ \text{s}$
+? Find the wavelength of a sound of 170 Hz in air. The speed is 340 m/s.
+= 2 m
+> $\lambda = \frac{340}{170} = 2\ \text{m}$
+? A plane flies at 680 m/s. Find the Mach number if the speed of sound is 340 m/s.
+= 2
+> $M = \frac{680}{340} = 2$
+? Where does sound spread fastest?
++ In steel
+- In water
+- In air
+> The more strongly the particles are bound, the faster a push is passed on.
+? A plane flies twice as fast as sound at a height of 6.8 km. How many seconds after it passes overhead will you hear it? The speed of sound is 340 m/s, round to tenths.
+= 17.3 s
+> $\sin\alpha = \frac{1}{2}$, so $\cos\alpha = 0.866$.
+> $t = \frac{6800}{340} \cdot 0.866 = 17.3\ \text{s}$
+? A gun fired straight up. The bullet and the sound of the shot reached a height of 510 m at the same time. Find the initial speed of the bullet. The speed of sound is 340 m/s, $g = 10\ \text{m}/\text{s}^2$, the air does not get in the way.
+= 347.5 m/s
+> Time of the sound: $t = \frac{510}{340} = 1.5\ \text{s}$.
+> $510 = v_0 \cdot 1.5 - \frac{10 \cdot 1.5^2}{2}$
+> $v_0 = \frac{510 + 11.25}{1.5} = 347.5\ \text{m}/\text{s}$
+
+# sound/3 Loudness and pitch
+The pitch of a sound depends on its frequency: the greater it is, the higher the sound. Loudness depends first of all on the amplitude: the stronger the oscillations, the louder.
+Voices and instruments differ in timbre. A violin and a flute colour the same note with different overtones.
+Loudness is measured in decibels. Every 10 dB mean that the power of the sound grows 10 times.
+$ L = 10 \lg \frac{I}{I_0} | $L$ is the sound level, dB; $I$ is the intensity; $I_0 = 10^{-12}\ \text{W}/\text{m}^2$ is the threshold of hearing
+A whisper is about 30 dB, a conversation 60 dB, a concert 110 dB. Long noise above 85 dB harms hearing.
+* Notes and frequencies
+An octave is a doubling of the frequency. It is divided into 12 semitones, and each one is higher than the one before by the same factor, about 1.06. So the frets on the neck of a guitar get closer towards the body.
+$ q = \sqrt[12]{2} \approx 1.06 | ratio of the frequencies of neighbouring semitones
+* How timbre is heard
+Timbre is a set of harmonics and their strength. But not only that: it matters how a sound begins and dies away. Play a recording of a piano backwards: the harmonics are the same, but the instrument cannot be recognised.
+* The amazing range of the ear
+The quietest and the loudest sounds the ear can stand differ a thousand billion times. Imagine scales that weigh both a speck of dust and a train.
+* Why logarithms are needed
+The ear notices not a difference but a ratio. Growth by 10 times feels like an equal step, whether you start from a whisper or a shout. So the scale is logarithmic: multiplication turns into addition.
+* A ladder of loudness
+Rustling leaves are 10 dB, a quiet room 30, a conversation 60, a busy street 80, a concert 110, a plane taking off nearby 130. Pain begins at 120–130 dB.
+* Farther is quieter
+From a small source the intensity falls with the square of the distance. Go twice as far, and the level drops by 6 dB. Ten times as far, by 20 dB.
+$ \Delta L = 20 \lg \frac{r_2}{r_1} | by how many decibels the sound became quieter
+* Decibels are not all of loudness
+The ear hears best from 1 to 4 kHz, where a baby cries and an alarm clock rings. A bass of the same intensity seems quieter. So at low volume music loses its low notes.
+* Take care of your hearing
+The hair cells of the ear do not grow back. At 85 dB about 8 hours a day are safe, at 100 dB only 15 minutes. Headphones at full volume easily give 100 dB.
+! Levels in decibels are not added directly: two sources of 60 dB together give about 63 dB, not 120.
+@ 295, 297, 300 | 33
+& Intensity
+| I = \frac{P}{S} | power of sound per unit of area, W/m²
+| I = \frac{P}{4 \pi r^2} | sound spreads from the source in all directions
+& Level
+| L = 10 \lg \frac{I}{I_0} | sound level, dB
+| I = I_0 \cdot 10^{L/10} | intensity from the level
+| \Delta L = 10 \lg \frac{I_2}{I_1} | difference of two levels
+| I_2 = 2 I_1: \quad \Delta L \approx 3\ \text{dB} | the intensity doubled
+| I_2 = 10 I_1: \quad \Delta L = 10\ \text{dB} | the intensity grew ten times
+& Distance
+| \Delta L = 20 \lg \frac{r_2}{r_1} | small source in the open
+| r_2 = 2 r_1: \quad \Delta L \approx 6\ \text{dB} | twice as far
+& Pitch
+| \nu_2 = 2 \nu_1 | the tone is an octave higher
+| \nu_2 = 2^{n/12} \nu_1 | the tone is $n$ semitones higher
+~ How much louder are ten violins than one?
+: Ten equal violins give 10 times the intensity. The level grows by 10 dB: it was 70 and became 80.
+: To the ear this is about twice as loud, not ten times. That is why an orchestra needs so many violins.
+~ How many watts are there in a loud sound?
+: At 100 dB the intensity is $10^{-12} \cdot 10^{10} = 0.01\ \text{W}/\text{m}^2$. At a distance of 2 m from a loudspeaker the area of the sphere is $4\pi \cdot 4 \approx 50\ \text{m}^2$.
+: All the sound carries about half a watt. The loudspeaker takes tens of times more from the mains: almost all the energy heats its coil.
+? A sound level grew from 40 to 70 dB. How many times did the intensity grow?
+= 1000
+> A difference of $70 - 40 = 30$ dB is three times 10 dB.
+> $10^3 = 1000$
+? The intensity of a sound grew 100 times. By how many decibels did the level grow?
+= 20 dB
+> Growth by 10 times gives 10 dB, and $100 = 10^2$: we get $2 \cdot 10 = 20\ \text{dB}$.
+? A note an octave higher has twice the frequency. What is the frequency of a note two octaves above 220 Hz?
+= 880 Hz
+> $220 \cdot 2^2 = 880\ \text{Hz}$
+? A string was struck harder. What changed?
++ Loudness
+- Pitch
+- Speed of sound
+> The amplitude grew, and the frequency of the string stayed the same.
+? The intensity of a sound is $10^{-6}$ W/m². Find its level in decibels.
+= 60 dB
+> $\frac{I}{I_0} = \frac{10^{-6}}{10^{-12}} = 10^6$
+> $L = 10 \cdot 6 = 60\ \text{dB}$
+? The sound level a metre from a motorcycle is 90 dB. What will it be at 10 metres in the open?
+= 70 dB
+> The intensity fell $10^2 = 100$ times, which is $20$ dB.
+> $90 - 20 = 70\ \text{dB}$
+
+# sound/4 Echo
+Sound is reflected from walls, rocks and woods. If the reflection comes noticeably later than the sound itself, we hear an echo.
+$ s = \frac{v t}{2} | distance to the obstacle; $t$ is the time between the sound and the echo, s
+We divide by two because sound goes there and back.
+The ear tells two sounds apart if there is more than 0.1 s between them. In a small room reflections come earlier and merge with the sound. Soft furniture and curtains absorb them, so an empty room is echoing.
+A ship’s echo sounder and a hunting bat work in the same way.
+* What sound is reflected from
+From any boundary where the density and the speed of sound change. The sharper the difference, the stronger the reflection. Almost all the energy comes back from concrete, less than half from a curtain.
+* A resounding hall
+In a large hall there are thousands of reflections, and they do not die out at once. The time in which sound weakens by 60 dB is called the reverberation time. About a second is good for speech, two for an orchestra, and in a cathedral it can be eight.
+* A place for whispers
+Under an elliptical dome a whisper at one point is heard at another tens of metres away. All the rays from one focus of the ellipse gather at the other after reflection, and they arrive at the same time.
+* Echo sounder
+An instrument on the bottom of a ship sends a click and waits. The time of return gives the depth, and a weak early echo shows a shoal of fish. A fan of hundreds of such beams draws a map of the sea bed.
+* Hunting in the dark
+A bat squeaks 10 times a second, and near its prey up to 200. The delay tells it the distance, the difference between the ears the direction. The brain needs a fraction of a second for this.
+* An echo from a flying object
+If the obstacle or the source moves, the paths there and back differ. Instead of one speed the formula has a sum: the sound and the body approach each other.
+$ s = \frac{(v + u)t}{2} | $u$ is the speed at which you drive towards the obstacle
+* A quiet room
+The walls of an anechoic chamber are covered with wedges of porous material. Sound goes between them and is lost in the pores. Inside you hear your own heart, and many soon feel uneasy.
+! Do not forget the two: in the time $t$ sound covers twice the distance.
+@ 329, 331 | 33
+& Distance
+| s = \frac{v t}{2} | sound goes there and back
+| t = \frac{2 s}{v} | after what time the echo returns
+| s_{min} = \frac{v \cdot 0.1\ \text{s}}{2} \approx 17\ \text{m} | nearer than this the echo merges with the sound
+& Motion towards an obstacle
+| s = \frac{(v + u) t}{2} | $u$ is the speed of approach, $s$ is the distance at the moment of the signal
+| s = \frac{(v - u) t}{2} | the same if you are moving away
+& Two reflections
+| \Delta s = \frac{v \Delta t}{2} | distance between the fish and the bottom; $\Delta t$ is the time between the two echoes
+~ How far apart are two rocks if you stand between them?
+: You clapped your hands. The first echo came after 1 s, the second after 1.6 s. It is $\frac{340 \cdot 1}{2} = 170\ \text{m}$ to the near rock and $\frac{340 \cdot 1.6}{2} = 272\ \text{m}$ to the far one.
+: Between the rocks there are $170 + 272 = 442\ \text{m}$. Then one more sound will come, after 2.6 s: it was reflected from both rocks.
+~ Why does an echo repeat only the end of a word?
+: A syllable lasts about 0.2 s. While you are finishing the word, the echo of its beginning is already sounding, but your voice is louder and drowns it.
+: To hear a whole word half a second long, you need a rock not nearer than $\frac{340 \cdot 0.5}{2} = 85\ \text{m}$.
+? A traveller shouted and heard an echo after 1.5 s. Find the distance to the rock. The speed of sound is 340 m/s.
+= 255 m
+> $s = \frac{340 \cdot 1.5}{2} = 255\ \text{m}$
+? An echo sounder received the signal after 0.4 s. Find the depth of the sea. The speed of sound in water is 1500 m/s.
+= 300 m
+> $s = \frac{1500 \cdot 0.4}{2} = 300\ \text{m}$
+? At what smallest distance from a wall is an echo heard if a delay of 0.1 s is needed? The speed of sound is 340 m/s.
+= 17 m
+> $s = \frac{340 \cdot 0.1}{2} = 17\ \text{m}$
+? Why does an empty room echo but a furnished one does not?
++ Furniture absorbs sound
+- Furniture gives off a sound of its own
+- There is less air
+> Soft surfaces take energy from the waves, and there are fewer reflections.
+? The echo from a shoal of fish came 0.3 s earlier than the echo from the bottom. How many metres above the bottom is the shoal? The speed of sound in water is 1500 m/s.
+= 225 m
+> $\Delta s = \frac{1500 \cdot 0.3}{2} = 225\ \text{m}$
+? A car drives towards a rock at 20 m/s and sounds its horn. The echo returned after 2 s. What was the distance to the rock at the moment of the signal? The speed of sound is 340 m/s.
+= 360 m
+> The sound and the car together covered twice the distance: $2s = (340 + 20) \cdot 2 = 720\ \text{m}$.
+> $s = 360\ \text{m}$
+
+# sound/5 Ultrasound and infrasound
+Sound with a frequency above 20 kHz is called ultrasound, below 20 Hz infrasound. People do not hear them.
+$ \lambda = \frac{v}{\nu} | the higher the frequency, the shorter the wave
+Short ultrasound waves are reflected even from small objects. So it is used to examine organs and look for cracks in metal, and bats and dolphins hunt with it.
+Infrasound arises in earthquakes, storms and explosions. It is absorbed weakly and travels thousands of kilometres. Elephants and whales use it to communicate.
+* Where ultrasound comes from
+Some crystals shrink and expand under an alternating voltage. This is the inverse piezoelectric effect. The same crystal also catches the echo: when it is compressed, a voltage appears on it.
+* How an ultrasound scan sees
+A probe sends a short pulse and listens to reflections from the boundaries of tissues. The time gives the depth, the strength of the echo the brightness of a point. Thousands of points make up a picture, tens of times a second.
+* Why gel is needed
+There is always air between the probe and the skin. 99.9 % of sound is reflected at the boundary of air and body, and almost nothing goes in. Gel pushes the air out, so without it the screen would be dark.
+* Shallow or deep
+A high frequency gives a clear picture but is quickly absorbed. 10 MHz are taken for the thyroid, about 3 MHz for the liver. A doctor always chooses between clearness and depth.
+* Strong ultrasound
+Powerful ultrasound creates bubbles in water that collapse at once. This is cavitation. It cleans glasses and parts of watches, and a focused pulse breaks kidney stones without a cut.
+* Testing rails
+A test car runs and shines ultrasound into the rail. If there is a crack inside, the echo comes earlier than from the base. A defect is found like this while the rail is still whole.
+* The voice of a storm
+The infrasound of a storm runs in water and air faster than the storm itself. Jellyfish feel it and leave the shore hours before bad weather. Infrasound at stations all over the world is also used to watch for nuclear tests.
+! A wave bends round objects smaller than its length. To see a small detail, a high frequency is needed.
+@ 293, 313 | 33
+& Wavelength
+| \lambda = \frac{v}{\nu} | the higher the frequency, the shorter the wave
+| d_{min} \sim \lambda | an instrument shows details not smaller than the wavelength
+& Depth gauge
+| h = \frac{v t}{2} | depth; in water $v \approx 1500\ \text{m}/\text{s}$
+| t = \frac{2h}{v} | when the echo from a defect at the depth $h$ returns
+& Limits of hearing
+| \nu < 20\ \text{Hz} | infrasound: elephants, whales, storms
+| \nu > 20\ \text{kHz} | ultrasound: bats, dolphins, medical scans
+& Momentum
+| N = \nu \tau | number of oscillations in a pulse of duration $\tau$
+| l = v \tau | length of the pulse in the medium
+~ How small are the details an ultrasound scan sees?
+: At a frequency of 3 MHz the wave in tissues is $\frac{1500}{3 \cdot 10^6} = 0.5\ \text{mm}$. Smaller details merge.
+: To examine the cornea of the eye, 50 MHz are taken, and the wave is only 0.03 mm. But such sound goes only a few millimetres deep.
+~ In what time does an ultrasound scanner draw one line?
+: If you look to a depth of 15 cm, the pulse goes there and back: $t = \frac{2 \cdot 0.15}{1500} = 0.2\ \text{ms}$.
+: A frame of 200 lines takes 40 ms. This gives 25 frames a second, as in the cinema, so the heart moves smoothly on the screen.
+? An ultrasound scanner works at a frequency of 3 MHz. Find the wavelength in tissues where the speed of sound is 1500 m/s. Give the answer in millimetres.
+= 0.5 mm
+> $\lambda = \frac{1500}{3 \cdot 10^6} = 0.0005\ \text{m}$
+> This is $0.0005 \cdot 1000 = 0.5\ \text{mm}$.
+? A bat gives off ultrasound of 68 kHz. Find the wavelength in air in millimetres. The speed is 340 m/s.
+= 5 mm
+> $\lambda = \frac{340 \cdot 1000}{68000} = 5\ \text{mm}$
+? Infrasound of 10 Hz travels in air at 340 m/s. Find the wavelength.
+= 34 m
+> $\lambda = \frac{340}{10} = 34\ \text{m}$
+? Why is ultrasound used for scans and not ordinary sound?
++ A short wave shows small details
+- It is louder
+- It does not go into the body
+> The wavelength of ordinary sound is too great, it bends round the organs.
+? Ultrasound in a steel rail was reflected from a crack and returned after 40 µs. The speed of sound in steel is 6000 m/s. At what depth is the crack? Give the answer in centimetres.
+= 12 cm
+> $h = \frac{vt}{2} = \frac{6000 \cdot 40 \cdot 10^{-6}}{2} = 0.12\ \text{m}$, that is 12 cm.
+? A bat’s pulse lasts 2 ms at a frequency of 50 kHz. How many oscillations does it have?
+= 100
+> $N = \nu\tau = 50000 \cdot 0.002 = 100$
+
+# sound/6 Doppler effect
+< waves/mechanical-waves/2
+An ambulance drives towards you, and its siren sounds higher. It passes by, and the sound at once becomes lower. The siren did not change, the motion did. This is the Doppler effect.
+$ \nu = \nu_0 \frac{v + u_\text{r}}{v - u_\text{s}} | $v$ is the speed of sound; $u_\text{r}$ is the speed of the receiver towards the source; $u_\text{s}$ is the speed of the source towards the receiver
+The frequency grows on approach and falls on moving away. If the source or receiver moves away, its speed is taken with the other sign.
+* The source moves
+A car catches up with its own waves, and the crests in front of it are squeezed. The wavelength is shorter, the frequency higher. Behind it the crests are stretched, and the sound is lower.
+$ \lambda = \frac{v - u_\text{s}}{\nu_0} | wavelength in front of a moving source
+* The listener moves
+The wavelength in the air is the same, but you run towards the crests and meet them more often. So the source and the receiver enter the formula differently.
+* Who is taken as being at rest
+For sound, motion relative to the air matters. Run towards a siren at the speed of sound, and the frequency doubles. But if a siren flies at you at the same speed, the waves add up into one blow.
+* Why the tone falls sharply
+While a car is far away, it moves straight at you, and the frequency is almost constant. It changes in the seconds when the car passes by. The nearer you stand, the sharper the drop.
+* The experiment with trumpeters
+Christian Doppler described the effect in 1842. Three years later it was tested on a railway: musicians played one note on an open carriage, and other musicians with perfect pitch stood by the rails and wrote down what they heard.
+* Reflection from a moving body
+A car first catches the wave as a receiver, then reflects it as a source. The shift is double. Add the reflected wave to the original one, and beats appear, and their frequency shows the speed at once.
+$ \Delta\nu \approx \frac{2u}{v}\nu_0 | shift on reflection if $u$ is much smaller than $v$
+* Heart and blood
+Ultrasound is reflected from moving blood cells. The shift of frequency falls into the audible range, and the doctor literally hears the flow. This is how narrow vessels are found and a baby’s heart is checked before birth.
+* Galaxies fly apart
+The light of distant galaxies is shifted to the red end, so they are moving away. Edwin Hubble noticed: the farther a galaxy, the faster it goes. This is how we learned that the Universe is expanding.
+! The pitch depends not on the distance but on the speed of approach. As it comes nearer, the sound gets louder but not higher and higher.
+@ 303, 310, 313 | 33
+& Sound
+| \nu = \nu_0 \frac{v + u_\text{r}}{v - u_\text{s}} | approach
+| \nu = \nu_0 \frac{v - u_\text{r}}{v + u_\text{s}} | moving away
+| \nu = \nu_0 \frac{v}{v \mp u_\text{s}} | only the source moves: minus if it approaches
+| \nu = \nu_0 \frac{v \pm u_\text{r}}{v} | only the receiver moves: plus if it approaches
+& A train passed by
+| u = v \frac{\nu_1 - \nu_2}{\nu_1 + \nu_2} | $\nu_1$ is the frequency before meeting, $\nu_2$ after it
+& Reflection
+| \nu = \nu_0 \frac{v + u}{v - u} | the body moves towards an instrument at rest
+| \Delta\nu \approx \frac{2 u}{v} \nu_0 | low speed; radar and ultrasound measure like this
+& Light
+| \frac{\Delta\lambda}{\lambda} \approx \frac{u}{c} | $u$ is much smaller than the speed of light
+~ How does a police radar measure speed?
+: The radar sends a wave of 24 GHz. From a car moving at 25 m/s it returns with a shift of $\Delta\nu = \frac{2 \cdot 25}{3 \cdot 10^8} \cdot 24 \cdot 10^9 = 4000\ \text{Hz}$.
+: This is only one six-millionth of the frequency. But the beats with the original wave are easy to count, and the error is less than 1 km/h.
+~ Which note does a train lose when it has passed?
+: The whistle is 400 Hz, the train goes at 34 m/s. In front of it $400 \cdot \frac{340}{306} \approx 444\ \text{Hz}$ is heard, behind it $400 \cdot \frac{340}{374} \approx 364\ \text{Hz}$.
+: The ratio 1.22 is more than three semitones. A musician easily notices such a jump.
+? A siren sounds at 640 Hz, the car drives towards you at 20 m/s. What frequency do you hear? The speed of sound is 340 m/s.
+= 680 Hz
+> $\nu = \nu_0 \frac{v}{v - u} = 640 \cdot \frac{340}{340 - 20}$
+> $\nu = 640 \cdot \frac{340}{320} = 680\ \text{Hz}$
+? The whistle of a standing train is 500 Hz. You drive towards it at 17 m/s. What frequency do you hear? The speed of sound is 340 m/s.
+= 525 Hz
+> $\nu = 500 \cdot \frac{340 + 17}{340} = 525\ \text{Hz}$
+? A train with a whistle of 720 Hz moves away at 20 m/s. What frequency is heard behind it? The speed of sound is 340 m/s.
+= 680 Hz
+> $\nu = 720 \cdot \frac{340}{340 + 20} = 680\ \text{Hz}$
+? The lines in the spectrum of a star are shifted to the red end. What is it doing?
++ Moving away from us
+- Approaching us
+- Cooling down
+> Red light is longer. The waves are stretched, so the source is moving away.
+? While a train was approaching, its whistle was 360 Hz, and when it was moving away 320 Hz. Find the speed of the train. The speed of sound is 340 m/s.
+= 20 m/s
+> $u = v \frac{\nu_1 - \nu_2}{\nu_1 + \nu_2} = 340 \cdot \frac{40}{680} = 20\ \text{m}/\text{s}$
+? Ultrasound of 5 MHz was reflected from blood flowing towards the probe at 0.3 m/s. Find the frequency shift in hertz. The speed of sound is 1500 m/s.
+= 2000 Hz
+> $\Delta\nu = \frac{2 \cdot 0.3}{1500} \cdot 5 \cdot 10^6 = 2000\ \text{Hz}$
+
+# alternating-current/1 Oscillating circuit
+< electrodynamics/induction/5
+If a charged capacitor is connected to a coil, electrical oscillations begin in the circuit. The capacitor discharges, the current in the coil grows, then the coil recharges the capacitor, and everything repeats.
+$ T = 2 \pi \sqrt{L C} | Thomson’s formula: $L$ is the inductance, H; $C$ is the capacitance, F
+Energy passes from the electric field of the capacitor to the magnetic field of the coil and back.
+$ \frac{q_{max}^2}{2C} = \frac{L I_{max}^2}{2} | conservation of energy in a circuit without resistance
+The circuit is like a pendulum: the charge behaves like the displacement, the current like the speed. Because of the resistance of the wires the oscillations die out.
+* The riddle of the needles
+In the 19th century steel needles were magnetised by discharging a capacitor through a coil. The poles were now on one side, now on the other, although the charge was the same. The answer: the discharge does not go one way, the current changes direction many times.
+* One oscillation by quarters
+First quarter: the capacitor discharges, the current grows. Second: the current falls, the plates are charged the other way. Third: the current flows back. Fourth: everything returns to the start.
+* Why the current does not stop at once
+The capacitor is already empty, but the current is greatest. The coil resists any change and does not let it disappear. Self-induction plays the part of inertia: a load that has gained speed also runs past equilibrium.
+* A dictionary of two worlds
+Replace mass with inductance and stiffness with $\frac{1}{C}$, and the formulas of a pendulum become those of the circuit. Displacement becomes charge, speed current, friction resistance.
+$ 2\pi\sqrt{\frac{m}{k}} \rightarrow 2\pi\sqrt{LC} | one and the same mathematics
+* Energy pulses twice as often
+In a period the capacitor is full twice and empty twice, the sign of the charge does not matter for energy. So the energy of the field oscillates at twice the frequency.
+* How to change the frequency
+Push an iron or ferrite core into the coil: the inductance grows, the frequency falls. Move the plates of the capacitor apart: the capacitance falls, the frequency grows. This is what the knob of an old radio did.
+* How to keep the oscillations going
+A transistor opens at the right moment and gives the circuit a portion of energy from a battery. A second coil linked to the first tells it when to open. These are self-sustained oscillations, the electrical relative of a pendulum clock.
+! The current is greatest at the moment when the capacitor is completely discharged.
+@ 114, 118, 123 | 34
+& Period and frequency
+| T = 2 \pi \sqrt{L C} | Thomson’s formula
+| \nu = \frac{1}{2 \pi \sqrt{L C}} | frequency, Hz
+| \omega = \frac{1}{\sqrt{L C}} | angular frequency, rad/s
+& Oscillations
+| q = q_{max} \cos \omega t | charge of the capacitor
+| u = U_{max} \cos \omega t | voltage; $U_{max} = \frac{q_{max}}{C}$
+| i = -I_{max} \sin \omega t | current in the coil
+| I_{max} = q_{max} \omega | greatest current
+& Energy
+| W = \frac{q^2}{2C} + \frac{L i^2}{2} | total energy at any moment
+| \frac{C U_{max}^2}{2} = \frac{L I_{max}^2}{2} | energy passes from the field of the capacitor to that of the coil
+| I_{max} = U_{max} \sqrt{\frac{C}{L}} | connection of the greatest current and voltage
+| \frac{q^2}{q_{max}^2} + \frac{i^2}{I_{max}^2} = 1 | charge and current at one moment
+& Likeness to a spring
+| q \leftrightarrow x, \quad i \leftrightarrow v | charge and displacement, current and speed
+| L \leftrightarrow m, \quad \frac{1}{C} \leftrightarrow k | inertia and elasticity
+| R \leftrightarrow \alpha | resistance and friction
+~ What is the charge when the current is 80 % of its greatest value?
+: The energy of the coil is proportional to the square of the current: $0.8^2 = 0.64$ of the total. 0.36 is left for the capacitor.
+: The energy of the capacitor is proportional to the square of the charge, so the charge is $\sqrt{0.36} = 0.6$ of the greatest one. A handy pair: 0.6 and 0.8.
+~ How much heat will damping give?
+: A capacitor of 4 µF was charged to 50 V: $W = \frac{4 \cdot 10^{-6} \cdot 2500}{2} = 5\ \text{mJ}$. The voltage of the oscillations halved.
+: A quarter of the energy is left, 1.25 mJ. The other 3.75 mJ heated the wire of the coil.
+? Find the period of a circuit with a coil of 0.1 H and a capacitor of 10 µF. Give the answer in milliseconds, round to hundredths.
+= 6.28 ms
+> $LC = 0.1 \cdot 10 \cdot 10^{-6} = 10^{-6}\ \text{s}^2$
+> $T = 2 \cdot 3.14 \cdot \sqrt{10^{-6}} = 0.00628\ \text{s}$
+> This is $0.00628 \cdot 1000 = 6.28\ \text{ms}$.
+? The capacitance of a circuit was increased 4 times. How many times did the period grow?
+= 2
+> $T \sim \sqrt{C}$, so $\sqrt{4} = 2$.
+? A capacitor of 2 µF was charged to 100 V and connected to a coil of 0.02 H. Find the greatest current.
+= 1 A
+> Energy: $W = \frac{2 \cdot 10^{-6} \cdot 100^2}{2} = 0.01\ \text{J}$.
+> $I = \sqrt{\frac{2 \cdot 0.01}{0.02}} = 1\ \text{A}$
+? Where is the energy of the circuit when the current is zero?
++ In the electric field of the capacitor
+- In the magnetic field of the coil
+- Equally in both
+> Without a current there is no magnetic field, and at this moment the capacitor is fully charged.
+? The greatest current in a circuit is 10 mA, the greatest voltage is 20 V. Find the voltage at the moment when the current is 6 mA.
+= 16 V
+> $\left(\frac{u}{20}\right)^2 = 1 - \left(\frac{6}{10}\right)^2 = 0.64$
+> $u = 20 \cdot 0.8 = 16\ \text{V}$
+? The greatest charge of a capacitor is 2 µC, the greatest current is 10 mA. Find the period of the oscillations in milliseconds, round to hundredths.
+= 1.26 ms
+> $\omega = \frac{I_{max}}{q_{max}} = \frac{0.01}{2 \cdot 10^{-6}} = 5000\ \text{rad}/\text{s}$
+> $T = \frac{2 \cdot 3.14}{5000} = 0.00126\ \text{s}$, that is 1.26 ms.
+
+# alternating-current/2 AC generator
+If a loop is turned in a magnetic field, the flux through it keeps changing, and an EMF appears in it. It changes as a sine and changes sign twice in a turn. This is how alternating current is obtained.
+$ e = \mathcal{E}_{max} \sin \omega t, \qquad \mathcal{E}_{max} = N B S \omega | $N$ is the number of turns; $S$ is the area of the loop; $\omega$ is the angular speed, rad/s
+At power stations the loop is turned by steam, water or wind. The frequency in a socket is 50 Hz: the direction of the current changes 100 times a second.
+An instrument shows the effective (rms) value. This is the direct current that gives as much heat.
+$ U = \frac{U_{max}}{\sqrt{2}}, \qquad I = \frac{I_{max}}{\sqrt{2}} | effective voltage and current
+* Where the sine comes from
+The flux through the loop changes as the cosine of the angle. The EMF is the rate of change of the flux, and this is greatest when the flux itself is zero and the loop stands along the field lines. So the EMF lags behind the flux by a quarter of a turn.
+* What is inside a real generator
+It is inconvenient to turn a coil with a current of thousands of amperes: the brushes spark. So an electromagnet, the rotor, turns inside, and the current is taken from a fixed winding, the stator. The magnet needs only a small current, which a small exciter generator on the same shaft gives.
+* Many poles
+A steam turbine makes 50 turns a second, and one pair of poles is enough. A water turbine is slow, one or two turns. So tens of pairs of poles are put on the rotor: each gives its own oscillation per turn.
+$ \nu = p n | $p$ is the number of pairs of poles; $n$ is the number of turns per second
+* Why we divide by the root of two
+Power depends on the square of the current, and the average value of $\sin^2$ is a half. So an alternating current with the amplitude $I_{max}$ heats half as strongly as an equal direct one. The root of a half gives $\frac{1}{\sqrt{2}}$.
+* A lamp does not flicker
+The filament of a lamp cools slightly and heats up again 100 times a second. The eye does not see it, but a phone camera sometimes catches bands. LED lamps without a good power supply flicker more.
+* The war of the currents
+Thomas Edison built networks of direct current, Nikola Tesla of alternating current. The alternating one won: its voltage is easy to raise with a transformer and send far away. In 1896 the hydroelectric station at Niagara gave current to the city of Buffalo more than thirty kilometres away.
+* Three phases
+Place three windings at angles of 120°, and you get three currents shifted by a third of a period. Their sum is zero, so a return wire is hardly needed. Such currents also create a rotating field that turns motors.
+! The 220 V in a socket is the effective voltage. The greatest value reaches about 311 V.
+@ 129, 133, 136, 144 | 35
+& EMF
+| \Phi = B S \cos \omega t | flux through the loop
+| e = \mathcal{E}_{max} \sin \omega t | EMF of a turning loop
+| \mathcal{E}_{max} = N B S \omega | greatest EMF
+& Effective values
+| I = \frac{I_{max}}{\sqrt{2}} | current
+| U = \frac{U_{max}}{\sqrt{2}} | voltage; for the mains $U = 230\ \text{V}$, $U_{max} \approx 325\ \text{V}$
+| P = I^2 R | average power on a resistor
+& Frequency of a generator
+| \nu = p n | $p$ is the number of pairs of poles; $n$ is the number of turns per second
+| \omega = 2\pi\nu | 314 rad/s for the 50 Hz mains
+& Current in the circuit
+| i = \frac{e}{R + r} | instantaneous current, the load is resistive
+| I_{max} = \frac{\mathcal{E}_{max}}{R + r} | greatest current
+~ What voltage must a capacitor in a socket withstand?
+: The case says 250 V, and the mains is 220 V. There seems to be a margin. But twice in a period the voltage reaches $220 \cdot \sqrt{2} \approx 311\ \text{V}$.
+: The capacitor will break down. One made for at least 311 V is needed, better 400 V: there are jumps in the mains.
+~ How long does a lamp shine if it needs more than half the amplitude?
+: A neon lamp shines while $|\sin\omega t| > \frac{1}{2}$. In a half-period these are the phases from 30° to 150°, that is 120 degrees out of 180.
+: The lamp shines two thirds of the time. It flashes 100 times a second, and the eye sees even light.
+? A loop of 100 turns with an area of 0.02 m² turns in a field of 0.5 T at 100 rad/s. Find the greatest EMF.
+= 100 V
+> $\mathcal{E}_{max} = 100 \cdot 0.5 \cdot 0.02 \cdot 100 = 100\ \text{V}$
+? The frequency of a current is 50 Hz. Find its period in milliseconds.
+= 20 ms
+> $T = \frac{1000}{50} = 20\ \text{ms}$
+? The greatest voltage is 141 V. Find the effective one, round to a whole number.
+= 100 V
+> $U = \frac{141}{\sqrt{2}} = 100\ \text{V}$
+? A loop is turned twice as fast. What will change?
++ Both the EMF and the frequency will double
+- Only the frequency will double
+- Only the EMF will double
+> $\omega$ enters both the greatest EMF and the frequency of the oscillations.
+? The rotor of a hydroelectric generator has 20 pairs of poles. How many turns a minute must it make for the frequency of the current to be 50 Hz?
+= 150
+> $n = \frac{\nu}{p} = \frac{50}{20} = 2.5$ turns a second.
+> In a minute: $2.5 \cdot 60 = 150$.
+? A current changes as $i = 2 \sin(314t)$ and goes through a resistor of 50 Ω. Find the average power.
+= 100 W
+> Effective current: $I = \frac{2}{\sqrt{2}}$, so $I^2 = 2$.
+> $P = I^2 R = 2 \cdot 50 = 100\ \text{W}$
+
+# alternating-current/3 Resistor, coil, capacitor
+An ordinary resistor is called an active resistance: energy turns into heat in it. A coil and a capacitor also hinder alternating current, but they do not use up energy, they store it and give it back in turn.
+$ X_L = \omega L | inductive reactance, Ω
+$ X_C = \frac{1}{\omega C} | capacitive reactance, Ω
+The higher the frequency, the more a coil hinders and the less a capacitor does. Direct current does not go through a capacitor at all.
+$ Z = \sqrt{R^2 + (X_L - X_C)^2} | impedance of a series circuit, Ω
+When $X_L = X_C$, the impedance is smallest and the current greatest.
+* Resistor
+The voltage and current grow and fall together. Ohm’s law is true at every moment, and the frequency affects nothing. An incandescent lamp, a kettle and an iron behave like this.
+* How current goes through a capacitor
+Electrons do not jump between the plates. They come to a plate and leave it, and there is a current in the wires all the time. The more often the voltage changes and the greater the capacitance, the more charge runs to and fro.
+* Capacitor: the current is ahead
+First a current flows, and only then the charge and voltage build up. So the current is ahead of the voltage by a quarter of a period. It is greatest while the plates are still empty.
+* Coil: the current is behind
+A coil does not let the current grow at once. The voltage is already at its peak, but the current is only gathering speed. So it lags by a quarter of a period.
+* Vector diagram
+Draw the current as an arrow to the right. The voltage on the resistor points the same way, on the coil up, on the capacitor down. Up and down are subtracted, and the result is added to the right arrow by the Pythagorean theorem.
+$ U^2 = U_R^2 + (U_L - U_C)^2 | effective voltages on the sections
+* Phase shift
+The angle between the arrows of the current and the total voltage shows what is stronger. If the coil outweighs, the current lags. If the capacitor outweighs, the current is ahead.
+$ \tg\varphi = \frac{X_L - X_C}{R} | $\varphi$ shows how far the voltage is ahead of the current
+* Sound dividers in a loudspeaker
+The current goes to the large speaker through a coil: it lets the bass through. To the small one it goes through a capacitor: it lets the high notes through. Two parts divide the music without any electronics.
+* A choke instead of a resistor
+To limit an alternating current, a coil can be used. A resistor would heat up, a coil hardly does. Old fluorescent lamps are built like this.
+! The quantities $R$, $X_L$ and $X_C$ cannot simply be added: the voltages on them do not match in phase.
+@ 136, 148, 154, 170 | 35
+& Resistances
+| X_L = \omega L = 2 \pi \nu L | coil: grows with the frequency
+| X_C = \frac{1}{\omega C} = \frac{1}{2 \pi \nu C} | capacitor: falls with the frequency
+| Z = \sqrt{R^2 + (X_L - X_C)^2} | impedance in a series connection
+& Ohm’s law
+| I = \frac{U}{Z} | for effective values
+| U = \sqrt{U_R^2 + (U_L - U_C)^2} | the voltages are added as vectors
+| I = \frac{U}{\sqrt{R^2 + (X_L - X_C)^2}} | current in a series circuit
+& Phase shift
+| \varphi = 0 | resistor: current and voltage together
+| \varphi = -\frac{\pi}{2} | capacitor: the voltage lags behind the current
+| \varphi = \frac{\pi}{2} | coil: the voltage is ahead of the current
+| \tg\varphi = \frac{X_L - X_C}{R} | whole circuit
+& Instantaneous values
+| u = U_{max} \cos \omega t | voltage of the source
+| i = I_{max} \cos(\omega t - \varphi) | current in the circuit
+~ Why do voltmeters show a strange sum?
+: There are 60 V on the resistor, 80 V on the coil, and the source gives only 100 V. There is no mistake: the peaks come at different times.
+: $\sqrt{60^2 + 80^2} = 100\ \text{V}$. Voltages can be added directly only at one and the same moment, and an instrument shows effective values.
+~ How to find the inductance of a coil with a voltmeter and an ammeter?
+: Connect the coil to 12 V of direct voltage: the current is 4 A, so $R = 3\ \text{Ω}$. Then to 12 V of alternating voltage of 50 Hz: the current is 2.4 A, so $Z = 5\ \text{Ω}$.
+: The inductive reactance is $\sqrt{5^2 - 3^2} = 4\ \text{Ω}$, so $L = \frac{4}{314} \approx 0.013\ \text{H}$.
+? A resistor of 30 Ω, a coil with a reactance of 80 Ω and a capacitor with a reactance of 40 Ω are connected in series. Find the impedance.
+= 50 Ω
+> $Z = \sqrt{30^2 + (80 - 40)^2} = 50\ \text{Ω}$
+? Find the reactance of a coil of 0.1 H at an angular frequency of 300 rad/s.
+= 30 Ω
+> $X_L = 300 \cdot 0.1 = 30\ \text{Ω}$
+? The reactance of a capacitor at a frequency of 50 Hz is 60 Ω. What will it be at 150 Hz?
+= 20 Ω
+> The reactance is inversely proportional to the frequency: $\frac{60 \cdot 50}{150} = 20\ \text{Ω}$.
+? A lamp is connected in series with a capacitor to a direct-current supply. What will happen?
++ The lamp does not shine
+- The lamp shines brightly
+- The lamp flickers
+> After the capacitor is charged, no direct current flows: there is an insulator between the plates.
+? A capacitor of 100 µF is in a circuit with an angular frequency of 500 rad/s. Find its reactance.
+= 20 Ω
+> $X_C = \frac{1}{500 \cdot 100 \cdot 10^{-6}} = 20\ \text{Ω}$
+? A resistor of 60 Ω and a capacitor with a reactance of 80 Ω are connected in series, the voltage of the source is 200 V. Find the current.
+= 2 A
+> $Z = \sqrt{60^2 + 80^2} = 100\ \text{Ω}$
+> $I = \frac{200}{100} = 2\ \text{A}$
+
+# alternating-current/4 Voltage resonance
+Connect a resistor, a coil and a capacitor in series and change the frequency of the source. At one frequency the current will grow sharply. This is electrical resonance.
+$ \omega L = \frac{1}{\omega C}, \qquad \omega_0 = \frac{1}{\sqrt{L C}} | condition of resonance and its frequency, rad/s
+The resonance frequency matches the frequency of the circuit’s own oscillations. The voltages on the coil and the capacitor are then equal and opposite, and they cancel each other.
+$ I_{max} = \frac{U_{max}}{R} | only the active resistance hinders the current
+So by tuning a circuit one radio station is picked out of hundreds.
+* Why the current grows
+Below resonance the capacitor is in the way, above it the coil. At the border their reactances are equal and subtract to zero. The source sees only the resistor, as if there were no coil or capacitor at all.
+* A voltage greater than that of the source
+The current is large, and a large voltage appears on each of the two parts. The source gives 10 V, and there can be 500 on the capacitor. The energy did not come from nothing: it was gathered over many oscillations and goes between the coil and the capacitor.
+* Quality factor of a circuit
+It shows how many times the voltage on the capacitor at resonance is greater than the input one. The smaller the resistance of the wire, the higher the quality factor and the sharper the peak.
+$ Q = \frac{U_C}{U} = \frac{\omega_0 L}{R} = \frac{1}{R}\sqrt{\frac{L}{C}} | quality factor, no units
+* A sharp peak means exact tuning
+A circuit lets through well only a narrow band of frequencies. The higher the quality factor, the narrower it is. Too narrow is bad too: only a hum will be left of the music, because a station takes up not one frequency but a whole strip.
+$ \Delta\nu = \frac{\nu_0}{Q} | bandwidth, Hz
+* Turn of the phase
+At a low frequency the current is ahead of the voltage, at a high one it lags. At resonance there is no shift at all. This sign shows resonance more exactly than the size of the current.
+* A core helps
+A coil with ferrite inside gives the same inductance with far fewer turns. The wire is shorter, the resistance smaller, the quality factor higher.
+* Parallel circuit
+If a coil and a capacitor are connected in parallel, everything is the other way round at resonance: the current from the source is smallest, and a large one runs inside the circuit. This is current resonance.
+* Metal detector and contactless card
+Metal near a coil changes its inductance, the resonance is lost, and the instrument beeps. And a metro card is a circuit without a battery: the field of the terminal is in resonance with it and feeds the chip.
+! At resonance it is dangerous to touch the parts of the circuit: the voltage on them can be tens of times greater than that of the source.
+@ 161, 167, 176, 180 | 35
+& Condition
+| X_L = X_C | the reactances are equal
+| \omega_0 = \frac{1}{\sqrt{L C}} | resonance frequency, rad/s
+| \nu_0 = \frac{1}{2\pi\sqrt{L C}} | resonance frequency, Hz
+& Current and voltage
+| I_{max} = \frac{U_{max}}{R} | greatest current
+| U_L = U_C = Q U | voltages on the coil and capacitor
+| U_R = U | the voltage on the resistor equals the input one
+& Quality factor
+| Q = \frac{1}{R}\sqrt{\frac{L}{C}} | through the parts of the circuit
+| Q = \frac{\nu_0}{\Delta\nu} | through the width of the peak
+| \Delta\omega = \frac{R}{L} | width of the peak, rad/s
+& Far from resonance
+| \omega < \omega_0 | the capacitor is the main thing, the current is ahead
+| \omega > \omega_0 | the coil is the main thing, the current lags
+~ How to find resonance if the capacitor has only a knob?
+: The frequency of the mains is 50 Hz, the coil is 0.1 H. The capacitance needed is $C = \frac{1}{\omega^2 L} = \frac{1}{314^2 \cdot 0.1} \approx 100\ \text{μF}$.
+: Turn the knob and watch the lamp: up to 100 µF it brightens, after that it gets dimmer. The brightest light is resonance.
+~ Why does a receiver not mix up neighbouring stations?
+: The stations are at 100.0 and 100.4 MHz. To separate them, the band must be narrower than 0.4 MHz, that is the quality factor must be higher than $\frac{100}{0.4} = 250$.
+: This is hard for one circuit. So the receiver moves the signal to a lower frequency and filters it there. Such a design is called a superheterodyne.
+? A circuit of a coil of 0.1 H, a capacitor of 10 µF and a resistor of 5 Ω is connected to a source of 10 V and tuned to resonance. Find the voltage on the capacitor.
+= 200 V
+> Current at resonance: $I = \frac{10}{5} = 2\ \text{A}$.
+> Frequency: $\omega_0 = \frac{1}{\sqrt{0.1 \cdot 10^{-5}}} = 1000\ \text{rad}/\text{s}$.
+> $U_C = \frac{I}{\omega_0 C} = \frac{2}{1000 \cdot 10^{-5}} = 200\ \text{V}$
+? Find the angular resonance frequency of a circuit with a coil of 0.4 H and a capacitor of 2.5 µF.
+= 1000 rad/s
+> $LC = 0.4 \cdot 2.5 \cdot 10^{-6} = 10^{-6}\ \text{s}^2$
+> $\omega_0 = \frac{1}{\sqrt{10^{-6}}} = 1000\ \text{rad}/\text{s}$
+? At resonance a current of 3 A flows in a circuit with a voltage of 24 V. Find the active resistance.
+= 8 Ω
+> The coil and the capacitor do not hinder: $R = \frac{24}{3} = 8\ \text{Ω}$.
+? The frequency of a source was slowly raised from very low to very high. How did the current in a series circuit change?
++ First it grew, then it fell
+- It grew all the time
+- First it fell, then it grew
+> The current grows up to resonance and decreases after it.
+? The quality factor of a circuit is 50, the voltage of the source is 4 V. What will the voltage on the coil be at resonance?
+= 200 V
+> $U_L = Q U = 50 \cdot 4 = 200\ \text{V}$
+? The resonance frequency of a circuit is 1 MHz, the quality factor is 80. Find the bandwidth in kilohertz.
+= 12.5 kHz
+> $\Delta\nu = \frac{1000}{80} = 12.5\ \text{kHz}$
+
+# alternating-current/5 AC power
+Power is voltage times current. In an alternating circuit both change, and it matters whether their peaks coincide.
+$ P = U I \cos\varphi | average power, W; $U$ and $I$ are effective values
+The factor $\cos\varphi$ is called the power factor. For a kettle it equals one, for a motor it is less.
+$ \cos\varphi = \frac{R}{Z} | share of the active resistance in the impedance
+A coil and a capacitor use up no energy themselves: they take it for a quarter of a period and return it for a quarter.
+* Power at every moment
+On a resistor the current and voltage have the same sign, and the power is always positive. It pulses at 100 Hz from zero to twice the average. So the average is half of the greatest value.
+* When energy goes back
+With a phase shift there are moments when the current has already turned round but the voltage has not yet. Their product is negative: the circuit gives energy back to the mains. The greater the shift, the longer these moments.
+* A pure coil
+At a shift of 90 degrees equal amounts of energy go there and back. The average power is zero, the meter almost stands still. But the current that flows is real.
+* Why extra current is bad
+The current that carries energy to and fro heats the wires on the way. At $\cos\varphi = 0.5$ the current is twice what is needed, and the losses in the line are four times greater. The station works to heat the air.
+* How it is corrected
+Motors behave like coils: the current lags. Connect a capacitor next to them, its current is ahead. They exchange energy with each other and not with the distant station.
+* Watts and volt-amperes
+A generator is marked not in watts but in volt-amperes: $S = UI$. The wires and iron are designed for the current even if it is of little use. Watts come only after multiplying by $\cos\varphi$.
+$ S = U I, \qquad P = S\cos\varphi | apparent power, V·A, and active power, W
+* Resonance and power
+At resonance there is no shift, $\cos\varphi = 1$, and the circuit takes the greatest power from the source. All of it goes into heat on the resistor.
+! The average power $UI$ is true only for a resistive load. If there is a coil or a capacitor in the circuit, multiply by $\cos\varphi$.
+@ 184, 187, 190 | 35
+& Power
+| P = U I \cos\varphi | average, through effective values
+| P = \frac{U_{max} I_{max}}{2} \cos\varphi | through the greatest values
+| P = I^2 R | the active resistance gives off all the heat
+& Power factor
+| \cos\varphi = \frac{R}{Z} | through the resistances
+| \cos\varphi = \frac{U_R}{U} | through the voltages
+| \cos\varphi = \frac{P}{U I} | from instruments
+& Different loads
+| P = U I | resistor, $\varphi = 0$
+| P = 0 | ideal coil or capacitor
+| P_{max} = \frac{U^2}{R} | series circuit at resonance
+& Apparent power
+| S = U I | volt-amperes
+| Q = U I \sin\varphi | reactive: goes to and fro
+| S^2 = P^2 + Q^2 | connection of the three powers
+~ How to find $\cos\varphi$ of a motor with instruments?
+: The voltmeter shows 220 V, the ammeter 5 A, and the wattmeter 880 W. The apparent power is $220 \cdot 5 = 1100$ volt-amperes.
+: $\cos\varphi = \frac{880}{1100} = 0.8$. A fifth is not lost: the current and voltage simply did not coincide in phase.
+~ What will change if a lamp is connected through a diode?
+: A diode lets through only one half of each period. Heat is released half of the time, and the power is half as large if the resistance is the same.
+: In fact the filament will be colder, its resistance will fall, and the power will be slightly more than a half. The light will be several times weaker, but the lamp will live much longer.
+? A motor is connected to 220 V, the current is 5 A, the power factor is 0.8. Find the power.
+= 880 W
+> $P = U I \cos\varphi = 220 \cdot 5 \cdot 0.8 = 880\ \text{W}$
+? The active resistance of a circuit is 30 Ω, the impedance is 50 Ω. Find the power factor.
+= 0.6
+> $\cos\varphi = \frac{R}{Z} = \frac{30}{50} = 0.6$
+? A motor of 2.2 kW with a power factor of 0.5 needs a supply of 220 V. Find the current.
+= 20 A
+> $I = \frac{P}{U\cos\varphi} = \frac{2200}{220 \cdot 0.5} = 20\ \text{A}$
+? A capacitor without losses was connected to the mains. What is its average power?
++ Zero
+- It equals $UI$
+- It equals half of $UI$
+> For a quarter of a period it takes energy, for the next quarter it gives it back.
+? The power factor of a factory was raised from 0.6 to 0.9, the power stayed the same. How many times did the losses in the wires fall?
+= 2.25
+> The current fell $\frac{0.9}{0.6} = 1.5$ times.
+> The losses are proportional to the square of the current: $1.5^2 = 2.25$.
+? A coil with an active resistance of 6 Ω and a reactance of 8 Ω is connected to 100 V. Find the power.
+= 600 W
+> $Z = \sqrt{6^2 + 8^2} = 10\ \text{Ω}$, $I = \frac{100}{10} = 10\ \text{A}$.
+> $P = I^2 R = 10^2 \cdot 6 = 600\ \text{W}$
+
+# alternating-current/6 Transformer
+< electrodynamics/induction/2
+A transformer changes the voltage of an alternating current. It is two coils on a common iron core. The current in the first creates an alternating flux, and this induces an EMF in the second.
+$ \frac{U_1}{U_2} = \frac{N_1}{N_2} = k | $N$ is the number of turns; $k$ is the transformation ratio
+If the second coil has more turns, the voltage grows and the current falls as many times. Energy does not come from nothing.
+$ U_1 I_1 \approx U_2 I_2 | the losses in a good transformer are only 1–2 %
+Before a power line the voltage is raised to hundreds of kilovolts so that the current and losses are small. Near a house it is lowered again.
+* Why the ratio of turns
+The core carries one and the same flux through both coils. In every turn, wherever it is, there is an equal EMF. As many turns, as many such portions.
+* No load
+Nothing is connected to the second coil. The first takes almost no current: its own EMF of self-induction balances the mains. So a charger without a phone uses very little.
+* Under load
+A current has started in the second coil, and its field has weakened the flux. The first at once takes more from the mains to restore the flux. This is how the mains “learns” that you have switched on a device.
+* What a core is made of
+Iron gathers the flux, but in a solid piece it would induce eddy currents, and the iron would glow with heat. So a core is made of thin sheets covered with varnish. Power supplies use ferrite: it is magnetic but hardly conducts current.
+* Why it hums
+Iron slightly changes its size when it is magnetised. This happens twice in a period, and the sheets tremble at 100 Hz. A loosely tightened core is heard from afar.
+* One winding instead of two
+In an autotransformer the second circuit takes part of the turns of the first. It is lighter and cheaper and changes voltage smoothly in laboratories. But there is a danger: the input and output are joined by a wire, and even at 5 V you can get a shock from the mains.
+* How to beat losses in a line
+A thicker wire can be taken, but the mass of metal grows by the same factor. It is better to raise the voltage: 10 times higher means losses 100 times smaller. Above a million volts the air gets in the way: a corona discharge begins near the wire.
+$ P_{\text{loss}} = \frac{P^2 R}{U^2} | $P$ is the power sent; $R$ is the resistance of the wires
+* The road of energy
+A generator gives about 11 kV. The station raises it to 110–750 kV, near a city it is lowered to 6–10 kV, in the yard to 220 V. On the way from the turbine to the kettle energy passes four or five transformers.
+! A transformer does not work on direct current: the flux does not change, and no EMF appears.
+@ 209, 212, 216, 219 | 35
+& Transformation ratio
+| k = \frac{N_1}{N_2} | $k > 1$ is a step-down transformer, $k < 1$ a step-up one
+| \frac{U_1}{U_2} \approx k | no load
+| \frac{I_2}{I_1} \approx k | under load, the losses are small
+& EMF of a winding
+| \mathcal{E} = N \left|\frac{\Delta\Phi}{\Delta t}\right| | the same in every turn
+| \mathcal{E}_2 = I_2 (R + r_2) | $R$ is the load, $r_2$ is the resistance of the second winding
+& Efficiency
+| \eta = \frac{U_2 I_2}{U_1 I_1} \cdot 100 \% | share of the power that reached the load; the phase shift is not counted
+& Transfer of energy
+| P_{\text{loss}} = I^2 R = \frac{P^2 R}{U^2} | losses in a line: the voltage is 10 times higher, the losses 100 times smaller
+| R = \rho \frac{2 l}{S} | a line has two wires, each $l$ long
+| \eta = 1 - \frac{P R}{U^2} | efficiency of the line
+~ How much energy does a line lose?
+: 10 MW are sent at 200 kV along a line with a resistance of 20 Ω. The current is $\frac{10^7}{2 \cdot 10^5} = 50\ \text{A}$, the losses are $50^2 \cdot 20 = 50\ \text{kW}$. This is half a per cent.
+: At 20 kV the current would be 500 A and the losses 5 MW, half of all the energy. So without transformers distant stations are useless.
+~ How to find the number of turns without taking a transformer apart?
+: Wind your own wire over the windings, 10 turns, and measure the voltage on it. Suppose it is 2 V. Then there is 0.2 V for each turn.
+: The 220 V winding has $\frac{220}{0.2} = 1100$ turns, and the 12 V winding has 60.
+? There are 1100 turns in the primary coil and 60 in the secondary, and 220 V are applied to the input. Find the voltage at the output.
+= 12 V
+> $U_2 = \frac{220 \cdot 60}{1100} = 12\ \text{V}$
+? A voltage was lowered from 220 to 11 V. The current in the secondary coil is 4 A. Find the current in the primary, ignore the losses.
+= 0.2 A
+> $I_1 = \frac{11 \cdot 4}{220} = 0.2\ \text{A}$
+? The voltage in a line was raised 10 times at the same power. How many times did the heat losses decrease?
+= 100
+> The current fell 10 times, and the losses are proportional to its square: $10^2 = 100$.
+? A transformer was connected to a battery. What is the voltage on the secondary coil?
++ Zero
+- Raised
+- The same as that of the battery
+> A direct current creates a constant flux, and an EMF appears only when the flux changes.
+? The EMF of a secondary winding is 24 V, its resistance is 0.5 Ω, the load is 5.5 Ω. Find the voltage on the load.
+= 22 V
+> $I_2 = \frac{24}{5.5 + 0.5} = 4\ \text{A}$
+> $U = 4 \cdot 5.5 = 22\ \text{V}$
+? 2 MW are sent at a voltage of 100 kV along a line with a resistance of 40 Ω. Find the losses in kilowatts.
+= 16 kW
+> $I = \frac{2 \cdot 10^6}{10^5} = 20\ \text{A}$
+> $P_{\text{loss}} = 20^2 \cdot 40 = 16000\ \text{W}$, that is 16 kW.
+
+# electromagnetic-waves/1 Vortex field and displacement current
+< electrodynamics/induction/2
+A changing magnetic field creates an electric field round itself, even if there are no charges or wires nearby. The lines of such a field are closed, so it is called a vortex field.
+$ \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | work of the vortex field along a closed path per unit charge, V
+Maxwell supposed the reverse too: a changing electric field creates a magnetic one. He called its change the displacement current.
+$ I_{\text{d}} = \varepsilon_0 S \frac{\Delta E}{\Delta t} | displacement current through the area $S$ in a vacuum, A
+The two halves have joined: one field gives birth to the other, and together they can run in empty space.
+* Who pushes the electrons in a ring
+A magnet approaches a ring at rest, and a current flows in it. A magnetic field does not act on charges at rest. So they are pushed by an electric field that has arisen by itself. The ring only helped us notice it.
+* Two different electric fields
+The field of charges begins at a plus and ends at a minus. Go round a circle, and the work is zero. A vortex field has neither a beginning nor an end: each circle gives the charge more energy.
+* The riddle of the capacitor
+A capacitor is charging, a current goes along the wires, and there is a magnetic field round them. There are no charges between the plates. Does the field really break off there? No: the electric field between the plates is growing, and it creates exactly the same magnetic field.
+* A current without charges
+A displacement current heats nothing and carries nothing. It is a name for a changing field. In size it exactly equals the current in the wire, so the circuit is always closed, even through empty space.
+* Maxwell’s four laws
+Charges create an electric field. There are no magnetic charges. A changing magnetic field creates an electric one. A current and a changing electric field create a magnetic one. These four sentences hold all of electrodynamics.
+* A field depends on who is looking
+A charge lies next to you, and you see only an electric field. Someone drives past: for them the charge moves, this is a current, and they see a magnetic field as well. The field is one, but it is divided into two parts in different ways.
+* A prediction on paper
+From his equations Maxwell obtained a wave and calculated its speed. It was 300 thousand km/s, exactly that of light. So in the 1860s it became clear that light is an electromagnetic wave.
+* Where it works
+An induction hob induces a vortex field in the bottom of a pan. A wireless charger does so in the coil of a phone. And in a betatron a vortex field speeds electrons up in a circle almost to the speed of light.
+! A vortex field cannot be described by a potential: the work along a closed path in it is not zero.
+@ 354, 358, 362, 364 | 36
+& Vortex electric field
+| \mathcal{E} = -\frac{\Delta\Phi}{\Delta t} | work round a loop per unit charge
+| A = q\mathcal{E} | work in one turn
+| E = \frac{\mathcal{E}}{2\pi r} | field on a circle of radius $r$ if it is the same everywhere
+| E = \frac{r}{2} \cdot \frac{\Delta B}{\Delta t} | inside a uniform field, $r$ is the distance from the axis
+& Displacement current
+| I_{\text{d}} = \varepsilon_0 S \frac{\Delta E}{\Delta t} | between plates in a vacuum
+| I_{\text{d}} = I | equals the current in the wires of the capacitor
+| I = C \frac{\Delta U}{\Delta t} | through the rate of growth of the voltage
+& Speed of the wave
+| c = \frac{1}{\sqrt{\varepsilon_0 \mu_0}} | from Maxwell’s equations
+~ How do the fields of a charge and of a moving magnet differ?
+: Take a charge and go with it in a circle in the field of a charge at rest. The work there and back cancels. Every potential field is like this.
+: In a vortex field each circle adds the energy $q\mathcal{E}$. An electron that has made a million turns of 100 V gets an energy of 100 million electronvolts. This is how a betatron works.
+~ Why was the displacement current not noticed for a long time?
+: In a wire with a current of 1 A a huge charge moves, but the field changes slowly. At a frequency of 50 Hz the displacement current in a copper wire is $10^{16}$ times smaller than the ordinary one.
+: It matters where there is no ordinary current: in insulators and empty space. And the faster the field changes, the greater it is.
+? The magnetic field inside a coil grows by 4 T in a second. Find the vortex electric field at a distance of 10 cm from the axis.
+= 0.2 V/m
+> $E = \frac{r}{2} \cdot \frac{\Delta B}{\Delta t} = \frac{0.1}{2} \cdot 4 = 0.2\ \text{V}/\text{m}$
+? The magnetic flux through a loop grew by 0.02 Wb in 0.1 s. Find the size of the EMF.
+= 0.2 V
+> $\mathcal{E} = \frac{0.02}{0.1} = 0.2\ \text{V}$
+? A capacitor is charged with a current of 2 A. What is the displacement current between its plates?
+= 2 A
+> It exactly equals the current in the wires, otherwise the magnetic field would break off at the plates.
+? How do the lines of a vortex electric field differ from those of the field of charges?
++ They are closed
+- They begin at a plus
+- They are always straight
+> A vortex field has no charges as sources, so it has neither a beginning nor an end.
+? The voltage on a capacitor of 5 µF grows by 200 V every second. Find the displacement current in milliamperes.
+= 1 mA
+> $I = C\frac{\Delta U}{\Delta t} = 5 \cdot 10^{-6} \cdot 200 = 0.001\ \text{A}$, that is 1 mA.
+? The EMF of a vortex field on a circular path is 30 V. What energy will an electron get in 1000 turns? Give the answer in kiloelectronvolts.
+= 30 keV
+> In one turn 30 eV, in a thousand turns $30 \cdot 1000 = 30000\ \text{eV}$, that is 30 keV.
+
+# electromagnetic-waves/2 Emission of waves
+< waves/alternating-current/1
+A changing electric field creates a magnetic one, and a changing magnetic field creates an electric one. They give birth to each other and run out into space. This is an electromagnetic wave.
+It is radiated by charges that move with acceleration, for example oscillate in an antenna. A charge moving uniformly does not radiate.
+$ c = 3 \cdot 10^8\ \text{m}/\text{s} | speed in a vacuum, the same for all electromagnetic waves
+$ \lambda = \frac{c}{\nu} = c T | wavelength
+Maxwell predicted the waves, and Hertz obtained them in an experiment. The fields in the wave are perpendicular to each other and to the direction of motion, so the wave is transverse.
+* News about a charge
+Shift a charge, and its field far away does not change at once. The news runs at the speed of light. If the Sun suddenly disappeared, we would see it and fly along our orbit for another 8 minutes 20 seconds.
+* Why acceleration is needed
+The field of a charge flying uniformly moves with it, like a hat on a head. Jerk the charge, and the field lines get a kink. This kink runs away and carries energy off.
+* From a circuit to an antenna
+In an ordinary oscillating circuit the field is hidden between the plates and in the coil. Move the plates apart, straighten the coil, and a straight wire is left. The field has come out, and the circuit has begun to radiate. This is an antenna.
+* Size matters
+A wire half a wave long radiates best: the current in it is in resonance. Above the ground a quarter is enough, a reflection replaces the other half. So a phone antenna is shorter than a finger, and a long-wave mast is over a hundred metres high.
+$ l = \frac{\lambda}{2} | length of a half-wave antenna
+* Hertz’s experiment
+In 1886–1888 Heinrich Hertz made a spark between two rods. At the other end of the room a tiny spark jumped in the gap of a wire ring. There was no wire between them: the energy was carried by a wave.
+* High frequency decides
+The radiated power grows as the fourth power of the frequency. So a 50 Hz line with hundreds of amperes hardly radiates, while the tiny antenna of a phone easily reaches a tower.
+$ P \sim \nu^4 | at the same amplitude of oscillation of the charge
+* The fields keep in step
+The electric and magnetic fields grow and fall at the same time. They hold equal energy. Check the direction: turn a screw from $\vec{E}$ to $\vec{B}$, and it goes the same way as the wave.
+* A wave presses
+A wave carries not only energy but also momentum. Sunlight presses on a square metre as weakly as a grain of sand of half a milligram. But on a space sail it acts for years and speeds it up without fuel.
+! These waves need no medium. Unlike sound, they travel perfectly well in empty space.
+@ 367, 370, 373, 378 | 36
+& Speed and length
+| c = 3 \cdot 10^8\ \text{m}/\text{s} | in a vacuum
+| c = \frac{1}{\sqrt{\varepsilon_0 \mu_0}} | speed from the electric and magnetic constants
+| \lambda = \frac{c}{\nu} = c T | wavelength
+& Fields in a wave
+| \vec{E} \perp \vec{B}, \quad \vec{E} \perp \vec{c}, \quad \vec{B} \perp \vec{c} | the wave is transverse
+| E = c B | connection of the fields in a vacuum
+| E = E_{max} \cos(\omega t - k x) | field of a running wave; $k = \frac{2\pi}{\lambda}$
+& Energy
+| w = \varepsilon_0 E^2 | energy in a unit of volume, both fields together
+| I = w c | intensity, W/m²
+| w_{\text{el}} = w_{\text{mag}} | the energies of the fields are equal
+& Antenna
+| l = \frac{\lambda}{2} | half-wave dipole
+| l = \frac{\lambda}{4} | rod above a conducting surface
+| P \sim \nu^4 | power and frequency
+~ How long is the antenna of a router?
+: Wi-Fi works at a frequency of 2.4 GHz. The wavelength is $\frac{3 \cdot 10^8}{2.4 \cdot 10^9} = 12.5\ \text{cm}$, and a quarter is about 3 cm.
+: A short conductor or a chain of them is hidden in the long plastic rod. For radio with a wave of 300 m the same antenna would be 75 metres.
+~ How strong is the electric field of sunlight?
+: About 1000 W/m² fall on the ground. From $I = c \varepsilon_0 E^2$ we get $E = \sqrt{\frac{1000}{3 \cdot 10^8 \cdot 8.85 \cdot 10^{-12}}} \approx 600\ \text{V}/\text{m}$.
+: The magnetic field is then $\frac{600}{3 \cdot 10^8} = 2\ \text{μT}$, 25 times weaker than the Earth’s.
+? A radio station works at a frequency of 100 MHz. Find the wavelength.
+= 3 m
+> $\lambda = \frac{3 \cdot 10^8}{100 \cdot 10^6} = 3\ \text{m}$
+? A wavelength is 600 m. Find the frequency in kilohertz.
+= 500 kHz
+> $\nu = \frac{3 \cdot 10^8}{600} = 500000\ \text{Hz}$, that is 500 kHz.
+? How many seconds does a radio signal take to the Moon? The distance is 390 thousand km.
+= 1.3 s
+> $t = \frac{3.9 \cdot 10^8}{3 \cdot 10^8} = 1.3\ \text{s}$
+? Which charge radiates electromagnetic waves?
++ An oscillating one
+- One at rest
+- One moving uniformly in a straight line
+> Radiation needs acceleration.
+? How long must a half-wave dipole be for a frequency of 150 MHz?
+= 1 m
+> $\lambda = \frac{3 \cdot 10^8}{1.5 \cdot 10^8} = 2\ \text{m}$
+> $l = \frac{2}{2} = 1\ \text{m}$
+? The greatest electric field of a wave in a vacuum is 600 V/m. Find the greatest magnetic field in microteslas.
+= 2 μT
+> $B = \frac{E}{c} = \frac{600}{3 \cdot 10^8} = 2 \cdot 10^{-6}\ \text{T}$, that is 2 µT.
+
+# electromagnetic-waves/3 Properties of waves
+Electromagnetic waves are reflected, refracted, bend round obstacles and add up like any other waves. Metal reflects them, insulators let them through.
+In a substance the wave goes more slowly than in a vacuum. Its frequency does not change, and its wavelength decreases.
+$ v = \frac{c}{n} | $n$ is the refractive index of the substance
+A wave carries energy. From a point source it spreads over an ever larger sphere, so the intensity falls as the square of the distance.
+$ I = \frac{P}{4 \pi r^2} | $I$ is the intensity, W/m²; $P$ is the power of the source, W
+The wave is transverse, so it can be polarised: the field can be made to oscillate in one plane.
+* Experiments with horns
+Place a transmitter and a receiver of centimetre waves opposite each other. Paper between them changes nothing. Put in a sheet of aluminium, and the receiver falls silent. Tilt the sheet like a mirror, and the wave arrives at an equal angle.
+* Why metal reflects
+The field of the wave makes free electrons swing. They radiate the same wave themselves: forwards in antiphase, so it is quiet behind the sheet, and backwards as a reflection. A wave goes only micrometres deep into metal.
+* A paraffin prism
+Paraffin is transparent to radio waves but slows them down. A triangular prism of it bends a ray as a glass one bends light. Hertz cast such a prism from asphalt, it weighed more than half a ton.
+* A grid of wires
+Put a fence of wires in the way of a wave. If the field oscillates along them, the electrons run freely, and the wave is reflected. Turn the grid by 90 degrees, and the wave passes. So it really is transverse.
+* A standing radio wave
+A wave reflected from a wall adds to the incident one. Hertz moved the receiver and found the nodes: the spark vanished there. He measured the distance, multiplied by the frequency and got the speed of light.
+* Bending round
+Long waves go round houses and even mountains. Centimetre waves travel almost like light, and any wall gives a shadow. So at home Wi-Fi at 2.4 GHz reaches farther than at 5 GHz.
+* Absorption
+Water readily takes the energy of microwaves, its molecules turn after the field. An oven works on this. For the same reason heavy rain weakens satellite television, and radio is hardly heard under water.
+! There is almost no signal inside a metal box: metal reflects waves. So a phone works badly in a lift.
+@ 379, 380, 382 | 36
+& A wave in a substance
+| v = \frac{c}{n} | the speed is less than in a vacuum
+| \lambda = \frac{\lambda_0}{n} | the wavelength is smaller, the frequency is the same
+| n = \sqrt{\varepsilon \mu} | $\varepsilon$ and $\mu$ are the permittivity and permeability at the frequency of the wave
+& Reflection and refraction
+| \alpha = \gamma | the angle of incidence equals the angle of reflection
+| \frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} | refraction
+| \Delta x = \frac{\lambda}{2} | between the nodes of a standing wave
+& Intensity
+| I = \frac{W}{S t} | energy through a unit of area in a second, W/m²
+| I = \frac{P}{4 \pi r^2} | point source
+| \frac{I_1}{I_2} = \frac{r_2^2}{r_1^2} | twice as far means four times weaker
+| I \sim \nu^4 | at an equal amplitude of oscillation of the charge
+~ Is a mobile phone tower dangerous?
+: An antenna radiates about 40 W, mostly into the distance, in a narrow fan. Even if 30 times more goes one way, at 100 m there will be $\frac{40 \cdot 30}{4\pi \cdot 100^2} \approx 0.01\ \text{W}/\text{m}^2$.
+: The international limit is several watts per square metre, hundreds of times more. A phone at your ear radiates less, but it is much nearer and gives more than the tower.
+~ Why does a phone work in a house although the walls are solid?
+: Brick and dry concrete are insulators, a wave goes through them and loses part of its energy. Steel reinforcement hinders more.
+: Besides, waves come in through windows, are reflected and bend round corners. So the signal arrives by many paths at once.
+? The intensity at a distance of 2 m from a source is 9 W/m². What is it at a distance of 6 m?
+= 1 W/m²
+> The distance grew 3 times, the intensity fell 9 times: $I = \frac{9}{3^2} = 1\ \text{W}/\text{m}^2$.
+? At what speed does a wave travel in a substance with a refractive index of 1.5? Give the answer in thousands of km/s.
+= 200 thousand km/s
+> $v = \frac{300}{1.5} = 200$ thousand km/s.
+? A wavelength in a vacuum is 12 cm. What is it in water, where the wave is 9 times slower? Round to hundredths.
+= 1.33 cm
+> The frequency is the same: $\lambda = \frac{12}{9} = 1.33\ \text{cm}$.
+? Why is there a metal mesh on the door of a microwave oven?
++ It reflects the waves inside
+- It heats the food
+- It strengthens the waves
+> The holes in the mesh are much smaller than the wavelength, so the waves hardly get out, but light does.
+? A wave was reflected from a wall, the nodes of the standing wave are 6 cm apart. Find the frequency in gigahertz.
+= 2.5 GHz
+> $\lambda = 2 \cdot 6 = 12\ \text{cm}$
+> $\nu = \frac{3 \cdot 10^8}{0.12} = 2.5 \cdot 10^9\ \text{Hz}$, that is 2.5 GHz.
+? A dielectric is not magnetic, its permittivity at the frequency of the wave is 4. How many times slower is the wave in it than in a vacuum?
+= 2
+> $n = \sqrt{\varepsilon\mu} = \sqrt{4 \cdot 1} = 2$
+
+# electromagnetic-waves/4 Spectrum of radiation
+Radio waves, infrared radiation, light, ultraviolet, X-rays and gamma rays are one and the same phenomenon. They differ only in frequency and wavelength.
+$ \lambda \nu = c | the greater the frequency, the shorter the wave
+In order from long to short: radio waves from kilometres to millimetres, infrared down to 0.78 µm, visible light from 780 to 380 nm, ultraviolet down to 10 nm, X-rays down to about 0.01 nm, and gamma rays are shorter still.
+The greater the frequency, the more energy each portion of radiation carries. So ultraviolet gives a tan, and X-rays and gamma rays are dangerous to cells.
+* Radio waves
+They are made by generators and antennas. From a hundred kilometres to fractions of a millimetre, this is the widest part of the scale. Radio, television, phones, Wi-Fi and radars live here.
+* Infrared rays
+Everything warm gives them off: you, a kettle, the Earth. A thermal camera sees a person in complete darkness and finds gaps in windows. A TV remote control flashes with an infrared LED: look at it through a phone camera.
+* Visible light
+The eye sees a tiny piece of the scale, only one octave. This is no accident: it is here that the Sun shines brightest, and water and air are transparent.
+* Ultraviolet
+In small doses it helps the skin make vitamin D, in large ones it burns. It kills bacteria, so lamps disinfect wards and water. The ozone layer stops the most dangerous part.
+* X-rays
+They appear when fast electrons crash into metal. Soft tissues are almost transparent to them, bones stop them more. They also show the structure of crystals: the wavelength is comparable with the distance between atoms.
+* Gamma rays
+They are born in nuclei and in nuclear reactions. They go through centimetres of lead. They are used to look for defects in thick metal, sterilise syringes and treat tumours.
+* Wave or particle
+It is convenient to treat a radio wave as a wave: its portions are too small. A gamma quantum behaves like a bullet: a counter clicks at each one. The shorter the wave, the more noticeable the properties of a particle.
+* The sky in all rays
+Bodies in space shine over the whole scale. Gas is seen in radio, dust in infrared, and hot matter near black holes in X-rays. The air lets through only light and radio, so other telescopes are put into orbit.
+! The borders between the kinds are conventional. X-rays and gamma rays are told apart more by their source than by their wavelength.
+@ 385, 400 | 36
+& Wavelengths
+| \lambda > 1\ \text{mm} | radio waves, together with microwaves
+| 780\ \text{nm} < \lambda < 1\ \text{mm} | infrared radiation
+| 380\ \text{nm} < \lambda < 780\ \text{nm} | visible light
+| 10\ \text{nm} < \lambda < 380\ \text{nm} | ultraviolet
+| 0.01\ \text{nm} < \lambda < 10\ \text{nm} | X-rays; the border with gamma rays is conventional
+| \lambda < 0.01\ \text{nm} | gamma rays
+& Connection of the quantities
+| \lambda \nu = c | wavelength and frequency
+| E = h \nu = \frac{h c}{\lambda} | the shorter the wave, the greater the energy of a quantum
+| \lambda_{max} = \frac{b}{T} | where a body shines most strongly; $b = 2.9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+& Where it comes from
+| \nu \sim 10^4 \ldots 10^{11}\ \text{Hz} | currents in antennas and generators
+| \nu \sim 10^{12} \ldots 10^{17}\ \text{Hz} | atoms and molecules
+| \nu > 10^{19}\ \text{Hz} | atomic nuclei and fast particles
+~ Why do you not glow in the dark?
+: You do glow, but in infrared rays. The strongest radiation of a body at 310 K is at $\lambda = \frac{2.9 \cdot 10^{-3}}{310} \approx 9.4\ \text{μm}$. The eye sees only up to 0.78 µm.
+: For a body to become noticeably red, about 800 K are needed. Iron in a forge is like that.
+~ Why is a microwave oven no more dangerous than a lamp?
+: A quantum of a microwave is two hundred thousand times weaker than a quantum of light. It cannot break a molecule, it only heats.
+: Ultraviolet begins to break molecules. So sunbathing is more dangerous than standing near a router.
+? The frequency of radiation is $5 \cdot 10^{14}$ Hz. Find the wavelength in nanometres.
+= 600 nm
+> $\lambda = \frac{3 \cdot 10^8}{5 \cdot 10^{14}} = 6 \cdot 10^{-7}\ \text{m}$, that is 600 nm. This is visible orange light.
+? The wavelength of a microwave oven is 12 cm. Find the frequency in gigahertz.
+= 2.5 GHz
+> $\nu = \frac{3 \cdot 10^8}{0.12} = 2.5 \cdot 10^9\ \text{Hz}$, that is 2.5 GHz.
+? How many times greater is the frequency of X-rays with a wavelength of 0.1 nm than that of light with a wavelength of 500 nm?
+= 5000
+> The frequency is inversely proportional to the wavelength: $\frac{500}{0.1} = 5000$.
+? What radiation does a human body give off most strongly?
++ Infrared
+- Ultraviolet
+- X-ray
+> At a temperature of about 310 K bodies radiate mostly infrared waves. A thermal camera sees them.
+? The surface of the Sun has a temperature of 5800 K. At what wavelength does it shine most strongly? Give the answer in nanometres.
+= 500 nm
+> $\lambda = \frac{2.9 \cdot 10^{-3}}{5800} = 5 \cdot 10^{-7}\ \text{m}$, that is 500 nm.
+? What radiation is used to disinfect the air in a hospital ward?
++ Ultraviolet
+- Infrared
+- Radio waves
+> Its quanta are strong enough to destroy the molecules of bacteria and viruses.
+
+# electromagnetic-waves/5 Radio communication
+Sound cannot be sent far by itself. So a radio wave of high frequency is taken, and its amplitude or frequency is changed in time with the sound. This is modulation. The receiver separates the sound again.
+A receiver is tuned to a station with an oscillating circuit: out of many waves it strengthens the one that is in resonance.
+$ \nu = \frac{1}{2 \pi \sqrt{L C}} | frequency the circuit is tuned to
+Long waves bend round the Earth. Short ones are reflected from the upper layers of the atmosphere. Ultrashort ones go straight, so towers are built high, and satellites are needed for distant communication.
+* The first signals
+On 7 May 1895 Alexander Popov showed an instrument that rang at distant lightning. In 1896 Guglielmo Marconi sent a telegram over 2 km, and in 1901 a signal crossed the Atlantic. The receiver was a tube of metal filings: a wave made them stick together and conduct current.
+* Why sound is not sent directly
+An antenna for a frequency of 1 kHz would have to be 75 km long. Besides, radiation at such a frequency is tiny, and all stations would speak at once on the same frequencies. A high carrier frequency solves all three troubles together.
+* Two kinds of modulation
+In amplitude modulation sound changes the swing of the wave, in frequency modulation its frequency. Lightning and motors spoil first of all the swing, so FM sounds clean and AM crackles. But AM is heard much farther away.
+* The path of sound
+A microphone turns sound into a current, a modulator puts it on a high frequency, an antenna radiates. In the receiver a circuit picks the station, a detector cuts off half of the oscillations, a capacitor smooths out the high frequency. The sound is left.
+* A receiver without a battery
+An antenna, a circuit, a diode and an earphone are enough to catch a powerful station. The wave itself gives the energy. Schoolchildren built such crystal sets a hundred years ago, and you can too.
+* A mirror in the sky
+At a height of 60 to 300 km sunlight knocks electrons out of molecules. This layer, the ionosphere, reflects short waves. They bounce between sky and ground and go round the whole world. At night the lower layer disappears, and distant stations are heard better.
+* Digital communication
+A phone turns your voice into zeros and ones and shifts the phase of the wave by strict rules. A number is either recognised or not, so no noise is heard at all. And many people speak on one frequency, taking turns.
+* Cells
+A city is divided into cells, each with its own tower. Frequencies are repeated from cell to cell, and there are enough for millions of people. As you drive, the towers pass you on to each other unnoticed.
+! A radio wave is not sound. It carries information about sound, and the sound itself is made by the loudspeaker of the receiver.
+@ 386, 392, 396, 400 | 36
+& Tuning
+| \nu = \frac{1}{2 \pi \sqrt{L C}} | frequency of the circuit
+| \lambda = 2 \pi c \sqrt{L C} | wavelength it is tuned to
+| C = \frac{1}{4 \pi^2 \nu^2 L} | what capacitance is needed
+| \frac{\lambda_2}{\lambda_1} = \sqrt{\frac{C_2}{C_1}} | only the capacitance was changed
+& Bands
+| 1 \ldots 10\ \text{km} | long: bend round the Earth
+| 100\ \text{m} \ldots 1\ \text{km} | medium: hundreds of kilometres by day, farther at night
+| 10 \ldots 100\ \text{m} | short: reflected from the ionosphere
+| \lambda < 10\ \text{m} | ultrashort: within sight
+& Range
+| d \approx \sqrt{2 R h} | to the horizon from the height $h$; $R$ is the radius of the Earth
+| d \approx \sqrt{2 R h_1} + \sqrt{2 R h_2} | two antennas
+~ How far away is a tower heard?
+: The height of the tower is 180 m, the radius of the Earth is 6400 km. It is $\sqrt{2 \cdot 6400 \cdot 0.18} = 48\ \text{km}$ to the horizon.
+: A receiving antenna on a roof 20 m high sees 16 km more. Together 64 km. Farther away the next tower or a satellite is needed.
+~ Why does FM vanish in a tunnel, and why does a satellite not reach a room?
+: An FM wave about 3 m long can go a little way into a tunnel, but it is soon lost in the walls. A satellite signal comes from a height of 20–36 thousand km and is very weak.
+: So a satellite antenna needs a clear sky. And in a tunnel a navigator goes on from memory and not by the signal.
+? The circuit of a receiver has a coil of 2 µH and a capacitor of 50 pF. What wavelength is it tuned to? Take $\pi = 3$.
+= 18 m
+> $\sqrt{LC} = \sqrt{2 \cdot 10^{-6} \cdot 50 \cdot 10^{-12}} = 10^{-8}\ \text{s}$
+> $\lambda = 2 \cdot 3 \cdot 3 \cdot 10^8 \cdot 10^{-8} = 18\ \text{m}$
+? A station broadcasts on a wave of 2.5 m. To what frequency in megahertz must a receiver be tuned?
+= 120 MHz
+> $\nu = \frac{3 \cdot 10^8}{2.5} = 1.2 \cdot 10^8\ \text{Hz}$, that is 120 MHz.
+? The capacitance in the circuit of a receiver was decreased 9 times. How many times did the tuning frequency grow?
+= 3
+> $\nu \sim \frac{1}{\sqrt{C}}$, so $\sqrt{9} = 3$.
+? Why are television towers made so high?
++ Ultrashort waves go in a straight line
+- There is less air at the top
+- The wires are shorter this way
+> Such waves hardly bend round the Earth. The higher the antenna, the farther the horizon is seen.
+? A receiver is tuned to a wave of 50 m. Another capacitor with three times the capacitance was connected in parallel to the one in the circuit. What wave is it tuned to now?
+= 100 m
+> The capacitance became $C + 3C = 4C$, so the wavelength grew $\sqrt{4} = 2$ times.
+> $\lambda = 2 \cdot 50 = 100\ \text{m}$
+? The height of an antenna is 45 m. How far from it is the horizon? The radius of the Earth is 6400 km, give the answer in kilometres.
+= 24 km
+> $d = \sqrt{2 \cdot 6400 \cdot 0.045} = 24\ \text{km}$
+
+# electromagnetic-waves/6 Radar and television
+A radar sends a short pulse of radio waves and listens to the reflection. The delay gives the distance, the direction of the antenna shows where the target is.
+$ R = \frac{c t}{2} | distance to the target, m; $t$ is the time before the echo comes
+The half is needed because the wave went there and back.
+Television sends a picture in parts: a beam or a sensor goes over it line by line, and the brightness of each point turns into a signal. The frames replace each other so fast that the eye sees motion.
+* Why short waves
+Only what is larger than the wavelength reflects well. A plane is seen on centimetre and decimetre waves. Besides, a dish easily gathers a short wave into a narrow beam.
+* One antenna for two
+A powerful transmitter switches on for a millionth of a second, then the antenna listens. The echo is billions of billions of times weaker than the pulse. During the pulse the receiver is switched off, or it would burn out.
+* Blind zone
+If a target is too close, the echo returns before the pulse ends. So a radar has a smallest range. The shorter the pulse, the smaller it is.
+$ R_{min} = \frac{c\tau}{2} | $\tau$ is the duration of the pulse, s
+* Limit of the range
+The next pulse must not be sent until the echo of the last one has come. Otherwise a distant target would seem near. So rare pulses see farther, and frequent ones refresh the picture faster.
+$ R_{max} = \frac{cT}{2} | $T$ is the time between pulses, s
+* Radar around us
+It lands planes in fog, measures the speed of cars, sees rain a hundred kilometres away. A radar in a bumper brakes by itself before an obstacle. And in 1946 a radio echo returned from the Moon for the first time.
+* How a picture becomes a signal
+In an old television an electron beam drew 576 visible lines on the screen 25 times a second. The screen shone at only one point, and the eye and the phosphor joined the points into a picture.
+* Where colour comes from
+Look at a screen through a drop of water: you will see red, green and blue strips. There are no other colours there. The eye itself mixes them into any shade, because it has three kinds of cones.
+* Why video is compressed
+A Full HD frame is two million points, 25 frames give more than a gigabit a second. But neighbouring frames are almost the same. Only the changes are sent, and the stream becomes hundreds of times smaller.
+! Do not mix up two times: $\tau$ is how long the pulse itself lasts, $T$ is the wait before the next one. The first sets the near limit, the second the far one.
+@ 404, 407, 408 | 36
+& Distance
+| R = \frac{c t}{2} | distance to the target
+| R_{max} = \frac{c T}{2} | the echo must return before the next pulse; $T$ is the time between pulses
+| R_{min} = \frac{c \tau}{2} | $\tau$ is the duration of the pulse
+& Pulses
+| N = \nu \tau | oscillations in one pulse
+| n = \frac{1}{T} | pulses in a second
+| l = c \tau | length of the pulse in space
+& Power
+| P_0 = \frac{W_0}{\tau} | power of the pulse; $W_0$ is its energy
+| P = \frac{W_0}{T} | average power
+| \eta = \frac{P}{P_{\text{in}}} \cdot 100 \% | efficiency of the radar
+& Speed of the target
+| \Delta\nu \approx \frac{2 u}{c} \nu | frequency shift, the target moves towards the radar at the speed $u$
+& Picture
+| f = N_{\text{line}} n_{\text{frame}} | lines in a second
+~ Why is the echo from a distant target so weak?
+: The wave weakens as the square of the distance on the way there and once more on the way back. Together this is the fourth power.
+: To see a plane twice as far away, 16 times the power is needed. So it is better to make the antenna larger and the receiver more sensitive.
+~ What power does a radar give if it takes only a kilowatt from the mains?
+: In 1 µs it radiates 0.1 J. The power of the pulse is $\frac{0.1}{10^{-6}} = 100\ \text{kW}$.
+: There are a thousand pulses a second, so the average power is only $0.1 \cdot 1000 = 100\ \text{W}$. The rest of the time the transmitter stores energy.
+? A radar received the reflected signal after 200 µs. Find the distance to the plane in kilometres.
+= 30 km
+> $R = \frac{3 \cdot 10^8 \cdot 200 \cdot 10^{-6}}{2} = 30000\ \text{m}$, that is 30 km.
+? A radar pulse lasts 0.4 µs. Find the smallest range in metres.
+= 60 m
+> $R_{min} = \frac{3 \cdot 10^8 \cdot 0.4 \cdot 10^{-6}}{2} = 60\ \text{m}$
+? A radar sends 2000 pulses a second. Find the greatest range in kilometres.
+= 75 km
+> $T = \frac{1}{2000} = 0.0005\ \text{s}$
+> $R_{max} = \frac{3 \cdot 10^8 \cdot 0.0005}{2} = 75000\ \text{m}$, that is 75 km.
+? Why does radar not work on long waves?
++ They bend round a plane and are hardly reflected
+- They are slower than short ones
+- They do not go through air
+> For a noticeable reflection the target must be larger than the wavelength.
+? A radar works on a wave of 3 cm, a pulse lasts 0.2 µs. How many oscillations are there in the pulse?
+= 2000
+> $\nu = \frac{3 \cdot 10^8}{0.03} = 10^{10}\ \text{Hz}$
+> $N = 10^{10} \cdot 0.2 \cdot 10^{-6} = 2000$
+? The energy of a radar pulse is 0.5 J, in a second it sends 1000 pulses and takes 5 kW from the mains. Find the efficiency in per cent.
+= 10 %
+> Average power: $P = 0.5 \cdot 1000 = 500\ \text{W}$.
+> $\eta = \frac{500}{5000} \cdot 100 = 10 \%$

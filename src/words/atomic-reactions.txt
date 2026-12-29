@@ -1,0 +1,604 @@
+Дейтерий и тритий
+Дейтерій і тритій
+Deuterium and tritium
+Deuterium und Tritium
+
+Протон и литий
+Протон і літій
+Proton and lithium
+Proton und Lithium
+
+Альфа и азот
+Альфа й азот
+Alpha and nitrogen
+Alpha und Stickstoff
+
+Q = (m_{до} - m_{после})\,c^2
+Q = (m_{до} - m_{після})\,c^2
+Q = (m_{before} - m_{after})\,c^2
+Q = (m_{vor} - m_{nach})\,c^2
+
+Столкни два ядра и взвесь всё до и после. Если после стало легче, разница превратилась в движение осколков. Если тяжелее, энергию надо внести самому. Маленькие ядра отталкиваются, поэтому медленный снаряд просто отскочит.
+Зіткни два ядра і зваж усе до і після. Якщо після стало легше, різниця перетворилася на рух уламків. Якщо важче, енергію треба внести самому. Маленькі ядра відштовхуються, тому повільний снаряд просто відскочить.
+Collide two nuclei and weigh everything before and after. If it became lighter, the difference turned into the motion of the fragments. If heavier, you have to bring in the energy yourself. Small nuclei repel each other, so a slow projectile simply bounces off.
+Lass zwei Kerne zusammenstoßen und wiege alles vorher und nachher. Ist es danach leichter, wurde der Unterschied zur Bewegung der Bruchstücke. Ist es schwerer, musst du die Energie selbst hineinstecken. Kleine Kerne stoßen sich ab, daher prallt ein langsames Geschoss einfach ab.
+
+Реакция дейтерия с тритием – топливо будущих электростанций. А превращение азота в кислород Резерфорд увидел в 1919 году: первая алхимия в истории.
+Реакція дейтерію з тритієм – паливо майбутніх електростанцій. А перетворення азоту на кисень Резерфорд побачив у 1919 році: перша алхімія в історії.
+The reaction of deuterium with tritium is the fuel of future power stations. And Rutherford saw nitrogen turn into oxygen in 1919: the first alchemy in history.
+Die Reaktion von Deuterium mit Tritium ist der Brennstoff künftiger Kraftwerke. Und die Umwandlung von Stickstoff in Sauerstoff sah Rutherford 1919: die erste Alchemie der Geschichte.
+
+Отскочил
+Відскочив
+Bounced off
+Abgeprallt
+
+Энергии не хватило, чтобы преодолеть отталкивание.
+Енергії не вистачило, щоб подолати відштовхування.
+There was not enough energy to overcome the repulsion.
+Die Energie reichte nicht, um die Abstoßung zu überwinden.
+
+Синтез
+Синтез
+Fusion
+Fusion
+
+Вышло 17,6 МэВ, в миллионы раз больше, чем от сгоревшего атома угля.
+Вийшло 17,6 МеВ, у мільйони разів більше, ніж від згорілого атома вугілля.
+17.6 MeV came out, millions of times more than from a burnt atom of coal.
+Es kamen 17,6 MeV heraus, millionenfach mehr als von einem verbrannten Kohleatom.
+
+Алхимия
+Алхімія
+Alchemy
+Alchemie
+
+Азот стал кислородом, но энергия на это потрачена: 1,19 МэВ.
+Азот став киснем, але енергію на це витрачено: 1,19 МеВ.
+Nitrogen became oxygen, but energy was spent on this: 1.19 MeV.
+Stickstoff wurde zu Sauerstoff, aber dafür wurde Energie aufgewendet: 1,19 MeV.
+
+Реакция
+Реакція
+Reaction
+Reaktion
+
+Энергия снаряда
+Енергія снаряда
+Energy of the projectile
+Energie des Geschosses
+
+МэВ
+МеВ
+MeV
+MeV
+
+отскочил
+відскочив
+bounced off
+abgeprallt
+
+было
+було
+before
+vorher
+
+стало
+стало
+after
+nachher
+
+{0} а. е. м.
+{0} а. о. м.
+{0} u
+{0} u
+
+выделилось
+виділилося
+given off
+frei geworden
+
+потрачено
+витрачено
+spent
+aufgewendet
+
+Выход энергии
+Вихід енергії
+Energy output
+Energieausbeute
+
+Нужно на сближение
+Потрібно на зближення
+Needed to come close
+Nötig zur Annäherung
+
+около {0}
+близько {0}
+about {0}
+etwa {0}
+
+пошла
+пішла
+goes
+läuft ab
+
+не пошла
+не пішла
+does not go
+läuft nicht ab
+
+{}^{235}U + n \to {}^{141}Ba + {}^{92}Kr + 3n + 200\ \text{МэВ}
+{}^{235}U + n \to {}^{141}Ba + {}^{92}Kr + 3n + 200\ \text{МеВ}
+{}^{235}U + n \to {}^{141}Ba + {}^{92}Kr + 3n + 200\ \text{MeV}
+{}^{235}U + n \to {}^{141}Ba + {}^{92}Kr + 3n + 200\ \text{MeV}
+
+Нейтрон без заряда спокойно входит в ядро. Ядро начинает дрожать, как капля воды, вытягивается в гантель и рвётся. Осколки разлетаются со страшной силой, и с ними два-три новых нейтрона. Уран-235 рвут даже ленивые нейтроны, а уран-238 только быстрые.
+Нейтрон без заряду спокійно входить у ядро. Ядро починає тремтіти, як крапля води, витягується в гантель і рветься. Уламки розлітаються зі страшною силою, і з ними два-три нові нейтрони. Уран-235 рвуть навіть ліниві нейтрони, а уран-238 тільки швидкі.
+A neutron without charge calmly enters a nucleus. The nucleus begins to tremble like a drop of water, stretches into a dumbbell and tears. The fragments fly apart with terrible force, and two or three new neutrons with them. Even lazy neutrons tear uranium-235, but only fast ones tear uranium-238.
+Ein Neutron ohne Ladung dringt ruhig in den Kern ein. Der Kern beginnt zu zittern wie ein Wassertropfen, streckt sich zur Hantel und reißt. Die Bruchstücke fliegen mit gewaltiger Kraft auseinander und mit ihnen zwei, drei neue Neutronen. Uran-235 zerreißen selbst träge Neutronen, Uran-238 nur schnelle.
+
+Один грамм урана-235 даёт столько же тепла, сколько три тонны угля.
+Один грам урану-235 дає стільки ж тепла, скільки три тонни вугілля.
+One gram of uranium-235 gives as much heat as three tons of coal.
+Ein Gramm Uran-235 gibt so viel Wärme wie drei Tonnen Kohle.
+
+Уран-235, медленный
+Уран-235, повільний
+Uranium-235, slow
+Uran-235, langsam
+
+Медленный нейтрон легко попадается, и ядро делится.
+Повільний нейтрон легко попадається, і ядро ділиться.
+A slow neutron is caught easily, and the nucleus splits.
+Ein langsames Neutron wird leicht eingefangen, und der Kern spaltet sich.
+
+Уран-238, медленный
+Уран-238, повільний
+Uranium-238, slow
+Uran-238, langsam
+
+Ядро проглотило нейтрон и осталось целым. Потом оно станет плутонием.
+Ядро проковтнуло нейтрон і залишилося цілим. Потім воно стане плутонієм.
+The nucleus swallowed the neutron and stayed whole. Later it will become plutonium.
+Der Kern schluckte das Neutron und blieb ganz. Später wird er zu Plutonium.
+
+Уран-238, быстрый
+Уран-238, швидкий
+Uranium-238, fast
+Uran-238, schnell
+
+Энергии быстрого нейтрона хватило, чтобы разорвать и это ядро.
+Енергії швидкого нейтрона вистачило, щоб розірвати і це ядро.
+The energy of a fast neutron was enough to tear this nucleus too.
+Die Energie des schnellen Neutrons reichte, um auch diesen Kern zu zerreißen.
+
+Ядро
+Ядро
+Nucleus
+Kern
+
+Уран-235
+Уран-235
+Uranium-235
+Uran-235
+
+Уран-238
+Уран-238
+Uranium-238
+Uran-238
+
+Нейтрон
+Нейтрон
+Neutron
+Das Neutron
+
+Медленный
+Повільний
+Slow
+Langsam
+
+Быстрый
+Швидкий
+Fast
+Schnell
+
+криптон
+криптон
+krypton
+Krypton
+
+барий
+барій
+barium
+Barium
+
+летит нейтрон
+летить нейтрон
+a neutron is flying
+ein Neutron fliegt
+
+ядро дрожит
+ядро тремтить
+the nucleus trembles
+der Kern zittert
+
+вытянулось
+витягнулося
+it has stretched
+er streckte sich
+
+разорвалось
+розірвалося
+it has torn
+er zerriss
+
+нейтрон застрял
+нейтрон застряг
+the neutron got stuck
+das Neutron blieb stecken
+
+быстрый: 2 МэВ
+швидкий: 2 МеВ
+fast: 2 MeV
+schnell: 2 MeV
+
+медленный: 0,025 эВ
+повільний: 0,025 еВ
+slow: 0.025 eV
+langsam: 0,025 eV
+
+Деление
+Поділ
+Fission
+Spaltung
+
+да
+так
+yes
+ja
+
+нет, нейтрон проглочен
+ні, нейтрон проковтнуто
+no, the neutron is swallowed
+nein, das Neutron ist geschluckt
+
+Энергия
+Енергія
+Energy
+Energie
+
+около 200 МэВ
+близько 200 МеВ
+about 200 MeV
+etwa 200 MeV
+
+ядро лишь нагрелось
+ядро лише нагрілося
+the nucleus only got hot
+der Kern wurde nur heiß
+
+Новых нейтронов
+Нових нейтронів
+New neutrons
+Neue Neutronen
+
+k = \frac{N_{новых}}{N_{старых}}
+k = \frac{N_{нових}}{N_{старих}}
+k = \frac{N_{new}}{N_{old}}
+k = \frac{N_{neu}}{N_{alt}}
+
+Каждое деление выпускает 2–3 нейтрона, и они могут разделить следующие ядра. Если в среднем один нейтрон рождает один, реакция идёт ровно. Если больше, растёт лавиной. Если меньше, гаснет. Всё решают размер куска и чистота урана.
+Кожен поділ випускає 2–3 нейтрони, і вони можуть розділити наступні ядра. Якщо в середньому один нейтрон народжує один, реакція йде рівно. Якщо більше, зростає лавиною. Якщо менше, гасне. Усе вирішують розмір шматка і чистота урану.
+Each fission lets out 2–3 neutrons, and they can split the next nuclei. If on average one neutron gives birth to one, the reaction goes steadily. If more, it grows like an avalanche. If less, it goes out. The size of the piece and the purity of the uranium decide everything.
+Jede Spaltung setzt 2–3 Neutronen frei, und sie können die nächsten Kerne spalten. Erzeugt ein Neutron im Mittel ein neues, läuft die Reaktion gleichmäßig. Sind es mehr, wächst sie wie eine Lawine. Sind es weniger, erlischt sie. Alles entscheiden die Größe des Stücks und die Reinheit des Urans.
+
+При k = 1 работает электростанция. Кусок меньше критического безопасен: нейтроны просто улетают наружу.
+За k = 1 працює електростанція. Шматок, менший за критичний, безпечний: нейтрони просто вилітають назовні.
+At k = 1 a power station works. A piece smaller than critical is safe: neutrons simply fly out.
+Bei k = 1 arbeitet ein Kraftwerk. Ein Stück unter der kritischen Größe ist sicher: Neutronen fliegen einfach hinaus.
+
+Маленький кусок
+Маленький шматок
+Small piece
+Kleines Stück
+
+Нейтроны вылетают через край, реакция гаснет.
+Нейтрони вилітають через край, реакція гасне.
+Neutrons fly out over the edge, the reaction goes out.
+Neutronen fliegen über den Rand hinaus, die Reaktion erlischt.
+
+Природный уран
+Природний уран
+Natural uranium
+Natürliches Uran
+
+Урана-235 мало, нейтроны глотает уран-238. Лавины нет.
+Урану-235 мало, нейтрони ковтає уран-238. Лавини немає.
+There is little uranium-235, neutrons are swallowed by uranium-238. No avalanche.
+Es gibt wenig Uran-235, Uran-238 schluckt die Neutronen. Keine Lawine.
+
+Лавина
+Лавина
+Avalanche
+Lawine
+
+Большой чистый кусок: каждое поколение больше прежнего.
+Великий чистий шматок: кожне покоління більше за попереднє.
+A large pure piece: every generation is larger than the last.
+Ein großes reines Stück: Jede Generation ist größer als die vorige.
+
+Размер куска
+Розмір шматка
+Size of the piece
+Größe des Stücks
+
+Урана-235
+Урану-235
+Uranium-235
+Uran-235
+
+t, с
+t, с
+t, s
+t, s
+
+нейтронов
+нейтронів
+neutrons
+Neutronen
+
+уран-235
+уран-235
+uranium-235
+Uran-235
+
+уран-238
+уран-238
+uranium-238
+Uran-238
+
+проглотил нейтрон
+проковтнув нейтрон
+swallowed a neutron
+schluckte ein Neutron
+
+осколки
+уламки
+fragments
+Bruchstücke
+
+Делений
+Поділів
+Fissions
+Spaltungen
+
+Нейтронов летает
+Нейтронів літає
+Neutrons flying
+Neutronen unterwegs
+
+Сгорело урана-235
+Згоріло урану-235
+Uranium-235 burnt
+Verbranntes Uran-235
+
+k = 1: \text{ мощность постоянна}
+k = 1: \text{ потужність стала}
+k = 1: \text{ constant power}
+k = 1: \text{ konstante Leistung}
+
+В воде стоят трубки с ураном, между ними стержни, которые глотают нейтроны. Вытащи стержни – реакция пойдёт быстрее, опусти – остановится. Вода уносит тепло к турбине, а ещё замедляет нейтроны. Удержи мощность и не перегрей.
+У воді стоять трубки з ураном, між ними стрижні, які ковтають нейтрони. Витягни стрижні – реакція піде швидше, опусти – зупиниться. Вода забирає тепло до турбіни, а ще сповільнює нейтрони. Утримай потужність і не перегрій.
+Tubes with uranium stand in water, and between them rods that swallow neutrons. Pull the rods out, and the reaction goes faster, lower them, and it stops. Water carries heat to the turbine and also slows neutrons down. Hold the power and do not overheat it.
+Im Wasser stehen Rohre mit Uran, dazwischen Stäbe, die Neutronen schlucken. Zieh die Stäbe heraus, und die Reaktion wird schneller, senke sie, und sie stoppt. Das Wasser trägt Wärme zur Turbine und bremst auch die Neutronen. Halte die Leistung und überhitze nichts.
+
+Один реактор даёт свет миллиону квартир. Стержни висят на магнитах: пропал ток – они сами упадут и заглушат реакцию.
+Один реактор дає світло мільйону квартир. Стрижні висять на магнітах: зник струм – вони самі впадуть і заглушать реакцію.
+One reactor gives light to a million homes. The rods hang on magnets: if the current is gone, they fall by themselves and stop the reaction.
+Ein Reaktor gibt einer Million Wohnungen Licht. Die Stäbe hängen an Magneten: Fällt der Strom aus, fallen sie von selbst und stoppen die Reaktion.
+
+Заглушить
+Заглушити
+Shut down
+Abschalten
+
+Стержни внизу, нейтроны съедены, мощность падает почти до нуля.
+Стрижні внизу, нейтрони з’їдено, потужність падає майже до нуля.
+The rods are down, the neutrons are eaten, the power falls almost to zero.
+Die Stäbe sind unten, die Neutronen geschluckt, die Leistung sinkt fast auf null.
+
+Рабочий режим
+Робочий режим
+Normal operation
+Normalbetrieb
+
+Мощность держится сама: нагретая вода хуже замедляет, и реакция не разгоняется.
+Потужність тримається сама: нагріта вода гірше сповільнює, і реакція не розганяється.
+The power holds by itself: heated water slows neutrons down worse, and the reaction does not run away.
+Die Leistung hält sich von selbst: Erwärmtes Wasser bremst schlechter, und die Reaktion geht nicht durch.
+
+Насос встал
+Насос зупинився
+Pump stopped
+Pumpe steht
+
+Тепло некуда девать, вода закипает. Опусти стержни, пока не сработала защита!
+Тепло нікуди подіти, вода закипає. Опусти стрижні, поки не спрацював захист!
+There is nowhere to put the heat, the water begins to boil. Lower the rods before the protection trips!
+Die Wärme kann nirgends hin, das Wasser beginnt zu sieden. Senke die Stäbe, bevor der Schutz auslöst!
+
+Стержни опущены
+Стрижні опущені
+Rods lowered
+Stäbe abgesenkt
+
+Насос
+Насос
+Pump
+Pumpe
+
+ток
+струм
+current
+Strom
+
+{0} МВт
+{0} МВт
+{0} MW
+{0} MW
+
+мощность, МВт
+потужність, МВт
+power, MW
+Leistung, MW
+
+защита сработала
+захист спрацював
+protection tripped
+Schutz ausgelöst
+
+Тепловая мощность
+Теплова потужність
+Heat power
+Wärmeleistung
+
+МВт
+МВт
+MW
+MW
+
+Вода
+Вода
+Water
+Wasser
+
+разгоняется
+розганяється
+speeding up
+nimmt zu
+
+затухает
+згасає
+dying out
+lässt nach
+
+идёт ровно, k = 1
+іде рівно, k = 1
+steady, k = 1
+gleichmäßig, k = 1
+
+{}^2H + {}^3H \to {}^4He + n + 17{,}6\ \text{МэВ}
+{}^2H + {}^3H \to {}^4He + n + 17{,}6\ \text{МеВ}
+{}^2H + {}^3H \to {}^4He + n + 17.6\ \text{MeV}
+{}^2H + {}^3H \to {}^4He + n + 17{,}6\ \text{MeV}
+
+Ядра водорода отталкиваются, и слиться могут только на огромной скорости, то есть при температуре в сто миллионов градусов. Такую плазму не удержит никакая стенка, её держит магнитное поле. Нагрей её, сожми и дождись вспышек.
+Ядра водню відштовхуються, і злитися можуть тільки на величезній швидкості, тобто за температури в сто мільйонів градусів. Таку плазму не втримає жодна стінка, її тримає магнітне поле. Нагрій її, стисни і дочекайся спалахів.
+Hydrogen nuclei repel each other and can fuse only at huge speed, that is at a temperature of a hundred million degrees. No wall can hold such plasma, a magnetic field holds it. Heat it, squeeze it and wait for flashes.
+Wasserstoffkerne stoßen sich ab und können nur bei riesiger Geschwindigkeit verschmelzen, also bei hundert Millionen Grad. Solches Plasma hält keine Wand, es hält ein Magnetfeld. Erhitze es, presse es und warte auf Blitze.
+
+Так светит Солнце: каждую секунду оно теряет 4 миллиона тонн массы. На Земле это пробуют повторить в токамаках.
+Так світить Сонце: щосекунди воно втрачає 4 мільйони тонн маси. На Землі це пробують повторити в токамаках.
+This is how the Sun shines: every second it loses 4 million tons of mass. On the Earth people try to repeat this in tokamaks.
+So leuchtet die Sonne: Jede Sekunde verliert sie 4 Millionen Tonnen Masse. Auf der Erde versucht man das in Tokamaks zu wiederholen.
+
+Слишком холодно
+Надто холодно
+Too cold
+Zu kalt
+
+Десять миллионов градусов: ядра только отскакивают.
+Десять мільйонів градусів: ядра тільки відскакують.
+Ten million degrees: the nuclei only bounce off.
+Zehn Millionen Grad: Die Kerne prallen nur ab.
+
+Зажглось
+Запалилося
+Lit up
+Gezündet
+
+150 миллионов градусов, как в токамаке ИТЭР. Пошли вспышки синтеза.
+150 мільйонів градусів, як у токамаку ІТЕР. Пішли спалахи синтезу.
+150 million degrees, as in the ITER tokamak. Flashes of fusion have begun.
+150 Millionen Grad wie im Tokamak ITER. Die Fusion blitzt auf.
+
+Без поля
+Без поля
+Without a field
+Ohne Feld
+
+Плазма коснулась стенок и мгновенно остыла. Стенке, кстати, тоже плохо.
+Плазма торкнулася стінок і миттєво охолола. Стінці, до речі, теж погано.
+The plasma touched the walls and cooled at once. The wall, by the way, is not well either.
+Das Plasma berührte die Wände und kühlte sofort ab. Der Wand geht es übrigens auch schlecht.
+
+Температура
+Температура
+Temperature
+Temperatur
+
+млн °C
+млн °C
+million °C
+Mio. °C
+
+Плотность
+Густина
+Density
+Dichte
+
+Магнитное поле
+Магнітне поле
+Magnetic field
+Magnetfeld
+
+Нет
+Немає
+No
+Nein
+
+Есть
+Є
+Yes
+Ja
+
+{0} млн
+{0} млн
+{0} million
+{0} Mio.
+
+вспышек
+спалахів
+flashes
+Blitze
+
+слияний
+злиттів
+fusions
+Fusionen
+
+Плазма
+Плазма
+Plasma
+Plasma
+
+Получено энергии
+Отримано енергії
+Energy obtained
+Gewonnene Energie
+
+Удержание
+Утримання
+Confinement
+Einschluss
+
+магнитное поле
+магнітне поле
+magnetic field
+Magnetfeld
+
+нет, плазма гаснет о стенку
+немає, плазма гасне об стінку
+none, the plasma goes out at the wall
+keiner, das Plasma erlischt an der Wand

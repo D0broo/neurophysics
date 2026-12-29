@@ -1,0 +1,1918 @@
+# reflection/1 Geradlinigkeit des Lichts
+< Wir sehen Gegenstände, weil Licht von ihnen ins Auge fällt. Manche Körper leuchten selbst, wie Sonne und Lampe. Andere reflektieren nur fremdes Licht, wie Mond und Buch.
+In einem homogenen Medium läuft Licht geradeaus. Die Linie, längs der es sich ausbreitet, heißt Lichtstrahl.
+Deshalb entstehen hinter Gegenständen Schatten. Ist die Quelle klein, ist der Schatten scharf. Ist sie groß, liegt um ihn ein Halbschatten: Dorthin fällt nur Licht von einem Teil der Quelle.
+$ \frac{H}{h} = \frac{L}{l} | ähnliche Dreiecke: Die Höhen der Gegenstände verhalten sich wie die Längen ihrer Schatten
+Eine Sonnenfinsternis ist der Schatten des Mondes auf der Erde, eine Mondfinsternis der Schatten der Erde auf dem Mond.
+* Schatten und Halbschatten
+Ein punktförmiges Lämpchen gibt einen scharfen Schatten. Eine echte Lampe ist groß, und der Schatten hat einen weichen Rand. In den Halbschatten fällt nur Licht von einem Teil der Lampe: Je weiter vom Schatten, desto mehr Lampe sieht man und desto heller ist es.
+* Finsternisse
+Der Mond verdeckt die Sonne, und sein höchstens 270 km breiter Schatten fällt auf die Erde. Wer im Schatten ist, sieht eine totale Finsternis, wer im Halbschatten ist, eine partielle. Bei einer Mondfinsternis gerät der ganze Mond in den Erdschatten, daher sieht sie die halbe Erde zugleich.
+* Kamera mit Löchlein
+Stich mit einer Nadel ein Loch in eine Schachtel und ersetze die Rückwand durch Transparentpapier. Darauf erscheint die Straße auf dem Kopf. Jeder Strahl läuft gerade, und Licht vom Dach gelangt nach unten. So ist die Lochkamera gebaut, die Urgroßmutter des Fotoapparats.
+$ \frac{H}{h} = \frac{f}{d} | $H$ und $h$ sind die Höhen von Bild und Gegenstand; $f$ und $d$ die Abstände vom Loch zum Schirm und zum Gegenstand
+* Warum Strahlen einander nicht stören
+Zwei Scheinwerfer kreuzen sich, und jeder leuchtet weiter, als gäbe es den anderen nicht. Lichtbündel gehen unabhängig durcheinander hindurch. Sonst könnte man in einem Zimmer mit Licht von allen Seiten nichts erkennen.
+* Die Gerade als Werkzeug
+Ein Maurer blickt mit einem Auge an der Wand entlang, ein Vermesser richtet einen Laser aus, ein Schütze bringt Korn und Ziel zur Deckung. Alle vertrauen darauf, dass Licht geradeaus läuft.
+* Wenn sich die Gerade biegt
+In einem inhomogenen Medium krümmt sich ein Strahl. Über heißem Asphalt ist die Luft an der Straße dünner, und ein Strahl vom Himmel biegt sich nach oben. Wir sehen auf der Straße ein Stück Himmel, das wie eine Pfütze aussieht.
+* Grenzen des Modells
+Ein Strahl ist eine bequeme Linie. Macht man das Loch kleiner als einen Hundertstelmillimeter, läuft das Licht dahinter auseinander: Seine Welleneigenschaften zeigen sich, und die Strahlengeometrie versagt.
+! Ein Strahl ist eine Linie auf der Zeichnung und kein dünnes Bündel. Ein echtes Lichtbündel hat immer eine Breite.
+@ 7, 11 | 37
+& Schatten
+| \frac{H}{h} = \frac{L}{l} | die Höhen verhalten sich wie die Schattenlängen
+| \frac{H}{x + l} = \frac{h}{l} | Lampe in der Höhe $H$, ein Mensch der Größe $h$ in $x$ von ihr; $l$ ist die Schattenlänge
+& Lichtgeschwindigkeit
+| s = c t | $c = 3 \cdot 10^8\ \text{m}/\text{s}$
+| 1\ \text{Lj} \approx 9,46 \cdot 10^{15}\ \text{m} | Weg des Lichts in einem Jahr
+& Lochkamera
+| \frac{H}{h} = \frac{f}{d} | die Größen verhalten sich wie die Abstände zum Loch
+& Halbschatten
+| x = a \frac{l}{L} | Breite des Halbschattens; $a$ ist die Größe der Lampe, $L$ von der Lampe zum Gegenstand, $l$ vom Gegenstand zum Schirm
+~ Warum sind die Sonnenflecken unter einem Baum rund?
+: Die Lücken zwischen den Blättern haben beliebige Form, die Flecken am Boden aber sind rund. Jede kleine Lücke wirkt wie eine Lochkamera und zeichnet ein Bild der Sonne.
+: Bei einer partiellen Finsternis werden alle Flecken zu kleinen Sicheln.
+~ Warum verdeckt der Mond die Sonne fast genau?
+: Die Sonne ist etwa 400-mal größer als der Mond und etwa 400-mal weiter entfernt. Deshalb sehen sie am Himmel gleich groß aus.
+: Der Mond entfernt sich langsam von der Erde, etwa 4 cm im Jahr. In Hunderten Millionen Jahren wird es keine totalen Finsternisse mehr geben.
+? Ein 1 m hoher Stab wirft einen Schatten von 0,8 m, ein Baum zur selben Zeit einen von 12 m. Finde die Höhe des Baums.
+= 15 m
+> Die Sonnenstrahlen sind parallel, die Dreiecke ähnlich.
+> $H = \frac{1 \cdot 12}{0,8} = 15\ \text{m}$
+? Licht braucht von der Sonne zur Erde 500 s. Finde den Abstand in Millionen Kilometern. Die Lichtgeschwindigkeit ist 300 Tausend km/s.
+= 150 Mio. km
+> $s = 0,3 \cdot 500 = 150$ Millionen km: In einer Sekunde legt Licht 0,3 Millionen km zurück.
+? Ein Lämpchen hängt in 3 m Höhe. Ein 1,8 m großer Mensch steht 2 m vom Punkt darunter entfernt. Finde die Länge seines Schattens.
+= 3 m
+> Aus der Ähnlichkeit: $\frac{3}{2 + l} = \frac{1,8}{l}$, daraus $3l = 3,6 + 1,8l$.
+> $l = \frac{3,6}{3 - 1,8} = 3\ \text{m}$
+? Bei welcher Mondphase ist eine Sonnenfinsternis möglich?
++ Bei Neumond
+- Bei Vollmond
+- Bei jeder
+> Der Mond muss genau zwischen Sonne und Erde stehen, uns also die unbeleuchtete Seite zuwenden.
+? In einer Lochkamera steht der Schirm 20 cm vom Loch. Ein 6 m hoher Baum wächst 12 m von ihr entfernt. Finde die Bildhöhe in Zentimetern.
+= 10 cm
+> $H = \frac{6 \cdot 0,2}{12} = 0,1\ \text{m}$, also 10 cm.
+? Eine matte Lampenkugel mit 20 cm Durchmesser hängt 2 m von einem Buch, die Wand ist 0,5 m hinter dem Buch. Finde die Breite des Halbschattens an der Wand in Zentimetern.
+= 5 cm
+> Die Dreiecke sind ähnlich: $x = \frac{20 \cdot 0,5}{2} = 5\ \text{cm}$.
+
+# reflection/2 Lichtgeschwindigkeit
+< optics/reflection/1
+Während du blinzelst, könnte Licht mehrmals um die Erde laufen. Lange dachte man, es komme sofort an. Es zeigte sich, dass es eine Geschwindigkeit hat, nur eine riesige.
+$ c = 299 792 458\ \text{m}/\text{s} \approx 3 \cdot 10^8\ \text{m}/\text{s} | Lichtgeschwindigkeit im Vakuum
+Bis zum Mond braucht Licht etwas mehr als eine Sekunde, von der Sonne 8 Minuten 20 Sekunden. Je weiter wir blicken, desto tiefer schauen wir in die Vergangenheit.
+$ v = \frac{c}{n} | in einem durchsichtigen Stoff ist Licht langsamer; $n$ ist die Brechzahl
+* Galileis Versuch
+Zwei Menschen mit Laternen standen auf Hügeln. Der erste öffnete eine Klappe, der zweite antwortete mit seiner Laterne. Galilei maß nur die Schnelligkeit menschlicher Hände: Licht braucht für diesen Weg Hunderttausendstelsekunden.
+* Eine Uhr am Himmel
+1676 beobachtete Ole Rømer Io, einen Jupitermond. Er tritt alle 42,5 Stunden aus dem Schatten des Planeten. Entfernte sich die Erde aber von Jupiter, ging diese „Uhr“ nach. Rømer verstand: Das Licht ist einfach länger unterwegs.
+$ c = \frac{D}{\Delta t} | $D$ ist der Durchmesser der Erdbahn, 300 Mio. km; $\Delta t$ die größte Verspätung
+* Was Rømer herausbekam
+Rømer schätzte die Verspätung auf 22 Minuten und erhielt 227 Tausend km/s. In Wirklichkeit sind es etwa 16,7 Minuten. Das Wichtigste war aber getan: Die Lichtgeschwindigkeit ist endlich.
+* Fizeaus Zahnrad
+1849 schickte Fizeau einen Strahl zwischen den Zähnen eines Rads zu einem 8,6 km entfernten Spiegel. Dreht sich das Rad schnell, trifft der zurückkehrende Strahl auf einen Zahn, und das Licht erlischt. Aus der Drehzahl findet man die Flugzeit.
+$ c = 4 l N \nu | $l$ ist der Abstand zum Spiegel, $N$ die Zahl der Zähne, $\nu$ die Umdrehungen pro Sekunde bei der ersten Verdunklung
+* Foucaults Spiegel
+Léon Foucault ersetzte das Rad durch einen schnell drehenden Spiegel. Das Gerät passte in ein Zimmer, und man konnte Licht durch ein Rohr mit Wasser schicken. In Wasser war es langsamer, wie es die Wellentheorie verlangte.
+* Michelsons Vieleck
+Zwischen zwei Bergen in Kalifornien liegen 35 km. Ein Strahl wurde an einer Fläche eines drehenden Prismas reflektiert, flog hin und zurück und traf auf die Nachbarfläche. Der Fehler betrug nur wenige Kilometer pro Sekunde.
+* Die Geschwindigkeit, aus der der Meter gemacht ist
+Seit 1983 misst man die Lichtgeschwindigkeit nicht mehr. Man legte sie als genaue Zahl fest und bestimmt den Meter über sie: Er ist der Weg des Lichts in $\frac{1}{299792458}$ Sekunde.
+! Die Geschwindigkeit $3 \cdot 10^8$ m/s gilt nur im Vakuum und fast ebenso in Luft. In Wasser ist Licht 1,33-mal langsamer, in Diamant 2,42-mal.
+@ 167, 171 | 37
+& Geschwindigkeit
+| c = \frac{s}{t} | im Vakuum
+| v = \frac{c}{n} | in einem Stoff
+| t = \frac{2 l}{c} | das Signal erreichte das Ziel und kam zurück
+& Wie man gemessen hat
+| c = \frac{D}{\Delta t} | Rømer: Durchmesser der Erdbahn und Verspätung
+| c = 4 l N \nu | Fizeau: erste Verdunklung
+| c = 2 l N \nu | Michelson: Prisma mit $N$ Flächen, das Licht traf die nächste Fläche
+& Große Entfernungen
+| 1\ \text{Lj} \approx 9,46 \cdot 10^{15}\ \text{m} | Weg des Lichts in einem Jahr
+| 1\ \text{AE} = 1,5 \cdot 10^{11}\ \text{m} \approx 500\ \text{Lichtsekunden} | von der Erde zur Sonne
+~ Sehen wir die Sterne so, wie sie jetzt sind?
+: Nein. Vom nächsten Stern nach der Sonne braucht Licht 4,2 Jahre. Von der Andromedagalaxie 2,5 Millionen Jahre.
+: Explodierte gestern ein Stern in 600 Lichtjahren Entfernung, sehen die Menschen das in 600 Jahren.
+~ Wie bestimmte man genau die Entfernung zum Mond?
+: Astronauten ließen Reflektoren auf dem Mond. Ein Laserimpuls fliegt in 2,56 s hin und zurück, und der Abstand ist $\frac{3 \cdot 10^8 \cdot 2,56}{2} \approx 3,84 \cdot 10^8\ \text{m}$.
+: Die Zeit misst man auf Milliardstelsekunden genau, daher kennt man den Abstand auf Zentimeter.
+? Ein Lasersignal wurde zu einem Satelliten geschickt und kam nach 0,12 s zurück. Finde den Abstand zum Satelliten in Tausend Kilometern.
+= 18 Tsd. km
+> Hin und zurück: $3 \cdot 10^8 \cdot 0,12 = 3,6 \cdot 10^7\ \text{m}$.
+> Eine Richtung ist die Hälfte: $\frac{36}{2} = 18$ Tausend km.
+? Die Verspätung von Io ist in Wirklichkeit etwa 1000 s, der Durchmesser der Erdbahn 300 Mio. km. Wie groß wird die Lichtgeschwindigkeit in Tausend km/s?
+= 300 Tsd. km/s
+> $c = \frac{300000}{1000} = 300$ Tausend km/s.
+? In wie vielen Mikrosekunden legt Licht 6 km in einer Glasfaser mit der Brechzahl 1,5 zurück?
+= 30 μs
+> $v = \frac{3 \cdot 10^8}{1,5} = 2 \cdot 10^8\ \text{m}/\text{s}$
+> $t = \frac{6000}{2 \cdot 10^8} = 3 \cdot 10^{-5}\ \text{s}$
+? Warum konnte Galilei die Lichtgeschwindigkeit nicht messen?
++ Die Flugzeit des Lichts war viel kleiner als die menschliche Reaktionszeit
+- Das Licht einer Laterne ist zu schwach
+- Auf den Hügeln störte der Wind
+> Für einige Kilometer braucht Licht eine Hunderttausendstelsekunde, ein Mensch reagiert in Zehnteln.
+? Im Versuch hat das Rad 720 Zähne, der Spiegel ist 8,6 km entfernt, das Licht verschwand zuerst bei 12 Umdrehungen pro Sekunde. Finde die Lichtgeschwindigkeit in Einheiten von $10^8$ m/s. Runde auf Hundertstel.
+= 2,97
+> $c = 4 \cdot 8600 \cdot 720 \cdot 12 = 2,97 \cdot 10^8\ \text{m}/\text{s}$
+? Ein Strahl wird an einem achtseitigen Prisma reflektiert, fliegt zu einem 35 km entfernten Spiegel und trifft auf die Nachbarfläche. Wie viele Umdrehungen pro Sekunde macht das Prisma? Lichtgeschwindigkeit $3 \cdot 10^8$ m/s, runde auf Ganze.
+= 536
+> Flugzeit: $t = \frac{2 \cdot 35000}{3 \cdot 10^8} = 2,333 \cdot 10^{-4}\ \text{s}$.
+> In dieser Zeit machte das Prisma $\frac{1}{8}$ Umdrehung: $\nu = \frac{1}{8 \cdot 2,333 \cdot 10^{-4}} = 536$.
+
+# reflection/3 Beleuchtungsstärke
+< optics/reflection/1
+Die Lampe ist dieselbe, aber mal liest man unter ihr bequem, mal ist es zu dunkel. Alles hängt davon ab, wie viel Licht auf jeden Quadratmeter der Seite fällt. Das ist die Beleuchtungsstärke.
+$ E = \frac{\Phi}{S} | Beleuchtungsstärke, lx; $\Phi$ ist der Lichtstrom, lm; $S$ die Fläche, m²
+Der Lichtstrom zeigt, wie viel Licht eine Quelle insgesamt gibt, bewertet mit dem Auge. Die Lichtstärke zeigt, wie stark dieser Strom in einer Richtung gebündelt ist.
+$ E = \frac{I \cos \varphi}{r^2} | von einer kleinen Lampe; $I$ ist die Lichtstärke, cd; $r$ der Abstand; $\varphi$ der Einfallswinkel
+* Das Auge ist kein Wattmeter
+Das Auge sieht gelbgrünes Licht der Wellenlänge 555 nm am besten. Rotes und violettes gleicher Leistung wirken matter, Infrarot sieht man gar nicht. Deshalb misst man Licht nicht in Watt, sondern in Lumen.
+$ \Phi = 683 K P | $P$ ist die Strahlungsleistung, W; $K$ die Augenempfindlichkeit: 1 bei 555 nm, sonst kleiner
+* Warum man Glühlampen wegwirft
+Pro Watt gibt eine solche Lampe etwa 12 Lumen, der Rest ist Wärme. Eine LED-Lampe gibt 110–130. Es ist gleich viel Licht, aber zehnmal weniger Strom. Die Grenze einer idealen Quelle ist 683 Lumen pro Watt.
+* Raumwinkel
+Der Strahl einer Taschenlampe bildet einen Kegel. Seine Weite misst man als Raumwinkel in Steradiant: Die Fläche des Flecks auf einer Kugel teilt man durch das Quadrat des Radius. Die ganze Kugel hat $4\pi$, etwa 12,6 Steradiant.
+* Wozu eine Taschenlampe einen Spiegel hat
+Ein Lämpchen leuchtet nach allen Seiten. Ein Hohlspiegel bündelt denselben Lichtstrom in einen schmalen Kegel. Es gibt nicht mehr Licht, aber die Lichtstärke wuchs auf das Hundertfache und mehr.
+* Abstandsgesetz
+Geh doppelt so weit von der Lampe weg, und dasselbe Licht verteilt sich auf die vierfache Fläche. Die Beleuchtungsstärke sinkt auf ein Viertel. Dieses Gesetz fand Kepler schon 1604.
+* Kosinusgesetz
+Neige die Seite, und der Lichtfleck darauf wird länger. Aus demselben Grund wärmt die Sonne morgens und im Winter schwach: Die Strahlen fallen schräg ein und verteilen sich auf eine große Fläche.
+* Wie viel Licht man braucht
+Direktes Sonnenlicht 100 000 lx, ein trüber Tag ab 3000, ein Tisch mit Lampe 300, Vollmond 0,3. Das Auge kommt mit alledem zurecht, obwohl sich die Beleuchtungsstärke um das Hunderttausendfache unterscheidet.
+! Das Abstandsgesetz gilt für kleine Quellen. Nahe einem großen Fenster oder einer langen Lampe sinkt die Beleuchtungsstärke langsamer.
+@ 147, 160, 163
+& Quelle
+| \Phi = 683 K P | Lichtstrom einfarbigen Lichts; $K$ ist die Augenempfindlichkeit
+| I = \frac{\Phi}{\Omega} | Lichtstärke, cd; $\Omega$ ist der Raumwinkel, sr
+| I = \frac{\Phi}{4 \pi} | die Lampe leuchtet nach allen Seiten gleich
+| \eta = \frac{\Phi}{P} | Lichtausbeute, lm/W
+& Beleuchtungsstärke
+| E = \frac{\Phi}{S} | Lichtstrom pro Fläche, lx
+| E = \frac{I}{r^2} | die Strahlen fallen senkrecht ein
+| E = \frac{I \cos \varphi}{r^2} | die Strahlen fallen unter dem Winkel $\varphi$ zum Lot ein
+| E = E_1 + E_2 + \ldots | mehrere Lampen
+& Lampe über dem Tisch
+| E = \frac{I h}{(h^2 + x^2)^{3/2}} | $h$ ist die Höhe der Lampe, $x$ der Abstand vom Punkt darunter
+& Raumwinkel
+| \Omega = \frac{S}{r^2} | $S$ ist ein Stück einer Kugelfläche vom Radius $r$
+| \Omega_{\text{ges}} = 4 \pi | ganze Kugel
+~ Warum ist es auf dem Neptun dunkel?
+: Er ist 30-mal weiter von der Sonne entfernt als die Erde. Ein Quadratmeter bekommt dort $30^2 = 900$-mal weniger Licht.
+: Aber auch das sind 110 lx, wie in einem Schulflur. Lesen könnte man dort.
+~ Wo hängt man eine Lampe über einem runden Tisch auf?
+: Hängt sie tief, ist die Mitte hell, und die Ränder bekommen schräge Strahlen. Hoch ist es gleichmäßig, aber dunkel. Für den Rand eines Tischs vom Radius $x$ ist die Höhe $h = \frac{x}{\sqrt{2}}$ am besten.
+: Bei einem Tisch mit 1 m Radius sind das 0,7 m über der Platte.
+? Eine Lampe mit der Lichtstärke 200 cd hängt 2 m hoch genau über einem Buch. Finde die Beleuchtungsstärke des Buchs.
+= 50 lx
+> $E = \frac{I}{r^2} = \frac{200}{2^2} = 50\ \text{lx}$
+? Auf einen Tisch von 1,5 m² fällt gleichmäßig ein Lichtstrom von 450 lm. Finde die Beleuchtungsstärke.
+= 300 lx
+> $E = \frac{450}{1,5} = 300\ \text{lx}$
+? Eine LED-Lampe mit 10 W gibt 1200 lm. Finde ihre Lichtausbeute.
+= 120 lm/W
+> $\eta = \frac{1200}{10} = 120\ \text{lm}/\text{W}$
+? Der Abstand von der Lampe zur Wand wurde verdreifacht. Was geschah mit der Beleuchtungsstärke?
++ Sie sank auf ein Neuntel
+- Sie sank auf ein Drittel
+- Sie blieb gleich
+> Derselbe Lichtstrom verteilt sich auf eine $3^2 = 9$-mal größere Fläche.
+? Sonnenstrahlen geben bei senkrechtem Einfall 80 000 lx. Wie groß ist die Beleuchtungsstärke, wenn sie unter 60° zum Lot einfallen? Gib die Antwort in Tausend Lux an.
+= 40 Tsd. lx
+> $E = 80 \cdot \cos 60^\circ = 80 \cdot 0,5 = 40$ Tausend lx.
+? Eine Lampe mit 125 cd hängt in 3 m Höhe. Finde die Beleuchtungsstärke des Bodens 4 m vom Punkt unter der Lampe.
+= 3 lx
+> Abstand zum Punkt: $r = \sqrt{3^2 + 4^2} = 5\ \text{m}$, Kosinus des Einfallswinkels $\frac{3}{5} = 0,6$.
+> $E = \frac{125 \cdot 0,6}{5^2} = 3\ \text{lx}$
+
+# reflection/4 Reflexionsgesetz
+< optics/reflection/1
+Fällt Licht auf die Grenze zweier Medien, kehrt ein Teil zurück. Die Winkel misst man vom Lot auf die Fläche im Einfallspunkt.
+$ \alpha = \beta | der Einfallswinkel ist gleich dem Reflexionswinkel
+Einfallender Strahl, reflektierter Strahl und Lot liegen in einer Ebene. Der Strahlengang ist umkehrbar: Licht kann denselben Weg zurücklaufen.
+An einer glatten Fläche werden parallele Strahlen parallel reflektiert, das ist spiegelnde Reflexion. An einer rauen gehen sie nach allen Seiten, das ist diffuse Reflexion. Dank ihr sehen wir Gegenstände von jeder Seite.
+* Einfallsebene
+Gleiche Winkel genügen nicht. Einfallender Strahl, reflektierter Strahl und Lot müssen in einer Ebene liegen. Sonst könnte der Strahl unter demselben Winkel zur Seite gehen.
+* Warum die Winkel gleich sind
+Von allen Wegen von der Lampe über den Spiegel zum Auge wählt Licht den mit der kürzesten Zeit. Das ist die Regel von Fermat. Prüft man alle Punkte des Spiegels, ergibt sich der kürzeste Weg gerade bei gleichen Winkeln.
+* Spiegel und Papier
+Ein Blatt wirkt glatt, unter dem Mikroskop aber gleicht es einem Gebirge. An jedem Hang gilt das Reflexionsgesetz, nur zeigen die Hänge in verschiedene Richtungen. Deshalb sieht man Papier von überall, den Lichtfleck eines Spiegels aber nur von einer Stelle.
+* Wann eine Fläche glatt ist
+Alles entscheidet die Wellenlänge. Sind die Unebenheiten viel kleiner, spiegelt die Fläche. Ein Drahtnetz ist für Licht voller Löcher, für Radiowellen aber ein ausgezeichneter Spiegel.
+* Der Rückweg
+Siehst du im Spiegel jemandes Augen, sieht dieser Mensch deine. Ein Strahl kann denselben Weg zurücklaufen.
+* Eine Ecke, die Licht zurückwirft
+Zwei Spiegel im rechten Winkel schicken einen Strahl genau zurück, egal wie er kam. Drei solche Spiegel wirken in allen Richtungen. Daraus bestehen Fahrradrückstrahler und die Reflektoren auf dem Mond.
+* Periskop
+Zwei Spiegel unter 45° übereinander drehen den Strahl zweimal um 90°. Man kann über einen Zaun oder aus einem U-Boot schauen und dabei unten bleiben.
+! Der Einfallswinkel ist der Winkel zwischen Strahl und Lot und nicht zwischen Strahl und Spiegel.
+@ 16 | 37
+& Winkel
+| \beta = \alpha | Reflexions- und Einfallswinkel, vom Lot gemessen
+| \alpha = 90° - \varphi | $\varphi$ ist der Winkel zwischen Strahl und Spiegel
+| \delta = 2 \alpha | Winkel zwischen einfallendem und reflektiertem Strahl
+& Drehung des Spiegels
+| \Delta \delta = 2 \Delta \varphi | der Spiegel wurde um $\Delta \varphi$ gedreht, der Strahl drehte sich doppelt so weit
+& Zwei Spiegel
+| \delta = 2 \varphi | Drehung des Strahls nach zwei Reflexionen; $\varphi$ ist der Winkel zwischen den Spiegeln
+| \varphi = 90°: \quad \delta = 180° | der Strahl kehrt zurück
+~ Wie schickt man Sonnenlicht in einen Brunnen?
+: Die Strahlen fallen unter 50° zum Horizont ein und sollen senkrecht nach unten gehen. Der Winkel zwischen einfallendem und reflektiertem Strahl ist $90 + 50 = 140$ Grad.
+: Das Lot auf den Spiegel halbiert ihn, je 70°. Also steht der Spiegel selbst unter 70° zum Horizont.
+~ Warum sieht man abends im dunklen Fenster das Zimmer?
+: Glas reflektiert immer etwa 8 % des Lichts. Tagsüber kommt von der Straße Hunderte Male mehr, und die Spiegelung geht unter.
+: Abends ist es draußen dunkel, und die schwache Spiegelung des Zimmers ist das Einzige, was man sieht.
+? Der Winkel zwischen Strahl und Spiegel ist 35°. Finde den Winkel zwischen einfallendem und reflektiertem Strahl.
+= 110 °
+> Einfallswinkel: $90 - 35 = 55$ Grad.
+> Der Winkel zwischen den Strahlen ist doppelt so groß: $2 \cdot 55 = 110$ Grad.
+? Der Winkel zwischen einfallendem und reflektiertem Strahl ist 80°. Finde den Einfallswinkel.
+= 40 °
+> $\frac{80}{2} = 40$ Grad.
+? Ein Spiegel wurde um 10° gedreht. Um welchen Winkel drehte sich der reflektierte Strahl?
+= 20 °
+> Einfalls- und Reflexionswinkel änderten sich je um 10°: $2 \cdot 10 = 20$ Grad.
+? Warum beleuchten Scheinwerfer nachts eine nasse Straße schlechter?
++ Wasser reflektiert das Licht nach vorn und nicht zum Fahrer
+- Wasser schluckt das ganze Licht
+- Feuchtigkeit schwächt die Scheinwerfer
+> Eine nasse Straße gleicht einem Spiegel. Das Licht geht nach vorn, und wenig kehrt zum Fahrer zurück.
+? Ein Strahl fällt auf einen Spiegel, der Winkel zwischen beiden ist 25°. Ein zweiter Spiegel steht im rechten Winkel zum ersten. Um wie viel Grad dreht sich der Strahl nach zwei Reflexionen?
+= 180 °
+> Die Drehung ist doppelt so groß wie der Winkel zwischen den Spiegeln: $2 \cdot 90 = 180$ Grad, bei jedem Einfallswinkel.
+? Das Spiegelchen eines Galvanometers drehte sich um 2°, die Skala ist 1 m entfernt. Um wie viele Zentimeter verschob sich der Lichtfleck? Der Tangens von 4° ist 0,07.
+= 7 cm
+> Der Strahl drehte sich doppelt so weit, um 4 Grad.
+> $x = 100 \cdot 0,07 = 7\ \text{cm}$
+
+# reflection/5 Ebener Spiegel
+Das Bild in einem ebenen Spiegel liegt so weit hinter ihm, wie der Gegenstand vor ihm steht. Bild und Gegenstand sind gleich groß.
+$ d = f | $d$ ist der Abstand vom Gegenstand zum Spiegel; $f$ vom Spiegel zum Bild
+Das Bild ist virtuell: Die Strahlen schneiden sich dort nicht wirklich, das Auge verlängert sie nur in Gedanken nach hinten. Auf einem Schirm kann man es nicht auffangen.
+Um das Bild eines Punkts zu zeichnen, fälle das Lot auf den Spiegel und trage dahinter denselben Abstand ab.
+$ h_{\text{Spiegel}} = \frac{H}{2} | diese Höhe genügt, um sich ganz zu sehen
+* Wie man ein Bild konstruiert
+Fälle vom Punkt das Lot auf den Spiegel und verlängere es ebenso weit. Ist der Spiegel kurz und trifft ihn das Lot nicht, verlängere die Linie des Spiegels. Für einen Pfeil genügen zwei Punkte, Anfang und Ende.
+* Warum das Bild virtuell ist
+Hinter dem Spiegel ist kein Licht. Die reflektierten Strahlen laufen auseinander, und das Gehirn verlängert sie zurück bis zu dem Punkt, an dem sie sich träfen. Dort „sieht“ es den Gegenstand.
+* Der Spiegel als Fenster
+Stell dir den Spiegelrahmen als Fenster in ein anderes Zimmer vor. Je näher du kommst, desto mehr davon siehst du. Der Bereich, aus dem man einen Punkt sieht, wird von den Strahlen durch die Spiegelränder begrenzt.
+* Die rechte Hand wird zur linken
+Dein Spiegelbild hebt die andere Hand. So wirkt Spiegelsymmetrie. Deshalb steht „Ambulanz“ auf der Motorhaube spiegelverkehrt: Im Rückspiegel liest man es richtig.
+* Ganzkörperspiegel
+Um dich ganz zu sehen, genügt ein Spiegel von halber Körpergröße. Gehst du weiter weg, ändert sich nichts: Du und dein Bild entfernen sich gleich weit.
+* Zwei Spiegel im Winkel
+Jeder Spiegel reflektiert den Gegenstand und auch das Bild im anderen Spiegel. Bei rechtem Winkel gibt es drei Bilder, bei 60° fünf. Darauf beruht das Kaleidoskop.
+* Spiegel einander gegenüber
+Stell dich zwischen zwei parallele Spiegel, und ein langer Gang erscheint. Bei jeder Reflexion geht etwas Licht verloren, daher sind ferne Kopien dunkler und etwas grünlicher: Spiegelglas ist leicht gefärbt.
+! Ein Spiegel vertauscht nicht links und rechts, sondern vorn und hinten. Deshalb bleibt die gehobene rechte Hand auf derselben Seite.
+@ 19, 23 | 37
+& Bild
+| f = d | das Bild liegt im gleichen Abstand hinter dem Spiegel
+| H = h | die Größen sind gleich
+| L = 2 d | vom Gegenstand zu seinem Bild
+& Bewegung
+| v_{\text{Bild}} = 2 v | der Gegenstand geht mit $v$ auf den Spiegel zu, das Bild nähert sich ihm
+& Zwei Spiegel
+| N = \frac{360°}{\alpha} - 1 | Zahl der Bilder, wenn $\frac{360°}{\alpha}$ eine gerade Zahl ist
+& Spiegel einander gegenüber
+| L_1 = 2 a, \quad L_2 = 2 b | bis zu den ersten Bildern; $a$ und $b$ sind die Abstände zu den Spiegeln
+| L = 2 (a + b) | Schritt, mit dem sich das Bild wiederholt
+~ Warum wirkt das Foto eines anderen gewohnt, das eigene aber nicht?
+: Dich selbst siehst du täglich im Spiegel, also mit vertauschten Seiten. Gesichter sind nicht ganz symmetrisch.
+: Auf dem Foto ist alles an seinem Platz, und das Gehirn bemerkt den Unterschied. Freunde sehen ihn nicht: Sie sind gerade diese Ansicht gewohnt.
+~ Kann man sein Spiegelbild scharf fotografieren?
+: Scharfstellen muss man nicht auf das Glas, sondern auf das Bild dahinter. Stehst du 1,5 m vom Spiegel, stelle auf 3 m.
+: Stellst du auf den Spiegel selbst scharf, wird der Staub auf dem Glas scharf und du verschwommen.
+? Ein Mensch steht 2 m vor einem Spiegel und geht 0,5 m näher. Wie groß ist dann der Abstand zwischen ihm und seinem Bild?
+= 3 m
+> Bis zum Spiegel bleiben $2 - 0,5 = 1,5\ \text{m}$.
+> Das Bild liegt ebenso weit hinter dem Spiegel: $1,5 \cdot 2 = 3\ \text{m}$.
+? Ein Mensch ist 180 cm groß. Wie hoch muss ein Spiegel mindestens sein, um ihn ganz zu zeigen?
+= 90 cm
+> $h = \frac{180}{2} = 90\ \text{cm}$
+? Ein Kind läuft mit 2 m/s auf einen Spiegel zu. Mit welcher Geschwindigkeit nähern sich Kind und Bild?
+= 4 m/s
+> Das Bild kommt mit derselben Geschwindigkeit entgegen: $2 + 2 = 4\ \text{m}/\text{s}$.
+? Welches Bild gibt ein ebener Spiegel?
++ Virtuell, aufrecht, gleich groß
+- Reell, aufrecht, gleich groß
+- Virtuell, umgekehrt, verkleinert
+> Die Strahlen schneiden sich hinter dem Spiegel nicht, daher ist das Bild virtuell. Es ist weder umgekehrt noch vergrößert.
+? Der Winkel zwischen zwei Spiegeln ist 45°. Wie viele Bilder eines Gegenstands dazwischen kann man sehen?
+= 7
+> $\frac{360}{45} - 1 = 7$
+? Ein Mädchen steht zwischen zwei parallelen Spiegeln: 1 m vom vorderen und 2 m vom hinteren. Wie weit ist das zweite Bild im vorderen Spiegel von ihm entfernt?
+= 6 m
+> Das zweite Bild ist die Spiegelung seiner Kopie aus dem hinteren Spiegel. Die Kopie steht 2 m dahinter, also $2 + 2 + 1 = 5\ \text{m}$ vom vorderen Spiegel.
+> Das Bild liegt 5 m hinter dem vorderen Spiegel, vom Mädchen sind es $5 + 1 = 6\ \text{m}$.
+
+# reflection/6 Sphärische Spiegel
+< optics/reflection/4
+Ein Hohlspiegel sammelt parallele Strahlen in einem Punkt, dem Brennpunkt. Ein Wölbspiegel zerstreut sie, sein Brennpunkt ist virtuell.
+$ F = \frac{R}{2} | die Brennweite ist gleich dem halben Kugelradius
+$ \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | $d$ ist der Abstand zum Gegenstand; $f$ zum Bild
+Steht der Gegenstand außerhalb der Brennweite, gibt ein Hohlspiegel ein reelles umgekehrtes Bild. Steht er näher, ist es virtuell, aufrecht und vergrößert, wie im Kosmetikspiegel.
+Ein Wölbspiegel verkleinert immer, zeigt dafür aber einen weiten Bereich. Deshalb stellt man ihn an Kreuzungen auf.
+* Zwei Arten von Spiegeln
+Nimm einen glänzenden Löffel. Die Innenseite ist ein Hohlspiegel, die Außenseite ein Wölbspiegel. Im ersten stehst du auf dem Kopf, wenn du den Löffel weit weg hältst, im zweiten bist du immer aufrecht und klein.
+* Warum der Brennpunkt beim halben Radius liegt
+Das Lot auf eine Kugelfläche ist in jedem Punkt der Radius. Ein achsenparalleler Strahl wird unter demselben Winkel zum Radius reflektiert. Es entsteht ein gleichschenkliges Dreieck, und der reflektierte Strahl schneidet die Achse genau in der Mitte zwischen Spiegel und Mittelpunkt.
+* Drei bequeme Strahlen
+Ein achsenparalleler Strahl geht nach der Reflexion durch den Brennpunkt. Ein Strahl durch den Brennpunkt verlässt den Spiegel achsenparallel. Ein Strahl durch den Kugelmittelpunkt kehrt auf seinem Weg zurück. Zwei davon genügen für die Konstruktion.
+* Fünf Fälle
+Gegenstand hinter dem Mittelpunkt: Das Bild ist verkleinert. Im Mittelpunkt: gleich groß. Zwischen Mittelpunkt und Brennpunkt: vergrößert. Alle drei sind umgekehrt. Im Brennpunkt gibt es kein Bild, und näher ist es virtuell, aufrecht und groß.
+* Scheinwerfer
+Setze eine Lampe in den Brennpunkt, und das Licht geht als fast paralleles Bündel hinaus. Beim Abblendlicht verschiebt man die Lampe etwas, damit sich das Bündel zur Straße neigt.
+* Parabel statt Kugel
+Die Ränder einer großen Kugelfläche sammeln die Strahlen näher als die Mitte, und der Punkt verschwimmt. Ein Parabolspiegel führt alle parallelen Strahlen genau in den Brennpunkt. So baut man Teleskope und Satellitenschüsseln.
+* Sonnenofen
+In Odeillo in Frankreich sammelt ein Hohlspiegel, so hoch wie ein großes Haus, Sonnenlicht in einem topfgroßen Fleck. Dort schmilzt man Metalle bei 3500 °C ohne Kohle und Strom.
+! Beim Wölbspiegel nimmt man die Brennweite mit Minuszeichen. Ein negatives $f$ bedeutet ein virtuelles Bild.
+@ 93, 97, 100 | 37
+& Brennpunkt
+| F = \frac{R}{2} | Hohlspiegel
+| F = -\frac{R}{2} | Wölbspiegel, der Brennpunkt ist virtuell
+& Bild
+| \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | virtuelles Bild: $f < 0$
+| f = \frac{d F}{d - F} | Bildabstand
+| \Gamma = \frac{|f|}{d} | Vergrößerung
+& Über den Radius
+| \frac{2}{R} = \frac{1}{d} + \frac{1}{f} | Hohlspiegel
+| d = R: \quad f = R | der Gegenstand steht im Kugelmittelpunkt, Vergrößerung 1
+& Was ein Hohlspiegel ergibt
+| d > 2F | reell, umgekehrt, verkleinert
+| F < d < 2F | reell, umgekehrt, vergrößert
+| d < F | virtuell, aufrecht, vergrößert
+~ Warum steht auf Autospiegeln „Objekte sind näher, als sie erscheinen“?
+: Der rechte Spiegel ist leicht gewölbt. Er erfasst mehr Straße, verkleinert aber alles.
+: Das Gehirn schätzt die Entfernung nach der Größe: Ein kleines Auto wirkt fern. In Wirklichkeit ist es schon nah.
+~ Wie ist ein Spiegelteleskop gebaut?
+: Ein großer Hohlspiegel sammelt das Licht eines Sterns im Brennpunkt, und ein kleiner lenkt es zum Auge oder zur Kamera.
+: Ein Spiegel macht keine Farbränder, und man kann ihn auf der ganzen Fläche von unten stützen. Deshalb sind die größten Teleskope der Welt Spiegelteleskope.
+? Ein Gegenstand steht 30 cm vor einem Hohlspiegel mit 40 cm Radius. In welchem Abstand ist das Bild?
+= 60 cm
+> $F = \frac{40}{2} = 20\ \text{cm}$
+> $f = \frac{dF}{d - F} = \frac{30 \cdot 20}{30 - 20} = 60\ \text{cm}$
+? Finde die Brennweite eines Spiegels mit 1,2 m Radius.
+= 0,6 m
+> $F = \frac{1,2}{2} = 0,6\ \text{m}$
+? Wie weit muss eine Lampe von einem Hohlspiegel mit 15 cm Brennweite stehen, damit ein paralleles Bündel entsteht? Gib die Antwort in Zentimetern an.
+= 15 cm
+> Der Strahlengang ist umkehrbar: Die Lampe kommt in den Brennpunkt, also in 15 cm Abstand.
+? Welchen Spiegel stellt man an einer gefährlichen Kurve auf?
++ Einen Wölbspiegel
+- Einen Hohlspiegel
+- Einen ebenen
+> Er verkleinert die Gegenstände, zeigt aber viel mehr von der Straße.
+? Ein Kosmetikspiegel hat 30 cm Brennweite. Das Gesicht ist 20 cm entfernt. Wievielmal ist das Bild vergrößert?
+= 3
+> $f = \frac{20 \cdot 30}{20 - 30} = -60\ \text{cm}$, das Bild ist virtuell.
+> $\Gamma = \frac{60}{20} = 3$
+? Ein Wölbspiegel hat 2 m Radius. Ein Auto ist 4 m entfernt. Wie weit hinter dem Spiegel liegt sein Bild? Gib die Antwort in Zentimetern an.
+= 80 cm
+> $F = -\frac{2}{2} = -1\ \text{m}$
+> $f = \frac{4 \cdot (-1)}{4 + 1} = -0,8\ \text{m}$. Das Minus heißt: Das Bild liegt 80 cm hinter dem Spiegel.
+
+# refraction/1 Brechungsgesetz
+< optics/reflection/4
+An der Grenze zweier durchsichtiger Medien ändert ein Strahl die Richtung. Der Grund ist die verschiedene Lichtgeschwindigkeit in ihnen.
+$ n_1 \sin \alpha = n_2 \sin \gamma | $\alpha$ ist der Einfallswinkel; $\gamma$ der Brechungswinkel; $n$ sind die Brechzahlen
+Beim Eintritt in ein dichteres Medium, etwa aus Luft in Wasser, wird ein Strahl zum Lot hin gebrochen. Beim Austritt wird er vom Lot weg gebrochen.
+Deshalb wirkt ein Löffel im Glas geknickt und der Beckenboden näher, als er ist.
+$ h' \approx \frac{h}{n} | scheinbare Tiefe beim Blick von oben
+* Warum ein Strahl gebrochen wird
+Stell dir einen Karren vor, der schräg vom Asphalt auf Sand rollt. Ein Rad sinkt schon ein, das andere rollt noch, und der Karren dreht sich. Ebenso dreht sich eine Wellenfront, wenn ihr Rand zuerst in ein Medium kommt, in dem Licht langsamer ist.
+* Der schnellste Weg
+Ein Rettungsschwimmer läuft auf Sand schneller, als er schwimmt. Deshalb wählt er zum Ertrinkenden keine Gerade, sondern eine geknickte Linie: mehr am Ufer, weniger im Wasser. Licht „handelt“ ebenso, von allen Wegen nimmt es den schnellsten. Aus dieser Regel von Fermat folgt das Brechungsgesetz.
+* Reflexion ist immer dabei
+An der Grenze teilt sich Licht: Ein Teil wird gebrochen, ein Teil reflektiert. Bei senkrechtem Einfall reflektiert Glas etwa 4 %, bei streifendem fast alles. Deshalb ist das Seewasser zu deinen Füßen klar und glänzt in der Ferne.
+* Der Rückweg
+Schicke einen Strahl auf dem gebrochenen Weg zurück, und er kommt genau auf dem ersten heraus. Deshalb kann man eine Aufgabe „aus Wasser in Luft“ wie „aus Luft in Wasser“ lösen.
+* Der geknickte Löffel
+Licht von der Löffelspitze tritt aus dem Wasser und wird gebrochen. Das Auge weiß das nicht und verlängert den Strahl gerade. Die Spitze wirkt höher und der Löffel an der Oberfläche geknickt.
+* Wer das Gesetz entdeckte
+Ptolemäus stellte schon im zweiten Jahrhundert Winkeltabellen auf, fand aber die Regel nicht. Willebrord Snellius leitete sie 1621 her, und Descartes druckte sie als Erster in der üblichen Form mit Sinus.
+* Viele Schichten
+Geht Licht durch einen Stapel Platten, ist das Produkt $n \sin \alpha$ in jeder gleich. Deshalb hängt der letzte Winkel nicht davon ab, was in der Mitte war. So berechnet man den Strahlenweg in der Atmosphäre.
+! Fällt ein Strahl senkrecht auf die Grenze, ändert er seine Richtung nicht. Seine Geschwindigkeit ändert sich trotzdem.
+@ 24, 28 | 37
+& Snelliussches Gesetz
+| \frac{\sin \alpha}{\sin \gamma} = \frac{n_2}{n_1} | $\alpha$ im ersten Medium, $\gamma$ im zweiten
+| \frac{\sin \alpha}{\sin \gamma} = \frac{v_1}{v_2} | dasselbe über die Lichtgeschwindigkeiten
+| \sin \gamma = \frac{\sin \alpha}{n} | Licht tritt aus Luft ein
+& Scheinbare Tiefe
+| h' \approx \frac{h}{n} | Blick von oben
+& Mehrere Schichten
+| n_1 \sin \alpha_1 = n_2 \sin \alpha_2 = n_3 \sin \alpha_3 | die Grenzen sind parallel
+& Reflektierter und gebrochener Strahl
+| \delta = 180° - \alpha - \gamma | Winkel zwischen ihnen
+~ Warum dauert ein Sonnenuntergang länger, als er sollte?
+: Unten ist die Luft dichter, und die Sonnenstrahlen biegen sich sanft zur Erde. Wenn wir sehen, wie die Sonne den Horizont berührt, ist sie in Wirklichkeit schon ganz darunter.
+: Die Anhebung beträgt etwa ein halbes Grad, genau die Größe der Sonne. Der Tag wird dadurch einige Minuten länger.
+~ Warum funkeln Sterne, Planeten aber kaum?
+: Die Luft ist unruhig, warme und kalte Strömungen brechen den Strahl ständig ein wenig. Ein Stern ist ein Punkt, und sein Licht wird mal gesammelt, mal zerstreut.
+: Ein Planet ist ein kleines Scheibchen. Das Zittern seiner Punkte mittelt sich, und das Licht ist ruhig.
+? Ein Strahl fällt aus Luft unter 60° auf Glas mit der Brechzahl 1,73. Finde den Brechungswinkel.
+= 30 °
+> $\sin \gamma = \frac{0,866}{1,73} = 0,5$
+> Zum Sinus 0,5 gehört ein Winkel von 30 Grad.
+? Ein Becken ist 2 m tief. Wie tief wirkt es von oben? Die Brechzahl von Wasser ist 1,33, runde auf Zehntel.
+= 1,5 m
+> $h' = \frac{2}{1,33} = 1,5\ \text{m}$
+? Der Sinus des Einfallswinkels aus Luft ist 0,6, der des Brechungswinkels 0,4. Finde die Brechzahl des Stoffs.
+= 1,5
+> $n = \frac{0,6}{0,4} = 1,5$
+? Wohin muss man mit dem Fischspeer zielen, wenn man den Fisch schräg durchs Wasser sieht?
++ Tiefer, als man den Fisch sieht
+- Höher, als man den Fisch sieht
+- Genau auf den sichtbaren Fisch
+> Durch die Brechung wirkt der Fisch näher an der Oberfläche, als er ist.
+? Ein Strahl geht aus Wasser mit der Brechzahl 1,33 in Glas mit 1,596 über. Der Sinus des Einfallswinkels ist 0,6. Finde den Sinus des Brechungswinkels.
+= 0,5
+> $\sin \gamma = \frac{1,33 \cdot 0,6}{1,596} = 0,5$
+? Ein Strahl fällt unter 60° auf Glas, der gebrochene läuft unter 30°. Finde den Winkel zwischen reflektiertem und gebrochenem Strahl.
+= 90 °
+> $180 - 60 - 30 = 90$ Grad.
+
+# refraction/2 Brechungsindex
+Die Brechzahl zeigt, wievielmal langsamer Licht in einem Stoff ist als im Vakuum.
+$ n = \frac{c}{v} | $c = 3 \cdot 10^8\ \text{m}/\text{s}$; $v$ ist die Lichtgeschwindigkeit im Stoff
+Bei Luft ist sie fast 1, bei Wasser 1,33, bei Glas etwa 1,5, bei Diamant 2,42. Von zwei Medien ist das optisch dichter, bei dem $n$ größer ist.
+Die Frequenz des Lichts ändert sich beim Übergang in ein anderes Medium nicht, die Wellenlänge wird um den Faktor $n$ kleiner.
+$ \lambda = \frac{\lambda_0}{n} | Wellenlänge im Stoff
+* Warum Licht in einem Stoff langsamer ist
+Die Welle bringt die Elektronen der Atome zum Schwingen, und sie werden selbst zu Wellenquellen, nur mit kleiner Verspätung. Die Wellen addieren sich, und der gemeinsame Berg läuft langsamer. Je leichter die Elektronen schwingen, desto größer die Brechzahl.
+* Absolut und relativ
+Die absolute Brechzahl vergleicht einen Stoff mit dem Vakuum. Die relative zwei Stoffe miteinander. Sind sie gleich, verschwindet die Grenze: Ein Glasstab wird in passendem Öl unsichtbar.
+* Wovon sie abhängt
+Erwärme Luft, sie wird dünner, und die Brechzahl sinkt. Presse sie zusammen, und sie wächst. Außerdem ist sie für verschiedene Farben etwas verschieden, deshalb gibt es Regenbögen.
+* Laufzeit und optische Länge
+Einen Zentimeter Glas durchläuft Licht in derselben Zeit wie 1,5 cm Vakuum. Das Produkt $n s$ heißt optische Weglänge. Sie wird nützlich, wenn wir Wellen addieren.
+* Wie man sie misst
+Richte einen Strahl auf eine Halbkreisscheibe genau in die Mitte der ebenen Fläche. Beim Eintritt wird er gebrochen, beim Austritt aus dem Bogen läuft er längs des Radius und knickt nicht. Es bleibt, zwei Winkel abzulesen und die Sinus zu teilen.
+* Honig, Alkohol und Fälschungen
+Ein Refraktometer misst die Brechzahl an einem Tropfen Flüssigkeit. So erfährt man, wie viel Zucker im Saft ist, ob Honig verdünnt und ein Diamant echt ist: Glas hat 1,5, Diamant 2,42.
+* Geht es kleiner als eins
+Für Röntgenstrahlen ist die Brechzahl von Glas etwas kleiner als 1. Das verletzt die Relativitätstheorie nicht: Schneller laufen die Wellenberge, das Signal selbst überholt das Licht nicht.
+! Optische und gewöhnliche Dichte sind verschiedene Dinge. Öl ist leichter als Wasser, bricht aber stärker.
+@ 24 | 37
+& Brechzahl
+| n = \frac{c}{v} | absolute, für sichtbares Licht in durchsichtigen Stoffen nie kleiner als 1
+| n_{21} = \frac{n_2}{n_1} = \frac{v_1}{v_2} | relative
+& Licht in einem Stoff
+| v = \frac{c}{n} | Geschwindigkeit
+| \lambda = \frac{\lambda_0}{n} | Wellenlänge
+| \nu = \nu_0 | die Frequenz ändert sich nicht
+| t = \frac{n s}{c} | Laufzeit durch eine Schicht $s$
+& Optische Länge
+| L = n s | Weg im Vakuum, der ebenso viel Zeit braucht
+| \Delta = n s - s = (n - 1) s | Verzögerung durch eine Platte
+& Zwei Medien
+| \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{n_2}{n_1} | Wellenlängen, Geschwindigkeiten, Brechzahlen
+~ Warum funkeln Brillanten, Glasstückchen aber nicht?
+: Diamant hat die Brechzahl 2,42. Deshalb reflektiert er 17 % des Lichts, Glas nur 4 %.
+: Außerdem wird Licht im Diamanten viele Male an den Flächen reflektiert, bevor es austritt. Dabei laufen die Farben auseinander.
+~ Warum ist nasser Stoff dunkler als trockener?
+: Zwischen trockenen Fasern ist Luft, die Brechzahlen unterscheiden sich stark, und das Licht wird zum Auge zurückgestreut.
+: Die Brechzahl von Wasser liegt näher an der der Fasern. Es gibt weniger Reflexionen, das Licht geht in die Tiefe und wird geschluckt.
+? Finde die Lichtgeschwindigkeit in Diamant in Tausend km/s bei der Brechzahl 2,42. Runde auf Ganze.
+= 124 Tsd. km/s
+> $v = \frac{300}{2,42} = 124$ Tausend km/s.
+? Die Lichtgeschwindigkeit in einer Flüssigkeit ist 200 Tausend km/s. Finde die Brechzahl.
+= 1,5
+> $n = \frac{300}{200} = 1,5$
+? Die Wellenlänge roten Lichts im Vakuum ist 665 nm. Wie groß ist sie in Wasser mit der Brechzahl 1,33?
+= 500 nm
+> $\lambda = \frac{665}{1,33} = 500\ \text{nm}$
+? Was ändert sich, wenn Licht aus Luft in Glas eintritt?
++ Geschwindigkeit und Wellenlänge
+- Nur die Frequenz
+- Frequenz und Geschwindigkeit
+> Die Frequenz gibt die Quelle vor, sie bleibt gleich.
+? Licht durchläuft eine 3 m dicke Wasserschicht. Welchen Weg im Vakuum würde es in derselben Zeit zurücklegen? Brechzahl 1,33, runde auf Hundertstel.
+= 3,99 m
+> $L = n s = 1,33 \cdot 3 = 3,99\ \text{m}$
+? Die Lichtgeschwindigkeit ist in einer Flüssigkeit 200 Tausend km/s, in einer anderen 240 Tausend km/s. Finde die Brechzahl der ersten relativ zur zweiten.
+= 1,2
+> $n = \frac{v_2}{v_1} = \frac{240}{200} = 1,2$
+
+# refraction/3 Totalreflexion
+Tritt Licht aus einem dichten Medium in ein weniger dichtes, wird der Strahl vom Lot weg gebrochen. Bei einem bestimmten Einfallswinkel gleitet er an der Grenze entlang. Ist der Winkel noch größer, tritt das Licht gar nicht aus, sondern wird ganz nach innen reflektiert.
+$ \sin \alpha_0 = \frac{n_2}{n_1} | $\alpha_0$ ist der Grenzwinkel; $n_1 > n_2$
+$ \sin \alpha_0 = \frac{1}{n} | Grenze zu Luft
+Der Grenzwinkel ist für Wasser etwa 49°, für Glas 42°, für Diamant nur 24°. Deshalb funkelt ein Diamant so: Licht wird innen viele Male reflektiert.
+Darauf beruht die Glasfaser: Licht läuft in einem dünnen Glasfaden und tritt selbst an Biegungen nicht aus.
+* Was am Grenzwinkel geschieht
+Vergrößere den Einfallswinkel aus dem Wasser. Der gebrochene Strahl drückt sich immer mehr an die Oberfläche und wird schwächer, der reflektierte heller. Bei 49° legt sich der gebrochene auf die Grenze und verschwindet.
+* Warum „total“
+Der beste Silberspiegel schluckt einige Prozent des Lichts. Totalreflexion verliert nichts. Deshalb stecken in Ferngläsern Prismen und keine Spiegel.
+* Das Fenster des Fisches
+Blicke unter Wasser nach oben. Die ganze Welt darüber, von Horizont zu Horizont, ist in einen Kreis gepresst. Außerhalb davon wirkt das Wasser als Spiegel und zeigt den Grund.
+* Lichtleiter
+Ein Glasfaden, dünner als ein Haar, hat einen Kern und einen Mantel mit etwas kleinerer Brechzahl. Ein Strahl wird Tausende Male an der Grenze reflektiert und läuft Dutzende Kilometer. Ein solcher Faden überträgt Millionen Gespräche zugleich.
+* Das biegsame Auge des Arztes
+Ein Bündel aus Tausenden Fasern bewahrt das Bild: Jede trägt einen Punkt. Der Arzt führt es in den Magen ein und sieht alles von innen, ohne zu schneiden.
+* Prisma statt Spiegel
+Ein Glasprisma mit 45°-Winkeln dreht einen Strahl um 90° oder 180°. Das Licht trifft unter 45° auf die Fläche, das ist mehr als der Grenzwinkel von Glas, 42°.
+* Luftspiegelungen
+In der Wüste ist die Luft am Sand heiß und dünn. Ein Strahl vom Wipfel einer Palme nach unten richtet sich allmählich auf und biegt nach oben, wie bei Totalreflexion. Es scheint, als spiegele sich die Palme in einem See.
+! Totalreflexion gibt es nur beim Übergang aus einem dichten in ein weniger dichtes Medium. Aus Luft in Wasser ist sie unmöglich.
+@ 30, 34 | 37
+& Grenzwinkel
+| \sin \alpha_0 = \frac{n_2}{n_1} | nur aus dem dichteren Medium, $n_1 > n_2$
+| \sin \alpha_0 = \frac{1}{n} | Grenze zu Luft
+| \alpha > \alpha_0 | Bedingung der Totalreflexion
+& Heller Kreis über einer Quelle
+| R = h \, \tan\, \alpha_0 | $h$ ist die Tiefe der Quelle unter Wasser
+| R = \frac{h}{\sqrt{n^2 - 1}} | dasselbe ohne Winkel
+& Lichtleiter
+| \sin \alpha_{max} = \sqrt{n_1^2 - n_2^2} | größter Eintrittswinkel aus Luft; $n_1$ ist der Kern, $n_2$ der Mantel
+& Brechzahl aus dem Grenzwinkel
+| n = \frac{1}{\sin \alpha_0} | der Stoff grenzt an Luft
+| \tan\, \alpha_0 = \frac{1}{\sqrt{n^2 - 1}} | Tangens des Grenzwinkels
+& Werte
+| \alpha_0 = 49° | Wasser
+| \alpha_0 = 42° | Glas mit der Brechzahl 1,5
+| \alpha_0 = 24° | Diamant
+~ Warum funkelt ein Tautropfen nur von bestimmten Stellen aus?
+: Licht tritt in den Tropfen ein, wird an der Rückwand reflektiert und kommt als schmales Bündel heraus. Trifft das Bündel ins Auge, blitzt der Tropfen auf.
+: Mach einen Schritt zur Seite, und der nächste leuchtet auf. Deshalb glitzert die Wiese, während du gehst.
+~ Wie versteckt man eine Münze unter einem Glas?
+: Stelle ein leeres Glas auf eine Münze und gieße Wasser hinein. Von der Seite verschwindet die Münze.
+: Zwischen Boden und Münze blieb Luft. Licht von ihr tritt unter einem Winkel kleiner als der Grenzwinkel ins Wasser, an der Seitenwand aber trifft es zu schräg auf und wird nach innen reflektiert.
+? Die Brechzahl eines Stoffs ist 2. Finde den Grenzwinkel zu Luft.
+= 30 °
+> $\sin \alpha_0 = \frac{1}{2} = 0,5$
+> Zum Sinus 0,5 gehört ein Winkel von 30 Grad.
+? Der Sinus des Grenzwinkels zu Luft ist 0,8. Finde die Brechzahl.
+= 1,25
+> $n = \frac{1}{0,8} = 1,25$
+? Licht geht aus Glas mit der Brechzahl 1,6 in Wasser mit 1,28. Finde den Sinus des Grenzwinkels.
+= 0,8
+> $\sin \alpha_0 = \frac{1,28}{1,6} = 0,8$
+? Warum tritt Licht nicht durch die Wände einer Glasfaser aus?
++ Es trifft unter einem Winkel über dem Grenzwinkel auf
+- Die Wände sind mit Farbe bedeckt
+- In Glas verliert Licht seine Geschwindigkeit
+> Der Strahl läuft fast längs des Fadens, der Einfallswinkel ist groß, und das Licht wird total reflektiert.
+? Eine Lichtquelle ist in 30 cm Tiefe. Der helle Kreis an der Oberfläche hat 40 cm Radius. Finde die Brechzahl der Flüssigkeit.
+= 1,25
+> $\sin \alpha_0 = \frac{40}{\sqrt{40^2 + 30^2}} = 0,8$
+> $n = \frac{1}{0,8} = 1,25$
+? Eine Lampe ist 4 m tief in einer Flüssigkeit mit der Brechzahl 1,25. Finde den Radius des hellen Kreises an der Oberfläche. Runde auf Zehntel.
+= 5,3 m
+> $R = \frac{4}{\sqrt{1,25^2 - 1}} = \frac{4}{0,75} = 5,3\ \text{m}$
+
+# refraction/4 Planparallele Platte
+< optics/refraction/1
+Fensterglas bricht Licht zweimal: beim Eintritt und beim Austritt. Die Winkel sind gleich, daher kommt der Strahl parallel zu sich selbst heraus, nur etwas zur Seite verschoben.
+$ x = d \frac{\sin(\alpha - \gamma)}{\cos \gamma} | Verschiebung des Strahls; $d$ ist die Dicke der Platte, $\alpha$ und $\gamma$ sind Einfalls- und Brechungswinkel
+Durch ein dünnes Fenster sieht die Welt gewöhnlich aus: Die Verschiebung ist kleiner als ein Millimeter. Ein Gegenstand hinter dickem Glas wirkt aber näher.
+$ h = d \left( 1 - \frac{1}{n} \right) | um so viel rückt der Gegenstand beim geraden Blick näher
+* Warum sich die Richtung nicht ändert
+Beim Eintritt $\sin \alpha = n \sin \gamma$. Beim Austritt ist der Einfallswinkel innen wieder $\gamma$, und das Gesetz gibt denselben Winkel $\alpha$. Wichtig ist nur, dass die Flächen parallel sind.
+* Wann es keine Verschiebung gibt
+Fällt ein Strahl senkrecht ein, geht er gerade durch. Er kommt nur etwas später an: In Glas läuft Licht langsamer.
+* Die größte Verschiebung
+Je größer der Einfallswinkel, desto größer die Verschiebung. Beim Gleiten am Glas entlang nähert sie sich der Plattendicke, wird aber nie größer.
+* Schlechtes Glas
+Sind die Flächen nicht ganz parallel, wirkt das Glas wie ein Prisma. In alten Fenstern scheinen die Häuser zu schwimmen, wenn man den Kopf bewegt. Gutes Glas macht man überall gleich dick.
+* Zwei Bilder im Spiegel
+Ein Spiegel ist eine Platte mit Silber auf der Rückseite. Etwas Licht reflektiert auch die Vorderseite. Halte ein Streichholz schräg an einen dicken Spiegel, und du siehst mehrere Flämmchen.
+* Aquarium
+Siehst du einen Fisch durch Wasser und Glas an, erscheint er näher, als er ist. Das Glas trägt wenig bei, das Wasser ein Viertel des Abstands.
+* Wo man das nutzt
+Dreht man eine dicke Platte im Strahlengang, verschiebt sich der Strahl um Bruchteile eines Millimeters. So richtet man Vermessungsgeräte genau aus und bewegt einen Laserstrahl langsam.
+! Eine Platte verschiebt den Strahl, dreht ihn aber nicht. Hat er sich gedreht, sind die Flächen nicht parallel.
+@ 28 | 37
+& Winkel
+| \alpha_{\text{aus}} = \alpha_{\text{ein}} | der Strahl kommt parallel zu sich selbst heraus
+| \sin \gamma = \frac{\sin \alpha}{n} | in der Platte
+& Verschiebung
+| x = d \frac{\sin(\alpha - \gamma)}{\cos \gamma} | beliebiger Einfallswinkel
+| x \approx d \alpha \left( 1 - \frac{1}{n} \right) | kleiner Winkel im Bogenmaß
+| x < d | die Verschiebung ist immer kleiner als die Dicke
+& Scheinbares Näherrücken
+| h = d \left( 1 - \frac{1}{n} \right) | Blick senkrecht auf die Platte
+| h' = \frac{d_1}{n_1} + \frac{d_2}{n_2} | scheinbare Tiefe zweier Schichten
+& Zeit
+| t = \frac{n d}{c} | der Strahl geht gerade durch die Platte
+| \Delta t = \frac{(n - 1) d}{c} | Verspätung gegenüber Luft
+~ Wozu braucht ein Taucher flaches Glas in der Maske?
+: Das Auge ist für eine Grenze zu Luft gebaut. In Wasser bricht die Hornhaut kaum, und alles ist verschwommen.
+: Flaches Glas hält eine Luftschicht am Auge. Das Bild ist wieder scharf, aber Gegenstände wirken um etwa ein Drittel näher und größer.
+~ Verschiebt sich ein Stern, wenn man ihn durchs Fenster ansieht?
+: Die Strahlen eines Sterns sind parallel. Das Glas verschiebt alle gleich, dreht sie aber nicht. Die Richtung zum Stern bleibt.
+: Ein naher Gegenstand verschiebt sich dagegen: Seine Strahlen kommen unter verschiedenen Winkeln und verschieben sich verschieden.
+? Ein Strahl fällt unter 60° auf eine 3 cm dicke Platte und wird unter 30° gebrochen. Finde die Verschiebung in Zentimetern. Runde auf Hundertstel.
+= 1,73 cm
+> $x = 3 \cdot \frac{\sin(60^\circ - 30^\circ)}{\cos 30^\circ} = 3 \cdot \frac{0,5}{0,866} = 1,73\ \text{cm}$
+? 6 cm dickes Glas mit der Brechzahl 1,5 liegt auf einer Buchseite. Um wie viele Zentimeter scheinen die Buchstaben angehoben?
+= 2 cm
+> $h = 6 \cdot \left( 1 - \frac{1}{1,5} \right) = 6 - \frac{6}{1,5} = 2\ \text{cm}$
+? Ein Strahl fällt unter 40° auf Fensterglas. Unter welchem Winkel tritt er draußen aus?
+= 40 °
+> Die Flächen sind parallel, und der Strahl kommt parallel zu sich selbst heraus: 40 Grad.
+? Was macht eine ebene Platte mit einem schräg einfallenden Strahl?
++ Sie verschiebt ihn parallel
+- Sie lenkt ihn zur Basis
+- Sie sammelt ihn in einem Punkt
+> Zwei Brechungen an parallelen Flächen drehen den Strahl um denselben Winkel in entgegengesetzte Richtungen.
+? Am Boden eines Gefäßes sind 26,6 cm Wasser mit der Brechzahl 1,33, darüber 14 cm Öl mit 1,4. Wie tief wirkt das Ganze?
+= 30 cm
+> $\frac{26,6}{1,33} + \frac{14}{1,4} = 20 + 10 = 30\ \text{cm}$
+? Um wie viele Nanosekunden wird Licht in einer 60 cm dicken Glasplatte mit der Brechzahl 1,5 verzögert?
+= 1 ns
+> $\Delta t = \frac{0,5 \cdot 0,6}{3 \cdot 10^8} = 10^{-9}\ \text{s}$, das ist 1 ns.
+
+# refraction/5 Prisma
+< optics/refraction/1
+Beim Gang durch ein Prisma wird ein Strahl zweimal gebrochen und zur Basis hin abgelenkt. Je größer die Brechzahl, desto stärker die Ablenkung.
+$ \delta \approx (n - 1) \varphi | Ablenkung durch ein dünnes Prisma; $\varphi$ ist der Winkel an der Spitze
+Die Brechzahl ist für verschiedene Farben etwas verschieden: Violett wird stärker gebrochen als Rot. Deshalb zerlegt ein Prisma weißes Licht in einen Regenbogen.
+Ein rechtwinkliges Glasprisma kann als Spiegel dienen. Licht trifft unter 45° auf seine Fläche, der Grenzwinkel von Glas ist 42°, und die Reflexion ist total. Solche Prismen stecken in Ferngläsern und Periskopen.
+* Strahlengang
+Der Strahl tritt in das Prisma ein und dreht sich zur Basis. An der zweiten Fläche dreht er sich wieder zur Basis: Dort tritt er in Luft aus und wird vom Lot weg gebrochen. Die Drehungen addieren sich und heben sich nicht auf wie in einer Platte.
+* Kleinste Ablenkung
+Drehe ein Prisma langsam, und der Fleck an der Wand kriecht zuerst in eine Richtung, hält dann an und kehrt um. In diesem Moment läuft der Strahl innen parallel zur Basis. Aus diesem Winkel findet man die Brechzahl am genauesten.
+* Dünner Keil
+Ist der Winkel des Prismas klein, hängt die Ablenkung nicht vom Einfall des Strahls ab. Ärzte setzen solche Keile in Brillen ein, wenn die Augen etwas verschieden schauen.
+* Der Strahl kommt vielleicht nicht heraus
+Ist der Winkel an der Spitze zu groß, tritt an der zweiten Fläche Totalreflexion ein. Bei Glas mit der Brechzahl 1,5 geht durch ein Prisma mit mehr als 84° kein Strahl hindurch.
+* Prisma als Spiegel
+Ein rechtwinkliges Prisma dreht einen Strahl um 90°, wenn er durch eine kurze Fläche eintritt, und um 180° durch die lange. Zwei solche Prismen verkürzen im Fernglas das lange Rohr und stellen das Bild richtig hin.
+* Newtons Versuch
+1666 machte Newton ein Loch in den Fensterladen und stellte ein Prisma in den Strahl. Statt eines weißen Kreises erschien an der Wand ein farbiges Band. Newton nannte es Spektrum.
+* Linse aus Prismen
+Teile eine Linse in schmale Ringe: Jeder gleicht einem Prismenstück. Je weiter von der Mitte, desto größer sein Winkel und desto stärker die Drehung. So sammeln sich die Strahlen in einem Punkt.
+! Ein Prisma lenkt den Strahl zur Basis, wenn es dichter als die Umgebung ist. Ein Luftprisma in Wasser lenkt ihn zur Spitze.
+@ 32, 42 | 37
+& Winkel
+| \gamma_1 + \gamma_2 = \varphi | Winkel im Prisma und Winkel an der Spitze
+| \delta = \alpha_1 + \alpha_2 - \varphi | Ablenkung des Strahls
+& Kleinste Ablenkung
+| \alpha_1 = \alpha_2 | der Strahl läuft symmetrisch
+| n = \frac{\sin \frac{\delta + \varphi}{2}}{\sin \frac{\varphi}{2}} | so misst man die Brechzahl
+& Dünnes Prisma
+| \delta \approx (n - 1) \varphi | kleine Winkel
+& Austrittsbedingung
+| \varphi < 2 \alpha_0 | sonst geht der Strahl nicht durch das Prisma; $\alpha_0$ ist der Grenzwinkel
+& Prisma in einem Medium
+| \delta \approx \left( \frac{n_\text{P}}{n_\text{M}} - 1 \right) \varphi | dünnes Prisma; $n_\text{M}$ ist die Brechzahl des Mediums
+~ Warum haben Gegenstände durch ein Prisma bunte Ränder?
+: Licht von einem weißen Blatt wird zerlegt, aber die Farben benachbarter Punkte überlagern sich und ergeben wieder Weiß.
+: Nur am Rand gibt es nichts zum Überlagern, und man sieht einen farbigen Streifen: auf einer Seite rot-gelb, auf der anderen blau-violett.
+~ Welches Prisma ändert die Richtung nicht, zerlegt aber die Farben?
+: Klebe ein Prisma aus leichtem Glas an ein umgekehrtes aus schwerem. Mit passenden Winkeln lässt sich die Ablenkung der mittleren Farbe aufheben.
+: Die Zerlegung der Farben bleibt dabei. Eine solche Verklebung steckt in Taschenspektroskopen.
+? Ein dünnes Prisma hat an der Spitze 6° und die Brechzahl 1,5. Um wie viel Grad wird ein Strahl abgelenkt?
+= 3 °
+> $\delta = (1,5 - 1) \cdot 6 = 3$ Grad.
+? Ein dünnes Prisma mit 5° lenkte einen Strahl um 3° ab. Finde die Brechzahl.
+= 1,6
+> $n = 1 + \frac{3}{5} = 1,6$
+? Die Brechzahl eines Prismas ist für rotes Licht 1,51, für violettes 1,53. Der Prismenwinkel ist 10°. Finde den Winkel zwischen diesen Strahlen beim Austritt.
+= 0,2 °
+> $\Delta \delta = (1,53 - 1,51) \cdot 10 = 0,2$ Grad.
+? Welche Farbe lenkt ein Prisma am stärksten ab?
++ Violett
+- Rot
+- Grün
+> Für violettes Licht ist die Brechzahl am größten.
+? Ein Prisma mit 60° lenkt den Strahl bei kleinster Ablenkung um 60° ab. Finde die Brechzahl. Runde auf Hundertstel.
+= 1,73
+> $n = \frac{\sin 60^\circ}{\sin 30^\circ} = \frac{0,866}{0,5} = 1,73$
+? Ein dünnes Glasprisma mit der Brechzahl 1,5 und dem Winkel 8° wurde in eine Flüssigkeit mit 1,2 getaucht. Um wie viel Grad lenkt es einen Strahl ab?
+= 2 °
+> $\delta = \left( \frac{1,5}{1,2} - 1 \right) \cdot 8 = 0,25 \cdot 8 = 2$ Grad.
+
+# refraction/6 Sphärische Fläche
+< optics/refraction/1
+Die gewölbte Seite einer Glaskugel sammelt Strahlen. So wirken auch die Vorderseite des Auges und jede Seite einer Linse. Verstehst du eine Fläche, ergibt sich die Linsenformel von selbst.
+$ F' = \frac{n R}{n - 1} | Strahlen treten aus Luft in Glas ein und treffen sich darin; $R$ ist der Radius der Fläche
+$ F = \frac{R}{n - 1} | Strahlen treten durch eine gewölbte Fläche aus Glas in Luft aus
+Je stärker gekrümmt die Fläche, also je kleiner $R$, und je größer die Brechzahl, desto näher der Brennpunkt.
+* Woher die Drehung kommt
+Das Lot auf eine Kugelfläche ist ihr Radius. Ein Strahl längs der Achse trifft unter einem Winkel zum Radius auf, und je weiter von der Achse, desto größer der Winkel. Deshalb werden ferne Strahlen stärker gedreht und treffen sich im selben Punkt.
+* Nur für achsennahe Strahlen
+Die Herleitung gilt für kleine Winkel: Den Sinus ersetzt man durch den Winkel selbst. Strahlen weit von der Achse treffen sich näher. Deshalb geben große kugelförmige Linsen einen verschwommenen Punkt.
+* Hohle Fläche
+Sie zerstreut Strahlen, und ihr Brennpunkt ist virtuell. In den Formeln nimmt man den Radius mit Minus, alles andere bleibt gleich.
+* Zwei Flächen addieren sich
+Jede Seite der Linse trägt ihre Brechkraft $\frac{n - 1}{R}$ bei. Bei einer dünnen Linse addiert man sie einfach. So entsteht die Linsenschleiferformel: Nach ihr wählt der Schleifer die Radien.
+$ D = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | Linse in Luft
+* Glaskugel
+Eine Kugel mit der Brechzahl 1,5 sammelt Sonnenstrahlen in einem Punkt $\frac{R}{2}$ hinter sich. Deshalb darf man eine Glaskugel nicht auf dem sonnigen Fensterbrett lassen: Die Gardine kann Feuer fangen.
+* Hornhaut des Auges
+Der Radius der Hornhaut ist etwa 8 mm, die Brechzahl 1,34. Sie allein gibt mehr als 40 Dioptrien, zwei Drittel der Brechkraft des Auges. Die Augenlinse stellt nur scharf.
+* Laser statt Brille
+Man kann die Hornhaut mit einem Laser etwas abtragen und ihren Radius ändern. Flacher korrigiert Kurzsichtigkeit, stärker gekrümmt Weitsichtigkeit. Man entfernt Hundertstelmillimeter.
+! Der Brennpunkt im Glas und der in Luft sind verschiedene Punkte. Bei einer Fläche unterscheiden sich ihre Abstände um den Faktor $n$.
+@ 68, 71, 77 | 38
+& Eine Fläche
+| F' = \frac{n R}{n - 1} | Brennpunkt im Glas, Strahlen aus Luft
+| F = \frac{R}{n - 1} | Brennpunkt in Luft, Strahlen aus Glas
+| D = \frac{n - 1}{R} | Brechkraft der Fläche
+| D = \frac{n_2 - n_1}{R} | Grenze zweier beliebiger Medien
+& Linse
+| D = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | Linsenschleiferformel
+| D = \frac{n - 1}{R} | eine Seite ist eben
+| F = \frac{R}{2 (n - 1)} | beide Seiten sind gleich gewölbt
+| F = R | dasselbe bei $n = 1,5$
+& Kugel
+| F = \frac{n R}{2 (n - 1)} | vom Mittelpunkt der Kugel
+| x = F - R | von der Kugeloberfläche
+& Vorzeichen
+| R > 0 | gewölbte Seite
+| R < 0 | hohle Seite
+| \frac{1}{R} = 0 | ebene Seite
+~ Warum ist unter Wasser alles verschwommen?
+: Die Hornhaut sammelt Licht, weil ihre Brechzahl 1,34 ist und die von Luft 1. Wasser hat 1,33, fast ebenso viel.
+: Die Brechkraft der Hornhaut sinkt von 42 Dioptrien fast auf null. Die Augenlinse hat nicht genug Reserve, und der Mensch wird unter Wasser stark weitsichtig.
+~ Was geschieht, wenn man eine Linse in Öl legt?
+: Für Luft zählt die Differenz $1,5 - 1 = 0,5$. Für Öl mit der Brechzahl 1,45 ist das Verhältnis $\frac{1,5}{1,45} - 1 \approx 0,034$.
+: Die Linse wird etwa 15-mal schwächer. Und in einer Flüssigkeit mit 1,6 beginnt sie zu zerstreuen.
+? Eine plankonvexe Linse hat die Brechzahl 1,5 und den Radius 20 cm. Finde die Brennweite in Zentimetern.
+= 40 cm
+> $F = \frac{R}{n - 1} = \frac{20}{1,5 - 1} = 40\ \text{cm}$
+? Eine bikonvexe Linse mit den Radien 25 cm und 25 cm besteht aus Glas mit 1,5. Finde die Brechkraft.
+= 4 dpt
+> $D = (1,5 - 1) \cdot \left( \frac{1}{0,25} + \frac{1}{0,25} \right) = 4\ \text{dpt}$
+? Ein paralleles Bündel tritt in einen dicken Glasblock mit gewölbtem Ende vom Radius 5 cm ein. Brechzahl 1,5. In welchem Abstand vom Ende treffen sich die Strahlen innen?
+= 15 cm
+> $F' = \frac{1,5 \cdot 5}{1,5 - 1} = 15\ \text{cm}$
+? Die Seiten einer Linse wurden flacher gemacht. Was geschah mit der Brennweite?
++ Sie wurde größer
+- Sie sank
+- Sie änderte sich nicht
+> Die Radien wuchsen, die Brechkraft nahm ab, und der Brennpunkt rückte weiter weg.
+? Eine Seite einer Linse ist mit 10 cm Radius gewölbt, die andere mit 25 cm Radius hohl. Brechzahl 1,5. Finde die Brechkraft.
+= 3 dpt
+> $D = 0,5 \cdot \left( \frac{1}{0,1} - \frac{1}{0,25} \right) = 0,5 \cdot (10 - 4) = 3\ \text{dpt}$
+? Eine Glaskugel mit 4 cm Radius hat die Brechzahl 1,6. In welchem Abstand vom Mittelpunkt treffen sich die Sonnenstrahlen? Runde auf Zehntel, gib die Antwort in Zentimetern an.
+= 5,3 cm
+> $F = \frac{1,6 \cdot 4}{2 \cdot 0,6} = 5,3\ \text{cm}$
+
+# lenses/1 Arten von Linsen
+< optics/refraction/1
+Eine Linse ist ein durchsichtiger Körper mit gekrümmten Flächen. Eine Glaslinse, die in der Mitte dicker ist, sammelt parallele Strahlen. Das ist eine Sammellinse. Ist der Rand dicker, ist es eine Zerstreuungslinse.
+Der Punkt, in dem sich achsenparallele Strahlen treffen, ist der Brennpunkt. Der Abstand zu ihm heißt Brennweite. Je kleiner sie ist, desto stärker die Linse.
+$ D = \frac{1}{F} | $D$ ist die Brechkraft, dpt; $F$ die Brennweite, m
+Der Brennpunkt einer Zerstreuungslinse ist virtuell: Die Strahlen laufen auseinander, als kämen sie aus ihm. Ihre Brechkraft ist negativ.
+$ D = D_1 + D_2 | zwei dünne Linsen dicht aneinander
+* Wie man eine Linse ertastet
+Fühle Rand und Mitte. Dickere Mitte heißt Sammellinse, dickerer Rand Zerstreuungslinse. Richte sie auf ein Fenster und fange das Bild an der Wand auf: Gelingt es, sammelt die Linse.
+* Optische Achse und Mittelpunkt
+Die Gerade durch die Mittelpunkte beider Kugeln ist die optische Achse. Der Punkt in der Mitte einer dünnen Linse ist der optische Mittelpunkt. Ein Strahl geht dort gerade durch: Die Seiten sind da parallel, wie bei einer Platte.
+* Brennpunkt und Brennebene
+Achsenparallele Strahlen treffen sich im Hauptbrennpunkt. Neige das Bündel, und es trifft sich in einem anderen Punkt, seitlich davon. Alle solchen Punkte liegen in einer Ebene, der Brennebene.
+* Warum eine Linse sammelt
+Licht ist in Glas langsamer. Durch die dicke Mitte verspätet sich die Welle, die Ränder eilen voraus und biegen sich nach innen. Aus einer ebenen Front wird eine zusammenlaufende.
+* Dioptrien
+Eine Linse mit 5 dpt sammelt Strahlen in 20 cm Abstand, eine mit 10 dpt schon in 10 cm. Ein Brillenrezept „–3“ bedeutet Zerstreuungslinsen mit 33 cm Brennweite.
+* Das Medium ist wichtig
+Dieselbe Linse ist in Luft und in Wasser verschieden. Eine Glaslinse wird in Wasser fast viermal schwächer, und eine Luftblase in Wasser zerstreut, obwohl sie gewölbt ist.
+* Linsen um uns herum
+Ein Tropfen auf dem Blatt, ein Türspion, eine Lupe, ein Leuchtturm. Die riesige Linse eines Leuchtturms würde Tonnen wiegen. Fresnel ließ von ihr nur Ringe der Oberfläche übrig, und es entstand eine dünne gerippte Platte.
+! Setze die Brennweite in Metern ein, sonst erhältst du keine Dioptrien.
+@ 37, 40, 44, 47 | 38
+& Brechkraft
+| D = \frac{1}{F} | dpt, wenn $F$ in Metern ist
+| D > 0 | Sammellinse
+| D < 0 | Zerstreuungslinse
+| D = D_1 + D_2 | Linsen dicht aneinander
+& Form der Linse
+| D = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | Linse in Luft; bei einer hohlen Fläche $R < 0$
+| D = \left( \frac{n_\text{L}}{n_\text{M}} - 1 \right) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | Linse in einem Medium mit der Brechzahl $n_\text{M}$
+& Mehrere Linsen
+| D = D_1 + D_2 + \ldots + D_N | alle dicht aneinander
+| \frac{1}{F} = \frac{1}{F_1} + \frac{1}{F_2} | über die Brennweiten
+& Welche Linse in welchem Medium
+| n_\text{L} > n_\text{M} | eine gewölbte sammelt, eine hohle zerstreut
+| n_\text{L} < n_\text{M} | alles umgekehrt
+~ Wie misst man die Brennweite ohne Geräte?
+: Fange auf Papier das Bild eines fernen Hauses oder der Sonne auf. Der Abstand von der Linse zum Papier ist die Brennweite.
+: Eine Zerstreuungslinse lege an eine starke Sammellinse. Finde die gesamte Brechkraft und subtrahiere: $D_2 = D - D_1$.
+~ Kann man mit einer Linse aus Eis Feuer machen?
+: Ja. Eis ist für Licht durchsichtig und erwärmt sich selbst kaum. Man braucht ein klares Stück und glatte Flächen.
+: Die Brechzahl von Eis ist 1,31, daher muss die Linse dicker sein als eine gläserne mit gleicher Brennweite.
+? Die Brennweite einer Linse ist 25 cm. Finde die Brechkraft.
+= 4 dpt
+> $D = \frac{1}{0,25} = 4\ \text{dpt}$
+? Die Brechkraft einer Linse ist 5 dpt. Finde die Brennweite in Zentimetern.
+= 20 cm
+> $F = \frac{1}{5} = 0,2\ \text{m}$
+> Das sind $0,2 \cdot 100 = 20\ \text{cm}$.
+? Linsen mit 6 dpt und –2 dpt liegen dicht aneinander. Finde die gemeinsame Brennweite in Zentimetern.
+= 25 cm
+> $D = 6 - 2 = 4\ \text{dpt}$
+> $F = \frac{100}{4} = 25\ \text{cm}$
+? Eine Luftblase in Wasser hat die Form einer bikonvexen Linse. Wie wirkt sie auf Strahlen?
++ Sie zerstreut
+- Sie sammelt
+- Sie wirkt nicht
+> Luft ist optisch weniger dicht als Wasser, daher ist alles umgekehrt.
+? Eine Linse mit der Brechzahl 1,5 hat in Luft 8 dpt. Wie viel hat sie in Wasser mit 1,33? Runde auf Hundertstel.
+= 2,05 dpt
+> In Luft ist der Faktor $1,5 - 1 = 0,5$, in Wasser $\frac{1,5}{1,33} - 1 = 0,1278$.
+> $D = 8 \cdot \frac{0,1278}{0,5} = 2,05\ \text{dpt}$
+? An eine Linse mit 20 cm Brennweite legte man eine Zerstreuungslinse, und die gemeinsame Brennweite wurde 50 cm. Finde die Brechkraft der Zerstreuungslinse. Vergiss das Vorzeichen nicht.
+= -3 dpt
+> $D = \frac{1}{0,5} = 2\ \text{dpt}$, $D_1 = \frac{1}{0,2} = 5\ \text{dpt}$.
+> $D_2 = 2 - 5 = -3\ \text{dpt}$
+
+# lenses/2 Bildkonstruktion
+Um das Bild eines Punkts zu konstruieren, genügen zwei Strahlen. Bequem sind drei.
+Ein Strahl durch den Mittelpunkt der Linse ändert seine Richtung nicht. Ein achsenparalleler Strahl geht nach der Linse durch den Brennpunkt. Ein Strahl durch den vorderen Brennpunkt tritt achsenparallel aus.
+$ \Gamma = \frac{H}{h} = \frac{f}{d} | Vergrößerung: $H$ ist die Höhe des Bildes, $h$ des Gegenstands
+Eine Sammellinse gibt verschiedene Bilder. Steht der Gegenstand außerhalb der doppelten Brennweite, ist das Bild verkleinert und umgekehrt, wie im Fotoapparat. Zwischen einfacher und doppelter ist es vergrößert und umgekehrt, wie im Projektor. Näher als die Brennweite ist es virtuell, aufrecht und vergrößert, wie in der Lupe.
+Eine Zerstreuungslinse gibt immer ein virtuelles, aufrechtes und verkleinertes Bild.
+* Punkt auf der Achse
+Bei einem Punkt auf der optischen Achse fallen die drei bequemen Strahlen zusammen. Dann nimmt man einen beliebigen Strahl, zieht dazu eine Parallele durch den Linsenmittelpunkt und findet einen Punkt der Brennebene. Durch ihn geht der Strahl nach der Linse.
+* Wo man das Bild sucht
+Rückt der Gegenstand aus dem Unendlichen heran, wandert das Bild vom Brennpunkt weg. Bei der doppelten Brennweite sind beide gleich groß. Erreicht der Gegenstand den Brennpunkt, läuft das Bild ins Unendliche und erscheint dann virtuell auf derselben Seite.
+* Reell oder virtuell
+Ein reelles Bild entsteht aus echten Strahlen, man kann es auf einem Schirm auffangen. Es ist immer umgekehrt. Ein virtuelles sieht nur das Auge durch die Linse, und es ist aufrecht.
+* Decke die halbe Linse ab
+Jeder Punkt des Gegenstands leuchtet auf die ganze Linse, und die ganze Linse wirkt an jedem Bildpunkt mit. Die verdeckte Hälfte nimmt nur Licht weg.
+* Die Linse aus dem Bild finden
+Verbinde einen Punkt des Gegenstands mit seinem Bild: Die Gerade geht durch den Linsenmittelpunkt. Verlängere den Gegenstand und sein Bild: Sie schneiden sich in der Linsenebene. Es bleibt, die Achse zu ziehen und den Brennpunkt zu finden.
+* Zwei Linsen
+Konstruiere das Bild der ersten Linse und nimm es als Gegenstand für die zweite. Die Vergrößerungen werden dabei multipliziert. So berechnet man Mikroskope und Objektive.
+* Ein langer Gegenstand längs der Achse
+Ein Bleistift längs der Achse wird verzerrt abgebildet: Das linsennahe Ende ist stärker vergrößert. Deshalb wirkt eine Nase auf einem Foto aus der Nähe groß.
+! Eine halb verdeckte Linse gibt ein ganzes Bild, nur halb so hell. Jeder ihrer Teile erzeugt das ganze Bild.
+@ 48, 54, 58 | 38
+& Sammellinse
+| d > 2F | reell, umgekehrt, verkleinert
+| d = 2F | reell, umgekehrt, gleich groß
+| F < d < 2F | reell, umgekehrt, vergrößert
+| d < F | virtuell, aufrecht, vergrößert
+& Zerstreuungslinse
+| f < 0, \quad \Gamma < 1 | immer virtuell, aufrecht, verkleinert
+& Vergrößerung
+| \Gamma = \frac{H}{h} = \frac{|f|}{d} | Verhältnis der Höhen und der Abstände
+& Zwei Linsen
+| \Gamma = \Gamma_1 \Gamma_2 | die Vergrößerungen werden multipliziert
+| d_2 = L - f_1 | das erste Bild ist der Gegenstand für die zweite Linse; $L$ ist der Linsenabstand
+& Fläche
+| \frac{S'}{S} = \Gamma^2 | Fläche von Bild und Gegenstand
+~ Warum sieht man durch den Türspion den ganzen Flur?
+: Darin steckt eine Zerstreuungslinse. Sie gibt immer ein aufrechtes verkleinertes Bild dicht bei sich, und in einen kleinen Kreis passt ein weites Bild.
+: Von außen sieht man im Spion nichts: Für jemanden dort ist das Bild fast ganz von der kleinen Öffnung verdeckt.
+~ Was ändert sich, wenn man Gegenstand und Schirm vertauscht?
+: Der Strahlengang ist umkehrbar, und das Bild bleibt scharf. Aber die Abstände tauschten die Rollen, und die Vergrößerung wurde zum Kehrwert.
+: War es 2-fach vergrößert, wird es 2-fach verkleinert.
+? Ein 2 cm hoher Gegenstand steht 10 cm vor der Linse, das Bild entsteht in 40 cm Abstand. Finde die Bildhöhe.
+= 8 cm
+> $\Gamma = \frac{40}{10} = 4$
+> $H = 2 \cdot 4 = 8\ \text{cm}$
+? Der Gegenstand ist 5 cm hoch, das Bild 1 cm. Wievielmal kleiner ist das Bild?
+= 5
+> $\frac{5}{1} = 5$
+? Ein Gegenstand steht in doppelter Brennweite vor einer Sammellinse. Wie groß ist die Vergrößerung?
+= 1
+> Das Bild liegt auch in doppelter Brennweite, daher $\Gamma = \frac{f}{d} = 1$.
+? Wohin stellt man den Gegenstand, damit eine Sammellinse als Lupe wirkt?
++ Näher als die Brennweite
+- In den Brennpunkt
+- Außerhalb der doppelten Brennweite
+> Nur innerhalb der Brennweite ist das Bild aufrecht und vergrößert.
+? Ein Dia von 6 cm² wurde 20-fach vergrößert projiziert. Finde die Bildfläche in Quadratmetern.
+= 0,24 m²
+> $S = 6 \cdot 20^2 = 2400\ \text{cm}^2$, das sind 0,24 m².
+? Die erste Linse vergrößerte einen Gegenstand 4-fach, die zweite ihr Bild noch 2,5-fach. Finde die gesamte Vergrößerung.
+= 10
+> $\Gamma = 4 \cdot 2,5 = 10$
+
+# lenses/3 Linsengleichung
+Gegenstandsweite und Bildweite hängen mit der Brennweite zusammen.
+$ \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | $d$ ist der Abstand vom Gegenstand zur Linse; $f$ von der Linse zum Bild
+$ f = \frac{d F}{d - F} | bequeme Form zum Rechnen
+Bei einer Zerstreuungslinse nimmt man $F$ mit Minus. Wird $f$ negativ, ist das Bild virtuell und liegt auf derselben Seite wie der Gegenstand.
+Ist der Gegenstand sehr weit weg, entsteht das Bild im Brennpunkt. Um einen nahen Gegenstand aufzunehmen, entfernt man daher das Objektiv vom Sensor.
+* Woher die Formel kommt
+Ein Strahl durch den Linsenmittelpunkt gibt ein Paar ähnlicher Dreiecke, ein Strahl durch den Brennpunkt ein zweites. Setze die Höhenverhältnisse gleich, teile durch die Abstände, und du erhältst eine Formel mit drei Kehrwerten.
+* Vorzeichenregel
+Bei der Sammellinse steht vor $F$ ein Plus, bei der Zerstreuungslinse ein Minus. Bei einem Bild auf dem Schirm steht vor $f$ ein Plus, bei einem virtuellen ein Minus. Fällt schon ein zusammenlaufendes Bündel auf die Linse, braucht auch $d$ ein Minus.
+* In Dioptrien ist es einfacher
+Bilde von allen Abständen die Kehrwerte und addiere: Gegenstand in einem halben Meter 2, Schirm in einem Viertelmeter 4, man braucht eine Linse mit 6 dpt. Genau so rechnen Optiker.
+* Der kürzeste Abstand
+Der Schirm kann nicht näher als $4F$ am Gegenstand stehen. Bei dieser Lage sind beide in doppelter Brennweite, und die Vergrößerung ist 1.
+* Zwei Lagen der Linse
+Ist der Schirm weiter weg als $4F$, kann man die Linse an zwei Stellen setzen, und beide Male ist das Bild scharf: einmal vergrößert, einmal verkleinert. Aus der Verschiebung findet man die Brennweite genau.
+* Wohin das Bild läuft
+Kommt der Gegenstand von fern auf den Brennpunkt zu, steht das Bild zuerst fast still und eilt dann immer schneller davon. Deshalb hält man nahe Gegenstände so schwer scharf.
+* Schärfentiefe
+Der Sensor unterscheidet nur Kreise, die größer als sein Pixel sind. Deshalb werden nicht nur Punkte im richtigen Abstand scharf, sondern auch etwas nähere und fernere. Je enger die Öffnung, desto größer dieser Spielraum.
+! Steht der Gegenstand genau im Brennpunkt, sind die Strahlen nach der Linse parallel, und es gibt kein Bild.
+@ 60, 64 | 38
+& Linsengleichung
+| \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | Sammellinse, reelles Bild
+| \frac{1}{F} = \frac{1}{d} - \frac{1}{|f|} | Sammellinse, virtuelles Bild
+| -\frac{1}{|F|} = \frac{1}{d} - \frac{1}{|f|} | Zerstreuungslinse
+& Lösung für eine Größe
+| f = \frac{d F}{d - F} | Bildabstand
+| d = \frac{f F}{f - F} | Gegenstandsweite
+| F = \frac{d f}{d + f} | Brennweite
+& Über die Vergrößerung
+| d = F \left( 1 + \frac{1}{\Gamma} \right) | reelles Bild
+| f = F (1 + \Gamma) | reelles Bild
+& Gegenstand und Schirm
+| L \ge 4F | kleinster Abstand zwischen ihnen
+| F = \frac{L^2 - l^2}{4L} | $l$ ist die Verschiebung der Linse zwischen zwei scharfen Bildern
+& Geschwindigkeit des Bildes
+| u = v \Gamma^2 | der Gegenstand bewegt sich mit $v$ längs der Achse
+& Zusammenlaufendes Bündel
+| \frac{1}{F} = -\frac{1}{d} + \frac{1}{f} | ohne Linse träfen sich die Strahlen in einem Punkt $d$ dahinter
+~ Warum fotografiert ein Handy aus der Nähe, ein alter Fotoapparat aber nicht?
+: Ein Handy hat etwa 5 mm Brennweite. Um von unendlich auf 10 cm scharfzustellen, verschiebt man die Linse nur um einen Viertelmillimeter.
+: Ein Objektiv mit 50 mm bräuchte dafür 5 cm. Eine gewöhnliche Fassung gibt nicht so viel her.
+~ Der Gegenstand ist im Brennpunkt. Warum „versagt“ die Formel?
+: Bei $d = F$ erhalten wir $\frac{1}{f} = 0$, also ist $f$ unendlich. Das ist kein Fehler: Die Strahlen traten parallel aus.
+: Das Auge sieht den Gegenstand dabei bestens und ohne Anstrengung. Genau so schaut man durch eine Lupe.
+? Ein Gegenstand steht 30 cm vor einer Sammellinse mit 20 cm Brennweite. Wo ist das Bild?
+= 60 cm
+> $f = \frac{30 \cdot 20}{30 - 20} = 60\ \text{cm}$
+? Ein Gegenstand steht 15 cm vor der Linse, das Bild auf dem Schirm 30 cm dahinter. Finde die Brennweite.
+= 10 cm
+> $F = \frac{15 \cdot 30}{15 + 30} = 10\ \text{cm}$
+? Ein Gegenstand steht 20 cm vor einer Zerstreuungslinse mit 20 cm Brennweite. Wie weit von der Linse liegt das virtuelle Bild?
+= 10 cm
+> Setzen wir $F = -20$ cm ein: $f = \frac{20 \cdot (-20)}{20 + 20} = -10$ cm.
+> Das Minus bedeutet ein virtuelles Bild. Sein Abstand: $\frac{20 \cdot 20}{20 + 20} = 10\ \text{cm}$.
+? Ein Gegenstand wird aus dem Unendlichen zum Brennpunkt einer Sammellinse geschoben. Wohin bewegt sich das Bild?
++ Von der Linse weg
+- Zur Linse hin
+- Es bleibt stehen
+> Am Anfang ist es im Brennpunkt, und kommt der Gegenstand zum Brennpunkt, geht das Bild ins Unendliche.
+? Ein Gegenstand 0,3 m vor der Linse gibt ein virtuelles, 4-fach verkleinertes Bild. Finde die Brechkraft der Linse. Vergiss das Vorzeichen nicht.
+= -10 dpt
+> $|f| = \frac{0,3}{4} = 0,075\ \text{m}$, das Bild ist virtuell.
+> $D = \frac{1}{0,3} - \frac{1}{0,075} = -10\ \text{dpt}$
+? Zwischen Lampe und Schirm liegt 1 m. Eine Linse gibt in zwei Lagen mit 20 cm Abstand ein scharfes Bild. Finde die Brennweite in Zentimetern.
+= 24 cm
+> $F = \frac{L^2 - l^2}{4L} = \frac{100^2 - 20^2}{4 \cdot 100} = 24\ \text{cm}$
+
+# lenses/4 Linsenfehler
+< optics/lenses/3
+Die Linsengleichung verspricht einen Punkt. Eine echte Linse zeichnet statt des Punkts ein Fleckchen, mal farbig, mal in die Länge gezogen. Solche Fehler heißen Aberrationen, und die ganze Geschichte der Objektive ist ein Kampf gegen sie.
+Vier sind die wichtigsten. Die sphärische verwischt die Mitte, die chromatische gibt farbige Säume, Astigmatismus zieht Punkte in die Länge, Verzeichnung krümmt Geraden.
+$ \frac{1}{F} = (n - 1) \left( \frac{1}{R_1} + \frac{1}{R_2} \right) | die Brechzahl $n$ ist für jede Farbe anders, also auch der Brennpunkt
+$ \Delta F \approx F \frac{n_\text{v} - n_\text{r}}{n - 1} | wie viel weiter der rote Brennpunkt liegt als der violette
+* Sphärische Aberration
+Die Ränder einer Linse lenken Strahlen stärker ab als nötig. Sie treffen sich näher als Strahlen aus der Mitte, und auf dem Schirm ist statt des Punkts ein Kreis. Je breiter die Linse, desto größer ist er.
+* Blende
+Verdecke die Ränder mit einem Ring. Es bleiben nur achsennahe Strahlen, und das Bild wird schärfer. Der Preis ist weniger Licht. Deshalb sieht auch das Auge bei heller Sonne schärfer: Die Pupille wird enger.
+* Linsen, die keine Kugelflächen haben
+Man kann die Fläche statt kugelförmig etwas anders schleifen. Eine solche asphärische Linse sammelt alle parallelen Strahlen in einem Punkt. Früher war das teuer, heute presst man sie aus Kunststoff für Handys.
+* Chromatische Aberration
+Violettes Licht wird stärker gebrochen, und sein Brennpunkt liegt näher. Bewege den Schirm: Zuerst siehst du einen bläulichen Fleck mit rotem Saum, dann einen roten mit blauem. Einen weißen Punkt gibt es nirgends.
+* Zwei Linsen gegen den Regenbogen
+Klebe eine Sammellinse aus leichtem Glas an eine Zerstreuungslinse aus schwerem. Die zweite trennt Farben stärker, daher löscht sie den Saum, bevor sie der ersten die ganze Brechkraft nimmt. Das ist ein Achromat.
+* Astigmatismus
+Auf die Linse fällt ein schräges Bündel. In senkrechter und waagerechter Ebene läuft es in verschiedenen Abständen zusammen. Aus dem Punkt wird ein Strich: mal senkrecht, mal waagerecht.
+* Verzeichnung
+Die Vergrößerung ist in der Mitte und am Rand verschieden. Ein quadratisches Gitter wird zur Tonne oder zum Kissen. Die Schärfe leidet nicht, und das Handy korrigiert das Bild mit einem Programm.
+* Warum Newton einen Spiegel wählte
+Newton meinte, der Farbsaum von Linsen lasse sich nicht beseitigen, und baute 1668 ein Teleskop mit Spiegel: Reflexion hängt nicht von der Farbe ab. Bei den Linsen irrte Newton, aber die Spiegelteleskope siegten.
+! Sphärische Aberration gibt es auch bei Spiegeln. Chromatische gibt es bei ihnen nicht.
+@ 82, 85, 88
+& Chromatische Aberration
+| F_\text{v} < F_\text{r} | der violette Brennpunkt liegt näher an der Linse
+| \Delta F \approx F \frac{n_\text{v} - n_\text{r}}{n - 1} | Abstand zwischen den Brennpunkten
+| D_1 + D_2 = D | Achromat: Die Summe der Brechkräfte stimmt
+| \frac{D_1}{\nu_1} + \frac{D_2}{\nu_2} = 0 | und die Farben sind zusammengeführt; $\nu$ ist die Abbe-Zahl des Glases
+| \nu = \frac{n - 1}{n_\text{v} - n_\text{r}} | Abbe-Zahl: je größer, desto kleiner der Farbsaum
+& Licht und Blende
+| N = \frac{F}{D} | Blendenzahl; $D$ ist der Durchmesser der Öffnung
+| E \sim \frac{1}{N^2} | Beleuchtungsstärke des Sensors
+& Auge
+| D_{\text{senkr}} \ne D_{\text{waag}} | Astigmatismus: Man braucht zylindrische Brillengläser
+~ Warum besteht ein teures Objektiv aus fünfzehn Linsen?
+: Jede Linse korrigiert die Fehler der anderen. Eine führt die Farben zusammen, eine andere begradigt Linien, eine dritte sorgt für die Bildränder.
+: Ohne Vergütungsschichten ließe ein solches Objektiv nur ein Drittel des Lichts durch: An jeder Grenze würden 4 % reflektiert.
+~ Wie bemerkt man Astigmatismus bei sich?
+: Sieh mit einem Auge auf eine Zeichnung aus Strahlen wie auf einem Zifferblatt. Sind manche Strahlen scharf und schwarz, andere grau, ist die Hornhaut ungleich gekrümmt.
+: Brillen mit zylindrischen Gläsern helfen: Sie wirken nur in einer Ebene.
+? Das Glas einer Linse hat für rotes Licht die Brechzahl 1,50, für violettes 1,52. Für Rot ist die Brennweite 50 cm. Finde sie für Violett. Runde auf Ganze, gib die Antwort in Zentimetern an.
+= 48 cm
+> Die Form der Linse ist gleich, daher $F_\text{v} = F_\text{r} \frac{n_\text{r} - 1}{n_\text{v} - 1} = 50 \cdot \frac{0,5}{0,52} = 48\ \text{cm}$.
+? Der Durchmesser der Blendenöffnung wurde halbiert. Wievielmal weniger Licht fällt auf den Sensor?
+= 4
+> Das Licht ist proportional zur Fläche der Öffnung: $2^2 = 4$.
+? Die Brennweite eines Objektivs ist 50 mm, die Öffnung hat 12,5 mm Durchmesser. Finde die Blendenzahl.
+= 4
+> $N = \frac{50}{12,5} = 4$
+? Welcher Fehler verschwindet, wenn man statt einer Linse einen Spiegel nimmt?
++ Chromatische Aberration
+- Sphärische Aberration
+- Astigmatismus
+> Der Reflexionswinkel hängt nicht von der Wellenlänge ab, daher treffen sich alle Farben zusammen.
+? Ein Achromat besteht aus Linsen mit 5 dpt und –3 dpt. Finde seine Brennweite in Zentimetern.
+= 50 cm
+> $D = 5 - 3 = 2\ \text{dpt}$
+> $F = \frac{100}{2} = 50\ \text{cm}$
+? Durch eine Grenze Luft–Glas gehen 96 % des Lichts. Wie viel Prozent gehen durch eine Linse ohne Vergütung? Runde auf Ganze.
+= 92 %
+> Eine Linse hat zwei Grenzen: $0,96^2 \cdot 100 = 92 \%$.
+
+# lenses/5 Auge und Brille
+Das Auge gleicht einem Fotoapparat: Hornhaut und Augenlinse sammeln Licht auf der Netzhaut. Um näher oder weiter zu sehen, ändert das Auge die Krümmung seiner Linse. Das ist Akkommodation.
+$ D = \frac{1}{d} + \frac{1}{f} | Brechkraft des Auges; $f$ ist der Abstand zur Netzhaut, etwa 17 mm
+Ein kurzsichtiges Auge sammelt die Strahlen vor der Netzhaut, daher ist Fernes verschwommen. Zerstreuende Brillengläser helfen. Ein weitsichtiges sammelt sie hinter der Netzhaut und braucht sammelnde.
+$ D_{\text{Brille}} = \frac{1}{0,25} - \frac{1}{d_0} | zum Lesen in 25 cm; $d_0$ ist der nächste ohne Brille sichtbare Punkt, m
+Der normale Leseabstand ist 25 cm. Er heißt deutliche Sehweite.
+* Woraus ein Auge besteht
+Vorn die durchsichtige Hornhaut, dahinter die Iris mit der Öffnung, der Pupille, dann die Augenlinse. Den Hohlraum füllt der Glaskörper, hinten liegt die Netzhaut, ein lebender Schirm, von dem der Sehnerv ausgeht.
+* Scharfstellen
+Im Fotoapparat bewegt man die Linse, im Auge ändert sich ihre Form. Der Ringmuskel spannt sich an, die Linse wird runder, und man sieht Nahes. Blickst du in die Ferne, ruht der Muskel. Deshalb tut nach langem Lesen ein Blick aus dem Fenster gut.
+* Kurzsichtigkeit
+Das Auge ist zu lang oder seine Linse zu stark, und die Strahlen treffen sich vor der Netzhaut. Zerstreuende Gläser spreizen sie etwas, und der Treffpunkt rückt nach hinten an seinen Platz.
+* Weitsichtigkeit
+Das Auge ist kurz, und die Strahlen treffen sich nicht rechtzeitig. Sammellinsen helfen. Nach dem vierzigsten Lebensjahr wird die Augenlinse hart und rundet sich nicht mehr, daher brauchen viele eine Lesebrille.
+* Gewöhnung an die Dunkelheit
+Die Pupille weitet sich von 2 auf 8 mm, das gibt 16-mal mehr Licht. Den Rest leisten die Zellen: In einer halben Stunde wächst die Empfindlichkeit auf das Zehntausendfache und mehr. Ein Blitz, und alles beginnt von vorn.
+* Stäbchen und Zapfen
+Es gibt etwa 120 Millionen Stäbchen, sie arbeiten in der Dämmerung und unterscheiden keine Farben. Zapfen gibt es 6–7 Millionen in drei Arten, sie brauchen Licht. Deshalb sind nachts alle Katzen grau.
+* Trägheit
+Das Auge behält ein Bild etwa eine Zehntelsekunde. Zeige 24 Bilder pro Sekunde, und sie verschmelzen zu Bewegung. Darauf beruht das ganze Kino.
+* Wozu zwei Augen
+Jedes sieht einen Gegenstand unter seinem Winkel, und das Gehirn erkennt am Unterschied die Entfernung. Im 3D-Kino bekommt jedes Auge sein eigenes Bild, und die Brille verhindert, dass sie vertauscht werden.
+! Auf der Netzhaut steht das Bild auf dem Kopf. Richtig macht es das Gehirn.
+@ 104, 106, 108, 117 | 38
+& Brille
+| D = \frac{1}{d} - \frac{1}{d_0} | $d$ ist, von wo man sehen soll, $d_0$, von wo man ohne Brille sieht, m
+| D = -\frac{1}{d_{\text{fern}}} | Kurzsichtigkeit: Brille für die Ferne; $d_{\text{fern}}$ ist der fernste sichtbare Punkt
+| D = 4 - \frac{1}{d_0} | Weitsichtigkeit: Lesen in 25 cm
+& Akkommodation
+| \Delta D = \frac{1}{d_{\text{nah}}} - \frac{1}{d_{\text{fern}}} | um wie viel das Auge seine Brechkraft ändert
+& Was das Auge kann
+| \varphi_{min} \approx 1' = 2,9 \cdot 10^{-4}\ \text{rad} | kleinster Winkel, den das Auge unterscheidet
+| x = d \varphi_{min} | kleinstes Detail im Abstand $d$
+& Licht durch die Pupille
+| \frac{\Phi_2}{\Phi_1} = \left( \frac{D_2}{D_1} \right)^2 | der Lichtstrom wächst mit dem Quadrat des Durchmessers
+~ Warum hat die Netzhaut einen blinden Fleck?
+: Wo der Nerv das Auge verlässt, gibt es keine lichtempfindlichen Zellen. Das Gehirn ergänzt die Lücke, und wir bemerken sie nicht.
+: Prüfe es: Zeichne ein Kreuz und 7 cm rechts davon einen Punkt. Schließe das linke Auge, sieh auf das Kreuz und hole das Blatt näher. Bei etwa 20–25 cm verschwindet der Punkt.
+~ Warum sieht ein zugekniffenes Auge schärfer?
+: Die Lider lassen einen schmalen Spalt wie eine kleine Blende. Die Strahlen jedes Punkts sind dünner, und der Fleck auf der Netzhaut ist kleiner.
+: Stich mit einer Nadel ein Loch in Karton und sieh ohne Brille hindurch: Die Buchstaben werden schärfer.
+? Ein weitsichtiger Mensch sieht erst ab 50 cm scharf. Welche Brille braucht er, um in 25 cm zu lesen?
+= 2 dpt
+> $D = \frac{1}{0,25} - \frac{1}{0,5} = 2\ \text{dpt}$
+? Ein kurzsichtiger Mensch sieht nur bis 50 cm scharf. Finde die Brechkraft der Brille für die Ferne. Vergiss das Vorzeichen nicht.
+= -2 dpt
+> Ferne Gegenstände muss man auf 50 cm „holen“: $D = -\frac{1}{0,5} = -2\ \text{dpt}$.
+? Eine Brille hat –4 dpt. Bis zu welchem Abstand sieht der Mensch ohne sie scharf? Gib die Antwort in Zentimetern an.
+= 25 cm
+> $d = \frac{100}{4} = 25\ \text{cm}$
+? Mit welcher Brille kann man Sonnenlicht auf Papier in einem hellen Punkt sammeln?
++ Mit der eines Weitsichtigen
+- Mit der eines Kurzsichtigen
+- Mit jeder
+> Sie hat Sammellinsen, die die Strahlen im Brennpunkt vereinen.
+? Ein Mensch mit einer Brille von +2 dpt liest in 25 cm. In welchem Abstand läse er ohne sie? Gib die Antwort in Zentimetern an.
+= 50 cm
+> $\frac{1}{d} = 4 - 2 = 2$, also $d = \frac{100}{2} = 50\ \text{cm}$.
+? Das Auge unterscheidet einen Winkel von $3 \cdot 10^{-4}$ rad. Finde das kleinste aus 10 m sichtbare Detail. Gib die Antwort in Millimetern an.
+= 3 mm
+> $x = 10 \cdot 3 \cdot 10^{-4} = 0,003\ \text{m}$, also 3 mm.
+
+# lenses/6 Optische Geräte
+Eine Lupe vergrößert den Winkel, unter dem wir einen Gegenstand sehen. Je kürzer ihre Brennweite, desto stärker die Vergrößerung.
+$ \Gamma = \frac{25\ \text{cm}}{F} | Vergrößerung der Lupe; $F$ in Zentimetern
+Ein Mikroskop besteht aus zwei Sammellinsen. Das Objektiv gibt ein vergrößertes Bild, und das Okular betrachtet es wie eine Lupe. Die Vergrößerungen werden multipliziert.
+$ \Gamma = \Gamma_{\text{Ob}} \cdot \Gamma_{\text{Ok}} | Vergrößerung des Mikroskops
+Ein Teleskop sammelt das Licht ferner Sterne. Sein Objektiv hat eine lange Brennweite, das Okular eine kurze.
+$ \Gamma = \frac{F_{\text{Ob}}}{F_{\text{Ok}}} | Vergrößerung des Teleskops
+* Sehwinkel
+Eine Münze dicht am Auge verdeckt den Mond. Es zählt nicht die Größe eines Gegenstands, sondern der Winkel, unter dem man ihn sieht. Das Auge unterscheidet Details, wenn der Winkel zwischen ihnen größer als eine Bogenminute ist. Alle Geräte vergrößern genau diesen Winkel.
+* Lupe
+Halte einen Gegenstand direkt ans Auge: Der Winkel wächst, aber das Auge kann nicht scharfstellen. Die Lupe hilft: Der Gegenstand steht an ihrem Brennpunkt, und die Strahlen kommen fast parallel wie von einem fernen.
+* Mikroskop
+Der Gegenstand steht etwas außerhalb der Brennweite des Objektivs. Das Objektiv zeichnet im Tubus ein vergrößertes Bild, und das Okular betrachtet es wie eine Lupe. Mehr als 1000- bis 1500-fach zu vergrößern hat keinen Sinn: Die Wellennatur des Lichts stört.
+* Zwei Fernrohre
+Kepler nahm zwei Sammellinsen: Das Gesichtsfeld ist weit, aber das Bild steht auf dem Kopf. Galilei setzte als Okular eine Zerstreuungslinse ein: Das Bild ist aufrecht, das Rohr kürzer. So sind Operngläser gebaut.
+* Riesenteleskope
+Refraktoren mit Linsen wuchsen nur bis 1 m Durchmesser: Eine Linse biegt sich unter ihrem Gewicht durch. Spiegelteleskope setzt man aus sechseckigen Stücken zusammen und erreicht 10 m und mehr.
+* Fotoapparat
+Das Objektiv erzeugt auf dem Sensor ein verkleinertes Bild. Die Belichtungszeit sagt, wie lange der Verschluss offen ist, die Blende, wie weit die Öffnung ist. Zusammen bestimmen sie, wie viel Licht auf das Foto fällt.
+* Projektor
+Er tut das Umgekehrte: Ein kleines Bild steht etwas außerhalb der Brennweite und erscheint auf einer großen Wand. Ein Kondensor aus zwei Linsen sammelt das Lampenlicht, damit das Bild gleichmäßig beleuchtet ist.
+! Beim Teleskop ist die Breite des Objektivs wichtiger als die Vergrößerung: Sie bestimmt, wie viel Licht es sammelt und welche kleinen Details es trennt.
+@ 121, 125, 133, 135, 138 | 38
+& Winkelvergrößerung
+| \Gamma = \frac{\tan\, \varphi}{\tan\, \varphi_0} | $\varphi$ ist der Sehwinkel mit Gerät, $\varphi_0$ ohne
+& Lupe
+| \Gamma = \frac{d_0}{F} | $d_0 = 25\ \text{cm}$, das Auge ist entspannt
+& Mikroskop
+| \Gamma = \Gamma_{\text{Ob}} \Gamma_{\text{Ok}} | Produkt der Vergrößerungen
+| \Gamma \approx \frac{\Delta \cdot d_0}{F_{\text{Ob}} F_{\text{Ok}}} | $\Delta$ ist der Abstand zwischen den Brennpunkten von Objektiv und Okular
+& Teleskop
+| \Gamma = \frac{F_{\text{Ob}}}{F_{\text{Ok}}} | Vergrößerung
+| L = F_{\text{Ob}} + F_{\text{Ok}} | Länge des Kepler-Fernrohrs
+& Fotoapparat
+| \frac{1}{F} = \frac{1}{d} + \frac{1}{f} | scharf stellt man durch Ändern von $f$
+& Lupe mit angestrengtem Auge
+| \Gamma = \frac{d_0}{F} + 1 | Bild in 25 cm Abstand
+& Teleskop und Licht
+| \frac{\Phi}{\Phi_{\text{Auge}}} = \left( \frac{D}{D_{\text{Pupille}}} \right)^2 | wievielmal mehr Licht als in die Pupille
+& Projektor
+| H = h (f D - 1) | Bildhöhe; $D$ ist die Brechkraft des Objektivs, $f$ der Abstand zum Schirm
+~ Warum bleiben Sterne im Teleskop Punkte?
+: Sie sind Billionen Kilometer entfernt. Selbst tausendfache Vergrößerung macht aus dem Punkt kein merkliches Scheibchen.
+: Dafür sammelt ein Teleskop mehr Licht. Ein Spiegel von 10 m gegen eine Pupille von 7 mm bringt das Zweimillionenfache, und man sieht millionenfach schwächere Sterne.
+~ Warum ist Digitalzoom schlechter als optischer?
+: Optischer ändert die Brennweite: Ein Detail nimmt auf dem Sensor mehr Pixel ein.
+: Digitaler dehnt nur fertige Pixel. Neue Details kommen nicht dazu, das Bild wird körnig.
+? Die Brennweite eines Teleskopobjektivs ist 1,2 m, die des Okulars 2 cm. Finde die Vergrößerung.
+= 60
+> Rechnen wir in Zentimeter um: $\Gamma = \frac{120}{2} = 60$.
+? Finde die Vergrößerung einer Lupe mit 5 cm Brennweite.
+= 5
+> $\Gamma = \frac{25}{5} = 5$
+? Das Objektiv eines Mikroskops vergrößert 40-fach, das Okular 10-fach. Finde die Gesamtvergrößerung.
+= 400
+> $\Gamma = 40 \cdot 10 = 400$
+? Wozu haben große Teleskope einen so breiten Spiegel?
++ Um mehr Licht zu sammeln und schwache Sterne zu sehen
+- Damit die Sterne näher wirken
+- Damit das Teleskop schwerer ist
+> Das Licht der Sterne ist sehr schwach. Je größer die Spiegelfläche, desto mehr Licht gelangt ins Gerät.
+? Das Objektiv eines Projektors hat 5,25 dpt, der Schirm ist 4 m entfernt. Das Bildfeld ist 6 cm hoch. Finde die Bildhöhe in Metern.
+= 1,2 m
+> $H = 0,06 \cdot (4 \cdot 5,25 - 1) = 0,06 \cdot 20 = 1,2\ \text{m}$
+? Das Objektiv eines Teleskops hat 14 cm Durchmesser, die Pupille 7 mm. Wievielmal mehr Licht sammelt das Teleskop?
+= 400
+> $\left( \frac{140}{7} \right)^2 = 20^2 = 400$
+
+# dispersion/1 Dispersion des Lichts
+< optics/refraction/5
+Weißes Licht ist eine Mischung aller Farben. Die Brechzahl hängt von der Farbe ab, daher trennt ein Prisma sie. Das ist Dispersion, Newton hat sie genau untersucht.
+$ n = \frac{c}{v} | in Glas ist violettes Licht etwas langsamer als rotes, und seine Brechzahl ist größer
+Reihenfolge der Farben: Rot, Orange, Gelb, Grün, Hellblau, Blau, Violett. Rot hat die größte Wellenlänge, Violett die kleinste.
+Ein Regenbogen entsteht, wenn Sonnenlicht in Regentropfen gebrochen und reflektiert wird. Wir sehen ihn mit dem Rücken zur Sonne.
+* Versuch mit dem Loch im Fensterladen
+Newton stellte ein Prisma in einen Sonnenstrahl und erhielt an der Wand ein farbiges Band, fünfmal länger als breit. Vorher dachte man, das Glas selbst färbe das Licht. Newton bewies das Gegenteil.
+* Der Hauptversuch
+Newton wählte aus dem Band eine Farbe aus und schickte sie durch ein zweites Prisma. Rot blieb rot, es wurde nur abgelenkt. Also ist Farbe eine Eigenschaft des Lichts selbst. Und ein umgekehrtes Prisma vereinte alle Farben wieder zu Weiß.
+* Warum die Brechzahl verschieden ist
+Elektronen im Glas schwingen umso leichter, je näher die Frequenz des Lichts an ihrer eigenen liegt. Bei Glas liegt diese im Ultraviolett. Violett ist ihr näher, die Schwingung stärker, die Welle langsamer.
+* Wie verschieden sie ist
+Bei leichtem Glas reicht die Brechzahl von 1,51 für Rot bis 1,53 für Violett. Bei schwerem Bleiglas von 1,64 bis 1,69. Bei Wasser nur von 1,33 bis 1,34, und doch ist ein Regenbogen so schön.
+* Reine Farbe
+Licht einer einzigen Frequenz heißt monochromatisch. Ein Laser liefert es. Eine Lampe mit rotem Glas lässt einen ganzen Frequenzstreifen durch, das ist keine reine Farbe.
+* Wie viele Farben ein Regenbogen hat
+Grenzen zwischen den Farben gibt es nicht, der Übergang ist fließend. Sieben nannte Newton, dem die Ähnlichkeit mit den sieben Tönen gefiel. In verschiedenen Sprachen zählt man fünf bis sieben Farben.
+* Wie das stört und hilft
+Dispersion färbt die Ränder in schlechten Objektiven und dehnt Impulse in Lichtleitern. Dafür verrät sie die Zusammensetzung des Sternenlichts und lässt Diamanten bunt funkeln.
+! Ein Prisma färbt Licht nicht. Es trennt nur die Farben, die schon darin waren. Mit einem zweiten Prisma kann man sie wieder zu Weiß vereinen.
+@ 246, 248 | 39
+& Brechzahl und Farbe
+| n_\text{v} > n_\text{r} | Violett wird stärker gebrochen als Rot
+| v_\text{v} < v_\text{r} | und läuft im Glas langsamer
+& Aufspaltung der Farben
+| \Delta \delta \approx (n_\text{v} - n_\text{r}) \varphi | Breite des Spektrums hinter einem dünnen Prisma
+& Farbe und Wellenlänge
+| 620 \ldots 760\ \text{nm} | Rot
+| 570 \ldots 620\ \text{nm} | Gelb und Orange
+| 500 \ldots 570\ \text{nm} | Grün
+| 450 \ldots 500\ \text{nm} | Blau und Hellblau
+| 380 \ldots 450\ \text{nm} | Violett
+& Licht geht in einen Stoff über
+| \nu = const | Frequenz und Farbe bleiben gleich
+| \lambda = \frac{c}{n \nu} | die Wellenlänge wird kleiner
+~ Ändert sich unter Wasser die Farbe einer roten Flosse?
+: In Wasser ist die Welle kürzer: $\frac{700}{1,33} \approx 526\ \text{nm}$. In Luft hätte grünes Licht diese Länge.
+: Das Auge erkennt Farbe aber an der Frequenz, und die ist gleich. Die Flosse bliebe rot, wenn Wasser rote Strahlen nicht schluckte: In 10 m Tiefe gibt es fast keine mehr.
+~ Gibt es Dispersion im Vakuum?
+: Nein. Ändert ein Stern seine Helligkeit, kommen alle Farben gemeinsam auf der Erde an, obwohl sie Tausende Jahre flogen.
+: Das ist eine der genauesten Prüfungen: Die Lichtgeschwindigkeit im leeren Raum hängt nicht von der Frequenz ab.
+? Die Brechzahl von Glas ist für rotes Licht 1,5, für violettes 1,53. Um wie viel Tausend km/s ist Rot schneller? Runde auf Zehntel.
+= 3,9 Tsd. km/s
+> $v_\text{r} = \frac{300}{1,5} = 200$, $v_\text{v} = \frac{300}{1,53} = 196,1$.
+> $\Delta v = 200 - 196,1 = 3,9$ Tausend km/s.
+? Finde die Frequenz roten Lichts von 750 nm in Einheiten von $10^{14}$ Hz.
+= 4
+> $\nu = \frac{3 \cdot 10^8}{750 \cdot 10^{-9}} = 4 \cdot 10^{14}\ \text{Hz}$
+> In Einheiten von $10^{14}$ Hz sind das 4.
+? Die Frequenz violetten Lichts ist $7,5 \cdot 10^{14}$ Hz. Finde die Wellenlänge in Nanometern.
+= 400 nm
+> $\lambda = \frac{3 \cdot 10^8 \cdot 10^9}{7,5 \cdot 10^{14}} = 400\ \text{nm}$
+? Ein schmaler roter Strahl wurde durch ein Prisma geschickt. Was kommt heraus?
++ Ein zur Seite abgelenkter roter Strahl
+- Der ganze Regenbogen
+- Ein weißer Strahl
+> Im roten Strahl sind keine anderen Farben, also gibt es nichts zu trennen.
+? Ein dünnes Prisma hat 6°, die Brechzahlen des schweren Glases sind 1,64 für Rot und 1,69 für Violett. Finde den Winkel zwischen den äußeren Strahlen in Grad.
+= 0,3 °
+> $\Delta \delta = (1,69 - 1,64) \cdot 6 = 0,3$ Grad.
+? Die Wellenlänge des Lichts ist im Vakuum 600 nm, in Glas 400 nm. Finde die Brechzahl.
+= 1,5
+> $n = \frac{600}{400} = 1,5$
+
+# dispersion/2 Regenbogen
+< optics/dispersion/1
+Der Regen ist abgezogen, die Sonne scheint dir auf den Rücken, und vorn hängen noch Tropfen. Jeder Tropfen ist ein kleines Prisma und zugleich ein Spiegel. Zusammen zeichnen sie einen Bogen.
+Ein Strahl tritt in den Tropfen ein und wird gebrochen, an der Rückwand reflektiert und beim Austritt noch einmal gebrochen. Verschiedene Farben treten unter etwas verschiedenen Winkeln aus.
+$ \theta = 4 \gamma - 2 \alpha | Winkel zwischen dem Sonnenstrahl und dem Strahl aus dem Tropfen; $\alpha$ und $\gamma$ sind Einfalls- und Brechungswinkel
+$ \theta_{\text{rot}} \approx 42°, \qquad \theta_{\text{blau}} \approx 40,6° | unter diesen Winkeln leuchten die Tropfen am hellsten
+Deshalb ist Rot außen am Bogen und Blau innen.
+* Descartes’ Rechnung
+1637 verfolgte Descartes den Weg von zehntausend Strahlen durch einen Tropfen. Fast alle traten durcheinander aus, aber die Strahlen mit den Nummern um 8500–8600 sammelten sich unter einem Winkel, 42°. Dorthin leuchtet der Tropfen am hellsten.
+* Warum ein Bogen
+Das Auge sieht Rot von allen Tropfen, die unter 42° zur Richtung deines Schattens stehen. Solche Tropfen liegen auf einem Kreis. Den unteren Teil verdeckt der Boden.
+* Ganzer Kreis
+Aus dem Flugzeug oder von einem hohen Berg sieht man manchmal den ganzen Ring. In seiner Mitte ist der Schatten des Flugzeugs.
+* Wie hoch ein Regenbogen steigt
+Die Mitte des Bogens liegt der Sonne gegenüber, so weit unter dem Horizont, wie die Sonne darüber steht. Je tiefer die Sonne, desto höher der Regenbogen. An Sommermittagen gibt es ihn nicht: Die Sonne steht höher als 42°.
+* Der zweite Regenbogen
+Manchmal sieht man über dem ersten noch einen blasseren mit umgekehrter Farbfolge. In ihm wurde das Licht im Tropfen zweimal reflektiert. Jedes Mal geht ein Teil verloren, daher ist er matt.
+* Das dunkle Band
+Zwischen den beiden Bögen ist der Himmel merklich dunkler. Unter Winkeln von 42° bis 51° verlässt kein Strahl den Tropfen. Dieses Band beschrieb Alexander von Aphrodisias schon vor fast zweitausend Jahren.
+* Jeder hat seinen eigenen
+Machst du einen Schritt, zeichnen schon andere Tropfen den Regenbogen. Zwei Menschen nebeneinander sehen verschiedene. Deshalb kann man nicht zu ihm hingehen.
+! Der Tropfen ist nicht kleiner als ein Hundertstelmillimeter, sonst gilt das Brechungsgesetz nicht mehr. Im Nebel sind die Tropfen kleiner, und der Bogen wird weiß.
+@ 250 | 39
+& Strahlengang im Tropfen
+| \sin \alpha = n \sin \gamma | Eintritt in den Tropfen
+| \theta = 4 \gamma - 2 \alpha | eine Reflexion innen
+| \cos \alpha = \sqrt{\frac{n^2 - 1}{3}} | Einfallswinkel der hellsten Strahlen
+& Winkel der Bögen
+| \theta_{\text{rot}} \approx 42° | äußerer Rand, rot
+| \theta_{\text{blau}} \approx 40,6° | innerer Rand, blau
+| \theta_2 \approx 51° \ldots 53° | zweiter Regenbogen, Rot innen
+& Lage am Himmel
+| \beta = 42° - h | Höhe des Scheitels; $h$ ist die Höhe der Sonne über dem Horizont
+| h > 42° | über dem Boden gibt es keinen Regenbogen
+& Größe
+| R = L \tan\, 42° \approx 0,9 L | Radius des Kreises im Abstand $L$ zu den Tropfen
+~ Wie macht man im Hof einen Regenbogen?
+: Stell dich morgens oder abends mit dem Rücken zur Sonne und versprühe Wasser aus einem Schlauch. Suche den Bogen 42° vom Schatten deines Kopfs entfernt.
+: Eine gespreizte Hand am ausgestreckten Arm nimmt etwa 20° ein. Zwei Handspannen vom Schatten, und du hast die Stelle.
+~ Gibt es einen Mondregenbogen?
+: Ja, an Wasserfällen bei Vollmond. Es ist wenig Licht, nur die Stäbchen arbeiten, und das Auge sieht den Bogen weiß.
+: Eine Kamera mit langer Belichtung zeigt alle Farben: Die Physik ist dieselbe.
+? Die Sonne steht 20° über dem Horizont. Wie viel Grad über den Horizont steigt der Scheitel des Regenbogens?
+= 22 °
+> $42 - 20 = 22$ Grad.
+? Ein Strahl fällt unter 59° auf einen Tropfen und wird unter 40° gebrochen. Finde den Winkel zwischen einfallendem und austretendem Strahl.
+= 42 °
+> $\theta = 4 \cdot 40 - 2 \cdot 59 = 42$ Grad.
+? Den roten Rand des Bogens sieht man unter 42°, den blauen unter 40,6°. Finde die Breite des Bands dazwischen in Grad.
+= 1,4 °
+> $42 - 40,6 = 1,4$ Grad, fast drei Sonnendurchmesser.
+? Wohin muss man schauen, um einen Regenbogen zu finden?
++ In die Richtung gegenüber der Sonne
+- Zur Sonne
+- Gerade nach oben
+> Ein Tropfen schickt Licht fast zurück, daher muss die Sonne hinter dir stehen.
+? Eine Regenwand ist 2 km von dir entfernt. Finde den Radius des Regenbogenkreises in Kilometern. Der Tangens von 42° ist 0,9.
+= 1,8 km
+> $R = 2 \cdot 0,9 = 1,8\ \text{km}$
+? Bei welcher Sonnenhöhe berührt der Scheitel des Regenbogens gerade den Horizont? Gib die Antwort in Grad an.
+= 42 °
+> $42 - h = 0$, daraus $h = 42$ Grad.
+
+# dispersion/3 Farben der Körper
+Die Farbe eines Gegenstands hängt davon ab, welche Strahlen er reflektiert. Ein grünes Blatt reflektiert grüne und schluckt die übrigen. Weißes Papier reflektiert alle Farben, schwarzes schluckt fast alles.
+Ein durchsichtiger Körper hat die Farbe der Strahlen, die er durchlässt: Rotes Glas lässt rote durch.
+$ E_{\text{ein}} = E_{\text{refl}} + E_{\text{abs}} + E_{\text{trans}} | die Energie des Lichts wird reflektiert, absorbiert oder geht hindurch
+Das Auge unterscheidet drei Grundfarben: Rot, Grün und Blau. Der Handybildschirm mischt sie und erhält alle anderen.
+Der Himmel ist blau, weil Luft kurze Wellen stärker streut. Bei Sonnenuntergang geht das Licht durch eine dicke Luftschicht, Blau wird gestreut, und Rot bleibt übrig.
+* Drei Sensoren im Auge
+Es gibt drei Arten von Zapfen: Die einen reagieren stärker auf Rot, die anderen auf Grün, die dritten auf Blau. Jede Farbe ist für das Gehirn drei Zahlen. Deshalb sind gelbes Lampenlicht und eine Mischung aus Rot und Grün nicht zu unterscheiden.
+* Licht addieren
+Richte drei Lampen auf eine weiße Wand. Rot und Grün geben Gelb, Grün und Blau Cyan, Rot und Blau Magenta, alle zusammen Weiß. So arbeitet jeder Bildschirm: Sieh ihn dir durch einen Wassertropfen an.
+* Farben subtrahieren
+Eine Farbschicht nimmt einen Teil des Lichts weg. Cyan frisst Rot, Gelb frisst Blau. Mische sie, und Grün bleibt. Deshalb druckt ein Drucker mit Cyan, Magenta, Gelb und Schwarz.
+* Komplementärfarben
+Zwei Farben, die zusammen Weiß geben, heißen komplementär: Blau und Gelb, Rot und Cyan. Sieh eine Minute auf einen roten Kreis, dann auf ein weißes Blatt: Cyan erscheint.
+* Warum der Himmel blau ist
+Luftmoleküle streuen kurze Wellen stärker, im Verhältnis der vierten Potenzen. Blau kommt von allen Seiten zu uns. In einer Wolke sind die Tropfen groß, sie streuen alles gleich, und die Wolke ist weiß.
+* Sonnenuntergang
+Abends legt das Licht in der Luft einen vielfach längeren Weg zurück. Das Blau ist unterwegs zerstreut, das Rot erreicht das Auge. Aus demselben Grund sind Bremslichter rot: Man sieht sie durch Nebel und Rauch weiter.
+* Wenn man Farben nicht unterscheidet
+Etwa bei einem von zwölf Jungen und einem von zweihundert Mädchen arbeitet eine Zapfenart anders. Rot und Grün sind für sie ähnlich. Das nennt man Daltonismus nach dem Chemiker John Dalton.
+! Die Farbe hängt auch von der Beleuchtung ab. In rein rotem Licht sieht ein grünes Blatt fast schwarz aus.
+@ 110, 112, 116 | 39
+& Energiebilanz
+| \rho + \alpha + \tau = 1 | Anteile des reflektierten, absorbierten und durchgelassenen Lichts
+| \rho = \frac{E_{\text{refl}}}{E_{\text{ein}}} | Reflexionsgrad
+| \tau = \frac{E_{\text{trans}}}{E_{\text{ein}}} | Transmissionsgrad
+& Grenzfälle
+| \rho \approx 1 | weißer oder spiegelnder Körper
+| \alpha \approx 1 | schwarzer Körper
+& Licht addieren
+| R + G = Y | Rot und Grün geben Gelb
+| G + B = C | Grün und Blau geben Cyan
+| R + B = M | Rot und Blau geben Magenta
+| R + G + B = W | alle drei geben Weiß
+& Streuung
+| I \sim \frac{1}{\lambda^4} | die Teilchen sind viel kleiner als die Wellenlänge
+| \frac{I_1}{I_2} = \left( \frac{\lambda_2}{\lambda_1} \right)^4 | Vergleich zweier Farben
+& Lichtfilter
+| I = I_0 \tau^N | $N$ gleiche Gläser mit dem Transmissionsgrad $\tau$
+~ Wie viele Farben kann ein Bildschirm zeigen?
+: Die Helligkeit jedes der drei Punkte eines Pixels gibt man mit einer Zahl von 0 bis 255 an, das sind 256 Stufen.
+: Insgesamt $256^3 \approx 16,8$ Millionen Kombinationen. Das Auge unterscheidet weniger, einige Millionen.
+~ Warum hat Kleidung im Laden und draußen verschiedene Farben?
+: Lampen geben andere Wellen ab als die Sonne. Enthält das Lampenlicht wenig Rot, reflektiert roter Stoff wenig und wirkt matt.
+: Deshalb gibt man bei Lampen den Farbwiedergabeindex an: Je näher er an 100 liegt, desto ehrlicher die Farben.
+? Auf dunklen Stoff fielen 200 J Licht, 20 J wurden reflektiert, nichts ging hindurch. Wie viel wurde absorbiert?
+= 180 J
+> $E = 200 - 20 = 180\ \text{J}$
+? Eine Fläche reflektiert 85 % des Lichts. Wie viele Joule absorbiert ein undurchsichtiger Körper, wenn 400 J auf ihn fallen?
+= 60 J
+> Absorbiert werden $100 - 85 = 15$ Prozent.
+> $E = 400 \cdot 0,15 = 60\ \text{J}$
+? Die Streuung in Luft ist umgekehrt proportional zur vierten Potenz der Wellenlänge. Wievielmal stärker wird eine Welle von 400 nm gestreut als eine von 800 nm?
+= 16
+> $(\frac{800}{400})^4 = 2^4 = 16$
+? Eine blaue Schrift betrachtet man durch rotes Glas. Wie erscheint sie?
++ Schwarz
+- Blau
+- Rot
+> Die Schrift reflektiert blaue Strahlen, und rotes Glas lässt sie nicht durch.
+? Ein dunkles Glas lässt 50 % des Lichts durch. Wie viel Prozent gehen durch drei solche Gläser?
+= 12,5 %
+> $0,5^3 \cdot 100 = 12,5 \%$
+? Wievielmal stärker wird blaues Licht von 450 nm gestreut als rotes von 675 nm? Runde auf Zehntel.
+= 5,1
+> $\left( \frac{675}{450} \right)^4 = 1,5^4 = 5,1$
+
+# dispersion/4 Arten von Spektren
+Ein Spektrum zeigt, welche Wellen in einer Strahlung sind. Glühende Festkörper, Flüssigkeiten und dichte Gase geben ein kontinuierliches Spektrum, einen lückenlosen Regenbogen.
+Ein verdünntes Gas aus einzelnen Atomen gibt ein Linienspektrum: einige helle Linien auf dunklem Grund. Moleküle geben ein Bandenspektrum aus vielen dichten Linien.
+Kaltes Gas schluckt genau die Wellen, die es heiß selbst aussendet. Vor dem Regenbogen erscheinen dunkle Linien. Das ist ein Absorptionsspektrum.
+$ \lambda_{max} = \frac{b}{T} | Wiensches Gesetz: bei welcher Wellenlänge ein Körper am hellsten strahlt; $b = 2,9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+* Wie man ein Spektrum erhält
+Ein schmaler Spalt, eine Linse, ein Prisma, noch eine Linse, und auf dem Schirm ist eine Reihe farbiger Spaltbilder. So viele verschiedene Wellen im Licht, so viele Streifen. Ein Gerät mit Okular heißt Spektroskop, mit Kamera Spektrograph.
+* Warum Festkörper ein kontinuierliches geben
+Atome in Eisen sind aneinandergepresst und stören ihre Nachbarn. Ihre Niveaus verschwimmen, und jede Frequenz ist möglich. Deshalb verrät das Spektrum eines glühenden Nagels nicht, dass er aus Eisen ist.
+* Warum ein Gas Linien hat
+In einem verdünnten Gas sind die Atome frei. Jedes strahlt nur seine Frequenzen ab, dieselben auf der Erde und auf einem Stern. Natrium leuchtet immer mit einem gelben Linienpaar bei 589,0 und 589,6 nm.
+* Moleküle und Banden
+Ein Molekül dreht sich auch und schwingt. Zu jeder Linie kommen Hunderte benachbarte, und sie verschmelzen zu Banden.
+* Dunkle Linien der Sonne
+1814 sah Joseph Fraunhofer im Sonnenspektrum Hunderte dunkle Striche. Die Sonnenatmosphäre nimmt aus dem Licht von innen ihre eigenen Wellen heraus.
+* Versuch mit Natrium
+Schicke weißes Licht durch kalten Natriumdampf, und statt der gelben Linie erscheint eine schwarze. Lösche die Lampe, und der erhitzte Dampf leuchtet mit derselben Linie. Ein Gas schluckt, was es abstrahlen kann.
+* Farbe des Feuers
+Halte Salz in eine Flamme, und sie wird gelb. Kupfer gibt Grün, Strontium Rot, Kalium Violett. So macht man Feuerwerk.
+! Je heißer ein Körper, desto kürzer seine Hauptwelle. Deshalb sind blaue Sterne heißer als rote.
+@ 253, 260 | 39, 42
+& Wärmestrahlung
+| \lambda_{max} T = b | Wiensches Gesetz, $b = 2,9 \cdot 10^{-3}\ \text{m} \cdot \text{K}$
+| R = \sigma T^4 | Stefan-Boltzmann-Gesetz: Leistung von 1 m² eines schwarzen Körpers
+| \sigma = 5,67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4) | Stefan-Boltzmann-Konstante
+| P = \sigma S T^4 | Leistung der ganzen Oberfläche
+& Was welches Spektrum gibt
+| \nu – \text{beliebig} | kontinuierlich: Festkörper, Flüssigkeiten, dichtes Gas
+| \nu = \nu_1, \nu_2, \nu_3 \ldots | Linienspektrum: verdünntes Gas aus Atomen
+| \nu_{\text{abs}} = \nu_{\text{em}} | die dunklen Linien stehen an den Stellen der hellen
+& Geräte
+| \Delta \varphi = \frac{\Delta n}{\Delta \lambda} \varphi \, \Delta \lambda | Prisma: Winkel zwischen nahen Linien
+| R = \frac{\lambda}{\Delta \lambda} | Auflösungsvermögen: welche Linien das Gerät noch trennt
+~ Wie sieht das Spektrum einer Leuchtstofflampe aus?
+: Sieh dir ihre Spiegelung in einer CD an: Man sieht einzelne helle Streifen, grün, gelb und violett. Das sind Linien des Quecksilbers.
+: Der schwache Regenbogen dazwischen ist das Licht des Pulvers an der Rohrwand. Bei LED und gewöhnlicher Lampe ist das Band kontinuierlich.
+~ Warum waren Straßenlampen früher gelb?
+: Darin leuchtete Natriumdampf, und fast sein ganzes sichtbares Licht ist ein gelbes Linienpaar.
+: In solchem Licht sind ein blaues und ein rotes Auto gleich grau: Außer Gelb haben sie nichts zu reflektieren.
+? Die Sonnenoberfläche hat 5800 K. Bei welcher Wellenlänge leuchtet sie am hellsten? Gib die Antwort in Nanometern an.
+= 500 nm
+> $\lambda = \frac{2,9 \cdot 10^{-3} \cdot 10^9}{5800} = 500\ \text{nm}$
+? Ein Stern leuchtet bei 290 nm am hellsten. Finde die Temperatur seiner Oberfläche.
+= 10000 K
+> $T = \frac{2,9 \cdot 10^{-3}}{290 \cdot 10^{-9}} = 10000\ \text{K}$
+? Bei welcher Wellenlänge strahlt ein Körper mit 290 K am stärksten? Gib die Antwort in Mikrometern an.
+= 10 μm
+> $\lambda = \frac{2,9 \cdot 10^{-3} \cdot 10^6}{290} = 10\ \text{μm}$
+? Welches Spektrum hat eine leuchtende Neonröhre?
++ Ein Linienspektrum
+- Ein kontinuierliches
+- Ein Absorptionsspektrum
+> Es ist ein verdünntes Gas, seine Atome strahlen nur bestimmte Wellen ab.
+? Welches Auflösungsvermögen braucht ein Gerät, um die Natriumlinien 589,0 und 589,6 nm zu trennen? Runde auf Ganze.
+= 982
+> $R = \frac{589}{0,6} = 982$
+? Die Temperatur eines Körpers wurde von 1000 K auf 3000 K erhöht. Auf das Wievielfache wächst seine Strahlungsleistung?
+= 81
+> Nach dem Stefan-Boltzmann-Gesetz: $\left( \frac{3000}{1000} \right)^4 = 3^4 = 81$.
+
+# dispersion/5 Spektralanalyse
+Jedes chemische Element hat seinen eigenen Satz von Linien, wie Fingerabdrücke. Aus dem Spektrum erfährt man die Zusammensetzung eines Stoffs, ohne ihn zu berühren. Das ist Spektralanalyse.
+So fand man Helium auf der Sonne früher als auf der Erde. Die Methode spürt Milliardstelgramm auf, daher nutzt man sie in Metallurgie, Medizin und Kriminalistik.
+Aus der Verschiebung der Linien erfährt man die Geschwindigkeit der Sterne. Entfernt sich ein Stern, werden die Wellen gedehnt, und die Linien rücken zum Rot.
+$ \frac{\Delta \lambda}{\lambda} = \frac{v}{c} | Doppler-Effekt; $v$ ist die Geschwindigkeit des Sterns, viel kleiner als $c$
+* Abdruck eines Elements
+Eisen hat Tausende Linien, Wasserstoff im sichtbaren Licht vier. Die Sätze wiederholen sich nicht. Vergleiche die Linien einer Probe mit einer Tabelle, und du weißt, welche Elemente darin sind.
+* Wie man Elemente entdeckte
+1860 sahen Bunsen und Kirchhoff im Spektrum von Mineralwasser zwei unbekannte blaue Linien. So fand man Cäsium und dann Rubidium. Ihre Namen bedeuten „himmelblau“ und „dunkelrot“.
+* Helium auf der Sonne
+1868 bemerkte man im Licht der Sonnenkorona eine gelbe Linie, die kein bekannter Stoff hatte. Das Element nannte man Helium. Auf der Erde fand man es erst 27 Jahre später.
+* Wie viel Stoff
+Je mehr Atome, desto heller die Linie. Aus der Helligkeit erfährt man nicht nur die Zusammensetzung, sondern auch den Anteil: zum Beispiel, wie viel Chrom im Stahl ist. Die Analyse dauert weniger als eine Minute.
+* Geschwindigkeit der Sterne
+Kommt ein Krankenwagen, klingt er höher, fährt er weg, tiefer. Beim Licht ist es ebenso: Bei einem sich entfernenden Stern rücken die Linien zum roten Ende. So findet man auch Planeten fremder Sterne: Der Stern schwankt ein wenig.
+* Ausdehnung des Universums
+Bei fast allen fernen Galaxien sind die Linien zum Rot verschoben. Und je weiter die Galaxie, desto stärker. Also wachsen die Abstände zwischen ihnen.
+* Analyse aus der Ferne
+An dunklen Linien erkennt man, woraus die Luft fremder Planeten besteht. Zieht ein Planet vor seinem Stern vorbei, fügt seine Atmosphäre dem Spektrum eigene Striche hinzu.
+! Für die Analyse braucht man das Spektrum einzelner Atome. Ein Stück glühendes Metall gibt ein kontinuierliches Spektrum, aus dem man die Zusammensetzung nicht erfährt.
+@ 253, 264 | 42
+& Spektrallinien
+| \nu_{\text{abs}} = \nu_{\text{em}} | kirchhoffsches Gesetz: Ein Gas schluckt dieselben Linien, die es abstrahlt
+| \lambda = \frac{h c}{E_k - E_n} | Wellenlänge der Linie
+& Dopplereffekt
+| \frac{\Delta \lambda}{\lambda} = \frac{v}{c} | bei $v$ viel kleiner als $c$
+| v = c \frac{\Delta \lambda}{\lambda} | Geschwindigkeit des Sterns längs der Sichtlinie
+| \Delta \lambda > 0 | Rotverschiebung: Der Stern entfernt sich
+& Rotverschiebung
+| z = \frac{\Delta \lambda}{\lambda_0} | $\lambda_0$ ist die Wellenlänge im Labor
+| v = z c | Geschwindigkeit, solange $z$ viel kleiner als 1 ist
+& Galaxien
+| v = H r | Hubble-Gesetz; $H \approx 70\ \text{km}/\text{s}$ pro Megaparsec
+~ Wie erkennt man am Spektrum, dass sich ein Stern dreht?
+: Ein Rand der Scheibe fliegt auf uns zu, der andere von uns weg. Die Hälfte des Lichts ist zum Blau verschoben, die Hälfte zum Rot.
+: Die Linie verschiebt sich nicht, sie wird breiter. Aus der Breite findet man die Geschwindigkeit am Äquator des Sterns.
+~ Womit bringt man eine Probe zum Leuchten?
+: Ein Metallstückchen berührt man mit einem elektrischen Funken oder Laser, und es verdampft. Die Atome des Dampfs sind frei und geben ihre Linien.
+: So analysiert ein Marsrover Steine in einigen Metern Entfernung: Laserblitz, Plasmawölkchen, Spektrum.
+? Eine Linie mit 600 nm ist im Spektrum eines Sterns um 0,2 nm zum Rot verschoben. Mit welcher Geschwindigkeit entfernt sich der Stern? Gib die Antwort in km/s an.
+= 100 km/s
+> $v = \frac{300000 \cdot 0,2}{600} = 100\ \text{km}/\text{s}$
+? Eine Galaxie entfernt sich mit 3000 km/s. Um wie viele Nanometer verschiebt sich die Linie 500 nm?
+= 5 nm
+> $\Delta \lambda = \frac{500 \cdot 3000}{300000} = 5\ \text{nm}$
+? In einer Probe fand man Linien dreier Elemente: 4 des einen, 7 des anderen und 5 des dritten, keine fiel zusammen. Wie viele Linien hat das Spektrum?
+= 16
+> Die Linien der Elemente überlagern sich einfach: $4 + 7 + 5 = 16$.
+? Woher weiß man, woraus Sterne bestehen?
++ Aus den Linien in ihrem Spektrum
+- Aus Stoffproben von Sternen
+- Aus ihrer Helligkeit
+> Atome in der Atmosphäre eines Sterns schlucken ihre Wellen, und im Spektrum erscheinen dunkle Linien.
+? Die Wasserstofflinie 656 nm wurde im Spektrum einer Galaxie bei 672,4 nm gefunden. Finde die Fluchtgeschwindigkeit in Tausend km/s.
+= 7,5 Tsd. km/s
+> $\Delta \lambda = 672,4 - 656 = 16,4\ \text{nm}$
+> $v = 300 \cdot \frac{16,4}{656} = 7,5$ Tausend km/s.
+? Die Geschwindigkeit einer Galaxie ist 7000 km/s. Wie weit ist sie in Megaparsec entfernt? Die Hubble-Konstante ist 70 km/s pro Megaparsec.
+= 100
+> $r = \frac{v}{H} = \frac{7000}{70} = 100$ Megaparsec.
+
+# dispersion/6 Unsichtbare Strahlen
+< waves/electromagnetic-waves/4
+Zu beiden Seiten des Regenbogens gibt es Licht, das das Auge nicht sieht. Jenseits des roten Rands liegen Infrarotstrahlen, jenseits des violetten Ultraviolettstrahlen. Noch weiter liegen Röntgenstrahlen.
+$ E = \frac{1240}{\lambda} | Energie einer Portion in Elektronenvolt, $\lambda$ in Nanometern: je kürzer die Welle, desto stärker die Wirkung
+Infrarote Strahlen wärmen, ultraviolette verändern Moleküle, Röntgenstrahlen gehen hindurch.
+$ \lambda_{min} = \frac{h c}{e U} | kürzeste Welle einer Röntgenröhre mit der Spannung $U$
+* Ein Thermometer jenseits des Regenbogens
+1800 maß William Herschel mit einem Thermometer die Wärme verschiedener Farben. Von Blau zu Rot nahm sie zu, und jenseits des roten Rands, wo man kein Licht sieht, war sie noch stärker. So fand man die Infrarotstrahlen.
+* Lebende Wärme
+Der menschliche Körper strahlt am stärksten bei etwa 10 μm. Die Feuerwehr findet mit der Wärmebildkamera Menschen im Rauch, Ärzte finden Entzündungen, Bauleute Ritzen in der Wand.
+* Jenseits des violetten Rands
+Ein Jahr später bemerkte Johann Ritter, dass Silbersalze dort am schnellsten schwarz werden, wo Violett endet. Das ist Ultraviolett. Gewöhnliches Glas lässt es kaum durch, daher wird man hinter dem Fenster nicht braun.
+* Nutzen und Schaden
+Unter Ultraviolett leuchten Sicherheitszeichen auf Geld, und Bakterien sterben. Es schadet aber Haut und Augen. Beim Schweißen trägt man eine Maske, im Gebirge oder am Schnee braucht man eine dunkle Brille.
+* Röntgens Entdeckung
+Am Abend des 8. November 1895 bemerkte Wilhelm Röntgen, dass ein Schirm am anderen Ende des Zimmers leuchtete, obwohl die Röhre mit schwarzem Karton bedeckt war. Sechs Wochen später machte er ein Bild der Hand seiner Frau mit Ring.
+* Wie Röntgenstrahlen entstehen
+Elektronen beschleunigt man mit Zehntausenden Volt und lässt sie auf Metall prallen. Das Abbremsen gibt ein kontinuierliches Spektrum, und die aus der Tiefe des Atoms geschlagenen Elektronen geben noch einzelne Linien, bei jedem Metall andere.
+* Kristall als Gitter
+Die Abstände der Atome sind Bruchteile eines Nanometers, genau die Wellenlänge der Röntgenstrahlen. Ein Kristall reflektiert sie nur unter besonderen Winkeln. An ihnen erkannte man den Bau von Salz, Proteinen und DNA.
+$ 2 d \sin \theta = k \lambda | Bragg-Bedingung; $d$ ist der Abstand der Atomschichten, $\theta$ der Winkel zur Schicht
+* Tomograph
+Eine gewöhnliche Aufnahme legt alle Organe in einen Schatten. Der Tomograph nimmt von allen Seiten auf, und ein Computer errechnet aus Hunderten Schatten einen Schnitt.
+! Röntgenstrahlen machen den Körper nicht radioaktiv. Ist die Röhre aus, gibt es keine Strahlung mehr.
+@ 267, 270, 278 | 36
+& Energieportion
+| E = h \nu = \frac{h c}{\lambda} | je kürzer die Welle, desto größer
+| E < 1,6\ \text{eV} | Infrarot
+| 3,3\ \text{eV} < E < 124\ \text{eV} | Ultraviolett
+| E > 124\ \text{eV} | Röntgen- und Gammastrahlen
+& Röntgenröhre
+| e U = h \nu_{max} | die ganze Energie des Elektrons ging in eine Portion
+| \lambda_{min} = \frac{1240}{U} | in Nanometern, $U$ in Volt
+& Kristall
+| 2 d \sin \theta = k \lambda | Bragg-Bedingung
+& Schwächung
+| I = I_0 e^{-\mu x} | $\mu$ ist der Schwächungskoeffizient, $x$ die Schichtdicke
+~ Warum sind Knochen auf der Aufnahme weiß?
+: Die Aufnahme ist ein Negativ: Wo mehr Strahlen durchkamen, ist es dunkler. Knochen enthalten Kalzium mit schweren Atomen, die Strahlen stärker zurückhalten als weiches Gewebe.
+: Die Lunge ist mit Luft gefüllt und lässt fast alles durch, deshalb ist sie schwarz.
+~ Warum verlässt das Röntgenpersonal den Raum?
+: Eine Aufnahme gibt eine kleine Dosis. Das Personal macht aber täglich Dutzende davon.
+: Wand und Abstand verringern seine Dosis auf ein Tausendstel. Eine einzelne Aufnahme schadet dem Patienten nicht merklich.
+? An einer Röntgenröhre liegen 62 kV. Finde die kürzeste Wellenlänge in Nanometern.
+= 0,02 nm
+> $\lambda = \frac{1240}{62000} = 0,02\ \text{nm}$
+? Die Energie einer Ultraviolettportion ist 6,2 eV. Finde die Wellenlänge in Nanometern.
+= 200 nm
+> $\lambda = \frac{1240}{6,2} = 200\ \text{nm}$
+? Wievielmal größer ist die Energie einer Röntgenportion von 0,1 nm als die von Infrarot mit 10 μm?
+= 100000
+> 10 μm sind 10 000 nm: $\frac{10000}{0,1} = 100000$.
+? Warum wird man hinter Fensterglas kaum braun?
++ Glas hält Ultraviolett zurück
+- Glas hält Wärme zurück
+- Licht wird im Glas langsamer
+> Bräune entsteht durch Ultraviolett, und für dessen wirksamsten Teil ist gewöhnliches Glas undurchsichtig.
+? Röntgenstrahlen mit 0,2 nm wurden an einem Kristall unter 30° zu den Schichten in erster Ordnung reflektiert. Finde den Schichtabstand in Nanometern.
+= 0,2 nm
+> $d = \frac{\lambda}{2 \sin \theta} = \frac{0,2}{2 \cdot 0,5} = 0,2\ \text{nm}$
+? Eine Bleischicht lässt ein Zehntel der Röntgenstrahlen durch. Wie viel Prozent lassen zwei solche Schichten durch?
+= 1 %
+> $0,1 \cdot 0,1 \cdot 100 = 1 \%$
+
+# wave-optics/1 Interferenz des Lichts
+< waves/mechanical-waves/3
+Licht ist eine Welle, daher können sich zwei Bündel verstärken oder auslöschen. Dazu müssen sie kohärent sein: dieselbe Frequenz und eine konstante Phasenverschiebung haben. Meist teilt man ein Bündel in zwei.
+$ \Delta = k \lambda | heller Streifen: der Gangunterschied ist eine ganze Zahl von Wellenlängen
+$ \Delta = (2k + 1) \frac{\lambda}{2} | dunkler Streifen
+Seifenblasen und Benzin auf einer Pfütze schillern, weil sich die an den zwei Seiten der dünnen Schicht reflektierten Wellen überlagern. Bei verschiedener Dicke wird eine andere Farbe verstärkt.
+Auf Objektive trägt man eine dünne Schicht auf, die das reflektierte Licht auslöscht.
+$ d = \frac{\lambda}{4n} | Dicke einer solchen Vergütungsschicht
+* Youngs Versuch
+1801 schickte Thomas Young Licht durch zwei nahe Spalte. Auf dem Schirm erschienen nicht zwei Streifen, sondern eine ganze Reihe heller und dunkler. Licht plus Licht gab Dunkelheit, und Newtons Teilchen konnten das nicht erklären.
+* Warum sich die Streifen abwechseln
+In der Mitte sind die Wege von den Spalten gleich, die Wellen kommen Berg auf Berg an. Rücke zur Seite: Ein Weg ist um eine halbe Welle länger, und Berg trifft auf Tal. Etwas weiter ist es wieder hell.
+* Was der Gangunterschied ist
+Wichtig ist nicht, wie weit jede Welle lief, sondern wie weit eine zurückblieb. Lief sie in Glas, multipliziert man ihren Weg mit der Brechzahl: Dort passen auf dieselbe Länge mehr Wellen.
+* Kohärenz
+Die Atome einer Lampe leuchten in Blitzen von einer Hundertmillionstelsekunde und stimmen sich nicht ab. Deshalb teilt man das Licht eines Blitzes und überlagert es mit sich selbst.
+* Wohin die Energie geht
+Im dunklen Streifen verschwindet sie nicht. Genau so viel kommt in den hellen hinzu: Dort ist es viermal heller als bei einem Spalt, obwohl es nur zwei Spalte sind.
+* Farbige Streifen
+In weißem Licht hat jede Farbe ihren eigenen Abstand. Die Mitte ist weiß, weil dort alle Farben in Phase sind. Seitlich sind die Streifen farbig, Blau näher zur Mitte, Rot weiter weg.
+* Wie man damit die Welt vermisst
+Ein Interferometer bemerkt Verschiebungen um Bruchteile einer Wellenlänge. Die LIGO-Geräte mit 4 km langen Armen fingen Gravitationswellen ein: Die Armlänge änderte sich um weniger als ein Tausendstel eines Protons.
+! Zwei gewöhnliche Lampen geben keine Interferenz: Ihre Wellen sind nicht abgestimmt.
+@ 178, 181, 187 | 39
+& Bedingungen
+| \Delta = k \lambda | heller Streifen
+| \Delta = (2k + 1) \frac{\lambda}{2} | dunkler Streifen
+| \Delta = n (d_2 - d_1) | optischer Gangunterschied in einem Medium
+& Youngs Versuch
+| \Delta x = \frac{\lambda L}{d} | Streifenabstand; $L$ ist der Abstand zum Schirm, $d$ der Spaltabstand
+| x_k = k \frac{\lambda L}{d} | Ort des hellen Streifens Nummer $k$
+& Helligkeit
+| I_{max} = 4 I_1 | zwei gleiche Wellen in Phase
+| I_{min} = 0 | in Gegenphase
+& Platte im Strahlengang
+| \Delta = (n - 1) h | zusätzlicher Gangunterschied; $h$ ist die Dicke
+| N = \frac{(n - 1) h}{\lambda} | um so viele Streifen verschiebt sich das Muster
+~ Warum gibt es in einem Zimmer mit zwei Lampen keine Streifen?
+: Die Lampen leuchten unabhängig, die Phasenverschiebung ändert sich hundert Millionen Mal pro Sekunde. Es gibt Streifen, aber sie springen so schnell, dass das Auge gleichmäßiges Licht sieht.
+: Zwei gleiche Laser können schon Streifen geben, wenn ihre Frequenzen sehr genau übereinstimmen.
+~ Wie macht man die Streifen breiter?
+: Der Streifenabstand ist $\frac{\lambda L}{d}$. Rücke die Spalte zusammen, den Schirm weg, oder nimm rotes statt blaues Licht.
+: Bei 0,5 mm Spaltabstand und einem Schirm in 2 m gibt rotes Licht von 650 nm einen Abstand von 2,6 mm, den man ohne Lupe sieht.
+? Finde die Dicke einer Vergütungsschicht für 550 nm, wenn ihre Brechzahl 1,375 ist.
+= 100 nm
+> $d = \frac{550}{4 \cdot 1,375} = 100\ \text{nm}$
+? Der Gangunterschied zweier Strahlen ist 3 μm, die Wellenlänge 600 nm. Wie viele Wellenlängen passen hinein?
+= 5
+> $\frac{3000}{600} = 5$. Die Zahl ist ganz, also ist es an diesem Punkt hell.
+? Der Gangunterschied ist 900 nm. Wie viele halbe Wellen von 600-nm-Licht passen hinein?
+= 3
+> $\frac{900}{300} = 3$. Die Zahl ist ungerade, also ist es an diesem Punkt dunkel.
+? Warum schillert eine Seifenblase bunt?
++ Wellen von beiden Seiten der Haut überlagern sich
+- Seife ist gefärbt
+- Die Blase wirkt wie ein Prisma
+> Die Haut ist verschieden dick, und an verschiedenen Stellen werden verschiedene Farben verstärkt.
+? Die Spalte sind 0,5 mm voneinander entfernt, der Schirm 2 m, das Licht hat 500 nm. Finde den Abstand benachbarter heller Streifen in Millimetern.
+= 2 mm
+> $\Delta x = \frac{\lambda L}{d} = \frac{500 \cdot 10^{-9} \cdot 2}{0,5 \cdot 10^{-3}} = 2 \cdot 10^{-3}\ \text{m}$
+? Ein Spalt wurde mit einer 6 μm dicken Platte der Brechzahl 1,5 bedeckt. Das Licht hat 600 nm. Um wie viele Streifen verschob sich das Muster?
+= 5
+> $N = \frac{0,5 \cdot 6000}{600} = 5$
+
+# wave-optics/2 Dünne Schichten
+< optics/wave-optics/1
+Eine Seifenblase ist farblos, schillert aber in allen Farben. Licht wird an der Außen- und der Innenseite der Haut reflektiert. Zwei Wellen überlagern sich, und die Dicke bestimmt, welche Farbe verstärkt wird.
+$ 2 n h = (2k + 1) \frac{\lambda}{2} | Schicht in Luft, reflektiertes Licht verstärkt; $h$ ist die Dicke, $n$ die Brechzahl
+$ 2 n h = k \lambda | reflektiertes Licht ausgelöscht
+Bei der Reflexion an einem dichteren Medium verliert die Welle eine halbe Wellenlänge. Deshalb haben die Bedingungen gegenüber zwei Spalten „die Plätze getauscht“.
+* Zwei Reflexionen
+Die erste Welle wird sofort reflektiert. Die zweite durchläuft die Haut hin und zurück und bleibt um $2nh$ zurück. Beide stammen aus einem Blitz eines Atoms, daher sind sie abgestimmt.
+* Verlust einer halben Welle
+Stoße ein an der Wand befestigtes Seil an: Die Welle kommt umgekehrt zurück. Binde es an einen leichten Faden, und sie kommt gleich zurück. Beim Licht ist es ebenso: Bei der Reflexion am dichteren Medium wird aus dem Berg ein Tal.
+* Schwarzer Fleck auf der Blase
+Vor dem Platzen wird die Blase oben schwarz. Dort ist sie viel dünner als eine Wellenlänge, es kommt kaum Weg hinzu, aber eine halbe Welle ist verloren. Die Wellen löschen einander aus.
+* Benzin auf der Pfütze
+Benzin breitet sich in einer Schicht von Bruchteilen eines Mikrometers aus. Wo sie dicker ist, wird Rot verstärkt, wo dünner, Blau. Die Farbe ändert sich auch mit dem Winkel: Beuge dich vor, und die Farben fließen.
+* Warum Objektive violett sind
+Ohne Vergütung reflektiert jede Glasfläche 4 % des Lichts, und durch 15 Linsen käme weniger als ein Drittel. Auf das Glas trägt man eine Schicht von einer Viertelwelle auf, sie löscht die Reflexion von Grün. Rot und Blau bleiben, daher der violette Glanz.
+$ h = \frac{\lambda}{4 n} | Vergütungsschicht; am besten $n = \sqrt{n_{\text{Glas}}}$
+* Newtonsche Ringe
+Lege eine gewölbte Linse auf Glas. Dazwischen ist ein Luftkeil, dessen Dicke von der Mitte her wächst. Man sieht dunkle und helle Ringe und genau in der Mitte einen dunklen Fleck.
+$ r_k = \sqrt{k \lambda R} | Radien der dunklen Ringe im reflektierten Licht; $R$ ist der Radius der Linsenfläche
+* Prüfung von Linsen
+Beim Schleifen legt man an die Linse ein genaues Muster. Sind die Ringe gleichmäßig, stimmt die Form. Biegen sie sich um einen Ring, ist der Fehler eine halbe Welle, 0,0003 mm.
+! Zähle vor dem Aufschreiben der Bedingung die verlorenen halben Wellen. Bei einer tauschen die Bedingungen die Plätze, bei zwei oder keiner bleiben sie wie üblich.
+@ 196, 203, 207 | 39
+& Schicht in Luft
+| 2 n h = (2k + 1) \frac{\lambda}{2} | im reflektierten Licht hell
+| 2 n h = k \lambda | im reflektierten Licht dunkel
+| h_{min} = \frac{\lambda}{4 n} | dünnste Schicht, die verstärkt
+& Schicht auf Glas
+| h = \frac{\lambda}{4 n} | löscht die Reflexion, ihre Brechzahl ist kleiner als die von Glas
+| n = \sqrt{n_{\text{Gl}}} | die Reflexion wird ganz ausgelöscht
+& Viele Flächen
+| \frac{I}{I_0} = (1 - r)^k | durch $k$ Grenzen gegangen; $r$ ist der reflektierte Anteil
+| r = \left( \frac{n - 1}{n + 1} \right)^2 | Reflexion bei senkrechtem Einfall
+& Newtonsche Ringe
+| r_k = \sqrt{k \lambda R} | dunkle Ringe, $k = 0, 1, 2 \ldots$
+| r_k = \sqrt{(2k - 1) \frac{\lambda R}{2}} | helle Ringe, $k = 1, 2, 3 \ldots$
+| h = \frac{r^2}{2 R} | Spaltdicke im Abstand $r$ von der Mitte
+~ Warum schillert Fensterglas nicht?
+: Es ist zu dick. In 4 mm passen Tausende Wellen, und die Verstärkungsbedingung ist für sehr viele Farben zugleich erfüllt.
+: Zusammen geben sie Weiß. Außerdem ist der Blitz eines Atoms kürzer als dieser Weg, und die zwei Wellen treffen sich nicht mehr.
+~ Woher haben die Flügel des Morphofalters ihre Farbe?
+: Farbstoff haben sie nicht. Die Schuppen sind mit Stapeln dünner Plättchen bedeckt, die Blau verstärken.
+: Befeuchte den Flügel mit Alkohol, und er wird grün: Die Brechzahl zwischen den Plättchen hat sich geändert. Trocknet er, ist er wieder blau.
+? Eine Ölschicht mit der Brechzahl 1,47 auf Wasser wirkt von oben orange, 588 nm. Finde die kleinste Dicke in Nanometern.
+= 100 nm
+> Eine halbe Welle geht nur an der Oberseite verloren: Die Brechzahl von Wasser ist kleiner.
+> $h = \frac{588}{4 \cdot 1,47} = 100\ \text{nm}$
+? Wie viel Prozent des Lichts gehen durch ein Objektiv aus drei Linsen ohne Vergütung? Jede Grenze reflektiert 4 %. Runde auf Ganze.
+= 78 %
+> Es sind $3 \cdot 2 = 6$ Grenzen.
+> $0,96^6 \cdot 100 = 78 \%$
+? Der Radius einer Linse ist 2 m, das Licht hat 500 nm. Finde den Radius des vierten dunklen Rings in Millimetern.
+= 2 mm
+> $r = \sqrt{4 \cdot 500 \cdot 10^{-9} \cdot 2} = 2 \cdot 10^{-3}\ \text{m}$
+? Warum ist eine Seifenhaut vor dem Reißen oben schwarz?
++ Die reflektierten Wellen löschen einander aus
+- Dort ist keine Seife
+- Die Haut schluckt das Licht
+> Die Haut ist viel dünner als eine Welle, es bleibt nur der Verlust der halben Welle: Die Wellen sind in Gegenphase.
+? Eine Seifenhaut mit der Brechzahl 1,33 ist 300 nm dick. Welche Wellenlänge des sichtbaren Lichts wird in der Reflexion verstärkt? Gib die Antwort in Nanometern an, Ordnung $k = 1$.
+= 532 nm
+> $2 n h = 2 \cdot 1,33 \cdot 300 = 798\ \text{nm}$
+> $\lambda = \frac{2 \cdot 798}{3} = 532\ \text{nm}$, Grün.
+? Die Brechzahl von Glas ist 1,5. Wie viel Prozent des Lichts reflektiert eine Fläche bei senkrechtem Einfall?
+= 4 %
+> $\left( \frac{1,5 - 1}{1,5 + 1} \right)^2 \cdot 100 = 0,2^2 \cdot 100 = 4 \%$
+
+# wave-optics/3 Beugung des Lichts
+Eine Welle läuft um ein Hindernis herum und dringt in den Schattenbereich ein. Das ist Beugung. Man bemerkt sie, wenn das Hindernis etwa so groß wie die Wellenlänge ist oder wenn man von weit weg schaut.
+Lichtwellen sind sehr kurz, kürzer als ein Tausendstelmillimeter. Deshalb sehen wir im Alltag scharfe Schatten.
+$ b \sin \varphi = k \lambda | dunkle Streifen hinter einem Spalt der Breite $b$; $k = 1, 2, 3 \ldots$
+Je enger der Spalt, desto breiter läuft das Licht auseinander. In der Schattenmitte einer kleinen Scheibe erscheint ein heller Fleck: Das überzeugte die Forschung, dass Licht eine Welle ist.
+$ \sin \varphi \approx 1,22 \frac{\lambda}{D} | kleinster Winkel, den ein Gerät mit einem Objektiv der Breite $D$ trennt
+* Wer es zuerst bemerkte
+Im siebzehnten Jahrhundert ließ Francesco Grimaldi Licht durch eine winzige Öffnung fallen und sah, dass der Schatten eines Haars breiter war als erwartet und farbige Streifen an den Rändern hatte. Von Grimaldi stammt auch das Wort „Diffraktion“.
+* Huygens-Fresnel-Prinzip
+Jeder Punkt einer Welle leuchtet selbst in alle Richtungen. Hinter einem breiten Fenster addieren sich diese kleinen Wellen zu einem geraden Bündel. Lass nur einen engen Spalt, und es gibt fast nichts zu addieren: Das Licht läuft fächerförmig auseinander.
+* Streit um den Fleck
+1818 wollte Poisson die Wellentheorie verspotten: Nach ihr müsste in der Schattenmitte einer Kugel ein heller Fleck sein. Arago prüfte es, und der Fleck war da. Der Spott wurde zum Beweis und trägt heute Poissons Namen.
+* Muster eines Spalts
+In der Mitte ein heller Streifen, seitlich schwache. Halbiere den Spalt: Es kommt weniger Licht, aber der Streifen wird doppelt so breit. Bei Strahlen wäre es umgekehrt.
+* Zwei Arten der Beugung
+Ist der Schirm nah, ist das Muster kompliziert und ändert sich mit dem Abstand, das ist Fresnel-Beugung. Ist er fern oder steht eine Linse da, bleiben nur Winkel, das ist Fraunhofer-Beugung. Die zweite ist leichter zu berechnen.
+* Grenze des Teleskops
+Das Licht eines Sterns ist im Teleskop kein Punkt, sondern ein Scheibchen mit Ringen. Zwei nahe Sterne verschmelzen. Nur ein breiter Spiegel hilft: Er macht das Scheibchen kleiner.
+* Grenze des Mikroskops
+In gewöhnlichem Licht sieht man keine Details unter 200 nm. Ein Virus hat etwa 100 nm. Um ihn zu sehen, braucht man kürzere Wellen und nimmt statt Licht Elektronen.
+! Die Beugung setzt jedem Mikroskop eine Grenze: Details unter der halben Wellenlänge sieht man in gewöhnlichem Licht nicht.
+@ 213, 216 | 39
+& Ein Spalt
+| b \sin \varphi = k \lambda | dunkle Streifen, $k = 1, 2, 3 \ldots$
+| \Delta x \approx \frac{2 \lambda L}{b} | Breite der hellen Mitte auf dem Schirm
+& Wann man Beugung sieht
+| L \gtrsim \frac{b^2}{\lambda} | Abstand, in dem der Schatten verschwimmt
+& Auflösung
+| \varphi_{min} \approx 1,22 \frac{\lambda}{D} | $D$ ist der Durchmesser des Objektivs
+& Fresnelzonen
+| r_k = \sqrt{k \lambda L} | Radien der Zonen auf einer ebenen Welle; $L$ ist der Abstand zum Beobachtungspunkt
+& Grenze des Mikroskops
+| x_{min} \approx \frac{\lambda}{2} | kleinstes sichtbares Detail
+~ Warum hat eine Laterne im Nebel einen farbigen Hof?
+: Nebeltropfen sind etwa gleich groß, rund ein Hundertstelmillimeter. Jeder gibt ein Scheibchen mit Ringen, und alle überlagern sich.
+: Rot wird stärker gebeugt, daher ist der Rand des Hofs rötlich. Je kleiner die Tropfen, desto breiter der Hof.
+~ Sieht ein Teleskop die Flagge auf dem Mond?
+: Die Flagge ist etwa einen Meter groß, der Mond 384 000 km entfernt, der Winkel $2,6 \cdot 10^{-9}$ rad. Für Licht von 550 nm braucht man einen Spiegel von $\frac{1,22 \cdot 550 \cdot 10^{-9}}{2,6 \cdot 10^{-9}} \approx 260\ \text{m}$.
+: Solche Teleskope gibt es nicht. Die Spuren der Expeditionen fotografierten Sonden in 50 km Höhe über dem Mond.
+? Licht mit 500 nm geht durch einen 0,1 mm breiten Spalt. Finde den Sinus des Winkels zum ersten dunklen Streifen in Tausendsteln.
+= 5
+> $\sin \varphi = \frac{500 \cdot 10^{-9}}{10^{-4}} = 0,005$
+> In Tausendsteln ist das $0,005 \cdot 1000 = 5$.
+? Der erste dunkle Streifen erscheint beim Sinus 0,01, die Wellenlänge ist 600 nm. Finde die Spaltbreite in Mikrometern.
+= 60 μm
+> $b = \frac{0,6}{0,01} = 60\ \text{μm}$
+? Ein Spalt wurde 3-mal enger gemacht. Auf das Wievielfache wuchs der Sinus des Winkels zum ersten dunklen Streifen?
+= 3
+> $\sin \varphi = \frac{\lambda}{b}$, also wuchs er auf das 3-Fache.
+? Warum hört man Schall um die Ecke, sieht aber das Licht nicht?
++ Die Wellenlänge des Schalls ist viel größer
+- Schall ist schneller
+- Licht ist schwächer
+> Etwa einen Meter lange Schallwellen laufen leicht um eine Hausecke. Lichtwellen sind millionenfach kürzer.
+? Ein Teleskopspiegel hat 6,1 m Durchmesser, das Licht 500 nm. Welchen kleinsten Winkel trennt er? Gib die Antwort in Einheiten von $10^{-7}$ rad an.
+= 1
+> $\varphi = 1,22 \cdot \frac{500 \cdot 10^{-9}}{6,1} = 10^{-7}$ rad.
+? Ein 0,2 mm breiter Spalt wird mit 500-nm-Licht beleuchtet, der Schirm steht in 2 m. Finde die Breite der hellen Mitte in Millimetern.
+= 10 mm
+> $\Delta x = \frac{2 \lambda L}{b} = \frac{2 \cdot 500 \cdot 10^{-9} \cdot 2}{0,2 \cdot 10^{-3}} = 0,01\ \text{m}$, das sind 10 mm.
+
+# wave-optics/4 Beugungsgitter
+Ein Gitter besteht aus sehr vielen dünnen gleichen Spalten in gleichen Abständen. Das Licht aller Spalte überlagert sich und gibt schmale helle Linien.
+$ d \sin \varphi = k \lambda | $d$ ist die Gitterkonstante, m; $k$ die Nummer der Linie: 0, 1, 2…
+$ d = \frac{1}{N} | $N$ ist die Zahl der Striche pro Längeneinheit
+Jede Farbe hat ihren Winkel, daher zerlegt ein Gitter Licht in ein Spektrum. Es lenkt Rot stärker ab als Violett, umgekehrt wie ein Prisma. Die Regenbogenreflexe auf einer CD sind derselbe Effekt.
+* Wozu viele Spalte
+Zwei Spalte geben breite, verschwommene Streifen. Füge noch tausend hinzu, und alles ändert sich: Etwas neben dem Maximum laufen die Wellen durcheinander und löschen sich aus. Es bleiben dünne helle Linien.
+* Woher die Formel kommt
+Zwischen den Strahlen benachbarter Spalte ist der Gangunterschied $d \sin \varphi$. Passt eine ganze Zahl von Wellen hinein, verstärken sich alle Spalte, egal wie viele es sind.
+* Spektren nach Ordnungen
+Weißes Licht gibt in der Mitte eine weiße Linie und seitlich Regenbögen: erster, zweiter und dritter Ordnung. Das zweite Spektrum ist doppelt so breit wie das erste, und das dritte überlappt es schon.
+* Überlappung der Ordnungen
+Unter einem Winkel kommen Wellen mit gleichen Produkten $k \lambda$ an. Violett mit 420 nm in vierter Ordnung fällt auf dieselbe Stelle wie Gelbgrün mit 560 nm in dritter.
+* Wie man Gitter macht
+Ein Diamant ritzt in Glas oder Metall bis zu einige tausend Striche pro Millimeter. Heute schreibt man sie öfter mit Licht: Man überlagert zwei Laserstrahlen und fixiert die Streifen.
+* Gitter um uns herum
+Die Spuren einer CD liegen 1,6 μm auseinander, und sie glitzert wie ein Regenbogen. Blinzelst du eine Laterne an, geben auch deine Wimpern farbige Strahlen. Hologrammaufkleber auf Karten sind ebenso gemacht.
+* Prisma oder Gitter
+Ein Prisma staucht den roten Teil und dehnt den violetten. Ein Gitter trennt die Wellen fast gleichmäßig, und man kann ihre Länge leicht messen. Deshalb steckt in Geräten öfter ein Gitter.
+! Die mittlere Linie bei $k = 0$ ist weiß: Dort laufen alle Farben zusammen.
+@ 219, 222 | 39
+& Gitter
+| d = \frac{l}{N} | Gitterkonstante: $N$ Striche auf der Länge $l$
+| d \sin \varphi = k \lambda | Hauptmaxima
+| k_{max} \le \frac{d}{\lambda} | größte Nummer einer Linie, ganze Zahl
+| m = 2 k_{max} + 1 | Gesamtzahl der hellen Linien
+& Muster auf dem Schirm
+| x_k \approx \frac{k \lambda L}{d} | kleine Winkel; $L$ ist der Abstand zum Schirm
+| \lambda \approx \frac{d x_k}{k L} | so misst man die Wellenlänge
+& Zwei Ordnungen an einer Stelle
+| k_1 \lambda_1 = k_2 \lambda_2 | verschiedene Farben unter einem Winkel
+& Güte des Gitters
+| R = k N | Auflösungsvermögen; $N$ ist die Zahl aller beleuchteten Striche
+| \Delta \lambda = \frac{\lambda}{k N} | engste Linien, die es noch trennt
+~ Wie misst man die Spur einer CD mit einem Laserpointer?
+: Richte einen roten Strahl von 650 nm auf die CD und fange die reflektierten Flecke an der Wand auf. Angenommen, der erste wich um einen Winkel mit dem Sinus 0,41 ab.
+: $d = \frac{650}{0,41} \approx 1590\ \text{nm}$, also 1,6 μm. Bei einer DVD ist es nur halb so viel, 0,74 μm.
+~ Was geschieht, wenn man ein Gitter in Wasser taucht?
+: Die Welle ist in Wasser 1,33-mal kürzer, und alle Winkel werden kleiner: $d \sin \varphi = \frac{k \lambda}{n}$.
+: Es passen dann mehr Linien hinein: Die größte Ordnung wächst auf das 1,33-Fache.
+? Ein Gitter hat 500 Striche pro Millimeter. Finde den Sinus des Winkels der ersten Linie für Licht von 600 nm.
+= 0,3
+> Gitterkonstante: $d = \frac{10^{-3}}{500} = 2 \cdot 10^{-6}\ \text{m}$.
+> $\sin \varphi = \frac{600 \cdot 10^{-9}}{2 \cdot 10^{-6}} = 0,3$
+? Die Gitterkonstante ist 2 μm, die zweite Linie erscheint unter 30°. Finde die Wellenlänge in Nanometern.
+= 500 nm
+> $\lambda = \frac{2000 \cdot 0,5}{2} = 500\ \text{nm}$
+? Die Gitterkonstante ist 2,2 μm, die Wellenlänge 500 nm. Welche größte Liniennummer kann man sehen?
+= 4
+> Der Sinus ist nicht größer als eins: $k \le \frac{2200}{500} = 4,4$. Wir nehmen den ganzen Teil.
+> Die größte Nummer ist $k = 4$.
+? Wodurch unterscheidet sich das Gitterspektrum vom Prismenspektrum?
++ Rot wird stärker abgelenkt als Violett
+- Es enthält kein Rot
+- Es enthält nur eine Farbe
+> Nach der Formel wächst der Winkel mit der Wellenlänge, und Rot hat die größte.
+? Ein Gitter mit 1250 Strichen pro Millimeter lenkte einen Strahl in erster Ordnung um einen Winkel mit dem Sinus 0,7 ab. Finde die Wellenlänge in Nanometern.
+= 560 nm
+> $d = \frac{10^6}{1250} = 800\ \text{nm}$
+> $\lambda = 800 \cdot 0,7 = 560\ \text{nm}$
+? Die Linie 420 nm vierter Ordnung fiel mit einer Linie dritter Ordnung zusammen. Finde die Wellenlänge der zweiten Linie in Nanometern.
+= 560 nm
+> $\lambda = \frac{4 \cdot 420}{3} = 560\ \text{nm}$
+
+# wave-optics/5 Polarisation des Lichts
+Licht ist eine Querwelle: Sein Feld schwingt quer zum Strahl. In gewöhnlichem Licht gehen die Schwingungen in alle Querrichtungen zugleich. Ein Polarisator lässt nur eine durch.
+Stellt man hinter den ersten Polarisator einen zweiten und dreht ihn, wird das Licht bald heller, bald dunkler.
+$ I = I_0 \cos^2 \alpha | Gesetz von Malus: $I_0$ ist das Licht vor dem zweiten Polarisator; $\alpha$ der Winkel zwischen beiden
+Gewöhnliches Licht verliert am ersten Polarisator die Hälfte der Helligkeit.
+$ I_1 = \frac{I_{\text{nat}}}{2} | gewöhnliches Licht nach einem Polarisator
+Von Wasser und Straße reflektiertes Licht ist teilweise polarisiert. Deshalb beseitigen Polarisationsbrillen Blendlicht. Auch Handybildschirme arbeiten mit Polarisation.
+* Seil und Zaun
+Schüttle ein Seil, das zwischen Zaunlatten hindurchgeht. Senkrechte Wellen kommen durch, waagerechte bleiben hängen. Stelle dahinter einen zweiten, um 90° gedrehten Zaun, und nichts kommt durch. So verhält sich auch Licht.
+* Warum Lampenlicht nicht polarisiert ist
+Jedes Atom strahlt eine Welle mit einer Feldrichtung ab. Aber es sind viele Atome, und alle haben verschiedene Richtungen. Zusammen entsteht eine Mischung, in der keine bevorzugt ist.
+* Polaroid
+Das ist eine Folie mit langen, in eine Richtung gestreckten Molekülen. Ein Feld längs der Moleküle treibt Elektronen an ihnen entlang und verbraucht Energie, quer dazu fast nicht. Nur eine Richtung kommt durch.
+* Ein Kristall, der verdoppelt
+1669 legte Erasmus Bartholin isländischen Doppelspat auf ein Buch und sah jeden Buchstaben zweimal. Der Kristall teilt den Strahl in zwei, die quer zueinander polarisiert sind. In ihnen läuft Licht verschieden schnell.
+* Wie ein Bildschirm arbeitet
+Zwischen zwei gekreuzten Polaroiden liegt eine Schicht Flüssigkristalle. Sie dreht die Polarisation, und Licht geht durch. Lege Spannung an, und die Moleküle stehen gerade, die Drehung fehlt, der Punkt ist dunkel.
+* Spannungen in Kunststoff
+Lege ein durchsichtiges Lineal zwischen gekreuzte Polaroide, und farbige Muster erscheinen. Wo das Material gestaucht ist, verdoppelt es den Strahl. So findet man an durchsichtigen Modellen Schwachstellen von Bauteilen.
+* 3D-Kino
+Zwei Projektoren geben Bilder für das rechte und linke Auge mit verschiedener Polarisation. Die Brille lässt zu jedem Auge das passende durch.
+! Polarisation beweist, dass eine Lichtwelle eine Querwelle ist. Eine Längswelle kann man nicht polarisieren.
+@ 226, 229, 232 | 39
+& Gesetz von Malus
+| I = I_0 \cos^2 \alpha | polarisiertes Licht durch einen Polarisator
+| I_1 = \frac{I_{\text{nat}}}{2} | natürliches Licht durch den ersten Polarisator
+| I_2 = \frac{I_{\text{nat}}}{2} \cos^2 \alpha | durch zwei Polarisatoren unter dem Winkel $\alpha$
+| \alpha = 90°: \quad I_2 = 0 | gekreuzte Polarisatoren lassen kein Licht durch
+& Kette von Polarisatoren
+| I = \frac{I_0}{2} \cos^2 \alpha \cos^2 \beta | drei hintereinander: Winkel zwischen erstem und zweitem, zweitem und drittem
+& Polarisationsgrad
+| P = \frac{I_{max} - I_{min}}{I_{max} + I_{min}} | beim Drehen des Analysators
+~ Wie „belebt“ ein dritter Polarisator zwei gekreuzte?
+: Stelle zwischen gekreuzte einen dritten unter 45°. Ohne ihn ist es dunkel, mit ihm hell.
+: $\frac{1}{2} \cdot 0,5 \cdot 0,5 = 0,125$: Ein Achtel des Lichts geht durch. Der mittlere Polarisator fügte kein Licht hinzu, sondern drehte die Schwingungsrichtung.
+~ Sehen Tiere Polarisation?
+: Bienen ja. Das Licht des blauen Himmels ist teilweise polarisiert, und an seinem Muster finden sie die Richtung zur Sonne, selbst wenn sie hinter einer Wolke ist.
+: Die Wikinger hatten dafür vielleicht einen „Sonnenstein“, einen Kristall aus Doppelspat.
+? Gewöhnliches Licht mit 80 W/m² geht durch zwei Polarisatoren unter 60° zueinander. Finde die Intensität am Ausgang.
+= 10 W/m²
+> Nach dem ersten: $I_1 = \frac{80}{2} = 40\ \text{W}/\text{m}^2$.
+> Nach dem zweiten: $I = 40 \cdot 0,5^2 = 10\ \text{W}/\text{m}^2$.
+? Gewöhnliches Licht mit 50 W/m² ging durch einen Polarisator. Finde die Intensität.
+= 25 W/m²
+> $I = \frac{50}{2} = 25\ \text{W}/\text{m}^2$
+? Wievielmal schwächt ein zweiter Polarisator polarisiertes Licht bei 45°?
+= 2
+> $\cos^2 45^\circ = 0,5$, also wird das Licht $\frac{1}{0,5} = 2$-mal schwächer.
+? Zwei Polarisatoren wurden unter 90° gekreuzt. Was sieht man durch sie?
++ Fast nichts
+- Helles Licht
+- Einen Regenbogen
+> Der zweite Polarisator lässt die Schwingungen nicht durch, die der erste durchließ.
+? Polarisiertes Licht mit 80 W/m² geht unter 30° durch einen Polarisator. Finde die Intensität am Ausgang.
+= 60 W/m²
+> $\cos^2 30^\circ = 0,75$
+> $I = 80 \cdot 0,75 = 60\ \text{W}/\text{m}^2$
+? Gewöhnliches Licht mit 160 W/m² geht durch drei Polarisatoren, jeder um 45° gegen den vorigen gedreht. Finde die Intensität am Ausgang.
+= 20 W/m²
+> Nach dem ersten 80, dann zweimal der Faktor 0,5.
+> $I = 80 \cdot 0,5 \cdot 0,5 = 20\ \text{W}/\text{m}^2$
+
+# wave-optics/6 Brewster-Winkel
+< optics/wave-optics/5
+Der Glanz des Wassers verdeckt den Grund. Beim Angeln setzt man eine Polarisationsbrille auf, und der Glanz ist weg. Reflektiertes Licht ist nämlich polarisiert, und bei einem besonderen Winkel vollständig.
+$ \tan\, \alpha_\text{B} = \frac{n_2}{n_1} | Brewster-Winkel: reflektiertes Licht ist vollständig polarisiert
+Bei diesem Winkel stehen reflektierter und gebrochener Strahl senkrecht aufeinander.
+$ \alpha_\text{B} + \gamma = 90° | $\gamma$ ist der Brechungswinkel
+* Warum gerade dieser Winkel
+Die reflektierte Welle erzeugen Elektronen im Stoff: Der gebrochene Strahl bringt sie zum Schwingen. Aber ein Elektron strahlt nicht längs seiner Schwingungslinie. Ginge der reflektierte Strahl genau an ihr entlang, verschwindet in ihm eine der zwei Polarisationen.
+* Was übrig bleibt
+Im reflektierten Licht schwingt das Feld längs der Oberfläche. Bei Wasser und Straße ist das waagerecht. Die Brille lässt senkrechte Schwingungen durch und löscht den Glanz.
+* Herleitung der Formel
+Bei $\alpha + \gamma = 90°$ ist der Sinus von $\gamma$ gleich dem Kosinus von $\alpha$. Setze das ins Brechungsgesetz ein, und links bleibt der Tangens. Das ist die ganze Formel.
+* Gebrochener Strahl
+Er ist nur teilweise polarisiert: Er verlor etwas von einer Richtung. Schicke ihn durch einen Stapel von zehn Gläsern, und an jedem verliert er mehr. So machte man Polarisatoren vor der Erfindung der Folien.
+* Foto am Schaufenster
+Man dreht den Filter am Objektiv, bis die Spiegelung der Straße im Glas verschwindet. Am besten steht man unter etwa 56° zum Lot. Eine Spiegelung direkt gegenüber dem Glas lässt sich nicht beseitigen.
+* Der Himmel durch ein Polaroid
+Auch Licht, das die Luft im rechten Winkel zur Sonne streut, ist polarisiert. Drehe den Filter, und der Himmel wird dunkler, die Wolken heller.
+* Fenster des Lasers
+Die Röhre eines Gaslasers verschließt man mit Gläsern unter dem Brewster-Winkel. Eine Polarisation geht ganz ohne Reflexion hindurch. Bei Hunderten Durchgängen rettet das fast das ganze Licht.
+! Metalle verhalten sich nicht so: Bei ihnen gibt es keinen Winkel, unter dem der Glanz vollständig polarisiert ist. Deshalb löscht die Brille den Glanz von Chrom schlecht.
+@ 236, 240 | 39
+& Brewster-Winkel
+| \tan\, \alpha_\text{B} = \frac{n_2}{n_1} | Licht geht aus Medium 1 in Medium 2
+| \tan\, \alpha_\text{B} = n | aus Luft
+| \alpha_\text{B} + \gamma = 90° | die Strahlen sind senkrecht zueinander
+| \tan\, \gamma = \frac{1}{n} | Brechungswinkel dabei
+& Werte für Luft
+| \alpha_\text{B} \approx 53° | Wasser
+| \alpha_\text{B} \approx 56° | Glas mit der Brechzahl 1,5
+| \alpha_\text{B} \approx 67,5° | Diamant
+& Sonne über dem Wasser
+| h = 90° - \alpha_\text{B} | Sonnenhöhe, bei der der Glanz vollständig polarisiert ist
+& Vergleich mit dem Grenzwinkel
+| \sin \alpha_0 = \frac{1}{n}, \quad \tan\, \alpha_\text{B}' = \frac{1}{n} | aus dem Stoff in Luft
+| \alpha_\text{B}' < \alpha_0 | der Brewster-Winkel kommt vor der Totalreflexion
+~ Wie prüft man, ob eine Brille polarisiert?
+: Sieh durch sie auf einen Handybildschirm und drehe ihn um 90°. Wird er dunkel, ist die Brille echt.
+: Oder nimm zwei Brillen, lege sie aufeinander und drehe eine. Gewöhnliche dunkle Gläser ändern nichts.
+~ Kann man mit dem Brewster-Winkel messen?
+: Ja. Drehe eine Platte, bis ihr Glanz durch ein Polaroid erlischt. Der Tangens dieses Winkels ist die Brechzahl.
+: So misst man die Brechzahl undurchsichtiger Stoffe, durch die man keinen Strahl schicken kann.
+? Der Tangens des Brewster-Winkels einer Flüssigkeit ist 1,4. Finde die Lichtgeschwindigkeit darin in Tausend km/s. Runde auf Ganze.
+= 214 Tsd. km/s
+> $n = \tan\, \alpha_\text{B} = 1,4$
+> $v = \frac{300}{1,4} = 214$ Tausend km/s.
+? Licht fällt unter dem Brewster-Winkel 56° auf Glas. Finde den Brechungswinkel.
+= 34 °
+> $90 - 56 = 34$ Grad.
+? Bei welcher Sonnenhöhe ist der Glanz auf Wasser vollständig polarisiert? Der Brewster-Winkel für Wasser ist 53°.
+= 37 °
+> Der Einfallswinkel wird von der Senkrechten gemessen: $90 - 53 = 37$ Grad.
+? Wie schwingt das Feld in Licht, das ein See unter dem Brewster-Winkel reflektiert?
++ Waagerecht, längs der Oberfläche
+- Senkrecht
+- In alle Richtungen
+> Die zweite Richtung geht ganz mit dem gebrochenen Strahl ins Wasser.
+? Der Brewster-Winkel zu Luft ist 60°. Finde die Brechzahl des Stoffs. Runde auf Hundertstel.
+= 1,73
+> $n = \tan\, 60° = \frac{0,866}{0,5} = 1,73$
+? Licht geht aus Wasser mit der Brechzahl 1,33 in Glas mit 1,53. Finde den Tangens des Brewster-Winkels. Runde auf Hundertstel.
+= 1,15
+> $\frac{1,53}{1,33} = 1,15$

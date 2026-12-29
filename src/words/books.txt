@@ -1,0 +1,1099 @@
+Физика (школа)
+Фізика (школа)
+Physics (school)
+Physik (Schule)
+
+Тема 1. Введение. Равномерное движение. Средние скорости. Относительность движения
+Тема 1. Вступ. Рівномірний рух. Середні швидкості. Відносність руху
+Topic 1. Introduction. Uniform motion. Average speeds. Relativity of motion
+Thema 1. Einführung. Gleichförmige Bewegung. Mittlere Geschwindigkeiten. Relativität der Bewegung
+
+Тема 2. Равноускоренное прямолинейное движение. Движение тела по вертикали под действием силы тяжести
+Тема 2. Рівноприскорений прямолінійний рух. Рух тіла по вертикалі під дією сили тяжіння
+Topic 2. Uniformly accelerated linear motion. Vertical motion of a body under gravity
+Thema 2. Gleichmäßig beschleunigte geradlinige Bewegung. Senkrechte Bewegung eines Körpers unter der Schwerkraft
+
+Тема 3. Движение по параболе под действием силы тяжести
+Тема 3. Рух по параболі під дією сили тяжіння
+Topic 3. Motion along a parabola under gravity
+Thema 3. Bewegung auf einer Parabel unter der Schwerkraft
+
+Тема 4. Равномерное движение по окружности
+Тема 4. Рівномірний рух по колу
+Topic 4. Uniform circular motion
+Thema 4. Gleichförmige Kreisbewegung
+
+Тема 5. Законы Ньютона
+Тема 5. Закони Ньютона
+Topic 5. Newton’s laws
+Thema 5. Die newtonschen Gesetze
+
+Тема 6. Закон всемирного тяготения. Спутники
+Тема 6. Закон всесвітнього тяжіння. Супутники
+Topic 6. The law of universal gravitation. Satellites
+Thema 6. Das Gravitationsgesetz. Satelliten
+
+Тема 7. Сила упругости. Вес и невесомость
+Тема 7. Сила пружності. Вага і невагомість
+Topic 7. Elastic force. Weight and weightlessness
+Thema 7. Elastische Kraft. Gewicht und Schwerelosigkeit
+
+Тема 8. Силы трения
+Тема 8. Сили тертя
+Topic 8. Friction forces
+Thema 8. Reibungskräfte
+
+Тема 9. Динамика движения тела по окружности
+Тема 9. Динаміка руху тіла по колу
+Topic 9. Dynamics of circular motion
+Thema 9. Dynamik der Kreisbewegung
+
+Тема 10. Динамика движения системы связанных и соприкасающихся тел
+Тема 10. Динаміка руху системи зв’язаних і дотичних тіл
+Topic 10. Dynamics of a system of connected and touching bodies
+Thema 10. Dynamik eines Systems verbundener und sich berührender Körper
+
+Тема 11. Статика
+Тема 11. Статика
+Topic 11. Statics
+Thema 11. Statik
+
+Тема 12. Закон сохранения импульса
+Тема 12. Закон збереження імпульсу
+Topic 12. The law of conservation of momentum
+Thema 12. Der Impulserhaltungssatz
+
+Тема 13. Механическая работа. Мощность. КПД. Простые механизмы
+Тема 13. Механічна робота. Потужність. ККД. Прості механізми
+Topic 13. Mechanical work. Power. Efficiency. Simple machines
+Thema 13. Mechanische Arbeit. Leistung. Wirkungsgrad. Einfache Maschinen
+
+Тема 14. Закон сохранения механической энергии
+Тема 14. Закон збереження механічної енергії
+Topic 14. The law of conservation of mechanical energy
+Thema 14. Der Erhaltungssatz der mechanischen Energie
+
+Тема 15. Элементы механики жидкостей и газов
+Тема 15. Елементи механіки рідин і газів
+Topic 15. Elements of the mechanics of liquids and gases
+Thema 15. Elemente der Mechanik der Flüssigkeiten und Gase
+
+Тема 16. Основы молекулярно-кинетической теории
+Тема 16. Основи молекулярно-кінетичної теорії
+Topic 16. Fundamentals of the kinetic theory of matter
+Thema 16. Grundlagen der kinetischen Theorie
+
+Тема 17. Уравнение состояния идеального газа. Изопроцессы
+Тема 17. Рівняння стану ідеального газу. Ізопроцеси
+Topic 17. The equation of state of an ideal gas. Isoprocesses
+Thema 17. Zustandsgleichung des idealen Gases. Isoprozesse
+
+Тема 18. Насыщенный пар. Влажность воздуха
+Тема 18. Насичена пара. Вологість повітря
+Topic 18. Saturated vapour. Air humidity
+Thema 18. Gesättigter Dampf. Luftfeuchtigkeit
+
+Тема 19. Поверхностное натяжение. Капиллярность
+Тема 19. Поверхневий натяг. Капілярність
+Topic 19. Surface tension. Capillarity
+Thema 19. Oberflächenspannung. Kapillarität
+
+Тема 20. Свойства твёрдых тел. Механические деформации
+Тема 20. Властивості твердих тіл. Механічні деформації
+Topic 20. Properties of solids. Mechanical deformations
+Thema 20. Eigenschaften fester Körper. Mechanische Verformungen
+
+Тема 21. Основы термодинамики
+Тема 21. Основи термодинаміки
+Topic 21. Fundamentals of thermodynamics
+Thema 21. Grundlagen der Thermodynamik
+
+Тема 22. Изменение агрегатных состояний вещества. Уравнение теплового баланса
+Тема 22. Зміна агрегатних станів речовини. Рівняння теплового балансу
+Topic 22. Changes of the states of matter. The heat balance equation
+Thema 22. Änderung der Aggregatzustände. Die Wärmebilanzgleichung
+
+Тема 23. Закон Кулона. Напряжённость поля
+Тема 23. Закон Кулона. Напруженість поля
+Topic 23. Coulomb’s law. Field strength
+Thema 23. Das coulombsche Gesetz. Die Feldstärke
+
+Тема 24. Потенциал. Разность потенциалов. Работа электростатического поля
+Тема 24. Потенціал. Різниця потенціалів. Робота електростатичного поля
+Topic 24. Potential. Potential difference. Work of an electrostatic field
+Thema 24. Potential. Potentialdifferenz. Arbeit des elektrostatischen Feldes
+
+Тема 25. Электроёмкость. Конденсаторы
+Тема 25. Електроємність. Конденсатори
+Topic 25. Capacitance. Capacitors
+Thema 25. Elektrische Kapazität. Kondensatoren
+
+Тема 26. Постоянный ток. Закон Ома для участка цепи
+Тема 26. Постійний струм. Закон Ома для ділянки кола
+Topic 26. Direct current. Ohm’s law for a part of a circuit
+Thema 26. Gleichstrom. Das ohmsche Gesetz für einen Leiterabschnitt
+
+Тема 27. Закон Ома для полной (замкнутой) цепи
+Тема 27. Закон Ома для повного (замкненого) кола
+Topic 27. Ohm’s law for a complete (closed) circuit
+Thema 27. Das ohmsche Gesetz für den vollständigen (geschlossenen) Stromkreis
+
+Тема 28. Работа и мощность тока. Закон Джоуля — Ленца
+Тема 28. Робота і потужність струму. Закон Джоуля — Ленца
+Topic 28. Work and power of a current. The Joule — Lenz law
+Thema 28. Arbeit und Leistung des Stroms. Das Joule-Lenz-Gesetz
+
+Тема 29. Ток в различных средах
+Тема 29. Струм у різних середовищах
+Topic 29. Current in different media
+Thema 29. Strom in verschiedenen Medien
+
+Тема 30. Магнитное поле
+Тема 30. Магнітне поле
+Topic 30. The magnetic field
+Thema 30. Das Magnetfeld
+
+Тема 31. Электромагнитная индукция
+Тема 31. Електромагнітна індукція
+Topic 31. Electromagnetic induction
+Thema 31. Elektromagnetische Induktion
+
+Тема 32. Механические колебания
+Тема 32. Механічні коливання
+Topic 32. Mechanical oscillations
+Thema 32. Mechanische Schwingungen
+
+Тема 33. Механические волны. Звук
+Тема 33. Механічні хвилі. Звук
+Topic 33. Mechanical waves. Sound
+Thema 33. Mechanische Wellen. Schall
+
+Тема 34. Свободные электромагнитные колебания
+Тема 34. Вільні електромагнітні коливання
+Topic 34. Free electromagnetic oscillations
+Thema 34. Freie elektromagnetische Schwingungen
+
+Тема 35. Переменный ток
+Тема 35. Змінний струм
+Topic 35. Alternating current
+Thema 35. Wechselstrom
+
+Тема 36. Электромагнитные волны
+Тема 36. Електромагнітні хвилі
+Topic 36. Electromagnetic waves
+Thema 36. Elektromagnetische Wellen
+
+Тема 37. Законы геометрической оптики
+Тема 37. Закони геометричної оптики
+Topic 37. The laws of geometrical optics
+Thema 37. Die Gesetze der geometrischen Optik
+
+Тема 38. Линзы
+Тема 38. Лінзи
+Topic 38. Lenses
+Thema 38. Linsen
+
+Тема 39. Волновая оптика
+Тема 39. Хвильова оптика
+Topic 39. Wave optics
+Thema 39. Wellenoptik
+
+Тема 40. Элементы теории относительности
+Тема 40. Елементи теорії відносності
+Topic 40. Elements of the theory of relativity
+Thema 40. Elemente der Relativitätstheorie
+
+Тема 41. Кванты света
+Тема 41. Кванти світла
+Topic 41. Light quanta
+Thema 41. Lichtquanten
+
+Тема 42. Атомная физика
+Тема 42. Атомна фізика
+Topic 42. Atomic physics
+Thema 42. Atomphysik
+
+Тема 43. Ядерная физика
+Тема 43. Ядерна фізика
+Topic 43. Nuclear physics
+Thema 43. Kernphysik
+
+Ответы и решения
+Відповіді та розв’язки
+Answers and solutions
+Antworten und Lösungen
+
+Приложение 1. Основные формулы
+Додаток 1. Основні формули
+Appendix 1. Main formulas
+Anhang 1. Wichtige Formeln
+
+Приложение 2. Единицы измерения физических величин
+Додаток 2. Одиниці вимірювання фізичних величин
+Appendix 2. Units of physical quantities
+Anhang 2. Einheiten physikalischer Größen
+
+Приложение 3. Основные физические постоянные
+Додаток 3. Основні фізичні сталі
+Appendix 3. Basic physical constants
+Anhang 3. Physikalische Grundkonstanten
+
+Приложение 4. Множители и приставки для образования десятичных кратных и дольных единиц и их названия
+Додаток 4. Множники та префікси для утворення десяткових кратних і частинних одиниць та їхні назви
+Appendix 4. Factors and prefixes for decimal multiples and submultiples of units and their names
+Anhang 4. Faktoren und Vorsätze für dezimale Vielfache und Teile von Einheiten und ihre Namen
+
+Приложение 5. Таблицы физических величин
+Додаток 5. Таблиці фізичних величин
+Appendix 5. Tables of physical quantities
+Anhang 5. Tabellen physikalischer Größen
+
+Приложение 6. Таблицы значений синусов и тангенсов для углов от 0° до 90°
+Додаток 6. Таблиці значень синусів і тангенсів для кутів від 0° до 90°
+Appendix 6. Tables of sines and tangents for angles from 0° to 90°
+Anhang 6. Tabellen der Sinus- und Tangenswerte für Winkel von 0° bis 90°
+
+Физика. Основы и механическое движение
+Фізика. Основи та механічний рух
+Physics. Fundamentals and mechanical motion
+Physik. Grundlagen und mechanische Bewegung
+
+Содержание
+Зміст
+Contents
+Inhalt
+
+1. Физика — наука о природе. Научные методы изучения природы
+1. Фізика — наука про природу. Наукові методи вивчення природи
+1. Physics, the science of nature. Scientific methods of studying nature
+1. Physik – die Wissenschaft von der Natur. Wissenschaftliche Methoden der Naturforschung
+
+2. Физические величины и единицы их измерения
+2. Фізичні величини та одиниці їх вимірювання
+2. Physical quantities and their units
+2. Physikalische Größen und ihre Einheiten
+
+3. Точность измерений
+3. Точність вимірювань
+3. Accuracy of measurements
+3. Messgenauigkeit
+
+4. Механическое движение. Векторные величины
+4. Механічний рух. Векторні величини
+4. Mechanical motion. Vector quantities
+4. Mechanische Bewegung. Vektorielle Größen
+
+5. Проекция вектора на координатные оси
+5. Проєкція вектора на координатні осі
+5. Projection of a vector onto the coordinate axes
+5. Projektion eines Vektors auf die Koordinatenachsen
+
+6. Равномерное прямолинейное движение
+6. Рівномірний прямолінійний рух
+6. Uniform rectilinear motion
+6. Gleichförmige geradlinige Bewegung
+
+7. Средняя скорость. Средняя путевая скорость
+7. Середня швидкість. Середня шляхова швидкість
+7. Average velocity. Average speed
+7. Mittlere Geschwindigkeit. Mittlere Bahngeschwindigkeit
+
+8. Относительность движения. Формула сложения скоростей
+8. Відносність руху. Формула додавання швидкостей
+8. Relativity of motion. The velocity addition formula
+8. Relativität der Bewegung. Formel der Geschwindigkeitsaddition
+
+9. Мгновенная скорость. Равноускоренное движение. Ускорение
+9. Миттєва швидкість. Рівноприскорений рух. Прискорення
+9. Instantaneous velocity. Uniformly accelerated motion. Acceleration
+9. Momentangeschwindigkeit. Gleichmäßig beschleunigte Bewegung. Beschleunigung
+
+10. Средняя скорость при равноускоренном движении
+10. Середня швидкість під час рівноприскореного руху
+10. Average velocity in uniformly accelerated motion
+10. Mittlere Geschwindigkeit bei gleichmäßig beschleunigter Bewegung
+
+11. Свободное падение. Ускорение свободного падения
+11. Вільне падіння. Прискорення вільного падіння
+11. Free fall. Acceleration of free fall
+11. Freier Fall. Fallbeschleunigung
+
+12. Движение тела, брошенного под углом к горизонту
+12. Рух тіла, кинутого під кутом до горизонту
+12. Motion of a body thrown at an angle to the horizontal
+12. Bewegung eines schräg zur Horizontalen geworfenen Körpers
+
+13. Криволинейное и вращательное движение
+13. Криволінійний та обертальний рух
+13. Curvilinear and rotational motion
+13. Krummlinige Bewegung und Drehbewegung
+
+14. Динамика. Законы Ньютона
+14. Динаміка. Закони Ньютона
+14. Dynamics. Newton’s laws
+14. Dynamik. Die Newtonschen Gesetze
+
+15. Алгоритм решения задач динамики
+15. Алгоритм розв’язування задач динаміки
+15. Algorithm for solving problems in dynamics
+15. Algorithmus zum Lösen von Aufgaben der Dynamik
+
+16. Сила упругости. Закон Гука
+16. Сила пружності. Закон Гука
+16. Elastic force. Hooke’s law
+16. Elastische Kraft. Das Hookesche Gesetz
+
+17. Закон всемирного тяготения. Гравитационная постоянная
+17. Закон всесвітнього тяжіння. Гравітаційна стала
+17. The law of universal gravitation. The gravitational constant
+17. Das Gravitationsgesetz. Die Gravitationskonstante
+
+18. Сила тяжести и вес тела. Невесомость и перегрузка
+18. Сила тяжіння і вага тіла. Невагомість і перевантаження
+18. Force of gravity and weight of a body. Weightlessness and overload
+18. Schwerkraft und Gewicht eines Körpers. Schwerelosigkeit und Überlast
+
+19. Искусственные спутники Земли. Законы Кеплера
+19. Штучні супутники Землі. Закони Кеплера
+19. Artificial satellites of the Earth. Kepler’s laws
+19. Künstliche Erdsatelliten. Die Keplerschen Gesetze
+
+20. Силы трения
+20. Сили тертя
+20. Friction forces
+20. Reibungskräfte
+
+21. Виды равновесия
+21. Види рівноваги
+21. Kinds of equilibrium
+21. Arten des Gleichgewichts
+
+22. Простые механизмы. Рычаг и блоки
+22. Прості механізми. Важіль і блоки
+22. Simple machines. The lever and pulleys
+22. Einfache Maschinen. Hebel und Rollen
+
+23. Давление
+23. Тиск
+23. Pressure
+23. Druck
+
+24. Давление газа и жидкости
+24. Тиск газу і рідини
+24. Pressure of gases and liquids
+24. Druck in Gasen und Flüssigkeiten
+
+25. Вычисление давления жидкости на дно и стенки сосуда. Сообщающиеся сосуды
+25. Обчислення тиску рідини на дно і стінки посудини. Сполучені посудини
+25. Calculating the pressure of a liquid on the bottom and walls of a vessel. Communicating vessels
+25. Berechnung des Drucks einer Flüssigkeit auf Boden und Wände eines Gefäßes. Verbundene Gefäße
+
+26. Атмосферное давление
+26. Атмосферний тиск
+26. Atmospheric pressure
+26. Der Luftdruck
+
+27. Действие жидкости и газа на погружённое в них тело. Закон Архимеда
+27. Дія рідини і газу на занурене в них тіло. Закон Архімеда
+27. The action of a liquid and a gas on a body immersed in them. Archimedes’ principle
+27. Wirkung von Flüssigkeiten und Gasen auf einen eingetauchten Körper. Das Archimedische Gesetz
+
+28. Плавание тел. Воздухоплавание
+28. Плавання тіл. Повітроплавання
+28. Floating of bodies. Aeronautics
+28. Schwimmen von Körpern. Ballonfahrt
+
+29. Импульс. Реактивное движение
+29. Імпульс. Реактивний рух
+29. Momentum. Jet propulsion
+29. Der Impuls. Der Rückstoßantrieb
+
+30. Работа в механике. Теорема о кинетической энергии
+30. Робота в механіці. Теорема про кінетичну енергію
+30. Work in mechanics. The work–energy theorem
+30. Arbeit in der Mechanik. Der Satz über die kinetische Energie
+
+31. Работа силы тяжести
+31. Робота сили тяжіння
+31. The work of the force of gravity
+31. Die Arbeit der Schwerkraft
+
+32. Работа силы упругости
+32. Робота сили пружності
+32. The work of the elastic force
+32. Die Arbeit der elastischen Kraft
+
+33. Закон сохранения полной механической энергии
+33. Закон збереження повної механічної енергії
+33. The law of conservation of total mechanical energy
+33. Der Erhaltungssatz der mechanischen Gesamtenergie
+
+34. Закон сохранения и превращения энергии. КПД. Мощность
+34. Закон збереження і перетворення енергії. ККД. Потужність
+34. The law of conservation and transformation of energy. Efficiency. Power
+34. Das Gesetz von der Erhaltung und Umwandlung der Energie. Wirkungsgrad. Leistung
+
+35. Движение жидкостей и газов. Закон Бернулли
+35. Рух рідин і газів. Закон Бернуллі
+35. The motion of liquids and gases. Bernoulli’s principle
+35. Bewegung von Flüssigkeiten und Gasen. Das Bernoullische Gesetz
+
+Физика. Молекулярное строение вещества и тепловые явления
+Фізика. Молекулярна будова речовини та теплові явища
+Physics. Molecular structure of matter and thermal phenomena
+Physik. Molekularer Aufbau der Stoffe und Wärmeerscheinungen
+
+Введение
+Вступ
+Introduction
+Einleitung
+
+1. Атомы и молекулы. Диффузия. Броуновское движение
+1. Атоми і молекули. Дифузія. Броунівський рух
+1. Atoms and molecules. Diffusion. Brownian motion
+1. Atome und Moleküle. Diffusion. Brownsche Bewegung
+
+2. Взаимодействие молекул. Смачивание и несмачивание. Три состояния вещества
+2. Взаємодія молекул. Змочування і незмочування. Три стани речовини
+2. Interaction of molecules. Wetting and non-wetting. The three states of matter
+2. Wechselwirkung der Moleküle. Benetzung und Nichtbenetzung. Die drei Aggregatzustände
+
+3. Опыт Перрена. Масса молекул и молярная масса. Взаимодействие молекул
+3. Дослід Перрена. Маса молекул і молярна маса. Взаємодія молекул
+3. Perrin’s experiment. The mass of molecules and molar mass. Interaction of molecules
+3. Der Versuch von Perrin. Masse der Moleküle und molare Masse. Wechselwirkung der Moleküle
+
+4. Идеальный газ. Основное уравнение МКТ идеального газа
+4. Ідеальний газ. Основне рівняння МКТ ідеального газу
+4. The ideal gas. The basic equation of the MKT of an ideal gas
+4. Das ideale Gas. Die Grundgleichung der MKT des idealen Gases
+
+5. Тепловое равновесие. Температура. Абсолютная температурная шкала
+5. Теплова рівновага. Температура. Абсолютна температурна шкала
+5. Thermal equilibrium. Temperature. The absolute temperature scale
+5. Thermisches Gleichgewicht. Temperatur. Die absolute Temperaturskala
+
+6. Тепловое расширение твёрдых тел, жидкостей и газов
+6. Теплове розширення твердих тіл, рідин і газів
+6. Thermal expansion of solids, liquids and gases
+6. Wärmeausdehnung von Festkörpern, Flüssigkeiten und Gasen
+
+7. Связь коэффициентов линейного и объёмного расширения
+7. Зв’язок коефіцієнтів лінійного та об’ємного розширення
+7. The connection between the coefficients of linear and volume expansion
+7. Zusammenhang der Koeffizienten der Längen- und Volumenausdehnung
+
+8. Средняя кинетическая энергия молекул многоатомного газа
+8. Середня кінетична енергія молекул багатоатомного газу
+8. The mean kinetic energy of the molecules of a polyatomic gas
+8. Die mittlere kinetische Energie der Moleküle eines mehratomigen Gases
+
+9. Среднеквадратичная скорость молекул. Опыт Штерна
+9. Середньоквадратична швидкість молекул. Дослід Штерна
+9. The root-mean-square speed of molecules. Stern’s experiment
+9. Die quadratisch gemittelte Geschwindigkeit der Moleküle. Der Sternversuch
+
+10. Уравнение состояния идеального газа. Квазистатические процессы
+10. Рівняння стану ідеального газу. Квазістатичні процеси
+10. The equation of state of an ideal gas. Quasi-static processes
+10. Die Zustandsgleichung des idealen Gases. Quasistatische Prozesse
+
+11. Изопроцессы и их графики. Частные газовые законы
+11. Ізопроцеси та їхні графіки. Окремі газові закони
+11. Isoprocesses and their graphs. Particular gas laws
+11. Isoprozesse und ihre Diagramme. Spezielle Gasgesetze
+
+12. Предмет термодинамики. Внутренняя энергия тела. Количество теплоты
+12. Предмет термодинаміки. Внутрішня енергія тіла. Кількість теплоти
+12. The subject of thermodynamics. The internal energy of a body. The amount of heat
+12. Gegenstand der Thermodynamik. Die innere Energie eines Körpers. Die Wärmemenge
+
+13. Виды теплопередачи: теплопроводность, конвекция, излучение
+13. Види теплопередачі: теплопровідність, конвекція, випромінювання
+13. Kinds of heat transfer: conduction, convection, radiation
+13. Arten der Wärmeübertragung: Wärmeleitung, Konvektion, Strahlung
+
+14. Вычисление работы в термодинамике
+14. Обчислення роботи в термодинаміці
+14. Calculating work in thermodynamics
+14. Berechnung der Arbeit in der Thermodynamik
+
+15. Количество теплоты. Теплоёмкость. Первый закон термодинамики
+15. Кількість теплоти. Теплоємність. Перший закон термодинаміки
+15. The amount of heat. Heat capacity. The first law of thermodynamics
+15. Wärmemenge. Wärmekapazität. Erster Hauptsatz der Thermodynamik
+
+16. Применение первого закона термодинамики для разных процессов
+16. Застосування першого закону термодинаміки для різних процесів
+16. Application of the first law of thermodynamics to different processes
+16. Anwendung des ersten Hauptsatzes der Thermodynamik auf verschiedene Prozesse
+
+17. Уравнение теплового баланса
+17. Рівняння теплового балансу
+17. The heat balance equation
+17. Die Wärmebilanzgleichung
+
+18. Удельная теплота сгорания топлива. КПД нагревателя
+18. Питома теплота згоряння палива. ККД нагрівника
+18. The specific heat of combustion of fuel. The efficiency of a heater
+18. Spezifische Verbrennungswärme. Wirkungsgrad einer Heizvorrichtung
+
+19. Тепловые двигатели и их КПД. Цикл Карно
+19. Теплові двигуни та їхній ККД. Цикл Карно
+19. Heat engines and their efficiency. The Carnot cycle
+19. Wärmekraftmaschinen und ihr Wirkungsgrad. Der Carnot-Prozess
+
+20. Паровая машина. Паровая турбина
+20. Парова машина. Парова турбіна
+20. The steam engine. The steam turbine
+20. Dampfmaschine. Dampfturbine
+
+21. Двигатель внутреннего сгорания
+21. Двигун внутрішнього згоряння
+21. The internal combustion engine
+21. Der Verbrennungsmotor
+
+22. Испарение и конденсация. Насыщенный пар и его свойства
+22. Випаровування і конденсація. Насичена пара та її властивості
+22. Evaporation and condensation. Saturated vapour and its properties
+22. Verdunstung und Kondensation. Gesättigter Dampf und seine Eigenschaften
+
+23. Температурная зависимость давления пара. Точка росы
+23. Температурна залежність тиску пари. Точка роси
+23. Temperature dependence of vapour pressure. The dew point
+23. Temperaturabhängigkeit des Dampfdrucks. Der Taupunkt
+
+24. Влажность воздуха. Абсолютная и относительная влажность
+24. Вологість повітря. Абсолютна і відносна вологість
+24. Humidity of air. Absolute and relative humidity
+24. Luftfeuchtigkeit. Absolute und relative Luftfeuchtigkeit
+
+25. Кипение жидкости. Критическая температура
+25. Кипіння рідини. Критична температура
+25. Boiling of a liquid. The critical temperature
+25. Sieden einer Flüssigkeit. Die kritische Temperatur
+
+26. Свойства жидкостей. Поверхностная энергия. Коэффициент поверхностного натяжения
+26. Властивості рідин. Поверхнева енергія. Коефіцієнт поверхневого натягу
+26. Properties of liquids. Surface energy. The coefficient of surface tension
+26. Eigenschaften von Flüssigkeiten. Oberflächenenergie. Die Oberflächenspannung
+
+27. Смачивание. Капиллярные явления
+27. Змочування. Капілярні явища
+27. Wetting. Capillary phenomena
+27. Benetzung. Kapillarerscheinungen
+
+28. Свойства твёрдых тел. Кристаллические и аморфные тела. Деформация твёрдых тел
+28. Властивості твердих тіл. Кристалічні та аморфні тіла. Деформація твердих тіл
+28. Properties of solids. Crystalline and amorphous bodies. Deformation of solids
+28. Eigenschaften von Festkörpern. Kristalline und amorphe Körper. Verformung von Festkörpern
+
+29. Закон Гука. Модуль Юнга. Диаграмма растяжения. Запас прочности
+29. Закон Гука. Модуль Юнга. Діаграма розтягу. Запас міцності
+29. Hooke’s law. Young’s modulus. The stress–strain diagram. Safety factor
+29. Hookesches Gesetz. Elastizitätsmodul. Spannungs-Dehnungs-Diagramm. Sicherheitsfaktor
+
+30. Жидкие кристаллы
+30. Рідкі кристали
+30. Liquid crystals
+30. Flüssigkristalle
+
+Физика. Основы электродинамики
+Фізика. Основи електродинаміки
+Physics. Fundamentals of electrodynamics
+Physik. Grundlagen der Elektrodynamik
+
+1. Электризация тел. Проводники и диэлектрики. Электроскоп. Электрометр
+1. Електризація тіл. Провідники і діелектрики. Електроскоп. Електрометр
+1. Electrification of bodies. Conductors and dielectrics. The electroscope. The electrometer
+1. Elektrisierung von Körpern. Leiter und Dielektrika. Elektroskop. Elektrometer
+
+2. Электрическое поле. Делимость электрического заряда. Опыт Милликена — Иоффе. Строение атома
+2. Електричне поле. Подільність електричного заряду. Дослід Міллікена — Йоффе. Будова атома
+2. The electric field. The divisibility of electric charge. The Millikan–Ioffe experiment. The structure of the atom
+2. Das elektrische Feld. Teilbarkeit der elektrischen Ladung. Der Millikan-Joffe-Versuch. Aufbau des Atoms
+
+3. Объяснение электрических явлений
+3. Пояснення електричних явищ
+3. Explanation of electrical phenomena
+3. Erklärung elektrischer Erscheinungen
+
+4. Сила взаимодействия электрических зарядов. Закон Кулона
+4. Сила взаємодії електричних зарядів. Закон Кулона
+4. The force of interaction of electric charges. Coulomb’s law
+4. Die Wechselwirkungskraft elektrischer Ladungen. Das coulombsche Gesetz
+
+5. Напряжённость электрического поля. Силовые линии электростатического поля. Плоский конденсатор
+5. Напруженість електричного поля. Силові лінії електростатичного поля. Плоский конденсатор
+5. Electric field strength. Lines of force of the electrostatic field. The parallel-plate capacitor
+5. Die elektrische Feldstärke. Feldlinien des elektrostatischen Feldes. Der Plattenkondensator
+
+6. Проводники и диэлектрики в электрическом поле. Диэлектрическая проницаемость
+6. Провідники і діелектрики в електричному полі. Діелектрична проникність
+6. Conductors and dielectrics in an electric field. Permittivity
+6. Leiter und Dielektrika im elektrischen Feld. Die Permittivität
+
+7. Работа электрического поля. Потенциал. Электрическое напряжение. Свойства электрического потенциала
+7. Робота електричного поля. Потенціал. Електрична напруга. Властивості електричного потенціалу
+7. The work of an electric field. Potential. Voltage. Properties of the electric potential
+7. Die Arbeit des elektrischen Feldes. Potential. Elektrische Spannung. Eigenschaften des elektrischen Potentials
+
+8. Электрон-вольт. Электрическая ёмкость. Конденсаторы
+8. Електрон-вольт. Електрична ємність. Конденсатори
+8. The electronvolt. Capacitance. Capacitors
+8. Das Elektronenvolt. Die elektrische Kapazität. Kondensatoren
+
+9. Соединение конденсаторов в батареи
+9. З’єднання конденсаторів у батареї
+9. Connecting capacitors in banks
+9. Die Schaltung von Kondensatoren zu Batterien
+
+10. Энергия электрического поля
+10. Енергія електричного поля
+10. The energy of an electric field
+10. Die Energie des elektrischen Feldes
+
+11. Электрический ток. Электродвижущая сила источника тока. Электрическая цепь и её составляющие
+11. Електричний струм. Електрорушійна сила джерела струму. Електричне коло та його складові
+11. Electric current. The electromotive force of a current source. An electric circuit and its components
+11. Der elektrische Strom. Die elektromotorische Kraft einer Stromquelle. Der Stromkreis und seine Bestandteile
+
+12. Действия электрического тока
+12. Дії електричного струму
+12. The effects of electric current
+12. Die Wirkungen des elektrischen Stroms
+
+13. Закон Ома для однородного участка цепи. Вычисление сопротивления проводника. Реостаты
+13. Закон Ома для однорідної ділянки кола. Обчислення опору провідника. Реостати
+13. Ohm’s law for a homogeneous section of a circuit. Calculating the resistance of a conductor. Rheostats
+13. Das ohmsche Gesetz für einen homogenen Abschnitt des Stromkreises. Die Berechnung des Leiterwiderstands. Regelwiderstände
+
+14. Последовательное и параллельное соединение проводников
+14. Послідовне і паралельне з’єднання провідників
+14. Series and parallel connection of conductors
+14. Reihen- und Parallelschaltung von Leitern
+
+15. Измерение напряжения и силы тока
+15. Вимірювання напруги і сили струму
+15. Measuring voltage and current
+15. Die Messung von Spannung und Stromstärke
+
+16. Закон Джоуля — Ленца. Работа и мощность электрического тока
+16. Закон Джоуля — Ленца. Робота і потужність електричного струму
+16. The Joule–Lenz law. The work and power of electric current
+16. Das joulesche Gesetz. Arbeit und Leistung des elektrischen Stroms
+
+17. Закон Ома для полной (замкнутой) цепи
+17. Закон Ома для повного (замкненого) кола
+17. Ohm’s law for a complete (closed) circuit
+17. Das ohmsche Gesetz für den vollständigen (geschlossenen) Stromkreis
+
+18. Потери энергии в ЛЭП. Условие согласования источника тока и нагрузки
+18. Втрати енергії в ЛЕП. Умова узгодження джерела струму і навантаження
+18. Energy losses in power lines. The matching condition for a current source and a load
+18. Energieverluste in Hochspannungsleitungen. Die Anpassung von Stromquelle und Verbraucher
+
+19. Магнитное поле и его характеристики. Линии магнитного поля. Закон Ампера
+19. Магнітне поле та його характеристики. Лінії магнітного поля. Закон Ампера
+19. The magnetic field and its characteristics. Magnetic field lines. Ampère’s force law
+19. Das Magnetfeld und seine Kenngrößen. Magnetische Feldlinien. Das ampèresche Kraftgesetz
+
+20. Магнитное поле витка и катушки с током. Постоянные магниты. Гипотеза Ампера
+20. Магнітне поле витка і котушки зі струмом. Постійні магніти. Гіпотеза Ампера
+20. The magnetic field of a current-carrying turn and coil. Permanent magnets. Ampère’s hypothesis
+20. Das Magnetfeld einer stromdurchflossenen Windung und einer Spule. Dauermagnete. Die ampèresche Hypothese
+
+21. Рамка с током в магнитном поле. Электродвигатели. Электроизмерительные приборы
+21. Рамка зі струмом у магнітному полі. Електродвигуни. Електровимірювальні прилади
+21. A current-carrying frame in a magnetic field. Electric motors. Electrical measuring instruments
+21. Die stromdurchflossene Leiterschleife im Magnetfeld. Elektromotoren. Elektrische Messgeräte
+
+22. Сила Лоренца. Движение заряженных частиц в магнитном поле. Магнитный щит Земли
+22. Сила Лоренца. Рух заряджених частинок у магнітному полі. Магнітний щит Землі
+22. The Lorentz force. Motion of charged particles in a magnetic field. The magnetic shield of the Earth
+22. Die Lorentzkraft. Bewegung geladener Teilchen im Magnetfeld. Der magnetische Schutzschild der Erde
+
+23. Электромагнитная индукция. Магнитный поток. Правило Ленца
+23. Електромагнітна індукція. Магнітний потік. Правило Ленца
+23. Electromagnetic induction. Magnetic flux. Lenz’s rule
+23. Elektromagnetische Induktion. Magnetischer Fluss. Die lenzsche Regel
+
+24. Закон Фарадея для электромагнитной индукции
+24. Закон Фарадея для електромагнітної індукції
+24. Faraday’s law of electromagnetic induction
+24. Das faradaysche Induktionsgesetz
+
+25. Индуктивность контура (катушки). Явление самоиндукции
+25. Індуктивність контуру (котушки). Явище самоіндукції
+25. The inductance of a loop (coil). The phenomenon of self-induction
+25. Die Induktivität einer Schleife (Spule). Die Selbstinduktion
+
+26. Магнитное поле в веществе. Магнитная проницаемость. Диа-, пара- и ферромагнетики
+26. Магнітне поле в речовині. Магнітна проникність. Діа-, пара- і феромагнетики
+26. The magnetic field in matter. Magnetic permeability. Dia-, para- and ferromagnets
+26. Das Magnetfeld in Stoffen. Magnetische Permeabilität. Dia-, Para- und Ferromagnetika
+
+27. Энергия магнитного поля
+27. Енергія магнітного поля
+27. The energy of the magnetic field
+27. Die Energie des Magnetfelds
+
+28. Основы электронной теории электропроводности металлов. Температурная зависимость сопротивления металлов. Сверхпроводимость
+28. Основи електронної теорії електропровідності металів. Температурна залежність опору металів. Надпровідність
+28. Fundamentals of the electron theory of the electrical conductivity of metals. Temperature dependence of the resistance of metals. Superconductivity
+28. Grundlagen der Elektronentheorie der elektrischen Leitfähigkeit von Metallen. Temperaturabhängigkeit des Widerstands. Supraleitung
+
+29. Электрический ток в жидкостях. Законы Фарадея для электролиза
+29. Електричний струм у рідинах. Закони Фарадея для електролізу
+29. Electric current in liquids. Faraday’s laws of electrolysis
+29. Der elektrische Strom in Flüssigkeiten. Die faradayschen Gesetze der Elektrolyse
+
+30. Электрический ток в вакууме. Электронные пучки
+30. Електричний струм у вакуумі. Електронні пучки
+30. Electric current in vacuum. Electron beams
+30. Der elektrische Strom im Vakuum. Elektronenstrahlen
+
+31. Электрический ток в полупроводниках. Электронно-дырочный переход. Полупроводниковый диод
+31. Електричний струм у напівпровідниках. Електронно-дірковий перехід. Напівпровідниковий діод
+31. Electric current in semiconductors. The electron–hole junction. The semiconductor diode
+31. Der elektrische Strom in Halbleitern. Der p-n-Übergang. Die Halbleiterdiode
+
+32. Электрический ток в газах. Плазма. Виды газового разряда
+32. Електричний струм у газах. Плазма. Види газового розряду
+32. Electric current in gases. Plasma. Types of gas discharge
+32. Der elektrische Strom in Gasen. Plasma. Arten der Gasentladung
+
+Физика. Колебания и волны
+Фізика. Коливання та хвилі
+Physics. Oscillations and waves
+Physik. Schwingungen und Wellen
+
+1. Элементы дифференциального исчисления. Производная функции. Геометрический смысл производной
+1. Елементи диференціального числення. Похідна функції. Геометричний зміст похідної
+1. Elements of differential calculus. The derivative of a function. The geometrical meaning of the derivative
+1. Elemente der Differentialrechnung. Die Ableitung einer Funktion. Geometrische Bedeutung der Ableitung
+
+2. Механические колебания. Колебательное движение и его характеристики. Динамика колебательного движения
+2. Механічні коливання. Коливальний рух та його характеристики. Динаміка коливального руху
+2. Mechanical oscillations. Oscillatory motion and its characteristics. The dynamics of oscillatory motion
+2. Mechanische Schwingungen. Schwingungsbewegung und ihre Kenngrößen. Dynamik der Schwingungsbewegung
+
+3. Гармонические колебания. Зависимость периода свободных колебаний от параметров колебательной системы
+3. Гармонічні коливання. Залежність періоду вільних коливань від параметрів коливальної системи
+3. Harmonic oscillations. The dependence of the period of free oscillations on the parameters of the oscillatory system
+3. Harmonische Schwingungen. Abhängigkeit der Periode freier Schwingungen von den Parametern des schwingenden Systems
+
+4. Скорость и ускорение при гармонических колебаниях
+4. Швидкість і прискорення під час гармонічних коливань
+4. Velocity and acceleration in harmonic oscillations
+4. Geschwindigkeit und Beschleunigung bei harmonischen Schwingungen
+
+5. Энергия гармонических колебаний. «Силовой» и «энергетический» методы вычисления частоты свободных колебаний
+5. Енергія гармонічних коливань. «Силовий» та «енергетичний» методи обчислення частоти вільних коливань
+5. The energy of harmonic oscillations. The “force” and “energy” methods of calculating the frequency of free oscillations
+5. Energie harmonischer Schwingungen. „Kraftmethode“ und „Energiemethode“ zur Berechnung der Frequenz freier Schwingungen
+
+6. Связь колебательного движения с движением по окружности. Векторное представление колебаний. Сложение колебаний одной частоты
+6. Зв’язок коливального руху з рухом по колу. Векторне подання коливань. Додавання коливань однієї частоти
+6. The relation between oscillatory motion and circular motion. The vector representation of oscillations. Addition of oscillations of the same frequency
+6. Zusammenhang zwischen Schwingung und Kreisbewegung. Zeigerdarstellung von Schwingungen. Überlagerung von Schwingungen gleicher Frequenz
+
+7. Сложение колебаний кратных частот. Гармонический анализ и синтез
+7. Додавання коливань кратних частот. Гармонічний аналіз і синтез
+7. Addition of oscillations of multiple frequencies. Harmonic analysis and synthesis
+7. Überlagerung von Schwingungen mit Vielfachen einer Frequenz. Harmonische Analyse und Synthese
+
+8. Вынужденные колебания. Резонанс
+8. Вимушені коливання. Резонанс
+8. Forced oscillations. Resonance
+8. Erzwungene Schwingungen. Resonanz
+
+9. Колебательный контур. Математическое описание процессов в колебательном контуре
+9. Коливальний контур. Математичний опис процесів у коливальному контурі
+9. The oscillatory circuit. A mathematical description of the processes in an oscillatory circuit
+9. Der Schwingkreis. Mathematische Beschreibung der Vorgänge im Schwingkreis
+
+10. Переменный ток. Генератор переменного тока
+10. Змінний струм. Генератор змінного струму
+10. Alternating current. The alternating current generator
+10. Wechselstrom. Der Wechselstromgenerator
+
+11. Активное сопротивление в цепи переменного тока. Действующее значение переменного тока и напряжения
+11. Активний опір у колі змінного струму. Діюче значення змінного струму і напруги
+11. Active resistance in an alternating current circuit. The effective value of alternating current and voltage
+11. Der Wirkwiderstand im Wechselstromkreis. Effektivwert von Wechselstrom und Wechselspannung
+
+12. Конденсатор и катушка индуктивности в цепи переменного тока. Ёмкостное и индуктивное сопротивление
+12. Конденсатор і котушка індуктивності в колі змінного струму. Ємнісний та індуктивний опір
+12. A capacitor and an inductance coil in an alternating current circuit. Capacitive and inductive reactance
+12. Kondensator und Spule im Wechselstromkreis. Kapazitiver und induktiver Widerstand
+
+13. Вынужденные колебания в последовательном колебательном контуре. Резонанс напряжений
+13. Вимушені коливання в послідовному коливальному контурі. Резонанс напруг
+13. Forced oscillations in a series oscillatory circuit. Voltage resonance
+13. Erzwungene Schwingungen im Reihenschwingkreis. Spannungsresonanz
+
+14. Анализ вынужденных электромагнитных колебаний методом векторных диаграмм
+14. Аналіз вимушених електромагнітних коливань методом векторних діаграм
+14. Analysis of forced electromagnetic oscillations by the method of vector diagrams
+14. Analyse erzwungener elektromagnetischer Schwingungen mit Zeigerdiagrammen
+
+15. Мощность в цепи переменного тока. Коэффициент мощности
+15. Потужність у колі змінного струму. Коефіцієнт потужності
+15. Power in an alternating current circuit. The power factor
+15. Leistung im Wechselstromkreis. Der Leistungsfaktor
+
+17. Трансформатор
+17. Трансформатор
+17. The transformer
+17. Der Transformator
+
+18. Типы механических волн. Математическое описание бегущей волны
+18. Типи механічних хвиль. Математичний опис біжної хвилі
+18. Types of mechanical waves. A mathematical description of a travelling wave
+18. Arten mechanischer Wellen. Mathematische Beschreibung der fortschreitenden Welle
+
+19. Фазовая скорость волны. Скорость поперечной волны в струне
+19. Фазова швидкість хвилі. Швидкість поперечної хвилі в струні
+19. The phase velocity of a wave. The speed of a transverse wave in a string
+19. Phasengeschwindigkeit der Welle. Geschwindigkeit der Querwelle in einer Saite
+
+20. Скорость продольной волны в стержне. Скорость звука в жидкостях и газах
+20. Швидкість поздовжньої хвилі в стрижні. Швидкість звуку в рідинах і газах
+20. The speed of a longitudinal wave in a rod. The speed of sound in liquids and gases
+20. Geschwindigkeit der Längswelle in einem Stab. Schallgeschwindigkeit in Flüssigkeiten und Gasen
+
+21. Энергия, переносимая волной. Интенсивность волны. Закон обратных квадратов
+21. Енергія, яку переносить хвиля. Інтенсивність хвилі. Закон обернених квадратів
+21. The energy carried by a wave. The intensity of a wave. The inverse square law
+21. Von der Welle übertragene Energie. Intensität der Welle. Das Abstandsgesetz
+
+22. Стоячие волны. Колебания струн, стержней и воздушных столбов
+22. Стоячі хвилі. Коливання струн, стрижнів і повітряних стовпів
+22. Standing waves. Oscillations of strings, rods and air columns
+22. Stehende Wellen. Schwingungen von Saiten, Stäben und Luftsäulen
+
+23. Звук и его характеристики
+23. Звук та його характеристики
+23. Sound and its characteristics
+23. Der Schall und seine Kenngrößen
+
+24. Эффект Доплера в акустике
+24. Ефект Доплера в акустиці
+24. The Doppler effect in acoustics
+24. Der Doppler-Effekt in der Akustik
+
+25. Интерференция волн
+25. Інтерференція хвиль
+25. The interference of waves
+25. Interferenz von Wellen
+
+26. Принцип Гюйгенса. Вывод законов отражения и преломления волн
+26. Принцип Гюйгенса. Виведення законів відбивання і заломлення хвиль
+26. Huygens’ principle. Derivation of the laws of reflection and refraction of waves
+26. Huygenssches Prinzip. Herleitung des Reflexions- und des Brechungsgesetzes für Wellen
+
+27. Распространение волн в неоднородных средах. Рефракция. Дифракция
+27. Поширення хвиль у неоднорідних середовищах. Рефракція. Дифракція
+27. The propagation of waves in inhomogeneous media. Refraction. Diffraction
+27. Ausbreitung von Wellen in inhomogenen Medien. Refraktion. Beugung
+
+28. Вихревое электрическое поле. Ток смещения
+28. Вихрове електричне поле. Струм зміщення
+28. The rotational electric field. Displacement current
+28. Das elektrische Wirbelfeld. Der Verschiebungsstrom
+
+29. Излучение электромагнитных волн. Уравнение плоской электромагнитной волны. Опыт Герца и свойства электромагнитных волн
+29. Випромінювання електромагнітних хвиль. Рівняння плоскої електромагнітної хвилі. Дослід Герца і властивості електромагнітних хвиль
+29. The radiation of electromagnetic waves. The equation of a plane electromagnetic wave. Hertz’s experiment and the properties of electromagnetic waves
+29. Abstrahlung elektromagnetischer Wellen. Ebene elektromagnetische Welle. Hertzscher Versuch. Eigenschaften der Wellen
+
+30. Изобретение радио. Принципы радиосвязи. Распространение волн разных диапазонов. Радиолокация. Физические основы телевидения
+30. Винайдення радіо. Принципи радіозв’язку. Поширення хвиль різних діапазонів. Радіолокація. Фізичні основи телебачення
+30. The invention of radio. The principles of radio communication. The propagation of waves of different ranges. Radar. The physical foundations of television
+30. Die Erfindung des Radios. Prinzipien der Funkverbindung. Ausbreitung von Wellen verschiedener Bereiche. Radar. Physikalische Grundlagen des Fernsehens
+
+Физика. Свет, теория относительности, кванты, атомы и ядра
+Фізика. Світло, теорія відносності, кванти, атоми та ядра
+Physics. Light, relativity, quanta, atoms and nuclei
+Physik. Licht, Relativitätstheorie, Quanten, Atome und Kerne
+
+От автора
+Від автора
+From the author
+Vom Autor
+
+1. Законы геометрической оптики
+1. Закони геометричної оптики
+1. The laws of geometrical optics
+1. Gesetze der geometrischen Optik
+
+2. Сферические линзы
+2. Сферичні лінзи
+2. Spherical lenses
+2. Sphärische Linsen
+
+3. Построение изображений с помощью линз. Формула тонкой линзы
+3. Побудова зображень за допомогою лінз. Формула тонкої лінзи
+3. Constructing images with lenses. The thin lens formula
+3. Bildkonstruktion mit Linsen. Die Linsengleichung
+
+4. Преломление света сферической поверхностью. Формула шлифовщика линз
+4. Заломлення світла сферичною поверхнею. Формула шліфувальника лінз
+4. Refraction of light by a spherical surface. The lensmaker’s formula
+4. Lichtbrechung an einer Kugelfläche. Die Linsenschleiferformel
+
+5. Недостатки линз
+5. Недоліки лінз
+5. Defects of lenses
+5. Linsenfehler
+
+6. Оптика сферических зеркал
+6. Оптика сферичних дзеркал
+6. The optics of spherical mirrors
+6. Optik sphärischer Spiegel
+
+7. Глаз. Зрение. Восприятие цветов
+7. Око. Зір. Сприйняття кольорів
+7. The eye. Vision. The perception of colours
+7. Das Auge. Das Sehen. Die Farbwahrnehmung
+
+8. Оптические приборы
+8. Оптичні прилади
+8. Optical instruments
+8. Optische Geräte
+
+9. Основные понятия фотометрии
+9. Основні поняття фотометрії
+9. The basic concepts of photometry
+9. Grundbegriffe der Fotometrie
+
+10. Скорость света и её измерение
+10. Швидкість світла та її вимірювання
+10. The speed of light and its measurement
+10. Die Lichtgeschwindigkeit und ihre Messung
+
+11. Интерференция света
+11. Інтерференція світла
+11. The interference of light
+11. Die Interferenz des Lichts
+
+12. Интерференция в тонких плёнках. Кольца Ньютона
+12. Інтерференція в тонких плівках. Кільця Ньютона
+12. Interference in thin films. Newton’s rings
+12. Interferenz an dünnen Schichten. Newtonsche Ringe
+
+13. Дифракция света. Дифракционные решётки
+13. Дифракція світла. Дифракційні ґратки
+13. The diffraction of light. Diffraction gratings
+13. Die Beugung des Lichts. Beugungsgitter
+
+14. Поляризация света. Закон Малюса. Угол Брюстера. Интерференция поляризованных лучей
+14. Поляризація світла. Закон Малюса. Кут Брюстера. Інтерференція поляризованих променів
+14. The polarization of light. Malus’s law. Brewster’s angle. Interference of polarized rays
+14. Polarisation des Lichts. Gesetz von Malus. Brewster-Winkel. Interferenz polarisierter Strahlen
+
+15. Дисперсия света. Спектральные приборы. Виды спектров
+15. Дисперсія світла. Спектральні прилади. Види спектрів
+15. The dispersion of light. Spectral instruments. Types of spectra
+15. Dispersion des Lichts. Spektralgeräte. Arten von Spektren
+
+16. Шкала электромагнитных излучений
+16. Шкала електромагнітних випромінювань
+16. The scale of electromagnetic radiation
+16. Das elektromagnetische Spektrum
+
+17. Постулаты СТО
+17. Постулати СТВ
+17. The postulates of special relativity
+17. Die Postulate der SRT
+
+18. Следствия из постулатов СТО
+18. Наслідки з постулатів СТВ
+18. Consequences of the postulates of special relativity
+18. Folgerungen aus den Postulaten der SRT
+
+19. Элементы релятивистской динамики
+19. Елементи релятивістської динаміки
+19. Elements of relativistic dynamics
+19. Elemente der relativistischen Dynamik
+
+20. Излучение нагретых тел. Фотоэффект и его законы
+20. Випромінювання нагрітих тіл. Фотоефект та його закони
+20. Radiation of heated bodies. The photoelectric effect and its laws
+20. Strahlung erhitzter Körper. Der Photoeffekt und seine Gesetze
+
+21. Давление света. Импульс фотона
+21. Тиск світла. Імпульс фотона
+21. Light pressure. The momentum of the photon
+21. Lichtdruck. Der Impuls des Photons
+
+22. Понятие планетарной модели. Постулаты Бора. Опыты Франка и Герца
+22. Поняття планетарної моделі. Постулати Бора. Досліди Франка і Герца
+22. The concept of the planetary model. Bohr’s postulates. The Franck–Hertz experiments
+22. Das Planetenmodell. Die bohrschen Postulate. Die Versuche von Franck und Hertz
+
+23. Особенности спектра атома водорода
+23. Особливості спектра атома водню
+23. Features of the spectrum of the hydrogen atom
+23. Besonderheiten des Spektrums des Wasserstoffatoms
+
+24. Модель атома водорода по Бору
+24. Модель атома водню за Бором
+24. Bohr’s model of the hydrogen atom
+24. Das bohrsche Modell des Wasserstoffatoms
+
+25. Корпускулярно-волновой дуализм. Гипотеза де Бройля
+25. Корпускулярно-хвильовий дуалізм. Гіпотеза де Бройля
+25. Wave–particle duality. De Broglie’s hypothesis
+25. Der Welle-Teilchen-Dualismus. Die Hypothese von de Broglie
+
+26. Вынужденное излучение. Лазеры
+26. Вимушене випромінювання. Лазери
+26. Stimulated emission. Lasers
+26. Stimulierte Emission. Laser
+
+27. Открытие естественной радиоактивности. Альфа-, бета- и гамма-излучение
+27. Відкриття природної радіоактивності. Альфа-, бета- і гамма-випромінювання
+27. The discovery of natural radioactivity. Alpha, beta and gamma radiation
+27. Die Entdeckung der natürlichen Radioaktivität. Alpha-, Beta- und Gammastrahlung
+
+28. Поглощённая и эквивалентная доза излучения. Методы регистрации элементарных частиц
+28. Поглинена та еквівалентна доза випромінювання. Методи реєстрації елементарних частинок
+28. Absorbed and equivalent dose. Methods of detecting elementary particles
+28. Energiedosis und Äquivalentdosis. Nachweismethoden für Elementarteilchen
+
+29. Радиоактивные превращения. Правила смещения Содди. Закон радиоактивного распада
+29. Радіоактивні перетворення. Правила зміщення Содді. Закон радіоактивного розпаду
+29. Radioactive transformations. Soddy’s displacement laws. The law of radioactive decay
+29. Radioaktive Umwandlungen. Die Verschiebungssätze von Soddy. Das Zerfallsgesetz
+
+30. Открытие нейтрона. Протонно-нейтронная модель ядра
+30. Відкриття нейтрона. Протонно-нейтронна модель ядра
+30. The discovery of the neutron. The proton–neutron model of the nucleus
+30. Die Entdeckung des Neutrons. Das Proton-Neutron-Modell des Kerns
+
+31. Ядерные реакции. Энергетический выход ядерной реакции. Ядерная энергетика
+31. Ядерні реакції. Енергетичний вихід ядерної реакції. Ядерна енергетика
+31. Nuclear reactions. The energy yield of a nuclear reaction. Nuclear power engineering
+31. Kernreaktionen. Die Energiebilanz einer Kernreaktion. Kernenergetik
+
+32. Элементарные частицы. Позитрон. Нейтрино
+32. Елементарні частинки. Позитрон. Нейтрино
+32. Elementary particles. The positron. The neutrino
+32. Elementarteilchen. Das Positron. Das Neutrino
+
+Примеры · {0}
+Приклади · {0}
+Examples · {0}
+Beispiele · {0}
+
+Задания · {0}
+Завдання · {0}
+Problems · {0}
+Aufgaben · {0}
+
+Ответы · {0}
+Відповіді · {0}
+Answers · {0}
+Antworten · {0}

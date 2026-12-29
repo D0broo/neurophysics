@@ -1,0 +1,574 @@
+\text{свет идёт по прямой: } \frac{R}{r} = \frac{L}{l}
+\text{світло йде по прямій: } \frac{R}{r} = \frac{L}{l}
+\text{light goes straight: } \frac{R}{r} = \frac{L}{l}
+\text{Licht geht geradeaus: } \frac{R}{r} = \frac{L}{l}
+
+Лампа светит во все стороны прямыми лучами. За шаром остаётся тень. Если лампа большая, вокруг полной тени появляется полутень: оттуда видна только часть лампы. Двигай шар и смотри на экран.
+Лампа світить в усі боки прямими променями. За кулею залишається тінь. Якщо лампа велика, навколо повної тіні з’являється півтінь: звідти видно тільки частину лампи. Рухай кулю і дивися на екран.
+A lamp sends straight rays in all directions. A shadow is left behind the ball. If the lamp is large, a half-shadow appears around the full shadow: only part of the lamp is seen from there. Move the ball and look at the screen.
+Eine Lampe sendet nach allen Seiten gerade Strahlen aus. Hinter der Kugel bleibt ein Schatten. Ist die Lampe groß, entsteht um den Kernschatten ein Halbschatten: Von dort sieht man nur einen Teil der Lampe. Bewege die Kugel und sieh auf den Schirm.
+
+Солнечное затмение – это тень Луны на Земле. В полной тени темно, а в полутени Солнце кажется надкушенным.
+Сонячне затемнення – це тінь Місяця на Землі. У повній тіні темно, а в півтіні Сонце здається надкушеним.
+A solar eclipse is the shadow of the Moon on the Earth. It is dark in the full shadow, and in the half-shadow the Sun looks bitten.
+Eine Sonnenfinsternis ist der Schatten des Mondes auf der Erde. Im Kernschatten ist es dunkel, im Halbschatten sieht die Sonne angebissen aus.
+
+Точечная лампа
+Точкова лампа
+Point lamp
+Punktlampe
+
+Лампа маленькая: край тени резкий, полутени почти нет.
+Лампа маленька: край тіні різкий, півтіні майже немає.
+The lamp is small: the edge of the shadow is sharp, there is almost no half-shadow.
+Die Lampe ist klein: Der Schattenrand ist scharf, es gibt fast keinen Halbschatten.
+
+Большая лампа
+Велика лампа
+Large lamp
+Große Lampe
+
+Полная тень сжалась, вокруг широкая размытая полутень.
+Повна тінь стиснулася, навколо широка розмита півтінь.
+The full shadow shrank, a wide blurred half-shadow is around it.
+Der Kernschatten schrumpfte, ringsum ist ein breiter unscharfer Halbschatten.
+
+Кольцевое затмение
+Кільцеве затемнення
+Annular eclipse
+Ringförmige Finsternis
+
+Полная тень не достала до экрана. Из середины видно яркое кольцо вокруг шара.
+Повна тінь не дістала до екрана. Із середини видно яскраве кільце навколо кулі.
+The full shadow did not reach the screen. From the middle a bright ring is seen round the ball.
+Der Kernschatten erreichte den Schirm nicht. Von der Mitte aus sieht man einen hellen Ring um die Kugel.
+
+Размер лампы
+Розмір лампи
+Size of the lamp
+Größe der Lampe
+
+Место шара
+Місце кулі
+Place of the ball
+Ort der Kugel
+
+Радиус шара
+Радіус кулі
+Radius of the ball
+Radius der Kugel
+
+экран
+екран
+screen
+Schirm
+
+Полная тень
+Повна тінь
+Full shadow
+Kernschatten
+
+радиус {0}
+радіус {0}
+radius {0}
+Radius {0}
+
+не достаёт до экрана
+не дістає до екрана
+does not reach the screen
+erreicht den Schirm nicht
+
+Полутень до
+Півтінь до
+Half-shadow up to
+Halbschatten bis
+
+Света в середине
+Світла в середині
+Light in the middle
+Licht in der Mitte
+
+Опыт Физо, 1849 год. Луч проходит между зубьями колеса, летит к далёкому зеркалу и обратно. Если колесо крутится быстро, на место щели за это время приходит зубец, и свет пропадает. По скорости колеса нашли скорость света!
+Дослід Фізо, 1849 рік. Промінь проходить між зубцями колеса, летить до далекого дзеркала і назад. Якщо колесо крутиться швидко, на місце щілини за цей час приходить зубець, і світло пропадає. За швидкістю колеса знайшли швидкість світла!
+Fizeau’s experiment, 1849. A ray passes between the teeth of a wheel, flies to a distant mirror and back. If the wheel turns fast, a tooth comes to the place of the gap meanwhile, and the light vanishes. The speed of the wheel gave the speed of light!
+Fizeaus Versuch, 1849. Ein Strahl geht zwischen den Zähnen eines Rades hindurch, fliegt zu einem fernen Spiegel und zurück. Dreht sich das Rad schnell, kommt inzwischen ein Zahn an die Stelle der Lücke, und das Licht verschwindet. Aus der Drehzahl fand man die Lichtgeschwindigkeit!
+
+Сейчас скорость света 299 792 458 м/с записана как точное число, и через неё определяют метр. По ней работает навигатор.
+Зараз швидкість світла 299 792 458 м/с записана як точне число, і через неї визначають метр. За нею працює навігатор.
+Now the speed of light, 299 792 458 m/s, is fixed as an exact number, and the metre is defined by it. Satellite navigation works on it.
+Heute ist die Lichtgeschwindigkeit 299 792 458 m/s als genaue Zahl festgelegt, und mit ihr definiert man den Meter. Darauf beruht das Navi.
+
+Темнота
+Темрява
+Darkness
+Dunkelheit
+
+12,6 оборота в секунду: свет, ушедший в щель, на обратном пути упирается в зубец. Так и было у Физо.
+12,6 оберта за секунду: світло, що пішло в щілину, на зворотному шляху впирається в зубець. Так і було у Фізо.
+12.6 turns a second: the light that went through a gap runs into a tooth on its way back. This is how it was with Fizeau.
+12,6 Umdrehungen pro Sekunde: Das Licht, das durch die Lücke ging, trifft auf dem Rückweg auf einen Zahn. So war es bei Fizeau.
+
+Снова светло
+Знову світло
+Light again
+Wieder hell
+
+Колесо вдвое быстрее, и к возвращению света подошла уже следующая щель.
+Колесо вдвічі швидше, і до повернення світла підійшла вже наступна щілина.
+The wheel is twice as fast, and the next gap has come by the time the light returns.
+Das Rad ist doppelt so schnell, und bei der Rückkehr des Lichts ist schon die nächste Lücke da.
+
+Ближе зеркало
+Ближче дзеркало
+Mirror nearer
+Spiegel näher
+
+Путь вдвое короче: зубец успел закрыть щель только наполовину.
+Шлях удвічі коротший: зубець устиг закрити щілину тільки наполовину.
+The path is half as long: the tooth had time to close only half of the gap.
+Der Weg ist halb so lang: Der Zahn konnte nur die halbe Lücke schließen.
+
+Обороты колеса
+Оберти колеса
+Turns of the wheel
+Drehzahl des Rades
+
+1/с
+1/с
+1/s
+1/s
+
+До зеркала
+До дзеркала
+To the mirror
+Bis zum Spiegel
+
+км
+км
+km
+km
+
+зеркало
+дзеркало
+mirror
+Spiegel
+
+{0} км
+{0} км
+{0} km
+{0} km
+
+зубец, пока свет летал
+зубець, поки світло літало
+tooth while the light flew
+Zahn, während das Licht flog
+
+Свет летал
+Світло літало
+The light flew for
+Das Licht flog
+
+мкс
+мкс
+μs
+μs
+
+Зубцы сдвинулись на
+Зубці зсунулися на
+The teeth shifted by
+Die Zähne rückten um
+
+{0} шага
+{0} кроку
+{0} of a step
+{0} Schritt
+
+Видно света
+Видно світла
+Light seen
+Sichtbares Licht
+
+Скорость света
+Швидкість світла
+Speed of light
+Lichtgeschwindigkeit
+
+299 792 км/с
+299 792 км/с
+299 792 km/s
+299 792 km/s
+
+Свет лампы расходится. На вдвое большем расстоянии он покрывает вчетверо большую площадь, и на каждый кусочек приходится вчетверо меньше. А ещё в стороне лучи падают косо и размазываются. Двигай люксметр по столу.
+Світло лампи розходиться. На вдвічі більшій відстані воно вкриває вчетверо більшу площу, і на кожен шматочок припадає вчетверо менше. А ще збоку промені падають косо й розмазуються. Рухай люксметр по столу.
+The light of a lamp spreads out. At twice the distance it covers four times the area, and each piece gets four times less. Besides, to the side the rays fall aslant and are smeared. Move the light meter along the table.
+Das Licht einer Lampe breitet sich aus. In doppeltem Abstand deckt es die vierfache Fläche, und jedes Stückchen bekommt viermal weniger. Außerdem fallen die Strahlen seitlich schräg ein und verschmieren. Bewege das Luxmeter über den Tisch.
+
+Для чтения нужно около 300 люкс, для точной работы 1000. Летом на солнце их 100 000. Поэтому зимой косое солнце почти не греет.
+Для читання потрібно близько 300 люкс, для точної роботи 1000. Улітку на сонці їх 100 000. Тому взимку косе сонце майже не гріє.
+Reading needs about 300 lux, precise work 1000. On a sunny summer day there are 100 000. That is why the slanting sun hardly warms in winter.
+Zum Lesen braucht man etwa 300 Lux, für genaue Arbeit 1000. Im Sommer sind es in der Sonne 100 000. Deshalb wärmt die schräge Wintersonne kaum.
+
+Под лампой
+Під лампою
+Under the lamp
+Unter der Lampe
+
+Прямо под лампой свет падает отвесно: 100 люкс.
+Просто під лампою світло падає прямовисно: 100 люкс.
+Right under the lamp light falls straight down: 100 lux.
+Direkt unter der Lampe fällt das Licht senkrecht ein: 100 Lux.
+
+Поднять вдвое
+Підняти вдвічі
+Twice as high
+Doppelt so hoch
+
+Расстояние вдвое больше, света вчетверо меньше: 25 люкс.
+Відстань удвічі більша, світла вчетверо менше: 25 люкс.
+The distance is twice as great, there is four times less light: 25 lux.
+Der Abstand ist doppelt so groß, das Licht viermal schwächer: 25 Lux.
+
+В сторону
+Убік
+To the side
+Zur Seite
+
+И дальше, и под углом 45°: осталось 35 люкс.
+І далі, і під кутом 45°: залишилося 35 люкс.
+Both farther and at 45°: 35 lux are left.
+Weiter weg und unter 45°: Es bleiben 35 Lux.
+
+Сила света
+Сила світла
+Luminous intensity
+Lichtstärke
+
+кд
+кд
+cd
+cd
+
+Высота лампы
+Висота лампи
+Height of the lamp
+Höhe der Lampe
+
+м
+м
+m
+m
+
+Люксметр в стороне
+Люксметр збоку
+Light meter to the side
+Luxmeter seitlich
+
+лк
+лк
+lx
+lx
+
+сумерки
+сутінки
+dusk
+Dämmerung
+
+коридор
+коридор
+corridor
+Flur
+
+комната вечером
+кімната ввечері
+evening room
+Zimmer am Abend
+
+можно читать
+можна читати
+one can read
+man kann lesen
+
+рабочий стол
+робочий стіл
+desk
+Schreibtisch
+
+x, м
+x, м
+x, m
+x, m
+
+E, лк
+E, лк
+E, lx
+E, lx
+
+Освещённость
+Освітленість
+Illuminance
+Beleuchtungsstärke
+
+Расстояние
+Відстань
+Distance
+Abstand
+
+Угол падения
+Кут падіння
+Angle of incidence
+Einfallswinkel
+
+Луч отскакивает от зеркала под тем же углом, под каким пришёл. Углы считают от перпендикуляра. Бумага отражает так же, но она шершавая: каждый бугорок повёрнут по-своему, и свет разлетается во все стороны.
+Промінь відскакує від дзеркала під тим самим кутом, під яким прийшов. Кути рахують від перпендикуляра. Папір відбиває так само, але він шорсткий: кожен горбик повернутий по-своєму, і світло розлітається в усі боки.
+A ray bounces off a mirror at the same angle at which it came. The angles are counted from the perpendicular. Paper reflects in the same way, but it is rough: each bump is turned its own way, and the light flies off in all directions.
+Ein Strahl prallt vom Spiegel unter demselben Winkel ab, unter dem er kam. Die Winkel misst man vom Lot aus. Papier reflektiert genauso, ist aber rau: Jeder Buckel ist anders gedreht, und das Licht fliegt nach allen Seiten.
+
+Поэтому бумагу видно с любого места, а в зеркале видно себя. Велосипедный отражатель из трёх зеркал возвращает свет точно назад.
+Тому папір видно з будь-якого місця, а в дзеркалі видно себе. Велосипедний відбивач із трьох дзеркал повертає світло точно назад.
+So paper is seen from any place, and in a mirror you see yourself. A bicycle reflector of three mirrors sends light exactly back.
+Deshalb sieht man Papier von überall, im Spiegel aber sich selbst. Ein Fahrradreflektor aus drei Spiegeln wirft das Licht genau zurück.
+
+Скользящий луч
+Ковзний промінь
+Grazing ray
+Streifender Strahl
+
+Упал под 75°, отразился под 75°.
+Упав під 75°, відбився під 75°.
+It fell at 75° and was reflected at 75°.
+Er fiel unter 75° ein und wurde unter 75° reflektiert.
+
+Бумага
+Папір
+Paper
+Papier
+
+Для каждого луча закон выполняется, но поверхность неровная. Отражение рассеянное.
+Для кожного променя закон виконується, але поверхня нерівна. Відбивання розсіяне.
+The law holds for each ray, but the surface is uneven. The reflection is diffuse.
+Für jeden Strahl gilt das Gesetz, aber die Oberfläche ist uneben. Die Reflexion ist diffus.
+
+Уголок
+Куточок
+Corner
+Winkelspiegel
+
+Два зеркала под прямым углом разворачивают луч назад, откуда бы он ни пришёл.
+Два дзеркала під прямим кутом розвертають промінь назад, звідки б він не прийшов.
+Two mirrors at a right angle turn a ray back, wherever it comes from.
+Zwei Spiegel im rechten Winkel werfen einen Strahl zurück, woher er auch kommt.
+
+Поверхность
+Поверхня
+Surface
+Oberfläche
+
+Зеркало
+Дзеркало
+Mirror
+Spiegel
+
+Луч вернулся
+Промінь повернувся
+The ray came back
+Der Strahl kam zurück
+
+параллельно себе
+паралельно собі
+parallel to itself
+parallel zu sich selbst
+
+Поворот
+Поворот
+Turn
+Drehung
+
+Где стоит
+Де стоїть
+Where it is used
+Wo er steht
+
+на велосипеде и на Луне
+на велосипеді й на Місяці
+on a bicycle and on the Moon
+am Fahrrad und auf dem Mond
+
+Угол отражения
+Кут відбивання
+Angle of reflection
+Reflexionswinkel
+
+у каждого луча свой
+у кожного променя свій
+each ray has its own
+jeder Strahl hat seinen eigenen
+
+Отражение
+Відбивання
+Reflection
+Reflexion
+
+рассеянное
+розсіяне
+diffuse
+diffus
+
+зеркальное
+дзеркальне
+mirror-like
+spiegelnd
+
+d = f, \qquad H_{зеркала} = \frac{H}{2}
+d = f, \qquad H_{дзеркала} = \frac{H}{2}
+d = f, \qquad H_{mirror} = \frac{H}{2}
+d = f, \qquad H_{Spiegel} = \frac{H}{2}
+
+Лучи от свечи отражаются и попадают в глаз. Глаз не знает про зеркало и продолжает лучи по прямой назад. Там, за стеклом, он и видит свечу: на том же расстоянии и той же величины. На самом деле за зеркалом ничего нет.
+Промені від свічки відбиваються і потрапляють в око. Око не знає про дзеркало і продовжує промені по прямій назад. Там, за склом, воно й бачить свічку: на тій самій відстані й тієї самої величини. Насправді за дзеркалом нічого немає.
+Rays from the candle are reflected and get into the eye. The eye does not know about the mirror and continues the rays straight back. There, behind the glass, it sees the candle: at the same distance and of the same size. In fact there is nothing behind the mirror.
+Strahlen der Kerze werden reflektiert und gelangen ins Auge. Das Auge weiß nichts vom Spiegel und verlängert die Strahlen gerade zurück. Dort, hinter dem Glas, sieht es die Kerze: im selben Abstand und gleich groß. In Wirklichkeit ist hinter dem Spiegel nichts.
+
+Чтобы увидеть себя целиком, хватит зеркала в половину роста. А машина скорой подписана задом наперёд, чтобы её прочли в зеркале.
+Щоб побачити себе цілком, вистачить дзеркала в половину зросту. А машину швидкої підписано задом наперед, щоб напис прочитали в дзеркалі.
+A mirror half your height is enough to see all of yourself. And an ambulance has its name written backwards so that it can be read in a mirror.
+Um sich ganz zu sehen, genügt ein Spiegel von halber Körpergröße. Und Rettungswagen sind seitenverkehrt beschriftet, damit man die Schrift im Spiegel lesen kann.
+
+Отойти
+Відійти
+Move away
+Weggehen
+
+Свеча отошла на 3 метра, и изображение ушло за зеркало тоже на 3 метра.
+Свічка відійшла на 3 метри, і зображення пішло за дзеркало теж на 3 метри.
+The candle moved 3 metres away, and the image went 3 metres behind the mirror too.
+Die Kerze rückte 3 Meter weg, und das Bild ging auch 3 Meter hinter den Spiegel.
+
+Подойти вплотную
+Підійти впритул
+Come close
+Ganz nah heran
+
+Полметра до зеркала, полметра за ним: до изображения ровно метр.
+Пів метра до дзеркала, пів метра за ним: до зображення рівно метр.
+Half a metre to the mirror, half a metre behind it: exactly a metre to the image.
+Ein halber Meter bis zum Spiegel, ein halber dahinter: bis zum Bild genau ein Meter.
+
+Опустить глаз
+Опустити око
+Lower the eye
+Auge senken
+
+Работает другой кусочек зеркала, а изображение осталось на месте.
+Працює інший шматочок дзеркала, а зображення залишилося на місці.
+Another piece of the mirror works, but the image stayed in its place.
+Ein anderes Stück des Spiegels arbeitet, das Bild blieb aber an seinem Ort.
+
+Свеча до зеркала
+Свічка до дзеркала
+Candle to the mirror
+Kerze zum Spiegel
+
+Высота глаза
+Висота ока
+Height of the eye
+Höhe des Auges
+
+{0} м
+{0} м
+{0} m
+{0} m
+
+изображение
+зображення
+image
+Bild
+
+До изображения
+До зображення
+To the image
+Bis zum Bild
+
+Размер
+Розмір
+Size
+Größe
+
+такой же
+таке саме
+the same
+gleich
+
+Изображение
+Зображення
+Image
+Bild
+
+мнимое, прямое
+уявне, пряме
+virtual, upright
+virtuell, aufrecht
+
+Вогнутое зеркало собирает лучи в фокусе, выпуклое разбрасывает. Двигай свечу: далеко она видна маленькой и перевёрнутой, а ближе фокуса – прямой и большой.
+Увігнуте дзеркало збирає промені у фокусі, опукле розкидає. Рухай свічку: далеко вона видна маленькою і перевернутою, а ближче за фокус – прямою і великою.
+A concave mirror gathers rays at its focus, a convex one scatters them. Move the candle: far away it looks small and inverted, nearer than the focus it is upright and large.
+Ein Hohlspiegel sammelt Strahlen im Brennpunkt, ein Wölbspiegel zerstreut sie. Bewege die Kerze: Weit weg sieht man sie klein und umgekehrt, näher als der Brennpunkt aufrecht und groß.
+
+Вогнутое зеркало стоит в телескопах, фарах и косметичках. Выпуклое – на поворотах дорог: предметы мельче, зато видно больше.
+Увігнуте дзеркало стоїть у телескопах, фарах і косметичках. Опукле – на поворотах доріг: предмети дрібніші, зате видно більше.
+Concave mirrors are in telescopes, headlights and make-up mirrors. Convex ones stand at road bends: things look smaller, but more is seen.
+Hohlspiegel sind in Teleskopen, Scheinwerfern und Schminkspiegeln. Wölbspiegel stehen an Straßenkurven: Alles ist kleiner, dafür sieht man mehr.
+
+Далеко
+Далеко
+Far
+Weit weg
+
+Изображение перевёрнутое, уменьшенное и настоящее: его можно поймать на бумагу.
+Зображення перевернуте, зменшене і дійсне: його можна впіймати на папір.
+The image is inverted, smaller and real: it can be caught on paper.
+Das Bild ist umgekehrt, verkleinert und reell: Man kann es auf Papier auffangen.
+
+Ближе фокуса
+Ближче від фокуса
+Nearer than the focus
+Näher als die Brennweite
+
+Лучи расходятся, а их продолжения встречаются за зеркалом: увеличенная свеча. Так устроена косметичка.
+Промені розходяться, а їхні продовження зустрічаються за дзеркалом: збільшена свічка. Так працює косметичне дзеркальце.
+The rays spread, but their continuations meet behind the mirror: an enlarged candle. This is how a make-up mirror works.
+Die Strahlen laufen auseinander, ihre Verlängerungen treffen sich aber hinter dem Spiegel: eine vergrößerte Kerze. So arbeitet ein Schminkspiegel.
+
+Выпуклое
+Опукле
+Convex
+Einen Wölbspiegel
+
+Изображение всегда мнимое, прямое и маленькое.
+Зображення завжди уявне, пряме і маленьке.
+The image is always virtual, upright and small.
+Das Bild ist immer virtuell, aufrecht und klein.
+
+Вогнутое
+Увігнуте
+Concave
+Einen Hohlspiegel
+
+бесконечно далеко
+нескінченно далеко
+infinitely far
+unendlich weit
+
+Увеличение
+Збільшення
+Magnification
+Vergrößerung
+
+нет
+немає
+none
+keiner
+
+настоящее, перевёрнутое
+дійсне, перевернуте
+real, inverted
+reell, umgekehrt

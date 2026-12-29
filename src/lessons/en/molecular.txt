@@ -1,0 +1,1788 @@
+# matter/1 Molecules and atoms
+< All bodies consist of matter. Mass, volume and density are connected by the formula $\rho = \frac{m}{V}$: density shows what mass there is per unit of volume.
+Matter consists of the smallest particles, atoms and molecules. There are gaps between them, and the particles move and interact all the time: they attract and repel.
+A molecule is the smallest particle of a substance that keeps its chemical properties. It consists of atoms: a water molecule of two hydrogen atoms and one oxygen atom.
+$ d \approx 10^{-10}\ \text{m} | order of magnitude of the size of an atom
+At small distances particles repel, at slightly larger ones they attract, and at a distance of a few of their own sizes they hardly feel each other.
+* Three statements of the theory
+All molecular physics stands on three facts: matter consists of particles with gaps between them, the particles move continuously and randomly, and the particles interact.
+* Gas, liquid, solid
+In a gas the particles are far apart and fly freely, so a gas fills the whole volume. In a liquid they are close but jump from place to place: the volume is constant, the shape is not. In a solid the particles only vibrate near their places.
+* Wetting
+If the molecules of a liquid are attracted to glass more than to each other, a drop spreads: the liquid wets the glass. If it is the other way round, the drop gathers into a ball, like mercury.
+* Estimating the size of a molecule
+Imagine that the molecules lie close together like cubes. Then the volume of one cube is the volume of a mole divided by the number of molecules in it.
+$ d \approx \sqrt[3]{\frac{M}{\rho N_A}} | size of a molecule; $M$ is the molar mass, $\rho$ is the density
+* How the atom was seen
+For a long time atoms were only a guess. In the 1980s Binnig and Rohrer built the tunnelling microscope: a very thin needle slides above the surface and feels every atom. They received a Nobel Prize for this.
+* An experiment with peas
+Mix a bucket of potatoes and a bucket of peas, and you will not get two full buckets: the peas will lie in the gaps. Alcohol and water behave in the same way. A litre of one and a litre of the other give less than two litres of the mixture.
+* Why pieces of glass do not stick together
+Molecules attract only at very small distances. Two pieces of plasticine stick together because it is soft and the surfaces come close. Pieces of broken glass touch only at a few points.
+Glue and solder do the same job: a liquid fills the gaps, wets both surfaces and hardens. In welding the parts themselves are melted.
+* Changes between states
+A solid melts into a liquid, a liquid evaporates into a gas. There is also a direct way from a solid to a gas, sublimation: this is how washing dries in frost. The reverse direct change gives hoarfrost.
+If a gas is heated to thousands of degrees, electrons are torn off the atoms and plasma appears. Stars and lightning consist of it.
+! When a body is heated, it is not the molecules that grow but the gaps between them. That is why bodies expand.
+@ 7, 17, 28 | 16
+& Mass and density
+| \rho = \frac{m}{V} | density of a substance
+| m_0 = \frac{m}{N} | mass of one molecule
+| V_0 = \frac{M}{\rho N_A} | volume per molecule
+& Sizes
+| d \approx \sqrt[3]{V_0} | size of a molecule in close packing
+| 1\ \text{nm} = 10^{-9}\ \text{m} | a nanometre holds several atoms
+~ What is the size of a water molecule?
+: A mole of water is 0.018 kg, its volume is $\frac{0.018}{1000} = 1.8 \cdot 10^{-5}\ \text{m}^3$.
+: Divide by the number of molecules: $V_0 = \frac{1.8 \cdot 10^{-5}}{6.02 \cdot 10^{23}} \approx 3 \cdot 10^{-29}\ \text{m}^3$.
+: The side of such a cube is about $3 \cdot 10^{-10}\ \text{m}$, that is 0.3 nm.
+~ Why is a solid hard both to stretch and to compress?
+: In equilibrium the forces of attraction and repulsion between the particles are equal. Move the particles closer and repulsion is stronger, move them apart and attraction is stronger.
+: Both forces return a particle to its place. The sum over billions of particles is the elastic force.
+? A drop of oil with a volume of 0.003 mm³ spread on water into a spot of 1500 mm² one molecule thick. Estimate the size of a molecule in nanometres.
+= 2 nm
+> Thickness of the film: $d = \frac{V}{S} = \frac{0.003}{1500} = 2 \cdot 10^{-6}\ \text{mm}$.
+> One millimetre is $10^6$ nm, so $d = 2 \cdot 10^{-6} \cdot 10^6 = 2\ \text{nm}$.
+? How many atoms with a diameter of $2 \cdot 10^{-10}$ m will fit in a row 1 µm long?
+= 5000
+> $N = \frac{10^{-6}}{2 \cdot 10^{-10}} = 5000$
+? 100 ml of water and 100 ml of alcohol were mixed. Why is the volume of the mixture less than 200 ml?
++ The molecules took the gaps between each other
+- Some of the molecules disappeared
+- The molecules were compressed
+> There are gaps between molecules. In mixing, the molecules of one liquid partly get into the gaps of the other.
+? Why is a solid hard both to compress and to stretch?
++ Molecules both repel and attract
+- Molecules only attract
+- There are no gaps between molecules
+> In compression repulsion is stronger, in stretching attraction is stronger.
+? The size of a water molecule is about 0.3 nm. How many such molecules will fit in a row across a hair 0.06 mm thick? Give the answer in thousands.
+= 200 thousand
+> $N = \frac{0.06 \cdot 10^{-3}}{0.3 \cdot 10^{-9}} = 200000$
+> In thousands: $\frac{200000}{1000} = 200$.
+? A drop of mercury on glass gathered into a ball. What does it mean?
++ Mercury molecules attract each other more than they attract glass
+- Mercury molecules repel each other
+- The mercury froze on the glass
+> This is non-wetting: the liquid pulls itself together to touch the glass less.
+
+# matter/2 Amount of substance
+There are unimaginably many molecules in any body, so they are counted in portions, moles. One mole of any substance contains the same number of particles.
+$ N_A = 6.02 \cdot 10^{23}\ \text{mol}^{-1} | Avogadro constant
+The molar mass $M$ is the mass of one mole. In grams per mole it is numerically equal to the relative molecular mass from the periodic table.
+$ \nu = \frac{m}{M} = \frac{N}{N_A} | $\nu$ is the amount of substance, mol; $m$ is the mass; $N$ is the number of particles
+$ m_0 = \frac{M}{N_A} | mass of one molecule
+* Atomic mass unit
+Molecules are so light that their mass is compared with 1/12 of the mass of a carbon atom. This is the atomic mass unit. The relative molecular mass shows how many times a molecule is heavier than it.
+$ 1\ \text{u} = 1.66 \cdot 10^{-27}\ \text{kg} | atomic mass unit
+* Molar mass of a compound
+The masses of all atoms of the molecule are added. For water: two hydrogen atoms of 1 each and oxygen 16, together 18 g/mol.
+* Number of molecules
+First find the amount of substance, then multiply it by the Avogadro constant.
+$ N = \frac{m}{M} N_A | number of molecules in a body of mass $m$
+* Perrin’s experiment
+Perrin counted balls of paint in water at different heights through a microscope. Their number fell with height just like the number of air molecules in the atmosphere. From this he was the first to find Avogadro’s number reliably.
+* Why the mole is needed
+Rice is counted not in grains but in kilograms. It is the same with molecules: one drop of water contains more of them than there are grains of sand on a beach. A mole is just a very large “dozen”.
+Since 2019 the mole has been defined directly by a number: exactly $6.02214076 \cdot 10^{23}$ particles. Before that it was tied to 12 grams of carbon.
+* Why carbon was chosen
+At first masses were compared with hydrogen, then with oxygen. But carbon combines with almost all elements, and its mass is easy to compare with others. So 1/12 of the mass of its atom was taken as the unit.
+* A molecule weighed with balls
+Perrin measured how the number of balls of paint falls with height. The air in the atmosphere thins out by the same law. By comparing them he found the mass of an oxygen molecule: about $5 \cdot 10^{-26}\ \text{kg}$.
+! The molar mass of oxygen is 32 g/mol, not 16: its molecule consists of two atoms.
+@ 28 | 16
+& Main
+| \nu = \frac{m}{M} | through the mass
+| \nu = \frac{N}{N_A} | through the number of particles
+| N = \frac{m}{M} N_A | number of particles in a body
+& One molecule
+| m_0 = \frac{M}{N_A} | mass of a molecule
+| M_r = \frac{12 m_0}{m_C} | relative molecular mass; $m_C$ is the mass of a carbon atom
+| M = M_r \cdot 10^{-3}\ \text{kg}/\text{mol} | molar mass in SI units
+& Concentration
+| n = \frac{N}{V} | number of molecules per unit of volume
+| n = \frac{\rho N_A}{M} | through the density
+~ How much does a molecule of carbon dioxide weigh?
+: Carbon 12, two oxygen atoms of 16 each, together $M_r = 44$. So $M = 0.044\ \text{kg}/\text{mol}$.
+: $m_0 = \frac{0.044}{6.02 \cdot 10^{23}} \approx 7.3 \cdot 10^{-26}\ \text{kg}$.
+~ How many molecules are there in a glass of water?
+: A glass holds 0.2 kg of water, which is $\nu = \frac{0.2}{0.018} \approx 11\ \text{mol}$.
+: $N = 11 \cdot 6.02 \cdot 10^{23} \approx 6.6 \cdot 10^{24}$. This is more than the number of glasses of water in all the oceans.
+? How many moles are there in a glass with 180 g of water? The molar mass of water is 18 g/mol.
+= 10 mol
+> $\nu = \frac{m}{M} = \frac{180}{18} = 10\ \text{mol}$
+? Find the mass of 3 mol of carbon dioxide. Its molar mass is 44 g/mol, give the answer in grams.
+= 132 g
+> $m = \nu M = 3 \cdot 44 = 132\ \text{g}$
+? How many moles are $3.01 \cdot 10^{23}$ molecules?
+= 0.5 mol
+> $\nu = \frac{N}{N_A} = \frac{3.01 \cdot 10^{23}}{6.02 \cdot 10^{23}} = 0.5\ \text{mol}$
+? Where are there more molecules: in 1 g of hydrogen or in 1 g of oxygen?
++ In hydrogen
+- In oxygen
+- The same number
+> A hydrogen molecule is lighter, so there are more of them in the same mass: 0.5 mol against about 0.03 mol.
+? Find the molar mass of sulphuric acid $H_2SO_4$ in g/mol. Relative masses: hydrogen 1, sulphur 32, oxygen 16.
+= 98 g/mol
+> $M = 2 \cdot 1 + 32 + 4 \cdot 16 = 98\ \text{g}/\text{mol}$
+? How many molecules are there in 9 g of water? The molar mass is 18 g/mol. Give the answer in units of $10^{23}$, round to hundredths.
+= 3.01
+> $\nu = \frac{9}{18} = 0.5\ \text{mol}$
+> $N = 0.5 \cdot 6.02 = 3.01$ in units of $10^{23}$.
+
+# matter/3 Brownian motion
+If you look through a microscope at tiny particles in a liquid, you see them tremble and shift continuously and randomly. This is Brownian motion, discovered by the botanist Robert Brown.
+The cause is the impacts of molecules. Molecules push a particle from all sides, but at each moment there are slightly more impacts on one side, and the particle shifts.
+The higher the temperature, the faster the molecules move and the more the particle trembles. The larger the particle, the better the impacts cancel each other, so large bodies do not tremble.
+The average displacement of a particle grows slowly, as the square root of time: in four times the time it goes only twice as far on average.
+$ r \sim \sqrt{t} | $r$ is the average distance from the start; $t$ is the time
+* What Brown saw
+Brown watched grains from flower pollen in water. He thought they were alive, but particles of stone trembled in the same way. So the cause is not life but the water itself.
+* Theory and test
+Einstein calculated how far a particle goes on average, and Perrin tested this by experiment. After that nobody doubted the existence of molecules.
+* Random walk
+The path of one particle cannot be predicted, but the average over many particles obeys an exact law. All molecular physics behaves like this: each molecule is random, but together there is order.
+* Small ones tremble more
+Billions of molecules hit a particle every second. For a large particle the pushes from all sides are almost exactly balanced. For a small one the balance tips to one side more often, and it is easier to shift.
+* What Perrin did
+Perrin marked the position of a particle every half a minute and joined the points. The result was a broken line without any order. But the average displacement agreed exactly with Einstein’s calculation.
+* Where it matters
+Paint, smoke and fog do not settle: the impacts of molecules hold the tiny particles up. That is why smoke hangs in the air for hours. Paints and medicines are often made as such suspensions.
+The equations of Brownian motion also describe random walks of another kind, for example price changes on the stock exchange.
+! A Brownian particle is not a molecule. It is a grain of billions of molecules, and the molecules themselves cannot be seen in such a microscope.
+@ 7 | 16
+& Displacement
+| r^2 \sim t | the square of the average distance grows in proportion to time
+| \frac{r_2}{r_1} = \sqrt{\frac{t_2}{t_1}} | comparison over different intervals
+| r^2 \sim \frac{T}{\eta R} | $\eta$ is the viscosity of the liquid; $R$ is the radius of the particle
+& Energy of the particle
+| \overline{E} = \frac{3}{2}kT | the same as that of the molecules of the liquid
+| v = \sqrt{\frac{3kT}{m}} | $m$ is the mass of the whole particle, so its speed is low
+~ Why does the displacement grow as the square root of time?
+: Each step has a random direction. Usually the steps partly cancel each other, but not completely.
+: When random vectors are added, their squares add up: after $N$ steps of length $a$ the average is $r^2 = N a^2$. Hence $r = a\sqrt{N}$, and the number of steps is proportional to time.
+~ Can a perpetual motion machine be built on this?
+: It seems that a trembling particle could turn a tiny wheel. But the wheel itself trembles from the impacts of the same molecules.
+: If the whole device has the same temperature, the useful work is zero on average. This follows from the second law of thermodynamics.
+? In 1 minute a particle moves 6 µm away from the start on average. How far will it move on average in 9 minutes?
+= 18 μm
+> The time grew 9 times and the distance $\sqrt{9} = 3$ times.
+> $r = 6 \cdot 3 = 18\ \text{μm}$
+? How many times more time is needed for a particle to go 5 times farther on average?
+= 25
+> The distance grows as the square root of time, so the time grows as the square: $5^2 = 25$.
+? How can Brownian motion be made stronger?
++ Heat the liquid
+- Take larger particles
+- Cool the liquid
+> In a hot liquid the molecules move faster and hit harder.
+? What does Brownian motion prove?
++ Molecules exist and move
+- Pollen particles are alive
+- The liquid flows all the time
+> Dead particles of minerals move in the same way. Invisible molecules push them.
+? In 4 s a particle moves 5 µm away on average. How many micrometres away will it move in 36 s?
+= 15 μm
+> The time grew 9 times and the distance $\sqrt{9} = 3$ times.
+> $r = 5 \cdot 3 = 15\ \text{μm}$
+? Why does a football not tremble from the impacts of air molecules?
++ There are so many impacts that they balance each other
+- Molecules cannot hit a large ball
+- The air around the ball is at rest
+> The larger the body, the smaller the difference in the number of impacts on different sides, and the harder it is to shift.
+
+# matter/4 Diffusion
+Diffusion is the spontaneous mixing of substances due to the motion of molecules. That is why the smell of perfume spreads through a room and tea colours water.
+Diffusion is fastest in gases, slower in liquids and very slow in solids. The reason is how closely the particles are packed.
+Diffusion speeds up with heating. A substance passes from where its concentration is higher to where it is lower, until the concentrations are equal.
+$ n = \frac{N}{V} | $n$ is the concentration, m⁻³; $N$ is the number of molecules; $V$ is the volume, m³
+* Why it happens by itself
+Molecules look for nothing, they move at random. But where there are many of them, more fly out than in. So the concentrations level out.
+* Diffusion around us
+Oxygen passes from the lungs into the blood, salt into cucumbers, fertilizers to roots. In technology the surface of steel is saturated with carbon, and it becomes harder.
+* Diffusion and temperature
+The warmer it is, the faster the molecules move and the sooner the mixing goes. So cucumbers pickle faster in hot brine.
+* Lead and gold
+Smooth plates of lead and gold were pressed together and left for five years. The metals grew together, having penetrated each other by about a millimetre. This is how diffusion in a solid was seen.
+* What the speed depends on
+Temperature, the state of the substance and the difference of concentrations matter. The sharper the drop in concentration, the faster the transfer. When the drop has disappeared, the molecules move as before, but the opposite flows are equal.
+* Benefit and harm
+Diffusion mixes the gases of the atmosphere: otherwise heavy carbon dioxide would lie near the ground. It also spreads pollution from factories through air and water.
+In microchips the necessary impurities are put into silicon by diffusion, in a furnace at a thousand degrees.
+! Molecules in the air fly at hundreds of metres per second, but a smell spreads slowly: the molecules collide and change their path all the time.
+@ 7 | 16
+& Concentration
+| n = \frac{N}{V} | number of particles per unit of volume
+| n = \frac{n_1 V_1 + n_2 V_2}{V_1 + V_2} | after mixing two volumes
+| n = \frac{p}{kT} | for a gas
+& Diffusion time
+| L \sim \sqrt{t} | the distance grows more slowly than the time
+| \frac{t_2}{t_1} = \frac{L_2^2}{L_1^2} | twice as far takes four times as long
+~ Why does a smell take minutes if molecules fly as fast as a bullet?
+: In the air a molecule flies less than a micrometre between impacts and collides billions of times a second. Its path is a tangled broken line.
+: So it takes hours to go a metre away. A smell is brought quickly not by diffusion but by the motion of the air, by draughts and convection.
+~ Where does the law “twice as far, four times as long” come from?
+: Diffusion is a multitude of random walks. The average distance grows as the square root of time: $L \sim \sqrt{t}$.
+: Square it: $t \sim L^2$. That is why the cells of living beings are small: over micrometres diffusion delivers substances in fractions of a second.
+? There were $6 \cdot 10^{22}$ molecules in a vessel of 2 l. The vessel was connected to an empty volume of 4 l. How many times did the concentration fall?
+= 3
+> The total volume became $2 + 4 = 6\ \text{L}$.
+> The number of molecules is the same, so the concentration fell $\frac{6}{2} = 3$ times.
+? There are about $2.7 \cdot 10^{19}$ molecules in 1 cm³ of air. How many molecules is this in 1 mm³? Give the answer in units of $10^{16}$.
+= 2.7
+> 1 cm³ contains 1000 mm³: $N = \frac{2.7 \cdot 10^{19}}{1000} = 2.7 \cdot 10^{16}$.
+> In units of $10^{16}$ this is 2.7.
+? In which water will paint dissolve faster without stirring?
++ In hot water
+- In cold water
+- The same
+> At a high temperature the molecules move faster, and diffusion speeds up.
+? A lead plate and a gold plate were pressed together and left for several years. What will be found?
++ A thin layer where the metals have mixed
+- Nothing will change
+- The plates will mix completely
+> Diffusion goes in solids too, but very slowly: about a millimetre in years.
+? A vessel of 3 l with gas was connected to an empty vessel. The concentration fell 4 times. Find the volume of the second vessel in litres.
+= 9 L
+> The total volume grew 4 times: $3 \cdot 4 = 12\ \text{L}$.
+> $V = 12 - 3 = 9\ \text{L}$
+? Why does diffusion go very slowly in solids?
++ The particles vibrate near their places and rarely move to others
+- The particles there do not move
+- There are no gaps between the particles
+> The particles of a solid are held by their neighbours. Only now and then does one of them gain enough energy to move.
+
+# matter/5 Temperature
+Temperature shows how fast molecules move. If bodies are brought into contact, heat goes from the hot one to the cold one until the temperatures are equal. This is thermal equilibrium.
+$ \overline{E} = \frac{3}{2} k T | average energy of motion of a molecule; $k = 1.38 \cdot 10^{-23}\ \text{J}/\text{K}$
+Physics uses the Kelvin scale. Its zero is absolute zero, the lowest possible temperature, at which thermal motion almost stops.
+$ T = t + 273 | $T$ is the temperature in kelvins; $t$ is in degrees Celsius
+One kelvin equals one degree Celsius, so a change of temperature is the same on both scales.
+* Thermal equilibrium
+A thermometer shows its own temperature. For it to equal the temperature of the body, you must wait until the exchange of heat between them stops.
+* How a scale is made
+Celsius took two points, the melting of ice and the boiling of water, and divided the interval into 100 parts. This scale is convenient, but its zero was chosen arbitrarily.
+* Absolute zero
+When a gas is cooled in a closed vessel, its pressure falls along a straight line. If this line is extended, the pressure becomes zero at –273 °C for any gas. This is where the Kelvin scale begins.
+* The meaning of the Boltzmann constant
+The number $k$ turns kelvins into joules: it shows what energy of motion a molecule gains with heating.
+$ k = \frac{R}{N_A} | relation to the universal gas constant
+* Caloric
+Heat was once thought to be an invisible liquid that flows from a hot body to a cold one. This picture explained many experiments. But friction gives heat without end, and a liquid would have run out.
+* Other scales
+Réaumur divided the interval between ice and boiling water into 80 parts. On Fahrenheit’s scale ice melts at 32 degrees and water boils at 212. His scale is used in the USA.
+$ t_F = \frac{9}{5} t_C + 32 | converting degrees Celsius to degrees Fahrenheit
+* An experiment with three gases
+Vessels with different gases were lowered into water of one temperature. The ratio of pressure to concentration was the same for all. So it depends only on the temperature. The formula $p = nkT$ grew from this.
+* Energy is shared equally
+The energy of a molecule is shared equally between all its ways of moving. A monatomic molecule flies in three directions, it has three degrees of freedom. A diatomic one also rotates and has five, more complex ones have six.
+$ \overline{E} = \frac{i}{2} kT | $i$ is the number of degrees of freedom
+! Substitute only kelvins into gas formulas. The phrase “it became twice as warm” makes sense only on this scale.
+@ 56 | 16
+& Scales
+| T = t + 273 | from degrees Celsius to kelvins
+| \Delta T = \Delta t | changes of temperature are equal
+| t_C = \frac{5}{9}(t_F - 32) | from degrees Fahrenheit
+& Energy of molecules
+| \overline{E}_{\text{tr}} = \frac{3}{2}kT | translational motion, any molecule
+| \overline{E} = \frac{5}{2}kT | diatomic molecule, including rotation
+| \frac{\overline{E}_2}{\overline{E}_1} = \frac{T_2}{T_1} | only in kelvins
+& Pressure
+| p = nkT | relation between pressure and temperature
+~ How was absolute zero found without reaching it?
+: The pressure of helium in a closed vessel is 1.3661 times greater at 100 °C than at 0 °C.
+: If $p \sim T$, then $\frac{T_0 + 100}{T_0} = 1.3661$, hence $T_0 = \frac{100}{0.3661} \approx 273$.
+: So ice melts at 273 K, and the zero of the new scale lies at –273 °C.
+~ What does “the temperature of one molecule” mean?
+: Nothing. Temperature is an average over a huge number of molecules, one molecule has only energy.
+: In any body there are both very slow and very fast molecules. Heating increases the average.
+? Air was heated from 27 °C to 327 °C. How many times did the average energy of the molecules grow?
+= 2
+> $T_1 = 27 + 273 = 300\ \text{K}$, $T_2 = 327 + 273 = 600\ \text{K}$.
+> The energy is proportional to the temperature: $\frac{600}{300} = 2$.
+? Convert 20 °C to kelvins.
+= 293 K
+> $T = 20 + 273 = 293\ \text{K}$
+? Liquid nitrogen boils at 77 K. How many degrees Celsius is this?
+= -196 °C
+> $t = 77 - 273 = -196$, that is 196 degrees below zero.
+? Iron and wood have been in one room for a long time. The iron feels colder. What about their temperatures?
++ They are the same
+- The iron has a lower one
+- The wood has a lower one
+> The bodies are in thermal equilibrium. Iron seems cold because it takes heat from the hand faster.
+? Find the average energy of motion of a molecule at 400 K in units of $10^{-21}$ J. Round to hundredths.
+= 8.28
+> $E = \frac{3}{2} \cdot 1.38 \cdot 10^{-23} \cdot 400 = 8.28 \cdot 10^{-21}$
+> $\frac{8.28 \cdot 10^{-21}}{10^{-21}} = 8.28$
+? Air warmed up by 15 °C. By how many kelvins did the temperature grow?
+= 15 K
+> The divisions of the scales are equal, so the change is also 15 K: $(20 + 15) - 20 = 15\ \text{K}$.
+
+# matter/6 Thermal expansion
+Almost all bodies expand when heated. The molecules move faster, and the average distances between them grow. Gases expand the most, liquids less, solids very little.
+$ l = l_0 (1 + \alpha \Delta t) | $l_0$ is the initial length; $\alpha$ is the coefficient of linear expansion, 1/°C
+* Linear expansion
+The longer the body and the stronger the heating, the greater the elongation. For steel $\alpha$ is about $12 \cdot 10^{-6}$: every metre lengthens by 12 thousandths of a millimetre for every degree.
+$ \Delta l = \alpha l_0 \Delta t | elongation, m
+* Volume expansion
+For liquids only the volume matters. For solids the volume coefficient is three times the linear one, because a body grows in three directions at once.
+$ \Delta V = \beta V_0 \Delta t, \qquad \beta = 3 \alpha | the second equality is for solids
+* A peculiarity of water
+From 0 to 4 °C water does not expand when heated but contracts. It is densest at 4 °C, so in winter the water at the bottom of a deep lake stays at this temperature and the fish do not freeze. Ice is lighter than water and floats.
+* Expansion in technology
+Gaps are left in bridges, wires sag in summer, pipelines are made with bends. A strip of two metals bends when heated, this is how the thermostat of an iron works.
+* An experiment with a pointer
+A metal tube is fixed at one end, and the other is laid on a needle with a pointer. Steam is passed through, the tube lengthens, the needle turns, and the pointer shows a shift of fractions of a millimetre.
+* Why the distance grows
+The particles vibrate not around the middle of the well: strong repulsion prevents them from coming closer, but moving apart is easier. The greater the swing, the farther the average position.
+* Huge forces
+If a body is not allowed to expand, forces arise that bend rails and break bolts. A glass cracks from boiling water because its inner layer has already expanded and the outer one has not. Quartz glass hardly expands and withstands such a shock.
+* Iron and concrete
+Steel and concrete have almost equal coefficients of expansion. That is why reinforced concrete does not crack as winter and summer change.
+! A hole in a heated plate does not shrink but grows: all sizes grow the same number of times.
+@ 69, 80 | 20
+& Sizes
+| l = l_0(1 + \alpha \Delta t) | length
+| S = S_0(1 + 2\alpha \Delta t) | area
+| V = V_0(1 + 3\alpha \Delta t) | volume of a solid
+| V = V_0(1 + \beta \Delta t) | volume of a liquid
+& Coefficients
+| \alpha = \frac{\Delta l}{l_0 \Delta t} | relative elongation per degree
+| \beta = 3\alpha | for solids
+& Density
+| \rho = \frac{\rho_0}{1 + \beta \Delta t} | falls with heating
+~ Why is the volume coefficient exactly three times greater?
+: Each edge of a cube grew $1 + \alpha \Delta t$ times, and the volume $(1 + \alpha \Delta t)^3$ times.
+: Expand it: $1 + 3\alpha \Delta t + 3(\alpha \Delta t)^2 + (\alpha \Delta t)^3$. For steel and a hundred degrees $\alpha \Delta t$ is about 0.001, and its square is 0.000001.
+: Such terms are neglected, and $1 + 3\alpha \Delta t$ remains.
+~ How much longer will a rail become in summer?
+: The rail is 25 m long, the range is from –20 to 40 °C, that is 60 °C.
+: $\Delta l = 12 \cdot 10^{-6} \cdot 25 \cdot 60 = 0.018\ \text{m}$, almost 2 cm. On welded tracks the rails are fixed so firmly that they stay under stress but do not bend.
+? A steel bridge 200 m long warmed up by 50 °C in summer. By how many centimetres did it lengthen? The coefficient is $12 \cdot 10^{-6}$ 1/°C.
+= 12 cm
+> $\Delta l = 12 \cdot 10^{-6} \cdot 200 \cdot 50 = 0.12\ \text{m}$
+> In centimetres: $0.12 \cdot 100 = 12\ \text{cm}$.
+? An aluminium wire 50 m long cooled by 40 °C. By how many centimetres did it shorten? The coefficient is $24 \cdot 10^{-6}$ 1/°C.
+= 4.8 cm
+> $\Delta l = 24 \cdot 10^{-6} \cdot 50 \cdot 40 = 0.048\ \text{m}$
+> $0.048 \cdot 100 = 4.8\ \text{cm}$
+? A rod 2 m long lengthened by 3.4 mm when heated by 100 °C. Find the coefficient of expansion in units of $10^{-6}$ 1/°C.
+= 17
+> $\alpha = \frac{3.4 \cdot 10^{-3}}{2 \cdot 100} = 17 \cdot 10^{-6}$
+> $\frac{17 \cdot 10^{-6}}{10^{-6}} = 17$. This is copper.
+? A tank was filled to the top with 10000 l of petrol. It warmed up by 20 °C. How many litres will flow out? The coefficient of volume expansion is 0.001 1/°C, ignore the expansion of the tank.
+= 200 L
+> $\Delta V = 0.001 \cdot 10000 \cdot 20 = 200\ \text{L}$
+? A steel ring does not quite fit onto a shaft. What must be done?
++ Heat the ring
+- Heat the shaft
+- Cool the ring
+> When heated, the hole of the ring grows. After cooling the ring will grip the shaft tightly.
+? At what temperature is the density of water the greatest?
++ 4 °C
+- 0 °C
+- 100 °C
+> Below 4 °C water expands again: the molecules begin to form a loose structure like ice.
+
+# gases/1 Ideal gas
+< molecular/matter/5
+An ideal gas is a model in which molecules are treated as tiny balls. They take up a negligible volume and interact only in collisions. Air under ordinary conditions is very much like such a gas.
+The pressure of a gas is the result of the impacts of a huge number of molecules on the walls.
+$ p = \frac{1}{3} n m_0 \overline{v^2} | $n$ is the concentration, m⁻³; $m_0$ is the mass of a molecule, kg; $\overline{v^2}$ is the mean square speed
+$ p = n k T | pressure through the temperature, Pa
+The average speed of molecules is found from their energy. For air at room temperature it is about 500 m/s.
+$ v = \sqrt{\frac{3RT}{M}} | $R = 8.31\ \text{J}/(\text{mol} \cdot \text{K})$; $M$ is the molar mass, kg/mol
+* When the model works
+The model is good while the gas is thin and far from becoming liquid. At high pressures and low temperatures the size of the molecules and their attraction must be taken into account.
+* Where the pressure equation comes from
+A molecule hits the wall and bounces back, changing its momentum by $2m_0 v$. The faster the molecules, the stronger each impact and the more often they arrive, so the speed is squared. The factor $\frac{1}{3}$ appears because all three directions in space are equal.
+$ p = \frac{2}{3} n \overline{E} | pressure through the average energy of a molecule $\overline{E}$
+* A mixture of gases
+Each gas in a mixture presses as if there were no others. The total pressure is the sum of the separate ones. This is Dalton’s law.
+$ p = p_1 + p_2 + ... | pressure of the mixture, Pa
+* Two languages of description
+Pressure, volume and temperature are measured with instruments, they are macroscopic quantities. The mass, speed and energy of molecules are microscopic. The main equation of gas theory connects one language with the other.
+* Why air is almost ideal
+Under ordinary conditions the molecules of air are separated by distances ten times their size. The energy of attraction is many times less than the energy of motion and can be ignored.
+* Symmetry helps
+A gas has no favourite direction: the mean squares of the velocities along the three axes are equal. So each axis gets a third. For the same reason a gas presses equally on all the walls, and this is Pascal’s law.
+! At one temperature different gases have the same average energy of molecules, not the same speed. Light molecules fly faster.
+@ 42 | 16
+& Pressure
+| p = \frac{1}{3} n m_0 \overline{v^2} | main equation
+| p = \frac{2}{3} n \overline{E} | through the average energy
+| p = \frac{1}{3} \rho \overline{v^2} | through the density of the gas
+| p = nkT | through the temperature
+& Particles
+| n = \frac{p}{kT} | concentration
+| N = \frac{pV}{kT} | number of molecules in a vessel
+| \rho = m_0 n | density of a gas
+& Mixture
+| p = p_1 + p_2 | Dalton’s law
+~ How to derive the main equation?
+: In the time $\Delta t$ half of the molecules from a layer $v_x \Delta t$ thick reach a wall with the area $S$: there are $\frac{1}{2} n v_x S \Delta t$ of them.
+: Each transfers the momentum $2m_0 v_x$ in an impact. The total force is $F = n m_0 v_x^2 S$, and the pressure is $p = n m_0 v_x^2$.
+: The speeds differ, so we take the mean square. By symmetry $\overline{v_x^2} = \frac{1}{3}\overline{v^2}$, and we get $p = \frac{1}{3} n m_0 \overline{v^2}$.
+~ How many molecules are there in a cubic centimetre of air?
+: At 0 °C and normal pressure $n = \frac{p}{kT} = \frac{101300}{1.38 \cdot 10^{-23} \cdot 273} \approx 2.7 \cdot 10^{25}\ \text{m}^{-3}$.
+: A cubic metre has a million cubic centimetres, so one centimetre holds $2.7 \cdot 10^{19}$ molecules.
+? The concentration of molecules is $2 \cdot 10^{25}$ m⁻³, the temperature is 300 K. Find the pressure in kilopascals.
+= 82.8 kPa
+> $p = nkT = 2 \cdot 10^{25} \cdot 1.38 \cdot 10^{-23} \cdot 300 = 82800\ \text{Pa}$
+> This is 82.8 kPa.
+? The concentration of a gas was increased 2 times and its temperature in kelvins 1.5 times. How many times did the pressure grow?
+= 3
+> $p = nkT$, so the pressure grew $2 \cdot 1.5 = 3$ times.
+? The average speed of the molecules grew 2 times. How many times did the temperature grow?
+= 4
+> The temperature is proportional to the square of the speed: $2^2 = 4$.
+? A vessel holds a mixture of hydrogen and oxygen. Whose molecules are faster on average?
++ Those of hydrogen
+- Those of oxygen
+- The speeds are equal
+> The temperature is common, so the average energies are equal. A hydrogen molecule is 16 times lighter, so it moves 4 times faster.
+? The average energy of a molecule is $6 \cdot 10^{-21}$ J, the concentration is $5 \cdot 10^{25}$ m⁻³. Find the pressure of the gas in kilopascals.
+= 200 kPa
+> $p = \frac{2}{3} \cdot 5 \cdot 10^{25} \cdot 6 \cdot 10^{-21} = 200000\ \text{Pa}$
+> $\frac{200000}{1000} = 200\ \text{kPa}$
+? A gas was heated 3 times on the Kelvin scale, and half of the molecules split into two atoms. How many times did the pressure grow?
+= 4.5
+> There are $\frac{1 + 2}{2} = 1.5$ times more particles: of every two molecules one gave two particles.
+> $3 \cdot 1.5 = 4.5$
+
+# gases/2 Speed of molecules
+The molecules of a gas move at very different speeds. To describe them all, the root mean square speed is taken, the root of the mean square. It is this speed that is connected with temperature.
+$ v = \sqrt{\frac{3kT}{m_0}} = \sqrt{\frac{3RT}{M}} | $m_0$ is the mass of a molecule, kg; $M$ is the molar mass, kg/mol
+* Where the formula comes from
+The average energy of a molecule is $\frac{m_0 v^2}{2}$ on the one hand and $\frac{3}{2}kT$ on the other. Set them equal and express the speed.
+* Stern’s experiment
+Silver evaporates from a wire inside two rotating cylinders. While the atoms fly from the inner to the outer one, it has time to turn, and the trace shifts. The speed is found from the shift and the frequency of rotation.
+$ v = \frac{2\pi\nu R (R - r)}{s} | $s$ is the shift of the trace; $R$ and $r$ are the radii of the cylinders; $\nu$ is the frequency
+The trace is blurred: the atoms have different speeds. Most atoms have a speed close to the most probable one.
+* Distribution of speeds
+There are few very slow and very fast molecules, most are in the middle. With heating there are more fast ones, and the whole curve shifts to higher speeds.
+* Why there is no air on the Moon
+The weaker the attraction and the lighter the gas, the easier it is for molecules to fly away. The Earth has kept nitrogen and oxygen but has almost lost hydrogen and helium.
+* Details of Stern’s experiment
+The experiment was made in 1920. The device worked in a vacuum, otherwise the atoms would have collided with air. The silver atoms showed speeds of hundreds of metres per second, as the theory predicted.
+* Maxwell’s curve
+As early as 1859 Maxwell calculated what share of molecules has one speed or another. The curve looks like an uneven hill: on the left it starts from zero, on the right it falls slowly. Stern got the same shape from the thickness of the silver layer.
+* Three speeds
+The most probable speed is at the top of the hill. The average one is slightly greater, the root mean square one is greater still. Their ratio is about 1 : 1.13 : 1.22.
+$ v_\text{mp} = \sqrt{\frac{2RT}{M}} | most probable speed, m/s
+* How isotopes are separated
+Light molecules are slightly faster and pass through a porous wall more often. This is how uranium-235 is separated from uranium-238: the difference is small, so the gas is driven through thousands of walls.
+! The root mean square speed is not the arithmetic mean. For the speeds 1 and 7 m/s it equals 5 m/s, not 4.
+@ 93 | 16
+& Root mean square speed
+| v = \sqrt{\frac{3kT}{m_0}} | through the mass of a molecule
+| v = \sqrt{\frac{3RT}{M}} | through the molar mass
+| v = \sqrt{\frac{3p}{\rho}} | through the pressure and density
+& Comparison
+| \frac{v_2}{v_1} = \sqrt{\frac{T_2}{T_1}} | one gas at different temperatures
+| \frac{v_1}{v_2} = \sqrt{\frac{M_2}{M_1}} | two gases at one temperature
+& Constants
+| R = k N_A = 8.31\ \text{J}/(\text{mol} \cdot \text{K}) | universal gas constant
+~ How is the speed formula obtained in Stern’s experiment?
+: An atom flies from the small cylinder to the large one in the time $t = \frac{R - r}{v}$.
+: In this time the device turns by the angle $2\pi \nu t$, and a point on the wall shifts by $s = 2\pi \nu t R$.
+: Substitute the time and express the speed: $v = \frac{2\pi \nu R (R - r)}{s}$.
+~ How fast do nitrogen molecules fly in a room?
+: $M = 0.028\ \text{kg}/\text{mol}$, $T = 300\ \text{K}$.
+: $v = \sqrt{\frac{3 \cdot 8.31 \cdot 300}{0.028}} \approx 517\ \text{m}/\text{s}$. This is one and a half times faster than sound.
+? Find the root mean square speed of oxygen molecules at 300 K. The molar mass is 0.032 kg/mol. Round to a whole number.
+= 483 m/s
+> $v = \sqrt{\frac{3 \cdot 8.31 \cdot 300}{0.032}} = 483\ \text{m}/\text{s}$
+? How many times faster are hydrogen molecules than oxygen molecules at one temperature? The molar masses are 2 and 32 g/mol.
+= 4
+> The speed is inversely proportional to the root of the molar mass: $\sqrt{\frac{32}{2}} = 4$.
+? A gas was heated from 300 K to 1200 K. How many times did the speed of the molecules grow?
+= 2
+> $\sqrt{\frac{1200}{300}} = 2$
+? The speeds of three particles are 1, 5 and 7 m/s. Find the root mean square speed.
+= 5 m/s
+> $v = \sqrt{\frac{1^2 + 5^2 + 7^2}{3}} = 5\ \text{m}/\text{s}$
+? The density of a gas is 1.2 kg/m³, the pressure is 100 kPa. Find the root mean square speed of the molecules.
+= 500 m/s
+> From $p = \frac{1}{3}\rho v^2$ we get the speed.
+> $v = \sqrt{\frac{3 \cdot 100000}{1.2}} = 500\ \text{m}/\text{s}$
+? Why is the strip of silver blurred in Stern’s experiment?
++ The atoms fly at different speeds
+- The atoms have different masses
+- The cylinder rotates unevenly
+> Fast atoms arrive earlier and shift less, slow ones shift more.
+
+# gases/3 Equation of state
+The pressure, volume and temperature of a gas are connected by one equation. It is called the ideal gas law.
+$ pV = \frac{m}{M} RT = \nu RT | $p$ is in Pa; $V$ in m³; $T$ in K; $R = 8.31\ \text{J}/(\text{mol} \cdot \text{K})$
+If the amount of gas does not change, its short form is more convenient: any equal units of pressure and volume can be used in it.
+$ \frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2} | Clapeyron’s equation for a constant mass of gas
+Under standard conditions, 0 °C and 101 kPa, one mole of any gas takes up 22.4 l.
+* Where it comes from
+Take $p = nkT$ and substitute $n = \frac{N}{V}$. You get $pV = NkT$. The number of molecules is the amount of substance multiplied by the Avogadro constant, and $kN_A = R$. This gives the ideal gas law.
+* Density of a gas
+Divide the equation by the volume, and the pressure is left on one side and the density on the other.
+$ \rho = \frac{pM}{RT} | density of a gas, kg/m³
+Cold air is denser than warm air, and humid air is lighter than dry air: a water molecule is lighter than a nitrogen one.
+* If gas is let out
+When the mass changes, the short form of the equation is not suitable. Then the full equation is written for the beginning and for the end, and the two are compared.
+* Pump
+Every stroke of a piston pump adds the same portion of air to the vessel. The number of strokes is found by Boyle’s law.
+$ p = p_0 + n \frac{p_0 V_\text{p}}{V} | pressure after $n$ strokes; $V_\text{p}$ is the volume of the pump, $V$ is that of the vessel
+* A state and its graph
+The state of a gas is given by two quantities out of three: the third is found from the equation. So a state is a point on a graph, and a slow process is a line.
+* What “slowly” means
+A molecule needs about three ten-thousandths of a second to cross a cylinder 10 cm wide. If the piston moves for at least a hundredth of a second, the gas has time to come to equilibrium. Such a process is called quasi-static, and the equation is true at every moment of it.
+* A computer instead of a vessel
+Since the 1950s gases and liquids have also been studied by calculation. For each of thousands of molecules the forces are calculated, and their motion is found step by step by Newton’s second law. This is how the properties of medicines and new materials are predicted.
+! Temperature only in kelvins. Convert the molar mass to kg/mol: for air it is 0.029.
+@ 102 | 17
+& Ideal gas law
+| pV = \nu RT | through the amount of substance
+| pV = \frac{m}{M} RT | through the mass
+| pV = NkT | through the number of molecules
+& Expressing a quantity
+| m = \frac{pVM}{RT} | mass of a gas
+| \rho = \frac{pM}{RT} | density
+| V_\text{m} = \frac{RT}{p} | volume of one mole
+& Constant mass
+| \frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2} | combined gas law
+~ Where does the number 22.4 litres come from?
+: Standard conditions: $T = 273\ \text{K}$, $p = 101300\ \text{Pa}$. For one mole $V = \frac{RT}{p} = \frac{8.31 \cdot 273}{101300} \approx 0.0224\ \text{m}^3$.
+: The kind of gas does not enter the formula, so a mole of hydrogen and a mole of carbon dioxide take up the same volume.
+~ Why does air leave a heated room?
+: A room is not airtight: the pressure and volume are constant. It follows from $pV = \frac{m}{M}RT$ that the product $mT$ does not change.
+: It was heated from 280 to 294 K, that is by 5 %, and the mass fell by almost as much. The extra air left through the gaps.
+? A gas took up 6 l at 300 K and a pressure of 100 kPa. It was compressed to 2 l and heated to 400 K. Find the pressure.
+= 400 kPa
+> $p_2 = \frac{p_1 V_1 T_2}{T_1 V_2} = \frac{100 \cdot 6 \cdot 400}{300 \cdot 2} = 400\ \text{kPa}$
+? What volume will 2 mol of a gas take up at 300 K and a pressure of 100 kPa? Give the answer in litres, round to a whole number.
+= 50 L
+> $V = \frac{\nu RT}{p} = \frac{2 \cdot 8.31 \cdot 300}{100000} = 0.05\ \text{m}^3$
+> In litres this is $0.05 \cdot 1000 = 50\ \text{L}$.
+? The pressure of a gas grew 2 times, its volume fell 4 times. How many times did the temperature fall?
+= 2
+> The temperature is proportional to $pV$: this product changed $\frac{2}{4} = 0.5$ times.
+> So the temperature fell $\frac{4}{2} = 2$ times.
+? The air in a room was heated, and the window is open. What happened to the mass of the air in the room?
++ It decreased
+- It increased
+- It did not change
+> The pressure and volume are the same, so the product $mT$ is constant. The temperature grew, so part of the air left.
+? Air is pumped into a vessel of 20 l with a pump of 0.4 l. At first the pressure is atmospheric. How many strokes are needed for the pressure to become three times atmospheric?
+= 100
+> Air for two atmospheric pressures must be added: $\frac{2 \cdot 20}{0.4} = 100$.
+? Find the density of helium at 100 kPa and 300 K. The molar mass is 0.004 kg/mol, round the answer to hundredths.
+= 0.16 kg/m³
+> $\rho = \frac{100000 \cdot 0.004}{8.31 \cdot 300} = 0.16\ \text{kg}/\text{m}^3$
+
+# gases/4 Isothermal process
+An isothermal process goes at a constant temperature. If a gas is compressed slowly, its pressure grows as many times as its volume falls. This is Boyle’s law.
+$ p_1 V_1 = p_2 V_2 | at $T = const$ and a constant mass of gas
+On the graph $p(V)$ it is a curve, a hyperbola. The higher the temperature, the farther it is from the axes.
+Molecules explain the law simply: in a smaller volume they hit the walls more often.
+* How to carry it out
+The gas is compressed slowly in a cylinder that conducts heat well. Then the extra heat has time to leave, and the temperature does not change.
+* Other coordinates
+On the graph $p(V)$ an isotherm is a hyperbola, and on the graphs $p(T)$ and $V(T)$ it is a straight line perpendicular to the temperature axis. Redrawing a process in other axes is a frequent exam problem.
+* A mercury column in a tube
+The column locks air in the tube. If the tube is placed with its opening up, the mercury presses on the air, if down, it helps the air to expand.
+$ p = p_0 \pm \rho g h | plus if the opening is at the top, minus if at the bottom
+* History
+In 1662 Robert Boyle compressed air in a bent tube by adding mercury. 14 years later Edme Mariotte made the discovery independently. He was the first to stress that the temperature must be constant.
+* Thermostat
+To keep the temperature, the vessel is put into a large bath of water or ice. The extra heat goes into the bath, and its own temperature hardly changes.
+* Two isotherms
+For the same mass of gas at twice the temperature, the pressure is twice as high at every volume. Isotherms do not cross: one point of the graph has one temperature.
+* Lungs and a syringe
+The diaphragm goes down, the volume of the lungs grows, the pressure falls slightly, and air enters by itself. A syringe draws in medicine for the same reason.
+! The process must go slowly. In a sudden compression the gas heats up, and the law does not hold.
+@ 112 | 17
+& Boyle’s law
+| pV = const | at constant $T$ and $m$
+| p_2 = p_1 \frac{V_1}{V_2} | new pressure
+| \frac{\rho_1}{\rho_2} = \frac{p_1}{p_2} | the density is proportional to the pressure
+& Connecting vessels
+| p = \frac{p_1 V_1 + p_2 V_2}{V_1 + V_2} | a tap was opened between vessels at one temperature
+& A bubble in water
+| V_2 = V_1 \frac{p_0 + \rho g h}{p_0} | volume at the surface; $h$ is the depth from which it rose
+~ How many times will a bubble grow when it rises from a depth of 20 m?
+: At the bottom the pressure is $p_0 + \rho g h = 100 + 200 = 300\ \text{kPa}$, at the surface 100 kPa.
+: The pressure fell three times, so the volume grew three times. That is why a diver must not rise while holding their breath.
+~ Why is an isotherm a hyperbola?
+: From $pV = const$ we get $p = \frac{const}{V}$. This is inverse proportionality.
+: Twice the volume means half the pressure. The curve comes close to the axes but never touches them.
+? A gas of 8 l at a pressure of 100 kPa was slowly compressed to 2 l. Find the pressure.
+= 400 kPa
+> $p_2 = \frac{p_1 V_1}{V_2} = \frac{100 \cdot 8}{2} = 400\ \text{kPa}$
+? What volume will a gas take up if the pressure is slowly lowered from 300 to 100 kPa? At first it was 5 l.
+= 15 L
+> $V_2 = \frac{p_1 V_1}{p_2} = \frac{300 \cdot 5}{100} = 15\ \text{L}$
+? An air bubble rose from the bottom of a lake 20 m deep. How many times did its volume grow? Assume that 10 m of water give 100 kPa, like the atmosphere.
+= 3
+> At the bottom the pressure is $100 + 200 = 300\ \text{kPa}$, at the surface 100 kPa.
+> The volume grew $\frac{300}{100} = 3$ times.
+? Two isotherms of the same gas. Which one has the higher temperature?
++ The one farther from the axes
+- The one closer to the axes
+- The graph does not show it
+> The higher the temperature, the greater the product $pV$, and the curve lies farther from the axes.
+? Air in a tube is locked by a mercury column of 10 cm. With the opening up the air column is 26 cm long. How long will it be with the opening down? The atmospheric pressure is 750 mm Hg.
+= 34 cm
+> Pressures: $750 + 100 = 850$ and $750 - 100 = 650$ mm Hg.
+> $l = \frac{850 \cdot 26}{650} = 34\ \text{cm}$
+? The volume of a gas was slowly reduced by 20 %. How many times did the pressure grow?
+= 1.25
+> The volume became 0.8 of what it was: $\frac{1}{0.8} = 1.25$.
+
+# gases/5 Isobaric process
+An isobaric process goes at a constant pressure. The volume of a gas grows in direct proportion to its temperature in kelvins. This is Gay-Lussac’s law.
+$ \frac{V_1}{T_1} = \frac{V_2}{T_2} | at $p = const$
+Air expands like this under a movable piston or in a balloon. On the graph $V(T)$ it is a straight line that extends to absolute zero.
+The density of a gas falls as it expands. That is why warm air rises and a hot-air balloon flies.
+* How to carry it out
+A gas is closed with a piston that can move freely. The pressure under it is set by the atmosphere and the weight of the piston, and while these do not change, it does not change either.
+$ p = p_0 + \frac{mg}{S} | pressure under a piston with the mass $m$ and the area $S$
+* Graph
+On the graph $V(T)$ an isobar is a straight line through the origin. The higher the pressure, the closer it is to the temperature axis. Near zero it is drawn dashed: there the gas has already become a liquid.
+* Volume and degrees Celsius
+When heated by 1 °C, the volume of any gas grows by 1/273 of the volume it had at 0 °C.
+$ V = V_0 \left(1 + \frac{t}{273}\right) | $V_0$ is the volume at 0 °C; $t$ is in degrees Celsius
+* How it was discovered
+Jacques Charles and Joseph Gay-Lussac were keen on balloons. In 1802 Gay-Lussac showed that all gases expand equally when heated by a degree. Liquids and solids have no such unity.
+* Hot air
+The pressure at the bottom of a balloon is the same as outside, but the temperature is higher. So the density is lower. To rise, the pilot turns on the burner, to go down the pilot opens a valve at the top.
+* An experiment at home
+Pull a balloon over an empty bottle and put it into hot water: the balloon inflates. Move it to a fridge, and it deflates and is even drawn inside.
+! If the temperature grew from 20 °C to 40 °C, the volume did not double but grew only by 7 %: you must count in kelvins.
+@ 112 | 17
+& Gay-Lussac’s law
+| \frac{V}{T} = const | at constant $p$ and $m$
+| V_2 = V_1 \frac{T_2}{T_1} | new volume
+| \frac{\Delta V}{V} = \frac{\Delta T}{T} | the relative changes are equal
+& Density
+| \rho_2 = \rho_1 \frac{T_1}{T_2} | hot gas is lighter
+& Hot-air balloon
+| m = \rho_1 V \left(1 - \frac{T_1}{T_2}\right) | mass it can lift; $T_1$ is outside, $T_2$ is inside
+& Piston
+| p = p_0 + \frac{Mg}{S} | a piston on top; $M$ is its mass
+~ What load will a balloon of 2000 m³ lift?
+: Outside it is 280 K and the density is 1.26 kg/m³, inside it is 350 K.
+: $m = 1.26 \cdot 2000 \cdot (1 - \frac{280}{350}) = 504\ \text{kg}$. This includes the envelope, the basket, the gas bottles and the people.
+~ Why is the line dashed near zero?
+: By the formula the volume of a gas is zero at $T = 0$. But the molecules themselves have a size.
+: Any gas becomes a liquid long before that, and Gay-Lussac’s law stops working.
+? A gas under a piston took up 3 l at 27 °C. It was heated to 127 °C. Find the volume.
+= 4 L
+> $T_1 = 27 + 273 = 300\ \text{K}$, $T_2 = 127 + 273 = 400\ \text{K}$.
+> $V_2 = \frac{V_1 T_2}{T_1} = \frac{3 \cdot 400}{300} = 4\ \text{L}$
+? To what temperature in kelvins must a gas be heated from 300 K for its volume to grow 1.5 times at a constant pressure?
+= 450 K
+> $T_2 = 300 \cdot 1.5 = 450\ \text{K}$
+? The density of air at 300 K is 1.2 kg/m³. What will it be at 360 K and the same pressure?
+= 1 kg/m³
+> At a constant pressure the density is inversely proportional to the temperature.
+> $\rho_2 = \frac{1.2 \cdot 300}{360} = 1\ \text{kg}/\text{m}^3$
+? Why does a balloon with a burner rise?
++ The hot air in it is less dense
+- The fire pushes the balloon up
+- Hot air has no weight
+> The hot air in the balloon is lighter than the cold air it displaces, so the buoyant force is greater than gravity.
+? A piston with a mass of 5 kg and an area of 50 cm² lies on a gas. The atmospheric pressure is 100 kPa. Find the pressure of the gas in kilopascals. Take $g = 10\ \text{m}/\text{s}^2$.
+= 110 kPa
+> The piston adds $\frac{5 \cdot 10}{0.005} = 10000\ \text{Pa}$, that is 10 kPa.
+> $p = 100 + 10 = 110\ \text{kPa}$
+? A gas was heated by 30 K at a constant pressure, and its volume grew by 10 %. Find the initial temperature.
+= 300 K
+> The volume grew by 0.1, so the temperature also grew by 0.1 of the initial one.
+> $T = \frac{30}{0.1} = 300\ \text{K}$
+
+# gases/6 Isochoric process
+An isochoric process goes at a constant volume: a gas is heated in a closed rigid vessel. The pressure grows in direct proportion to the temperature. This is Charles’s law.
+$ \frac{p_1}{T_1} = \frac{p_2}{T_2} | at $V = const$
+The molecules move faster, so they hit the walls more often and harder. For this reason aerosol cans must not be heated.
+The gas does no work in this process, because the walls do not move. All the heat received goes into heating.
+* Graph
+On the graph $p(T)$ an isochore is a straight line through the origin. The greater the volume, the less steep the line. On the graph $p(V)$ it is a vertical segment.
+* Gas thermometer
+The pressure of a gas in a rigid vessel is proportional to the absolute temperature. So a pressure gauge on a flask of helium is a ready thermometer, and a very accurate one.
+* How to read a cycle
+To understand a closed cycle, go through it part by part: name the process on each and say how the pressure, volume and temperature change. Then check that at the end everything has returned to the start.
+$ \frac{\Delta p}{p} = \frac{\Delta T}{T} | the relative changes of pressure and temperature are equal
+* Experiment
+A flask with air is connected to a pressure gauge and heated in water. The volume does not change, but the pointer goes up. For every degree the pressure grows by 1/273 of what it was at 0 °C.
+$ p = p_0 \left(1 + \frac{t}{273}\right) | $p_0$ is the pressure at 0 °C; $t$ is in degrees Celsius
+* Three laws in one formula
+All isoprocesses are hidden in the expression $\frac{pV}{T} = const$. Cover the letter that is constant and you will see the law you need: without $T$ it is Boyle’s, without $p$ Gay-Lussac’s, without $V$ Charles’s.
+* In everyday life
+In summer tyres are pumped harder than in winter. A tin of food explodes in a campfire. And the lid of a cooled jar is hard to take off: the pressure inside has become lower than atmospheric.
+! A tyre gauge shows how much the pressure is above atmospheric. The total pressure is put into the formula.
+@ 112 | 17
+& Charles’s law
+| \frac{p}{T} = const | at constant $V$ and $m$
+| p_2 = p_1 \frac{T_2}{T_1} | new pressure
+| \Delta p = p_1 \frac{\Delta T}{T_1} | increase of pressure
+& Safety valve
+| F = (p - p_0) S | force with which a gas pushes out a valve or a cork
+& Comparing processes
+| T = const: \quad pV = const | isotherm
+| p = const: \quad \frac{V}{T} = const | isobar
+| V = const: \quad \frac{p}{T} = const | isochore
+~ To what temperature must a bottle be heated for the cork to fly out?
+: The cork will fly out when the pressure difference gives a force greater than friction: $(p - p_0)S = F$.
+: Let $F = 12\ \text{N}$, $S = 3\ \text{cm}^2$. Then $p - p_0 = \frac{12}{0.0003} = 40000\ \text{Pa}$, that is $p = 1.4 p_0$.
+: By Charles’s law the temperature is also 1.4 times higher: $T = 290 \cdot 1.4 = 406\ \text{K}$, which is 133 °C.
+~ How to see from a p(T) graph whether the volume grows?
+: Join the point of the process to the origin. This is the isochore that passes through the point.
+: If the line became less steep, the volume grew, if steeper, it fell.
+? The pressure in a gas bottle is 200 kPa at 27 °C. What will it be at 177 °C?
+= 300 kPa
+> $T_1 = 300\ \text{K}$, $T_2 = 177 + 273 = 450\ \text{K}$.
+> $p_2 = \frac{p_1 T_2}{T_1} = \frac{200 \cdot 450}{300} = 300\ \text{kPa}$
+? At 300 K the pressure in a lamp is 80 kPa. What is the pressure in the burning lamp at 600 K?
+= 160 kPa
+> $p_2 = \frac{80 \cdot 600}{300} = 160\ \text{kPa}$
+? A gas bottle withstands 500 kPa. At 280 K the pressure in it is 400 kPa. To what temperature in kelvins can it be heated?
+= 350 K
+> $T_2 = \frac{280 \cdot 500}{400} = 350\ \text{K}$
+? An empty closed bottle was taken out into the frost, and it shrank. Why?
++ The pressure of the air inside fell
+- The plastic shrank from the cold
+- The air went out
+> The air inside cooled, the pressure became lower than atmospheric, and the air outside squeezed the walls.
+? When a closed gas bottle was heated by 60 K, the pressure grew by 20 %. Find the initial temperature.
+= 300 K
+> $T = \frac{60}{0.2} = 300\ \text{K}$
+? A tyre gauge shows 200 kPa at 300 K. The atmospheric pressure is 100 kPa. What will the gauge show at 330 K? The volume of the tyre does not change.
+= 230 kPa
+> The total pressure was $200 + 100 = 300\ \text{kPa}$ and became $\frac{300 \cdot 330}{300} = 330\ \text{kPa}$.
+> Gauge: $330 - 100 = 230\ \text{kPa}$.
+
+# thermodynamics/1 Internal energy
+< molecular/gases/1
+Internal energy is the sum of the energy of motion of all the molecules and the energy of their interaction. An ideal gas has only the first part, so it depends only on the temperature.
+$ U = \frac{3}{2} \nu R T = \frac{3}{2} pV | for a monatomic gas, J
+Internal energy can be changed in two ways: by transferring heat or by doing work. You can warm your hands at a radiator or rub them together.
+$ \Delta U = \frac{3}{2} \nu R \Delta T | change of internal energy of a monatomic gas
+* Why three halves
+A molecule of a monatomic gas flies in three directions, and each has the energy $\frac{1}{2}kT$. Multiply by the number of molecules and you get $\frac{3}{2}\nu RT$. A molecule of a diatomic gas also rotates, so the factor is greater, $\frac{5}{2}$.
+$ U = \frac{5}{2} \nu R T | for a diatomic gas, J
+* State and process
+Internal energy depends only on the state. If a gas went through a cycle and returned to the start, it has not changed. But heat and work depend on the path.
+* Real bodies
+In liquids and solids the energy of interaction of the molecules matters too. That is why internal energy grows in melting, although the temperature stands still.
+* Where did the energy go?
+A ball bounces lower and lower and stops. The mechanical energy has disappeared, but the ball and the floor warmed up a little. The energy passed to the molecules and became internal.
+* The beginning of thermodynamics
+Steam engines were built before people understood how they work. Newcomen’s engine pumped water out of mines from 1712, Watt’s engine appeared in the 1770s. The science of heat was born from the question of how to get more work from fuel.
+Thermodynamics does not ask what a body consists of. So its laws are equally true for a gas, a stone and a living being.
+* An experiment with a bottle
+Air is pumped into a closed bottle with a drop of water until the cork flies out. Fog appears in the bottle. The gas pushed out the cork, spent internal energy on it and cooled down.
+* A molecule and a moving piston
+A molecule that bounces off a piston moving away flies slower, off one moving towards it, faster. That is why a gas cools when it expands and heats up when compressed.
+! Internal energy does not depend on whether the body moves as a whole. Tea in a flying plane is no hotter than on the ground.
+@ 85, 122 | 21
+& Ideal gas
+| U = \frac{i}{2} \nu RT | $i$ is the number of degrees of freedom
+| U = \frac{3}{2} \nu RT | monatomic: helium, neon, argon
+| U = \frac{5}{2} \nu RT | diatomic: nitrogen, oxygen, air
+| U = \frac{3}{2} pV | monatomic, through the pressure
+& Change
+| \Delta U = \frac{3}{2} \nu R \Delta T | monatomic gas
+| \Delta U = \frac{3}{2} (p_2 V_2 - p_1 V_1) | through the beginning and end of the process
+| \Delta U = 0 | the temperature did not change or the cycle is closed
+~ Does the internal energy of the air in a room depend on heating?
+: For a diatomic gas $U = \frac{5}{2} pV$. The pressure is atmospheric, the volume of the room is constant.
+: So the energy of the air in the room has not changed. The molecules became faster, but some of them left through the gaps. We heat a room not for the energy of the air but for the temperature.
+~ Why do a mole of hydrogen and a mole of oxygen have the same energy?
+: At one temperature the average energy of a molecule depends only on the number of degrees of freedom, and both gases are diatomic.
+: An oxygen molecule is 16 times heavier but flies 4 times slower. The product $m v^2$ is the same.
+? Find the internal energy of a monatomic gas that takes up 4 l at a pressure of 200 kPa.
+= 1200 J
+> Volume in SI units: $4 \cdot 10^{-3}$ m³.
+> $U = \frac{3}{2} \cdot 200000 \cdot 0.004 = 1200\ \text{J}$
+? By how much will the internal energy of 2 mol of helium grow when heated by 100 K?
+= 2493 J
+> $\Delta U = \frac{3}{2} \cdot 2 \cdot 8.31 \cdot 100 = 2493\ \text{J}$
+? The temperature of a gas changed from 300 to 450 K. How many times did its internal energy grow?
+= 1.5
+> The energy is proportional to the temperature: $\frac{450}{300} = 1.5$.
+? A nail warmed up when it was hammered in. How was its internal energy changed?
++ Work was done
+- Heat was transferred from the hammer
+- It did not change
+> The hammer did work on the nail, and mechanical energy became internal.
+? A monatomic gas is in a bottle of 0.2 m³. The pressure grew by 10 kPa. By how many kilojoules did the internal energy grow?
+= 3 kJ
+> $\Delta U = \frac{3}{2} V \Delta p = \frac{3}{2} \cdot 0.2 \cdot 10000 = 3000\ \text{J}$
+> $\frac{3000}{1000} = 3\ \text{kJ}$
+? Helium at a pressure of 200 kPa takes up 3 l, neon takes up 5 l. Their internal energies are equal. Find the pressure of the neon.
+= 120 kPa
+> Both gases are monatomic, so the products $pV$ are equal.
+> $p = \frac{200 \cdot 3}{5} = 120\ \text{kPa}$
+
+# thermodynamics/2 Work of a gas
+When a gas expands, it moves a piston and does work. When a gas is compressed, work is done on it.
+$ A = p \Delta V = p (V_2 - V_1) | work at a constant pressure, J
+On the graph $p(V)$ the work equals the area under the line of the process. This is true when the pressure changes too.
+If the volume does not change, the work is zero. In compression the work of the gas is negative.
+$ A = \nu R \Delta T | the same work through the temperature at $p = const$
+* Where the formula comes from
+The gas presses on the piston with the force $pS$ and moves it by $\Delta h$. The work is $pS\Delta h$, and $S\Delta h$ is the increase in volume.
+* The meaning of the gas constant
+Take 1 mol and heat it by 1 K at a constant pressure. The gas will do 8.31 J of work, and this is $R$.
+* Work in a cycle
+In expansion the work is positive, in compression negative. Over a cycle the difference remains, the area inside the closed line on the graph $p(V)$. If the cycle goes clockwise, the work of the gas is positive.
+$ A = (p_1 - p_2)(V_2 - V_1) | work in a rectangular cycle
+* Whose work it is
+The gas pushes the piston, and the piston presses on the gas with the same force. So the work of the gas and the work of the external forces are equal in magnitude and opposite in sign. Always check which of them is asked about.
+* The pressure changes
+The process is divided into small steps. On each the pressure is almost constant, and the work is a narrow bar under the graph. The sum of the bars gives the area. This is how an integral works.
+* An engine and a fridge
+A clockwise cycle gives work, this is an engine. An anticlockwise cycle takes work and moves heat from the cold to the hot. Fridges and heat pumps work like this.
+! Work depends not only on the beginning and the end but also on the path between them. Different processes have different areas under the graph.
+@ 149 | 21
+& Work of a gas
+| A = p(V_2 - V_1) | constant pressure
+| A = \nu R (T_2 - T_1) | the same through the temperature
+| A = 0 | constant volume
+| A = \frac{p_1 + p_2}{2}(V_2 - V_1) | the pressure changes along a straight line on the graph $p(V)$
+& Work on a gas
+| A' = -A | compression: the work of the external forces is positive
+& Cycle
+| A = S_{\text{cycle}} | area inside the line on the graph $p(V)$
+| A = \frac{1}{2} \Delta p \Delta V | cycle in the form of a right triangle
+~ How to compare the work in two processes without calculation?
+: Draw both on the graph $p(V)$ and compare the areas under the lines down to the volume axis.
+: In expansion from $V_1$ to $V_2$ an isobar from the upper point gives more work than an isotherm, and an isotherm more than an adiabat.
+~ Why does the area have the dimension of work?
+: Pascals are on one axis, cubic metres on the other. $\text{Pa} \cdot \text{m}^3 = \frac{\text{N}}{\text{m}^2} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$.
+: So each square of the graph is worth a certain number of joules, and the work can be found simply by counting squares.
+? A gas expanded from 2 to 5 l at a pressure of 100 kPa. Find its work.
+= 300 J
+> Change of volume: 3 l, or 0.003 m³.
+> $A = p \Delta V = 100000 \cdot 0.003 = 300\ \text{J}$
+? At a constant pressure of 200 kPa a gas did 800 J of work. By how many litres did the volume grow?
+= 4 L
+> $\Delta V = \frac{A}{p} = \frac{800}{200000} = 0.004\ \text{m}^3$
+> This is $0.004 \cdot 1000 = 4\ \text{L}$.
+? The pressure of a gas grew evenly from 100 to 300 kPa, and the volume from 1 to 3 l. Find the work.
+= 400 J
+> There is a trapezium under the graph, the average pressure is $\frac{100 + 300}{2} = 200\ \text{kPa}$.
+> $A = 200000 \cdot 0.002 = 400\ \text{J}$
+? A gas was heated in a closed rigid bottle. What work did it do?
++ Zero
+- Positive
+- Negative
+> The volume did not change, so the gas moved neither a piston nor the walls.
+? A cycle on the graph $p(V)$ is a rectangle: pressure from 100 to 300 kPa, volume from 2 to 5 l. Find the work of the gas in a cycle.
+= 600 J
+> Area of the rectangle: $A = (300 - 100) \cdot 10^3 \cdot (5 - 2) \cdot 10^{-3} = 600\ \text{J}$.
+? 2 mol of a gas were heated by 50 K at a constant pressure. What work did the gas do?
+= 831 J
+> $A = \nu R \Delta T = 2 \cdot 8.31 \cdot 50 = 831\ \text{J}$
+
+# thermodynamics/3 First law of thermodynamics
+The heat a gas receives goes into two things: the growth of internal energy and work. This is the law of conservation of energy for thermal phenomena.
+$ Q = \Delta U + A | $Q$ is the heat received; $A$ is the work of the gas, J
+At a constant temperature all the heat goes into work. At a constant volume it goes into heating. At a constant pressure it goes into both.
+If heat has no time to come or leave, the process is called adiabatic. A gas that expands suddenly cools, and in a sudden compression it heats up.
+$ Q = 0 \;\Rightarrow\; A = -\Delta U | adiabatic process
+* The law for each process
+Constant volume: $A = 0$ and $Q = \Delta U$. Constant temperature: $\Delta U = 0$ and $Q = A$. Constant pressure: the heat is shared between heating and work.
+$ Q = \frac{5}{2} \nu R \Delta T = \frac{5}{2} p \Delta V | monatomic gas at $p = const$, J
+Three fifths of this heat go into heating and two fifths into work.
+* Why a gas has two heat capacities
+At a constant pressure a gas not only heats up but also does work. So the same heating takes more heat than at a constant volume.
+$ C_p = C_V + R | molar heat capacities, J/(mol·K)
+* Perpetual motion machine of the first kind
+This is the name for a machine that would work without consuming anything. The first law forbids it: if $Q = 0$ and the gas returned to the start, the work is zero too.
+* The body and the law
+Food is the energy we receive. It goes into motion and heat, and the surplus is stored. If you eat exactly as much as you spend, the store does not change. Any diet rests on the first law.
+* Heat capacity depends on the process
+The same gas needs different heat for one degree. At a constant volume the least. At a constant pressure more. In an isothermal process heat comes in while the temperature stands still: the heat capacity is infinite. In an adiabatic one it is zero.
+* How to solve
+Name the process. Find the change of internal energy from the temperatures. Find the work from the graph or a formula. Add them with their signs.
+! Watch the signs: if the gas gave away heat, $Q$ is negative, if the gas was compressed, its work $A$ is negative.
+@ 159, 170 | 21
+& Law
+| Q = \Delta U + A | $A$ is the work of the gas itself
+| \Delta U = Q + A' | $A'$ is the work of the external forces
+& By processes
+| V = const: \quad Q = \Delta U | no work
+| T = const: \quad Q = A | the energy does not change
+| p = const: \quad Q = \Delta U + p\Delta V | heats up and does work
+| Q = 0: \quad A = -\Delta U | adiabatic
+& Heat capacities of one mole
+| C_V = \frac{i}{2} R | at a constant volume
+| C_p = \frac{i + 2}{2} R | at a constant pressure
+| C_p - C_V = R | the difference is the same for all ideal gases
+~ What share of the heat goes into work at a constant pressure?
+: The work is $A = \nu R \Delta T$, all the heat is $Q = \frac{i + 2}{2} \nu R \Delta T$. The share is $\frac{A}{Q} = \frac{2}{i + 2}$.
+: For a monatomic gas this is $\frac{2}{5}$, for a diatomic one $\frac{2}{7}$: rotation takes part of the energy.
+~ Can a gas receive heat and cool down?
+: Yes, if it does more work than the heat it receives. Then $\Delta U = Q - A$ is negative.
+: On the graph $p(V)$ such a part is less steep than an adiabat but steeper than an isotherm.
+? A gas received 500 J of heat and did 200 J of work. How did its internal energy change?
+= 300 J
+> $\Delta U = Q - A = 500 - 200 = 300\ \text{J}$
+? 400 J of work were done on a gas, and it gave away 100 J of heat. By how much did its internal energy grow?
+= 300 J
+> The work of the gas is minus 400 J, the heat is minus 100 J.
+> $\Delta U = -100 + 400 = 300\ \text{J}$
+? A gas expands at a constant temperature and receives 250 J of heat. What work does it do?
+= 250 J
+> The temperature does not change, so $\Delta U = 0$ and $A = Q = 250\ \text{J}$.
+? Why does a pump heat up when a tyre is pumped quickly?
++ The air is compressed suddenly and heats up
+- The air brings heat from outside
+- The tyre gives heat to the pump
+> The compression is almost adiabatic: the work done on the air increases its internal energy.
+? A monatomic gas did 200 J of work at a constant pressure. How much heat did it receive?
+= 500 J
+> Change of energy: $\Delta U = \frac{3}{2} \cdot 200 = 300\ \text{J}$.
+> $Q = 300 + 200 = 500\ \text{J}$
+? 1 mol of a monatomic gas in a closed bottle was heated by 40 K. How much heat did it receive? Round to a whole number.
+= 499 J
+> There is no work, all the heat went into heating.
+> $Q = \frac{3}{2} \cdot 1 \cdot 8.31 \cdot 40 = 499\ \text{J}$
+
+# thermodynamics/4 Adiabatic process
+An adiabatic process goes without exchanging heat with the surroundings. A gas can do work only at the cost of its internal energy: it cools when expanding and heats up when compressed.
+$ A = -\Delta U | the work of the gas equals the decrease of internal energy
+* How to get it
+Good insulation or high speed is needed: if a gas is compressed quickly, heat has no time to leave. Air in an engine and in a sound wave is compressed almost adiabatically.
+* Graph
+On the graph $p(V)$ an adiabat is steeper than an isotherm. In isothermal expansion the pressure falls because of the volume, in adiabatic also because of cooling.
+$ A = \frac{3}{2} \nu R (T_1 - T_2) | work of a monatomic gas, J
+* Where it occurs
+Rising air expands and cools, so clouds form in the sky. In a diesel engine air is compressed so strongly that the fuel ignites without a spark plug. Gas from a spray can expands and cools the can itself.
+* Why an adiabat is steeper
+For an adiabat it is not $pV$ that is constant but $pV^\gamma$, where $\gamma$ is greater than one. When the volume is halved, the pressure more than doubles: there are twice as many molecules per unit of volume, and they are faster too.
+$ pV^\gamma = const | adiabat equation; for air $\gamma = 1.4$
+* A diesel engine and a fire piston
+A diesel engine compresses air about 20 times, and it heats up to 700 °C. Fuel sprayed into such air ignites by itself. A fire piston rests on the same thing: a sharp blow on the piston sets cotton wool on fire.
+* How liquid air is made
+Compressed air is cooled and then allowed to expand suddenly and do work in a turbine. It becomes even colder, and after several rounds drops of liquid air appear at –190 °C.
+! An adiabatic process is not isothermal. There is no heat, but the temperature changes, and strongly.
+@ 170 | 21
+& Work and energy
+| A = U_1 - U_2 | work at the cost of internal energy
+| A = \frac{3}{2}(p_1 V_1 - p_2 V_2) | monatomic gas
+| A = \frac{5}{2} \nu R (T_1 - T_2) | diatomic gas
+& Adiabat equations
+| p_1 V_1^\gamma = p_2 V_2^\gamma | pressure and volume
+| T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} | temperature and volume
+| \gamma = \frac{C_p}{C_V} = \frac{i + 2}{i} | adiabatic index
+~ To what temperature does air heat up in a diesel engine?
+: The initial temperature is 300 K, the compression is 20 times, $\gamma = 1.4$. By the formula $T_2 = T_1 \cdot 20^{0.4}$.
+: $20^{0.4} \approx 3.3$, so $T_2 \approx 1000\ \text{K}$, about 720 °C. Diesel fuel ignites already at 250 °C.
+~ Why is it colder in the mountains although the Sun is closer?
+: Air is heated mostly by the ground, not by the rays. Rising, it gets to where the pressure is lower and expands almost without exchanging heat.
+: Expansion cools it by about 1 °C for every 100 m until drops begin to appear.
+? 2 mol of a monatomic gas expanded adiabatically and cooled from 400 to 300 K. What work did it do?
+= 2493 J
+> $A = \frac{3}{2} \cdot 2 \cdot 8.31 \cdot (400 - 300) = 2493\ \text{J}$
+? In an adiabatic compression 350 J of work were done on a gas. How did its internal energy change?
+= 350 J
+> The gas gave away no heat, all the work went into internal energy: $\Delta U = 0 + 350 = 350\ \text{J}$.
+? 1 mol of helium did 1246.5 J of work adiabatically. By how many kelvins did it cool?
+= 100 K
+> $\Delta T = \frac{2A}{3 \nu R} = \frac{2 \cdot 1246.5}{3 \cdot 1 \cdot 8.31} = 100\ \text{K}$
+? In a diesel engine the volume of the air was reduced 15 times, and the pressure grew 45 times. At first it was 300 K. What did the temperature become?
+= 900 K
+> Clapeyron’s equation is true here too: $\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2}$.
+> $T_2 = \frac{300 \cdot 45}{15} = 900\ \text{K}$
+? A gas was expanded to the same volume, once isothermally and once adiabatically. When did it do more work?
++ In the isothermal expansion
+- In the adiabatic expansion
+- The work is the same
+> The adiabat lies below the isotherm, so the area under it is smaller.
+? Why does fog appear above the neck when a bottle of fizzy drink is opened?
++ The gas expanded quickly and cooled, the vapour turned into drops
+- The gas heated up and evaporated water
+- Cold air came in from outside
+> The expansion is so fast that heat has no time to arrive. This is an adiabatic process.
+
+# thermodynamics/5 Second law of thermodynamics
+Heat passes by itself only from a hot body to a cold one. The other way only if work is done, as in a fridge.
+All real processes are irreversible: a broken cup will not put itself together, a mixed gas will not separate. Disorder in a closed system grows with time. Its measure is called entropy.
+$ \Delta S \ge 0 | the entropy of a closed system does not decrease
+It follows that an engine that would turn all the heat it receives into work cannot be built. Part of it must go to a cold body.
+* Irreversibility
+A pendulum can swing back, but cold tea will not warm itself up. The law of conservation of energy does not forbid it, so the second law is needed: it points the direction.
+* Why disorder grows
+There are unimaginably more ways to mix molecules than to put them in order. So random motion almost certainly leads to disorder.
+* Fridge
+A fridge drives heat from the cold to the warm but spends work on it. The coefficient of performance shows how much heat it takes for every joule of work.
+$ \varepsilon = \frac{Q_2}{A} = \frac{T_2}{T_1 - T_2} | the second equality is for an ideal machine; $T_2$ is the temperature inside
+It can be greater than one, and nothing is broken: heat is not created but moved.
+* Two statements
+Clausius: heat cannot pass by itself from a cold body to a hot one. Kelvin: it is impossible to take heat from one body and turn it completely into work so that nothing else changes. If one is broken, the other is broken too.
+* An ocean of energy
+The ocean has a huge store of internal energy. But a ship cannot sail on it: to take heat, you need a body colder than the water to give it to. Such an impossible machine is called a perpetual motion machine of the second kind.
+* Order is possible in places
+An ice crystal is more ordered than water, and a living body is more complex than its food. The law is not broken: heat goes into the surroundings, and disorder grows more there.
+* The arrow of time
+The laws of mechanics do not tell the past from the future. The second law does: it shows whether a film is played forwards or backwards.
+! The first law forbids getting energy from nothing. The second forbids turning heat completely into work.
+@ 194 | 21
+& Entropy
+| \Delta S = \frac{Q}{T} | a body received heat at a constant temperature
+| \Delta S = \frac{Q}{T_2} - \frac{Q}{T_1} > 0 | heat passed from the hot $T_1$ to the cold $T_2$
+& Fridge
+| Q_1 = Q_2 + A | more is given to the room than taken from inside
+| \varepsilon = \frac{Q_2}{A} | coefficient of performance
+| \varepsilon_{max} = \frac{T_2}{T_1 - T_2} | ideal machine
+& Heat pump
+| k = \frac{Q_1}{A} = \varepsilon + 1 | heat to the house for every joule of work
+~ Can a kitchen be cooled with an open fridge?
+: The fridge takes the heat $Q_2$ from the air in front of its door and gives $Q_1 = Q_2 + A$ at the back.
+: It gives more than it took by the work of the motor. The kitchen will get warmer. An air conditioner cools because its hot part is outdoors.
+~ How unlikely is it that a gas gathers in half of its vessel by itself?
+: For one molecule the probability is $\frac{1}{2}$, for two $\frac{1}{4}$, for a hundred $\frac{1}{2^{100}}$, a number with thirty zeros after the point.
+: There are not a hundred of them in a vessel but $10^{22}$. Such an event is not forbidden, but it is useless to wait for it.
+? A fridge takes 300 J of heat from food, doing 100 J of work. How much heat does it give to the room?
+= 400 J
+> By the law of conservation of energy: $Q = 300 + 100 = 400\ \text{J}$.
+? At the cost of 1 kJ of work a heat pump brings 3 kJ of heat from outdoors. How much heat will the house get?
+= 4 kJ
+> Both the heat from outdoors and the work of the pump get into the house: $Q = 3 + 1 = 4\ \text{kJ}$.
+? A working fridge was left with its door open in a closed kitchen. What will happen to the temperature in the kitchen?
++ It will rise
+- It will fall
+- It will not change
+> The fridge gives the room more heat than it takes: the work of the motor is added.
+? Which process is not forbidden by the second law?
++ Ice melts in warm water
+- Warm water divides by itself into ice and boiling water
+- A stone cools by itself and jumps up
+> Only in the first case heat goes from a warm body to a cold one.
+? An ideal fridge keeps 270 K inside, the room is at 300 K. How many joules of heat does it take for every joule of work?
+= 9
+> $\varepsilon = \frac{270}{300 - 270} = 9$
+? An air conditioner spends 500 J of work and takes 1500 J from a room. How much heat will it throw outdoors?
+= 2000 J
+> $Q_1 = Q_2 + A = 1500 + 500 = 2000\ \text{J}$
+
+# thermodynamics/6 Heat engines
+A heat engine takes heat from a heater, turns part of it into work and gives the rest to a cooler, usually air or water.
+$ \eta = \frac{A}{Q_1} = \frac{Q_1 - Q_2}{Q_1} | $Q_1$ is the heat from the heater; $Q_2$ is given to the cooler
+An ideal Carnot engine would give the most work. Its efficiency depends only on two temperatures.
+$ \eta_{max} = \frac{T_1 - T_2}{T_1} | $T_1$ is the heater, $T_2$ is the cooler, K
+So people try to make the gas in an engine as hot as possible. The efficiency of a petrol engine is about 30 %, of a diesel engine about 40 %.
+* Why a cooler is needed
+For an engine to work again and again, the gas must be returned to the start, that is compressed. A cold gas is easier to compress than a hot one, so it is cooled first. Without a cooler all the work would go into compressing it back.
+* Carnot cycle
+It consists of two isotherms and two adiabats. Heat is transferred only between bodies of almost equal temperature, so there are no extra losses, and the efficiency is the greatest possible.
+* Internal combustion engine
+Four strokes: intake of the mixture, compression, power stroke, exhaust. Only the third does work, the other three go by the inertia of the flywheel. In a diesel engine clean air is compressed and fuel is sprayed in at the end.
+* Burning of fuel
+The specific heat of combustion $q$ shows how much heat 1 kg of fuel gives.
+$ Q = q m, \qquad \eta = \frac{A}{q m} | $q$ is the specific heat of combustion, J/kg
+* From Hero’s ball to the turbine
+In ancient times Hero built a ball turned by jets of steam, but it was a toy. Newcomen’s engine had an efficiency of less than 1 %, the best steam engines about 10 %. A modern steam turbine with steam hotter than 500 °C reaches 40 % and more.
+At a nuclear power station the reactor only heats water. The rest is as usual: steam turns a turbine, the turbine turns a generator.
+* Otto and Diesel
+In the 1870s Nikolaus Otto made a four-stroke petrol engine. In 1897 Rudolf Diesel gave up the spark plug: compressed air ignites the fuel itself. The compression is stronger, so the efficiency is higher.
+* Why it cannot be compressed more
+If a petrol mixture is compressed too much, it explodes too early. This is knocking, it destroys the engine. The octane number shows how well petrol resists it.
+* The heater and the environment
+Burning fuel gives carbon dioxide and harmful substances. Efficiency matters not only for the wallet: the higher it is, the less fuel is needed for the same work.
+! The efficiency of any heat engine is less than 100 %, even if all friction is removed.
+@ 187, 194, 209, 216 | 21
+& Efficiency
+| \eta = \frac{A}{Q_1} | definition
+| \eta = 1 - \frac{Q_2}{Q_1} | through the heat given away
+| \eta_{max} = 1 - \frac{T_2}{T_1} | Carnot cycle
+& Fuel
+| Q = qm | heat of combustion
+| \eta = \frac{A}{qm} | work for a mass of fuel
+| \eta = \frac{Nt}{qm} | through the power and time
+| m = \frac{Fs}{\eta q} | fuel used over the distance $s$ at the thrust $F$
+~ What is better: to heat the heater or to cool the cooler?
+: Let $T_1 = 600\ \text{K}$, $T_2 = 300\ \text{K}$, the Carnot efficiency is 50 %.
+: Raise $T_1$ by 100 K: $1 - \frac{300}{700} \approx 57$ %. Lower $T_2$ by 100 K: $1 - \frac{200}{600} \approx 67$ %.
+: Cooling is better, but in practice the cooler is air or a river, and their temperature is not chosen. So $T_1$ is raised.
+~ Why is the Carnot cycle not built in its pure form?
+: For heat to pass without losses, the temperatures of the gas and the heater must be almost equal. Then it goes infinitely slowly.
+: The power of such a machine is close to zero. Carnot shows the limit to aim at, not a ready engine.
+? An engine received 1000 J of heat and gave 700 J to the cooler. Find the efficiency.
+= 30 %
+> $\eta = \frac{1000 - 700}{1000} \cdot 100 = 30 \%$
+? The temperature of the heater is 600 K, of the cooler 300 K. Find the greatest possible efficiency.
+= 50 %
+> $\eta = \frac{600 - 300}{600} \cdot 100 = 50 \%$
+? The efficiency of an engine is 25 %. How much heat must it receive to do 500 J of work?
+= 2000 J
+> $Q_1 = \frac{A}{\eta} = \frac{500}{0.25} = 2000\ \text{J}$
+? How can the efficiency of a heat engine be raised?
++ Raise the temperature of the heater
+- Raise the temperature of the cooler
+- Halve both temperatures
+> $\eta = 1 - \frac{T_2}{T_1}$: the hotter the heater, the greater the efficiency. If both temperatures are halved, the ratio does not change.
+? An engine burned 2 kg of petrol and did 23 MJ of work. Find the efficiency. The heat of combustion of petrol is 46 MJ/kg.
+= 25 %
+> Heat received: $46 \cdot 2 = 92\ \text{MJ}$.
+> $\eta = \frac{23}{92} \cdot 100 = 25 \%$
+? An ideal engine works between 127 °C and 27 °C. The heater gives 800 J. What work will it do?
+= 200 J
+> The temperatures are 400 and 300 K: $\eta = \frac{400 - 300}{400} = 0.25$.
+> $A = 0.25 \cdot 800 = 200\ \text{J}$
+
+# heat/1 Heat transfer
+< molecular/matter/5
+Heat is transferred in three ways. Conduction is transfer from particle to particle while the substance itself stays in place. This is how the handle of a pan heats up.
+Convection is transfer of heat by flows of a liquid or gas. Warm air from a radiator rises, cold air sinks into its place.
+Radiation is transfer of heat by electromagnetic waves. It needs no substance, so the heat of the Sun reaches us through empty space.
+$ Q = P t | $Q$ is the heat transferred, J; $P$ is the heat power, W; $t$ is the time, s
+Metals conduct heat well, and air, wool and wood conduct it badly. Dark bodies absorb and radiate more than light ones.
+* Conduction under a microscope
+Fast particles push their slow neighbours and give them energy. In a metal free electrons help, so metals conduct heat hundreds of times better than wood.
+* Convection in nature
+In the daytime the land is warmer than the sea, warm air above it rises, and a breeze blows from the sea. At night it is the other way round. The draught in a chimney works in the same way.
+* How much heat goes through a wall
+The flow of heat is greater the greater the area and the temperature difference are and the thinner the wall is.
+$ P = \frac{\lambda S \Delta t}{d} | $\lambda$ is the thermal conductivity, W/(m·°C); $d$ is the thickness, m
+* Radiation
+Any body radiates, even a cold one. The hotter the body, the stronger the radiation. A thermal camera sees people in the dark by it.
+* Rods and wax
+Small nails are stuck with wax to rods of copper and iron, and the ends are heated. The nails fall from the copper earlier: it conducts heat better. The best conductors are silver and copper, gases conduct worst.
+* Why a radiator is under the window
+Cold air from the glass sinks, warm air from the radiator rises towards it and cuts off the cold. The circulation warms the whole room. If a heater is put under the ceiling, it will stay cold below.
+* Thermos flask
+A thermos flask has double walls with the air pumped out between them, so there is neither conduction nor convection. A mirror coating reflects radiation. Only the stopper is left, so it is made of a porous material.
+* Weightlessness and a flame
+Convection rests on the buoyant force. In orbit warm air does not rise, and the flame of a candle becomes a ball. Electronics there are cooled with fans.
+! A fur coat does not heat but keeps the heat of the body: the air between the hairs conducts it badly.
+@ 134 | 21
+& Flow of heat
+| P = \frac{Q}{t} | heat power
+| P = \frac{\lambda S \Delta t}{d} | through a wall $d$ thick
+| R = \frac{d}{\lambda S} | thermal resistance, °C/W
+| R = R_1 + R_2 | two layers of a wall one after another
+& Radiation
+| P = \sigma S T^4 | black body; $\sigma = 5.67 \cdot 10^{-8}\ \text{W}/(\text{m}^2 \cdot \text{K}^4)$
+| \frac{P_2}{P_1} = \left(\frac{T_2}{T_1}\right)^4 | twice as hot means 16 times brighter
+~ Why does metal feel colder than wood?
+: Their temperature is the same, that of the room. But metal quickly takes heat from the finger, and wood does it slowly.
+: The skin feels not the temperature of an object but the rate of heat loss. In heat above 37 °C metal, on the contrary, seems hotter.
+~ Why does a window have two panes?
+: Glass itself is thin and keeps heat badly. It is the layer of air between the panes that keeps it: it conducts heat tens of times worse than glass.
+: The layer is made narrow so that convection does not start in it. The resistances of two layers add up.
+? A radiator gives a room 1500 W. How much heat will it transfer in 10 minutes? Give the answer in kilojoules.
+= 900 kJ
+> Time in seconds: $10 \cdot 60 = 600\ \text{s}$.
+> $Q = Pt = 1500 \cdot 600 = 900000\ \text{J}$, that is 900 kJ.
+? 720 kJ of heat leave through a window in an hour. Find the power of the losses.
+= 200 W
+> $P = \frac{Q}{t} = \frac{720000}{3600} = 200\ \text{W}$
+? Why are radiators placed low, near the floor?
++ Warm air rises and mixes the air of the room
+- It is warmer below
+- The radiation is stronger this way
+> Convection works: heated air goes up, and cold air sinks to the radiator.
+? How does a thermos flask keep tea from cooling?
++ There is almost no air between the walls, and the walls are mirrors
+- The walls heat the tea themselves
+- The walls conduct heat well
+> Without air there is no conduction and convection, and the mirror walls reflect radiation.
+? A brick wall has an area of 10 m² and is 0.5 m thick. It is 20 °C in the house and –10 °C outdoors. Find the power of the losses. The thermal conductivity of brick is 0.7 W/(m·°C).
+= 420 W
+> Temperature difference: $20 + 10 = 30 °C$.
+> $P = \frac{0.7 \cdot 10 \cdot 30}{0.5} = 420\ \text{W}$
+? Why does a metal handle seem colder than a wooden door in winter?
++ Metal takes heat from the hand faster
+- Metal is really colder
+- Wood gives off heat itself
+> Their temperature is the same, but the conductivity is different.
+
+# heat/2 Quantity of heat
+To heat a body, heat must be transferred to it. The greater the mass and the stronger the heating, the more heat is needed.
+$ Q = c m (t_2 - t_1) | $c$ is the specific heat capacity, J/(kg·°C); $m$ is the mass, kg
+The specific heat capacity shows how much heat is needed to heat 1 kg of a substance by 1 °C. For water it is very large: 4200 J/(kg·°C). That is why the sea warms up slowly and cools slowly.
+If bodies exchange heat only with each other, one received as much as the other gave away.
+$ Q_{\text{out}} = Q_{\text{in}} | heat balance equation
+* Heat capacity of a body
+Sometimes it is more convenient to know the heat capacity of a whole body, not of a kilogram of a substance: for example of a kettle with water.
+$ C = c m | heat capacity of a body, J/°C
+* Burning of fuel
+In burning, atoms combine with oxygen, and energy is released. The specific heat of combustion of firewood is about 10 MJ/kg, of petrol 46 MJ/kg.
+$ Q = q m | heat of complete combustion of fuel of mass $m$
+* Efficiency of a heater
+Part of the heat goes into the air and the pot. The efficiency shows what share reached the thing being heated.
+$ \eta = \frac{c m \Delta t}{q m_\text{f}} | $m_\text{f}$ is the mass of the burned fuel
+* Heating by work
+Heat can be obtained without fire too. In friction and impacts mechanical energy becomes internal: a saw heats up, a lead bullet melts on impact.
+* Where the number 4200 comes from
+If a kilogram of water and a kilogram of oil are heated on the same hotplate, the oil heats up twice as fast. The coefficient $c$ shows this difference. For metals it is small: 460 for iron, 130 J/(kg·°C) for lead.
+* Water and climate
+Near the sea winters are milder and summers are cooler: water stores heat in summer and gives it back in winter. For the same reason it is used in radiators and for cooling engines.
+* Molar heat capacity
+One can count not per kilogram but per mole. For most metals it is almost the same, about 25 J/(mol·K): what matters is the number of particles, not their mass.
+* Energy of fuel
+Fuel is sunlight stored long ago. For it to catch fire, the molecules must first be brought close, so a match is needed. Then the reaction heats itself. Hydrogen gives the most heat per kilogram, about 120 MJ.
+! When equal masses of water are mixed, the temperature is the average. If the masses or the substances differ, this is no longer so.
+@ 159, 187 | 21 и 22
+& Heating
+| Q = cm\Delta t | a body of mass $m$
+| Q = C\Delta t | through the heat capacity of the body
+| Q = c_\nu \nu \Delta T | through the molar heat capacity
+| c = \frac{Q}{m \Delta t} | specific heat capacity
+& Combustion and power
+| Q = qm | complete combustion
+| t = \frac{cm\Delta t^{\circ}}{\eta P} | heating time with a hotplate of power $P$
+& From mechanics to heat
+| mgh = cm\Delta t | fall from the height $h$
+| \frac{mv^2}{2} = cm\Delta t | braking, if all the heat stayed in the body
+~ How much does water warm up in a waterfall?
+: Let the height be 100 m and all the energy go into heating: $mgh = cm\Delta t$. The mass cancels.
+: $\Delta t = \frac{gh}{c} = \frac{10 \cdot 100}{4200} \approx 0.24 °C$. They say that Joule tried to measure this at a waterfall on his honeymoon.
+~ How soon will a litre of water boil?
+: A kettle of 2 kW, efficiency 90 %, water from 20 to 100 °C. We need $Q = 4200 \cdot 1 \cdot 80 = 336000\ \text{J}$.
+: Useful power $0.9 \cdot 2000 = 1800\ \text{W}$. Time $\frac{336000}{1800} \approx 187\ \text{s}$, slightly more than three minutes.
+? How much heat is needed to heat 2 kg of water from 20 to 70 °C? Give the answer in kilojoules.
+= 420 kJ
+> $Q = 4200 \cdot 2 \cdot (70 - 20) = 420000\ \text{J}$, that is 420 kJ.
+? 1 kg of water at 80 °C and 3 kg of water at 20 °C were mixed. What did the temperature become?
+= 35 °C
+> The heat capacity cancels, the mean weighted by the masses remains.
+> $t = \frac{1 \cdot 80 + 3 \cdot 20}{1 + 3} = 35$
+? A part of 0.5 kg received 9.2 kJ of heat and warmed up by 40 °C. Find the specific heat capacity.
+= 460 J/(kg·°C)
+> $c = \frac{Q}{m \Delta t} = \frac{9200}{0.5 \cdot 40} = 460$
+? Equal masses of water and iron received equal heat. Which will warm up more?
++ Iron
+- Water
+- The same
+> The heat capacity of iron is about 9 times smaller, so its temperature will grow more.
+? A heater of 700 W heats 2 kg of water. By how many degrees will the water warm up in 5 minutes if there are no losses?
+= 25 °C
+> Heat: $Q = 700 \cdot 300 = 210000\ \text{J}$.
+> $\Delta t = \frac{210000}{4200 \cdot 2} = 25 °C$
+? How many grams of alcohol must be burned to heat 0.5 kg of water by 60 °C at an efficiency of 42 %? The heat of combustion of alcohol is 30 MJ/kg.
+= 10 g
+> The water needs $4200 \cdot 0.5 \cdot 60 = 126000\ \text{J}$.
+> $m = \frac{126000}{0.42 \cdot 30 \cdot 10^6} = 0.01\ \text{kg}$, that is $0.01 \cdot 1000 = 10\ \text{g}$.
+
+# heat/3 Heat balance
+When bodies exchange heat only with each other, some cool and others warm up until the temperatures are equal. The second received as much heat as the first gave away.
+$ Q_{\text{out}} = Q_{\text{in}} | the heat balance equation is the law of conservation of energy in heat exchange
+* How to solve
+Decide what there is at the end: water, ice or a mixture. Write everything that gives heat on the left and everything that receives it on the right. Divide the process for each body into steps: heating, melting, heating again.
+* All kinds of heat together
+Heating and cooling give $cm\Delta t$, melting and solidifying $\lambda m$, evaporation and condensation $rm$, burning of fuel $qm$.
+$ t = \frac{c_1 m_1 t_1 + c_2 m_2 t_2}{c_1 m_1 + c_2 m_2} | temperature of a mixture if nothing melts or boils
+* Allowing for losses
+If part of the heat goes into the air, the efficiency of heat exchange is introduced. If the vessel also warms up, its heat capacity is added to the heat received.
+$ \eta Q_{\text{out}} = Q_{\text{in}} | balance with losses
+* Estimate first
+Before a calculation with ice, check whether there is enough heat to melt it all. If not, water and ice will be left in the vessel, and the temperature will be 0 °C.
+* From the first law
+In a closed thermos flask no heat goes out, and nobody does work. So the total internal energy is constant. The balance equation is the first law for this case.
+* Calorimeter
+The device consists of two cups, an inner metal one and an outer one, with air between them. A hot body is lowered into water, then you wait and measure the common temperature. This is how the heat capacity of an unknown metal is found.
+$ c_\text{b} = \frac{c_\text{w} m_\text{w} (t - t_1)}{m_\text{b} (t_2 - t)} | $t_1$ is the water at first, $t_2$ is the body at first, $t$ is the common temperature
+* Graph of the process
+Draw the temperature of each body during the heat exchange. The lines go towards each other and meet at a common point. Horizontal parts are melting and boiling.
+! Always take the temperature difference positive: subtract the smaller from the greater. Then the signs in the balance will not get mixed up.
+@ 179 | 22
+& Balance
+| Q_1 + Q_2 + ... = 0 | heat given away is taken with a minus
+| Q_{\text{out}} = Q_{\text{in}} | all the quantities are positive
+& Mixing
+| t = \frac{t_1 + t_2}{2} | one substance, equal masses
+| t = \frac{m_1 t_1 + m_2 t_2}{m_1 + m_2} | one substance, different masses
+| t = \frac{c_1 m_1 t_1 + c_2 m_2 t_2}{c_1 m_1 + c_2 m_2} | different substances
+& Ice in water
+| m_\text{i} = \frac{c_\text{w} m_\text{w} t}{\lambda} | this much ice at 0 °C will be melted by water at the temperature $t$
+| t = \frac{c_\text{w} m_\text{w} t_1 - \lambda m_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})} | all the ice has melted
+~ How much ice will a glass of boiling water melt?
+: 0.2 kg of water going from 100 to 0 °C will give $4200 \cdot 0.2 \cdot 100 = 84000\ \text{J}$.
+: A kilogram of ice needs 330000 J, so $\frac{84000}{330000} \approx 0.25\ \text{kg}$ will melt. More than there was boiling water.
+~ Why do people make mistakes in problems with steam?
+: Steam first condenses at 100 °C and only then cools as water. The first and largest portion of heat is forgotten.
+: 10 g of steam give 23 kJ when condensing, but only 2 kJ when they then cool to 50 °C.
+? A copper bar of 0.42 kg at 100 °C was put into a calorimeter with 0.3 kg of water at 20 °C. Find the final temperature. The heat capacity of copper is 400, of water 4200 J/(kg·°C). Round to tenths.
+= 29.4 °C
+> Copper: $400 \cdot 0.42 = 168$, water: $4200 \cdot 0.3 = 1260$ J/°C.
+> $t = \frac{168 \cdot 100 + 1260 \cdot 20}{168 + 1260} = 29.4 °C$
+? How many kilograms of boiling water must be added to 6 kg of water at 20 °C to get water at 40 °C?
+= 2 kg
+> The boiling water will cool by 60 °C, the cold water will warm up by 20 °C.
+> $m = \frac{6 \cdot 20}{60} = 2\ \text{kg}$
+? Ice at 0 °C was thrown into 0.66 kg of water at 50 °C. It all melted, and it became 0 °C. How much ice was there? The heat of fusion is 330 kJ/kg.
+= 0.42 kg
+> The water gave $4200 \cdot 0.66 \cdot 50 = 138600\ \text{J}$.
+> $m = \frac{138600}{330000} = 0.42\ \text{kg}$
+? 0.1 kg of steam at 100 °C was let into water at 0 °C. It became 50 °C. How much water was there? The heat of vaporisation is 2.31 MJ/kg. Round to tenths.
+= 1.2 kg
+> The steam became water and cooled: $2310000 \cdot 0.1 + 4200 \cdot 0.1 \cdot 50 = 252000\ \text{J}$.
+> $m = \frac{252000}{4200 \cdot 50} = 1.2\ \text{kg}$
+? 2 kg of firewood were burned in a stove with an efficiency of 30 %. How many kilograms of water can be heated from 20 to 100 °C? The heat of combustion of firewood is 10 MJ/kg. Round to tenths.
+= 17.9 kg
+> Useful heat: $0.3 \cdot 10 \cdot 10^6 \cdot 2 = 6 \cdot 10^6\ \text{J}$.
+> $m = \frac{6 \cdot 10^6}{4200 \cdot 80} = 17.9\ \text{kg}$
+? A piece of ice at 0 °C was put into a glass of water at 0 °C. What will happen if no heat comes from outside?
++ Nothing will change
+- The ice will melt
+- The water will freeze
+> The temperatures are equal, there is no heat exchange. Water and ice at 0 °C can stay together as long as you like.
+
+# heat/4 Melting
+A crystalline body melts at a definite temperature. While it is melting, the temperature does not grow: all the heat goes into breaking the crystal lattice.
+$ Q = \lambda m | $\lambda$ is the specific heat of fusion, J/kg
+Solidifying releases as much heat as melting took. The temperatures of melting and solidifying are the same.
+For ice $\lambda = 330$ kJ/kg. Melting a kilogram of ice takes almost as much heat as warming a kilogram of water by 80 °C.
+* Why the temperature stands still
+All the heat goes into breaking the lattice. The energy of motion of the particles does not grow, the energy of their interaction does.
+* Heating graph
+Ice heats up: a sloping line, it melts: a horizontal one, water heats up: sloping again. The greater the heat capacity, the gentler the slope: water heats up half as fast as ice.
+* Ice and pressure
+Almost all substances shrink when they solidify, but water expands. That is why pipes burst in frost. Under high pressure ice melts slightly below 0 °C.
+$ Q = c_\text{i} m \Delta t + \lambda m | warm ice up to 0 °C and melt it, J
+* What is seen under a microscope
+When heated, the particles swing more and more. At the melting point the lattice can no longer hold them, and order breaks down. The energy goes into breaking bonds, so the thermometer stands still.
+* Supercooling
+Very pure water can be carefully cooled to –10 °C and below: a crystal has nothing to start growing from. Shake it or drop in a bit of ice, and the water freezes at once and warms itself up to 0 °C. Chemical hand warmers work on this.
+* Record holders
+Mercury melts at –39 °C, tin at 232 °C, tungsten at 3422 °C. That is why mercury was used in thermometers, tin is used for soldering and lamp filaments are made of tungsten.
+Salt lowers the melting point of ice, so it is spread on roads.
+! If ice is colder than zero, it must first be warmed to 0 °C, and only then will it start to melt.
+@ 17, 179 | 22
+& Melting and solidifying
+| Q = \lambda m | melting at the melting point
+| Q = -\lambda m | solidifying: heat is released
+& Full path
+| Q = c_\text{b} m (t_{\text{m}} - t_1) + \lambda m | heat and melt
+| Q = c_\text{i} m |t_1| + \lambda m + c_\text{w} m t_2 | turn ice at $t_1 < 0$ into water at $t_2$
+& Impact
+| \frac{mv^2}{2} = cm(t_{\text{m}} - t_1) + \lambda m | speed at which a bullet melts against an obstacle
+~ Why is it cold in spring when the ice on rivers breaks up?
+: Ice melts and takes heat from the air: each kilogram needs 330 kJ.
+: In autumn, when rivers freeze, it is the other way round: heat is released, and the cold becomes milder. For the same reason barrels of water were put into cellars so that the vegetables would not freeze.
+~ How to find the heat of fusion from a heating graph?
+: At constant power the time is proportional to the heat. Compare the length of the horizontal part with the sloping one.
+: If ice warms from –20 to 0 °C in 1 minute and melts for 8 minutes, then $\lambda = 8 \cdot c_\text{i} \cdot 20 = 8 \cdot 2100 \cdot 20 = 336000\ \text{J}/\text{kg}$.
+? How much heat is needed to turn 2 kg of ice at 0 °C into water at 20 °C? For ice 330 kJ/kg, for water 4.2 kJ/(kg·°C).
+= 828 kJ
+> Melting: $Q_1 = 330 \cdot 2 = 660\ \text{kJ}$.
+> Heating: $Q_2 = 4.2 \cdot 2 \cdot 20 = 168\ \text{kJ}$.
+> $Q = 660 + 168 = 828\ \text{kJ}$
+? How much heat is needed to melt 0.5 kg of ice at 0 °C?
+= 165 kJ
+> $Q = 330 \cdot 0.5 = 165\ \text{kJ}$
+? When 4 kg of lead solidified, 100 kJ were released. Find the specific heat of fusion of lead.
+= 25 kJ/kg
+> $\lambda = \frac{Q}{m} = \frac{100}{4} = 25\ \text{kJ}/\text{kg}$
+? A glass holds water with ice, all at 0 °C. The glass was brought into a warm room. What about the temperature until the ice has melted?
++ It stays at 0 °C
+- It grows slowly
+- It falls below zero
+> All the heat from the room goes into melting the ice.
+? How much heat is needed to melt 2 kg of ice taken at –10 °C? The heat capacity of ice is 2100 J/(kg·°C), the heat of fusion is 330 kJ/kg. Give the answer in kilojoules.
+= 702 kJ
+> Warming: $2100 \cdot 2 \cdot 10 = 42000\ \text{J}$. Melting: $330000 \cdot 2 = 660000\ \text{J}$.
+> $\frac{42000 + 660000}{1000} = 702\ \text{kJ}$
+? Ice at 0 °C is melted by a heater of 1100 W. In how many minutes will 1 kg melt? The heat of fusion is 330 kJ/kg.
+= 5 min
+> $t = \frac{330000}{1100} = 300\ \text{s}$
+> $\frac{300}{60} = 5\ \text{min}$
+
+# heat/5 Vaporization
+A liquid turns into vapour in two ways. Evaporation goes from the surface at any temperature. Boiling goes in the whole volume at a definite temperature.
+$ Q = L m | $L$ is the specific heat of vaporisation, J/kg
+The fastest molecules fly out of a liquid, so it cools. This is how sweat cools the skin. Evaporation is sped up by heating, wind and a large surface.
+At ordinary pressure water boils at 100 °C. In the mountains the pressure is lower and it boils earlier, in a pressure cooker later. For water $L = 2.3$ MJ/kg. Steam releases the same heat when it becomes water.
+* Evaporation
+The fastest molecules leave the surface, so the liquid that remains cools. Evaporation is sped up by heating, wind and a large surface. This is how sweat cools us.
+* Saturated vapour
+In a closed vessel molecules not only fly out but also return. When these passages are equal, the vapour is called saturated. Its pressure depends only on the temperature and not on the volume: extra vapour will simply become water.
+* How boiling goes
+Bubbles grow when the pressure of the vapour in them equals the pressure outside. That is why water boils earlier than 100 °C in the mountains and later in a pressure cooker.
+$ p_\text{s}(t) = p_{\text{ext}} | condition of boiling
+* Critical temperature
+When strongly heated under pressure, vapour becomes as dense as the liquid, and the boundary between them disappears. Above this temperature no compression can make a gas liquid. For water it is 374 °C.
+* An experiment with napkins
+Put drops on four napkins: alcohol, water, water under a lamp and water under a fan. The alcohol will dry first: its molecules break away more easily. The lamp and the wind speed things up too. Wind carries the vapour away, and fewer molecules return.
+* Dynamic equilibrium
+Nothing seems to happen above the water in a closed jar. In fact an equal number of molecules flies out and returns every second. If saturated vapour is compressed, part of it becomes water, and the pressure stays the same.
+* Why vapour pressure grows so fast
+In an ordinary gas heating increases only the speed of the molecules. In saturated vapour their number grows too: the liquid evaporates further. So its pressure rises much more steeply than a straight line.
+* A kettle sings
+Bubbles are born on limescale and scratches. When they reach the colder upper layer, they collapse with a noise. When all the water has warmed up, the bubbles reach the surface, and the noise turns into bubbling.
+In a pressure cooker the pressure is twice atmospheric, water boils at 120 °C, and food cooks faster. Hospitals sterilise instruments in this way.
+! During boiling the temperature does not grow, even if you turn up the fire. The water will simply boil away faster.
+@ 232, 246, 260 | 18 и 22
+& Heat
+| Q = Lm | vaporise a liquid at the boiling point
+| Q = cm(t_\text{b} - t_1) + Lm | heat and vaporise
+| t = \frac{Lm}{\eta P} | time of boiling away at the power $P$
+& Saturated vapour
+| p_\text{s} = nkT | both $n$ and $T$ grow
+| p_\text{s}(t_\text{b}) = p_{\text{ext}} | condition of boiling
+| m = \frac{p_\text{s} V M}{RT} | mass of vapour that saturates the volume $V$
+~ Why is a steam burn more dangerous than a burn from boiling water?
+: 1 g of boiling water cooling to 40 °C will give the skin $4.2 \cdot 60 \approx 250\ \text{J}$.
+: 1 g of steam will first condense and give 2300 J, and then 250 more. This is 10 times more.
+~ How does a gas differ from a vapour?
+: Above the critical temperature a substance is called a gas: compression cannot turn it into a liquid. Below it, a vapour.
+: For nitrogen it is –147 °C, so in a room nitrogen is a gas. For carbon dioxide it is 31 °C, and in a bottle at 20 °C it is liquid.
+? How much heat is needed to heat 1 kg of water from 20 °C to boiling and vaporise it completely? Give the answer in kilojoules.
+= 2636 kJ
+> Heating: $Q_1 = 4.2 \cdot 1 \cdot 80 = 336\ \text{kJ}$.
+> Vaporisation: $Q_2 = 2300 \cdot 1 = 2300\ \text{kJ}$.
+> $Q = 336 + 2300 = 2636\ \text{kJ}$
+? How much heat will 0.2 kg of steam at 100 °C release when it turns into water at 100 °C? Give the answer in kilojoules.
+= 460 kJ
+> $Q = 2300 \cdot 0.2 = 460\ \text{kJ}$
+? A kettle transfers 2300 W to boiling water. How many grams of water will boil away in 100 s?
+= 100 g
+> Heat: $Q = 2300 \cdot 100 = 230000\ \text{J}$.
+> $m = \frac{230000}{2300000} = 0.1\ \text{kg}$, that is 100 g.
+? Why is it cold in the wind after swimming?
++ Water evaporates and takes heat from the skin
+- Wind is always colder than water
+- The skin absorbs water
+> Wind carries the vapour away, evaporation speeds up, and the skin gives away more heat.
+? Water in a kettle warmed up from 20 to 100 °C in 8 minutes. In how many minutes will it all boil away? The heat capacity is 4200 J/(kg·°C), the heat of vaporisation is 2.1 MJ/kg.
+= 50 min
+> In equal times the water receives equal heat, the mass cancels.
+> $t = \frac{8 \cdot 2100000}{4200 \cdot 80} = 50\ \text{min}$
+? The volume of a saturated vapour was slowly halved at the same temperature. What happened to the pressure?
++ Did not change
+- It doubled
+- It halved
+> Half of the vapour turned into water, and the density and pressure of the rest are the same.
+
+# heat/6 Air humidity
+There is always water vapour in the air. But at each temperature there can be no more than a certain amount of it. Such vapour is called saturated.
+$ \varphi = \frac{p}{p_\text{s}} \cdot 100\% | $p$ is the vapour pressure; $p_\text{s}$ is the pressure of saturated vapour at the same temperature
+Relative humidity shows how close the vapour is to saturation. Vapour densities can be taken instead of pressures.
+If air is cooled, the humidity grows. At the temperature called the dew point it reaches 100 %, and the vapour turns into drops: dew falls, windows mist up.
+* Absolute humidity
+This is the mass of water vapour in a cubic metre of air. But by itself it does not say whether it feels damp or dry: what matters is how far the vapour is from saturation.
+$ \varphi = \frac{\rho}{\rho_\text{s}} \cdot 100\% | humidity through the density of the vapour
+* Dew point
+If air is cooled, at some temperature the vapour becomes saturated and dew falls. The humidity is easily found from it: the numerator is the pressure of saturated vapour at the dew point, the denominator at the air temperature.
+* Instruments
+In a psychrometer one thermometer is dry and the other is wrapped in wet cloth. The drier the air, the stronger the evaporation and the greater the difference in readings. The humidity is found from it in a table.
+* In winter it is dry in a flat
+Cold air holds little vapour. When it comes into a room and warms up, there is the same amount of vapour, but it is now far from saturation.
+* People and humidity
+40–60 % is the most comfortable. In air that is too damp sweat does not evaporate, and heat is hard to bear. In air that is too dry the skin and throat dry out, and static electricity builds up.
+* Fog, dew, clouds
+The ground cools at night, the air near the grass reaches the dew point, and dew falls. If a whole layer of air cools, there is fog. Drops need centres, specks of dust, so fogs are more frequent in the dirty air of a city.
+Dew is a sign of clear weather: without clouds the ground radiates more heat and cools. If there is no dew, expect a change.
+* Why steam comes from the mouth
+The air we breathe out is warm and humid. In frost it cools at once below the dew point, and the vapour gathers into droplets. What we see is no longer vapour but a fog of water.
+! When a closed room is heated, the relative humidity falls, although there is the same amount of water in the air.
+@ 246, 252 | 18
+& Relative humidity
+| \varphi = \frac{p}{p_\text{s}} \cdot 100\% | through the vapour pressure
+| \varphi = \frac{\rho}{\rho_\text{s}} \cdot 100\% | through the density of the vapour
+| \varphi = \frac{p_\text{s}(t_\text{d})}{p_\text{s}(t)} \cdot 100\% | $t_\text{d}$ is the dew point, $t$ is the air temperature
+& Mass of water
+| \rho = \frac{pM}{RT} | density of vapour from its pressure
+| m = \varphi \rho_\text{s} V | water in a room; $\varphi$ is taken as a fraction
+| \Delta m = (\varphi_2 - \varphi_1) \rho_\text{s} V | how much to evaporate to make the air more humid
+~ How much water is there in the air of a classroom?
+: A room of 200 m³, 20 °C, humidity 50 %. The density of saturated vapour at 20 °C is 17.3 g/m³.
+: $m = 0.5 \cdot 17.3 \cdot 200 = 1730\ \text{g}$, that is almost two litres of water.
+~ Why does the humidity fall when air is heated?
+: There is the same amount of vapour, but the pressure of saturated vapour grows fast. The denominator of the fraction increases.
+: Air at 0 °C and 80 % holds about 3.9 g/m³. Heated to 20 °C, it will have a humidity of $\frac{3.9}{17.3} \approx 23$ %.
+? At 20 °C the pressure of saturated vapour is 2.3 kPa, and the vapour pressure in a room is 1.15 kPa. Find the humidity.
+= 50 %
+> $\varphi = \frac{1.15}{2.3} \cdot 100 = 50 \%$
+? The density of saturated vapour at 20 °C is 17.3 g/m³. The humidity is 60 %. How many grams of water are there in 1 m³ of air? Round to tenths.
+= 10.4 g
+> $m = 17.3 \cdot 0.6 = 10.4\ \text{g}$
+? A room of 50 m³ holds 400 g of water vapour, and at saturation there would be 800 g. Find the humidity.
+= 50 %
+> $\varphi = \frac{400}{800} \cdot 100 = 50 \%$
+? Why do glasses mist up when you come home from the frost?
++ The air near the cold lenses cools below the dew point
+- The lenses give off water
+- The air in the house is drier
+> Near cold glass the vapour becomes saturated and turns into drops.
+? A room has 40 m³, the humidity is 60 %. How many grams of water must be evaporated for the vapour to become saturated? The density of saturated vapour is 17.3 g/m³.
+= 276.8 g
+> 40 % of saturation is missing.
+> $m = 0.4 \cdot 17.3 \cdot 40 = 276.8\ \text{g}$
+? The humidity of air at 30 °C is 60 %, the density of saturated vapour is 30 g/m³. The air was cooled to 11 °C, where it is 10 g/m³. How many grams of dew fell from each cubic metre?
+= 8 g
+> There were $0.6 \cdot 30 = 18\ \text{g}$ of vapour, only 10 g can remain.
+> $18 - 10 = 8\ \text{g}$
+
+# states/1 Surface tension
+< molecular/matter/1
+Molecules inside a liquid are attracted from all sides, and at the surface mostly inwards. So the surface behaves like a stretched film and tends to become as small as possible.
+$ F = \sigma l | $\sigma$ is the surface tension, N/m; $l$ is the length of the edge of the film, m
+Of all shapes of one volume a ball has the smallest surface. That is why drops and soap bubbles are round. Water striders run on water on this very film.
+For water at room temperature $\sigma \approx 0.073\ \text{N}/\text{m}$. Heating and soap reduce it.
+* Where it comes from
+A molecule inside a liquid is pulled by its neighbours from all sides, and at the surface only from below. So the surface behaves like a stretched film and tries to become smaller. A drop in weightlessness is a ball: it has the smallest surface.
+* Surface energy
+To enlarge the surface, molecules must be pulled out onto it, that is work must be done. This work is stored as surface energy.
+$ W = \sigma S | surface energy, J
+* How a drop breaks off
+A drop grows until its weight equals the force of tension around its neck. The coefficient $\sigma$ is found from the mass of the drops.
+$ m g = \sigma \pi d | $d$ is the diameter of the tube, m
+* Soap and heat
+Soap reduces the tension of water, so it gets into cloth better. Heating does the same.
+* Energy of molecules at the edge
+To pull a molecule from the depth to the surface, part of its bonds must be broken. So surface molecules have extra energy. Nature tends to reduce it, that is to shrink the surface.
+* A frame with a slider
+A soap film is stretched on a frame with a movable side. The film pulls the slider back with the force $2\sigma l$. If it is moved away, the area grows, and this takes work. So $\sigma$ is both a force per metre and an energy per square metre.
+$ 1\ \text{N}/\text{m} = 1\ \text{J}/\text{m}^2 | two units of one coefficient
+* A needle on water
+A dry needle can be carefully laid on water, and it will not sink, although steel is 8 times denser than water. A drop of soap nearby, and the needle goes to the bottom. The edges of a broken glass are also melted: in fire they become round by themselves.
+! A soap film has two surfaces, so the length of the edge must be doubled: $F = 2 \sigma l$.
+@ 272 | 19
+& Force
+| F = \sigma l | one surface, an edge $l$ long
+| F = 2\sigma l | a film on both sides
+| F = \sigma (\pi d_1 + \pi d_2) | pulling off a thin ring; $d_1$, $d_2$ are the diameters of the edges
+& Energy
+| W = \sigma S | surface energy
+| A = \sigma \Delta S | work of enlarging the surface
+| A = 8\pi \sigma R^2 | blow a soap bubble of radius $R$
+& Pressure under a curved surface
+| \Delta p = \frac{2\sigma}{R} | inside a drop
+| \Delta p = \frac{4\sigma}{R} | inside a soap bubble
+& Drops
+| \sigma = \frac{mg}{\pi d} | from the mass of a drop that broke off
+~ Why is the pressure greater in a small bubble?
+: Cut a drop in half in your mind. The halves are held by the tension along the edge $\sigma \cdot 2\pi R$ and pushed apart by the pressure $\Delta p \cdot \pi R^2$.
+: Set them equal: $\Delta p = \frac{2\sigma}{R}$. A bubble has two surfaces, so it is twice as much. The smaller the radius, the greater the pressure, and a small bubble flows into a large one.
+~ How much energy is released when drops merge?
+: Eight drops of radius $r$ give one of radius $2r$: the volume grew 8 times.
+: The surface was $8 \cdot 4\pi r^2$ and became $4\pi (2r)^2 = 16\pi r^2$. It halved, and the energy $16\pi \sigma r^2$ turned into heat.
+? A soap film is stretched on a frame with a movable side 5 cm long. Find the force with which the film pulls it. For soapy water 0.04 N/m, give the answer in millinewtons.
+= 4 mN
+> A film has two surfaces: $F = 2 \sigma l = 2 \cdot 0.04 \cdot 0.05 = 0.004\ \text{N}$.
+> This is 4 mN.
+? A match 4 cm long floats on water. With what force does the water pull it from one side? The surface tension is 0.073 N/m, give the answer in millinewtons.
+= 2.92 mN
+> $F = 0.073 \cdot 0.04 \cdot 1000 = 2.92\ \text{mN}$
+? A force of 0.006 N acts on an edge of a liquid 0.2 m long. Find the surface tension.
+= 0.03 N/m
+> $\sigma = \frac{F}{l} = \frac{0.006}{0.2} = 0.03\ \text{N}/\text{m}$
+? Soapy water was dropped on one side of a floating match. Where will the match go?
++ Away from the soap
+- Towards the soap
+- It will stay in place
+> Soap reduces the tension. On the other side the water pulls harder, so the match moves away from the soap.
+? What work must be done to enlarge the surface of a soap film by 50 cm²? The coefficient is 0.04 N/m, a film has two sides. Give the answer in millijoules.
+= 0.4 mJ
+> New surface: $2 \cdot 50 \cdot 10^{-4} = 0.01\ \text{m}^2$.
+> $A = 0.04 \cdot 0.01 \cdot 1000 = 0.4\ \text{mJ}$
+? 8 equal drops of mercury merged into one. How many times did the total surface shrink?
+= 2
+> The volume grew 8 times, so the radius grew 2 times, and the surface of one drop $2^2 = 4$ times.
+> There were 8 surfaces, now there are 4: $\frac{8}{4} = 2$.
+
+# states/2 Capillary phenomena
+If the molecules of a liquid are attracted to the wall more than to each other, the liquid wets the surface. Water wets clean glass, mercury does not.
+In a thin tube, a capillary, a wetting liquid rises by itself, and a non-wetting one sinks. The thinner the tube, the stronger the effect.
+$ h = \frac{2 \sigma}{\rho g r} | height of rise with complete wetting, m; $r$ is the radius of the tube, m
+This is how water goes through the roots of plants, a towel absorbs moisture and a wick lifts wax.
+* Where the formula comes from
+Water rises until the weight of the column equals the force of tension along the edge: $\sigma \cdot 2\pi R = \rho g h \cdot \pi R^2$. Cancel $\pi R$ and express the height.
+* Contact angle
+If a liquid does not wet completely, its surface meets the wall at the angle $\theta$, and the formula includes its cosine. Without wetting the cosine is negative: the liquid sinks below the level.
+$ h = \frac{2 \sigma \cos \theta}{\rho g R} | height with incomplete wetting, m
+* Capillaries around us
+Water rises through capillaries in soil, stems, the wick of a candle, a towel. Soil is loosened to destroy the capillaries and keep the moisture. Waterproofing is laid under foundations for the same reason.
+* Contact angle and three forces
+Three boundaries meet at the edge of a drop: liquid and air, liquid and solid, solid and air. Each pulls the edge its own way. The angle at which they balance is the contact angle.
+Less than 90° is wetting, more than 90° is non-wetting. With complete wetting the angle is zero, and a drop spreads into the thinnest layer.
+* Feathers and cloth
+The feathers of a goose are covered with grease, and water rolls off them in little balls. Waterproof cloth is treated with a similar substance: drops do not get into the pores, but air passes.
+* Lotus leaf
+The surface of the leaf is covered with tiny bumps with wax. A drop touches only their tops and rolls, collecting dirt. Self-cleaning glass and paints are made on this model.
+* The limit for trees
+Water rises to the leaves for tens of metres, but capillaries alone are not enough for this. The main pull is evaporation from the leaves: it draws an unbroken column of water after it.
+! The formula has the radius of the tube, not the diameter.
+@ 281 | 19
+& Height of rise
+| h = \frac{2\sigma \cos \theta}{\rho g r} | general case
+| h = \frac{2\sigma}{\rho g r} | complete wetting
+| h = \frac{4\sigma}{\rho g d} | through the diameter
+| h = \frac{2\sigma}{\rho g d} | between plates at the distance $d$
+& Comparison
+| \frac{h_1}{h_2} = \frac{r_2}{r_1} | one liquid, different tubes
+| \frac{h_1}{h_2} = \frac{\sigma_1 \rho_2}{\sigma_2 \rho_1} | different liquids, one tube
+& Mass of the column
+| m = \frac{2\pi r \sigma}{g} | water in a capillary with complete wetting
+~ How high will water rise in a tube of radius 0.1 mm?
+: $h = \frac{2 \cdot 0.073}{1000 \cdot 10 \cdot 0.0001} \approx 0.15\ \text{m}$, that is 15 cm.
+: In a tube of radius 1 mm it is 10 times less, one and a half centimetres.
+~ Can an eternal fountain be made by breaking a capillary off below h?
+: No. The water will reach the edge and stop: its surface will become flatter.
+: The force of tension will fall exactly to the weight of the short column, and the water will not flow out.
+? How high will water rise in a capillary of radius 0.5 mm? Take 0.073 N/m and $g = 10\ \text{m}/\text{s}^2$, give the answer in centimetres.
+= 2.92 cm
+> $h = \frac{2 \cdot 0.073}{1000 \cdot 10 \cdot 0.0005} = 0.0292\ \text{m}$
+> This is $0.0292 \cdot 100 = 2.92\ \text{cm}$.
+? Water rose by 3 cm in a capillary. By how many centimetres will it rise in a capillary that is 4 times thinner?
+= 12 cm
+> The height is inversely proportional to the radius: $h = 3 \cdot 4 = 12\ \text{cm}$.
+? A liquid with a tension of 0.02 N/m and a density of 800 kg/m³ rose by 1 cm in a tube. Find the radius of the tube in millimetres. Take $g = 10\ \text{m}/\text{s}^2$.
+= 0.5 mm
+> $r = \frac{2 \sigma}{\rho g h} = \frac{2 \cdot 0.02}{800 \cdot 10 \cdot 0.01} = 0.0005\ \text{m}$
+> This is $0.0005 \cdot 1000 = 0.5\ \text{mm}$.
+? Why is soil loosened in spring?
++ To destroy the capillaries and keep the moisture
+- To make water rise faster
+- To make the soil heavier
+> Water rises through capillaries to the surface and evaporates. Loosening destroys them.
+? Alcohol rose by 11 mm in a tube. Find the radius of the tube in millimetres. The tension is 0.022 N/m, the density is 800 kg/m³, $g = 10\ \text{m}/\text{s}^2$.
+= 0.5 mm
+> $R = \frac{2\sigma}{\rho g h} = \frac{2 \cdot 0.022}{800 \cdot 10 \cdot 0.011} = 0.0005\ \text{m}$
+> $0.0005 \cdot 1000 = 0.5\ \text{mm}$
+? Why is the surface of the soil loosened in spring?
++ To destroy the capillaries and keep the water below
+- To make water rise faster
+- To make the soil heavier
+> Water rises through thin channels to the surface and evaporates. A loose layer breaks this path.
+
+# states/3 Crystals and amorphous solids
+In crystals the particles are placed in strict order and form a lattice. Such are salt, ice, diamond and metals. A crystal has a definite melting point.
+In amorphous bodies there is no order over large distances. Glass, resin and plastic soften smoothly when heated and have no exact melting point.
+$ \rho = \frac{m_0 N}{V} | density of a crystal: the mass of a particle times the number of particles per unit of volume
+The properties of a crystal depend on its lattice. Diamond and graphite consist of carbon alone, but diamond is hard and graphite is soft: the atoms are bonded differently.
+A single crystal has different properties in different directions. Metal usually consists of many small crystals, so on average it is the same in all directions.
+* Four kinds of lattices
+Ionic: ions of different signs at the points, as in salt. Atomic: atoms held by strong bonds, as in diamond. Molecular: weakly bound molecules, as in ice. Metallic: ions with shared electrons between them.
+* Single crystals and polycrystals
+A single crystal is one solid crystal, and its properties depend on the direction. A polycrystal is made of many small ones turned at random, so on average all directions are equal. An ordinary piece of metal is a polycrystal.
+* Polymorphism
+The same atoms can form different lattices. Carbon gives both hard diamond and soft graphite.
+* Amorphous bodies flow
+Glass and resin are like a very thick liquid. They soften gradually and may crystallise with time: old honey and hard sweets turn cloudy.
+* Why a crystal is symmetrical
+A lattice can be built from one small brick by repeating it with shifts in all directions. So the faces of crystals meet at the same angles, and snowflakes are always six-sided.
+* Anisotropy
+Atoms stand at different densities along different directions. Graphite splits easily along its layers, and a pencil writes. For the same reason mica divides into thin sheets. Glass is the same in all directions.
+* How crystals are grown
+A seed and patience are needed. In slow cooling the molecules have time to take their places, and one large crystal grows. In fast cooling thousands of seeds appear, and there are many small ones. Silicon for microchips is slowly drawn out of the melt.
+* Liquid crystals
+In 1888 the botanist Reinitzer noticed a substance that flows between its solid and liquid states but is ordered: its long molecules point the same way.
+An electric field turns the molecules, and the layer lets light through or stops it. This is how screens work: every dot is made of a red, a green and a blue cell.
+! The shape of a body proves nothing yet: a faceted glass vase is an amorphous body, and a shapeless piece of iron is a crystalline one.
+@ 292 | 20
+& Density and lattice
+| \rho = \frac{m_0 N}{V} | $N$ particles of mass $m_0$ in the volume $V$
+| a = \sqrt[3]{\frac{M}{\rho N_A}} | distance between atoms in a simple cubic lattice
+| N = \frac{8}{8} = 1 | atoms per cell of a simple cube: each corner is shared by eight cells
+& Melting
+| Q = \lambda m | for a crystal, at one temperature
+| \lambda_{\text{cryst}} = \lambda_{\text{melt}} | the same heat is released when a crystal grows
+~ What will happen if glass and ice are heated?
+: Ice stands at 0 °C until it has all melted: the temperature graph has a horizontal part.
+: Glass softens gradually, there is no step on the graph. This is how a graph tells a crystal from an amorphous body.
+~ Why is diamond hard and graphite soft?
+: In diamond each carbon atom is strongly bonded with four neighbours in all directions.
+: In graphite there are strong bonds only inside a layer, and the layers themselves hold weakly and slide over each other.
+? A cubic cell of iron with a side of 0.29 nm holds 2 atoms with a mass of $9.3 \cdot 10^{-26}$ kg. Estimate the density of iron in kg/m³. Round to hundreds.
+= 7600 kg/m³
+> Volume of the cell: $V = (0.29 \cdot 10^{-9})^3 = 2.44 \cdot 10^{-29}\ \text{m}^3$.
+> $\rho = \frac{2 \cdot 9.3 \cdot 10^{-26}}{2.44 \cdot 10^{-29}} \approx 7600\ \text{kg}/\text{m}^3$
+? How many rows of atoms are there in a crystal 1 µm thick if the distance between rows is 0.25 nm?
+= 4000
+> Convert to nanometres: 1 µm is 1000 nm.
+> $N = \frac{1000}{0.25} = 4000$
+? When heated, a body gradually softens, and its temperature grows all the time. What body is it?
++ Amorphous
+- Crystalline
+- Liquid
+> In a crystal the temperature stands still during melting, an amorphous body has no such stop.
+? Why can you write with graphite and cut glass with diamond?
++ They have different crystal lattices
+- They are made of different atoms
+- Graphite is amorphous
+> Both consist of carbon. In graphite the layers of atoms are weakly bonded and separate easily.
+? Why is a piece of metal equally strong in all directions although it consists of crystals?
++ It is made of many small crystals turned differently
+- Metal has no lattice
+- Metal crystals have no directions
+> The properties of each small crystal depend on the direction, but on the whole they average out.
+? Why is graphite soft and diamond hard?
++ They have different crystal lattices
+- They consist of different atoms
+- Graphite contains water
+> Both consist of carbon. In graphite the layers are weakly bonded and slide easily, in diamond each atom is strongly bonded with four neighbours.
+
+# states/4 Deformations
+Deformation is a change of the shape or size of a body under a load. There are tension, compression, shear, bending and torsion. If the shape came back, the deformation is elastic, if not, plastic.
+$ \varepsilon = \frac{\Delta l}{l_0} | relative elongation
+$ \sigma = \frac{F}{S} | mechanical stress, Pa
+While the stress is small, it is proportional to the elongation. This is Hooke’s law too, but for a material, not for a separate spring.
+$ \sigma = E \varepsilon | $E$ is Young’s modulus, Pa
+Young’s modulus depends only on the material. For steel it is about 200 GPa, for rubber thousands of times less.
+* Stress–strain diagram
+At first the stress grows along a straight line, here Hooke’s law is true. Then the deformation is still elastic, but there is no straight line. Then the material yields: it lengthens almost without a growth of the load. The greatest stress before breaking is the ultimate strength.
+* Safety factor
+Parts are never loaded to the limit. The safety factor shows how many times the limit is greater than the working stress.
+$ n = \frac{\sigma_\text{u}}{\sigma} | $\sigma_\text{u}$ is the ultimate strength, Pa
+* Energy of deformation
+A stretched rod stores energy like a spring. Its stiffness is found from its size and material.
+$ W = \frac{ES \Delta l^2}{2 l_0} | energy of a stretched rod, J
+* Brittle and ductile
+Glass and cast iron break almost without elongation, they are brittle. Copper and lead stretch a lot, they are ductile.
+* Main kinds
+Any deformation can be made up of two: tension or compression, and shear. In bending one side of a beam is stretched, the other is compressed, and in the middle there is a layer that does not change its length. So the middle is hardly loaded, and beams are made in the form of the letter H, and bones and stems are tubes.
+* Reading the diagram
+Up to the limit of proportionality Hooke’s law is true. Up to the elastic limit the body still regains its shape. Then yielding begins, and beyond the ultimate strength the body breaks.
+Pots and car bodies are pressed from a material with a long yield region. A brittle material cannot be worked like this: it will crack.
+* How much margin is taken
+A lift cable withstands about 10 times the usual load, parts of a plane 1.5–2 times: extra mass is too expensive there. A material gets tired and rusts with time, the margin allows for this too.
+! Stiffness depends on the size of the body, and Young’s modulus only on the substance.
+@ 292, 314 | 20
+& Stress and elongation
+| \sigma = \frac{F}{S} | stress, Pa
+| \varepsilon = \frac{\Delta l}{l_0} | relative elongation
+| \sigma = E\varepsilon | Hooke’s law for a material
+& Elongation of a rod
+| \Delta l = \frac{F l_0}{ES} | under the load $F$
+| k = \frac{ES}{l_0} | stiffness
+| F_{max} = \sigma_\text{u} S | greatest load before breaking
+& Strength
+| n = \frac{\sigma_\text{u}}{\sigma} | safety factor
+| l_{max} = \frac{\sigma_\text{u}}{\rho g} | length of a cable that breaks under its own weight
+& Heating a fixed rod
+| \sigma = E \alpha \Delta t | stress if it is not allowed to expand
+~ How are the two forms of Hooke’s law connected?
+: Substitute the definitions into $\sigma = E\varepsilon$: $\frac{F}{S} = E\frac{\Delta l}{l_0}$.
+: Hence $F = \frac{ES}{l_0} \Delta l$. This is the earlier law $F = k\Delta l$, where $k = \frac{ES}{l_0}$.
+: One form speaks of a body with its size, the other of the material at every point.
+~ How long is a steel cable that breaks by itself?
+: The ultimate strength of ordinary steel is 500 MPa, the density is 7800 kg/m³.
+: $l = \frac{500 \cdot 10^6}{7800 \cdot 10} \approx 6400\ \text{m}$. The thickness does not matter: it increases both the strength and the weight.
+? A steel wire 2 m long with a cross-section of 1 mm² holds a load with a weight of 100 N. By how many millimetres did it lengthen? Young’s modulus is 200 GPa.
+= 1 mm
+> Stress: $\sigma = \frac{100}{10^{-6}} = 10^8\ \text{Pa}$.
+> $\varepsilon = \frac{10^8}{2 \cdot 10^{11}} = 0.0005$
+> $\Delta l = 0.0005 \cdot 2000 = 1\ \text{mm}$
+? A cable with a cross-section of 2 cm² holds a load with a weight of 40 kN. Find the stress in megapascals.
+= 200 MPa
+> $\sigma = \frac{40000}{0.0002} = 200000000\ \text{Pa}$, that is 200 MPa.
+? A rod 4 m long lengthened by 2 mm. Find the relative elongation in per cent.
+= 0.05 %
+> $\varepsilon = \frac{0.002}{4} \cdot 100 = 0.05 \%$
+? A wire was replaced by another of the same metal but with twice the diameter. How will the elongation under the same load change?
++ It will become 4 times smaller
+- It will become 2 times smaller
+- It will not change
+> The cross-section grew 4 times, the stress and the elongation fell as many times.
+? The ultimate strength of steel is 500 MPa, the safety factor is 5. What load in tonnes will a cable with a cross-section of 2 cm² hold? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 t
+> Allowed stress: $\frac{500}{5} = 100\ \text{MPa}$.
+> $m = \frac{100 \cdot 10^6 \cdot 2 \cdot 10^{-4}}{10 \cdot 1000} = 2\ \text{t}$
+? A wire was replaced by another of the same material, twice as long and with twice the diameter. How many times will the elongation under the same load fall?
+= 2
+> The length makes the elongation 2 times greater, and the cross-section, which grew $2^2 = 4$ times, makes it 4 times smaller.
+> $\frac{4}{2} = 2$

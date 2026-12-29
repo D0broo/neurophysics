@@ -1,0 +1,549 @@
+Перед тобой кусочек провода под увеличением. Электроны проходят через сечение, и счётчик складывает их заряд. Сила тока – это заряд за одну секунду. Сами электроны ползут медленнее улитки, но их очень много.
+Перед тобою шматочок дроту під збільшенням. Електрони проходять через переріз, і лічильник додає їхній заряд. Сила струму – це заряд за одну секунду. Самі електрони повзуть повільніше за равлика, але їх дуже багато.
+This is a small piece of wire under magnification. Electrons pass through a cross-section, and a counter adds up their charge. The current is the charge in one second. The electrons themselves crawl slower than a snail, but there are very many of them.
+Vor dir ist ein Stückchen Draht in Vergrößerung. Elektronen gehen durch den Querschnitt, und ein Zähler addiert ihre Ladung. Die Stromstärke ist die Ladung in einer Sekunde. Die Elektronen selbst kriechen langsamer als eine Schnecke, aber es sind sehr viele.
+
+Лампа включается мгновенно, хотя электроны ползут: поле приходит сразу во весь провод, как напор в полном шланге.
+Лампа вмикається миттєво, хоча електрони повзуть: поле приходить відразу в увесь дріт, як напір у повному шлангу.
+A lamp lights up at once, though the electrons crawl: the field comes to the whole wire at once, like pressure in a full hose.
+Eine Lampe geht sofort an, obwohl die Elektronen kriechen: Das Feld kommt sofort in den ganzen Draht wie der Druck in einem vollen Schlauch.
+
+Зарядка телефона
+Заряджання телефону
+Phone charging
+Handy laden
+
+2 ампера: за секунду через провод проходит 2 кулона, то есть 12 миллиардов миллиардов электронов.
+2 ампери: за секунду через дріт проходить 2 кулони, тобто 12 мільярдів мільярдів електронів.
+2 amperes: 2 coulombs pass through the wire in a second, that is 12 billion billion electrons.
+2 Ampere: In einer Sekunde fließen 2 Coulomb durch den Draht, also 12 Milliarden Milliarden Elektronen.
+
+Толстый провод
+Товстий дріт
+Thick wire
+Dicker Draht
+
+Ток тот же, но места вчетверо больше, и электронам можно ползти вчетверо медленнее.
+Струм той самий, але місця вчетверо більше, і електронам можна повзти вчетверо повільніше.
+The current is the same, but there is four times more room, and the electrons can crawl four times slower.
+Der Strom ist derselbe, aber es ist viermal mehr Platz, und die Elektronen können viermal langsamer kriechen.
+
+Чайник
+Чайник
+Kettle
+Wasserkocher
+
+10 ампер в проводе 1 мм²: электроны ползут со скоростью 0,7 мм/с, а провод уже заметно греется.
+10 амперів у дроті 1 мм²: електрони повзуть зі швидкістю 0,7 мм/с, а дріт уже помітно гріється.
+10 amperes in a wire of 1 mm²: the electrons crawl at 0.7 mm/s, and the wire already gets noticeably warm.
+10 Ampere in einem Draht von 1 mm²: Die Elektronen kriechen mit 0,7 mm/s, und der Draht wird schon merklich warm.
+
+Сила тока
+Сила струму
+Electric current
+Stromstärke
+
+А
+А
+A
+A
+
+Сечение провода
+Переріз дроту
+Cross-section of the wire
+Querschnitt des Drahts
+
+мм²
+мм²
+mm²
+mm²
+
+ток
+струм
+current
+Strom
+
+электроны
+електрони
+electrons
+Elektronen
+
+{0} А
+{0} А
+{0} A
+{0} A
+
+{0} Кл
+{0} Кл
+{0} C
+{0} C
+
+{0} электронов
+{0} електронів
+{0} electrons
+{0} Elektronen
+
+за {0} с
+за {0} с
+in {0} s
+in {0} s
+
+Скорость электронов
+Швидкість електронів
+Speed of the electrons
+Geschwindigkeit der Elektronen
+
+мм/с
+мм/с
+mm/s
+mm/s
+
+Электронов в секунду
+Електронів за секунду
+Electrons per second
+Elektronen pro Sekunde
+
+Метр пройдут за
+Метр пройдуть за
+They cover a metre in
+Für einen Meter brauchen sie
+
+ч
+год
+h
+h
+
+Напряжение толкает электроны, сопротивление мешает. Прибавь напряжения – ток вырастет, прибавь сопротивления – упадёт. На графике прямая, и чем меньше сопротивление, тем она круче.
+Напруга штовхає електрони, опір заважає. Додай напруги – струм зросте, додай опору – впаде. На графіку пряма, і чим менший опір, тим вона крутіша.
+Voltage pushes electrons, resistance hinders them. Add voltage, and the current grows, add resistance, and it falls. The graph is a straight line, and the smaller the resistance, the steeper it is.
+Spannung schiebt Elektronen, Widerstand hindert sie. Mehr Spannung, und der Strom wächst, mehr Widerstand, und er sinkt. Der Graph ist eine Gerade, und je kleiner der Widerstand, desto steiler ist sie.
+
+По закону Ома подбирают провода и предохранители и понимают, почему сухая кожа спасает от слабых ударов тока.
+За законом Ома добирають дроти й запобіжники і розуміють, чому суха шкіра рятує від слабких ударів струму.
+Ohm’s law is used to choose wires and fuses, and it explains why dry skin saves from weak electric shocks.
+Nach dem ohmschen Gesetz wählt man Drähte und Sicherungen, und es erklärt, warum trockene Haut vor schwachen Stromschlägen schützt.
+
+12 В на 6 Ом
+12 В на 6 Ом
+12 V across 6 Ω
+12 V an 6 Ω
+
+12 делим на 6: ток 2 А.
+12 ділимо на 6: струм 2 А.
+12 divided by 6: a current of 2 A.
+12 geteilt durch 6: 2 A Strom.
+
+Вдвое больше вольт
+Удвічі більше вольтів
+Twice the volts
+Doppelt so viele Volt
+
+Напряжение вдвое больше, и ток вдвое больше, а тепла уже вчетверо больше: резистор раскалился.
+Напруга вдвічі більша, і струм удвічі більший, а тепла вже вчетверо більше: резистор розжарився.
+The voltage is twice as great and so is the current, but there is already four times more heat: the resistor glows.
+Die Spannung ist doppelt so groß und der Strom auch, die Wärme aber schon viermal: Der Widerstand glüht.
+
+Большое сопротивление
+Великий опір
+Large resistance
+Großer Widerstand
+
+Сопротивление в 10 раз больше, ток в 10 раз меньше: электроны едва ползут.
+Опір у 10 разів більший, струм у 10 разів менший: електрони ледь повзуть.
+The resistance is 10 times greater, the current 10 times smaller: the electrons hardly crawl.
+Der Widerstand ist 10-mal größer, der Strom 10-mal kleiner: Die Elektronen kriechen kaum.
+
+Напряжение
+Напруга
+Voltage
+Spannung
+
+В
+В
+V
+V
+
+Сопротивление
+Опір
+Resistance
+Widerstand
+
+Ом
+Ом
+Ω
+Ω
+
+{0} Ом
+{0} Ом
+{0} Ω
+{0} Ω
+
+{0} В
+{0} В
+{0} V
+{0} V
+
+U, В
+U, В
+U, V
+U, V
+
+I, А
+I, А
+I, A
+I, A
+
+Мощность
+Потужність
+Power
+Leistung
+
+Вт
+Вт
+W
+W
+
+Две лампы можно соединить друг за другом или рядом. Друг за другом через обе идёт один и тот же ток, а напряжение они делят. Рядом у каждой полное напряжение и свой ток.
+Дві лампи можна з’єднати одну за одною або поруч. Одна за одною через обидві йде той самий струм, а напругу вони ділять. Поруч у кожної повна напруга і свій струм.
+Two lamps can be connected one after the other or side by side. One after the other, the same current goes through both, and they share the voltage. Side by side, each has the full voltage and its own current.
+Zwei Lampen kann man hintereinander oder nebeneinander schalten. Hintereinander fließt durch beide derselbe Strom, und sie teilen sich die Spannung. Nebeneinander hat jede die volle Spannung und ihren eigenen Strom.
+
+Дома всё включено параллельно: одна лампа перегорела, остальные горят. А старая гирлянда соединена последовательно и гаснет целиком.
+Удома все ввімкнено паралельно: одна лампа перегоріла, решта горять. А стара гірлянда з’єднана послідовно і гасне цілком.
+At home everything is connected in parallel: one lamp burnt out, the others are on. But an old string of lights is connected in series and goes out as a whole.
+Zu Hause ist alles parallel geschaltet: Eine Lampe ist durchgebrannt, die übrigen leuchten. Eine alte Lichterkette ist in Reihe geschaltet und geht ganz aus.
+
+Рядом
+Поруч
+Side by side
+Nebeneinander
+
+Обе горят ярко: у каждой все 12 В. Общий ток складывается.
+Обидві горять яскраво: у кожної всі 12 В. Загальний струм додається.
+Both shine brightly: each has all 12 V. The currents add up.
+Beide leuchten hell: Jede hat volle 12 V. Die Ströme addieren sich.
+
+Друг за другом
+Одна за одною
+One after the other
+Hintereinander
+
+Напряжение поделилось пополам, и каждая светит вчетверо слабее.
+Напруга поділилася навпіл, і кожна світить учетверо слабше.
+The voltage was shared in half, and each shines four times weaker.
+Die Spannung teilte sich in zwei Hälften, und jede leuchtet viermal schwächer.
+
+Одна перегорела
+Одна перегоріла
+One burnt out
+Eine durchgebrannt
+
+Цепь разорвана, и вторая тоже погасла. Переключи на «Рядом»: там вторая продолжит гореть.
+Коло розірвано, і друга теж погасла. Перемкни на «Поруч»: там друга далі горітиме.
+The circuit is broken, and the second one went out too. Switch to “Side by side”: there the second one goes on shining.
+Der Stromkreis ist unterbrochen, und auch die zweite ging aus. Schalte auf „Nebeneinander“: Dort leuchtet die zweite weiter.
+
+Соединение
+З’єднання
+Connection
+Schaltung
+
+Лампы
+Лампи
+Lamps
+Lampen
+
+Целы
+Цілі
+Whole
+Ganz
+
+Первая перегорела
+Перша перегоріла
+The first burnt out
+Erste durchgebrannt
+
+{0} В, {1} Вт
+{0} В, {1} Вт
+{0} V, {1} W
+{0} V, {1} W
+
+Общее сопротивление
+Загальний опір
+Total resistance
+Gesamtwiderstand
+
+Общий ток
+Загальний струм
+Total current
+Gesamtstrom
+
+Мощность ламп
+Потужність ламп
+Power of the lamps
+Leistung der Lampen
+
+{0} и {1} Вт
+{0} і {1} Вт
+{0} and {1} W
+{0} und {1} W
+
+Амперметр включают в разрыв цепи, чтобы весь ток прошёл через него. Вольтметр подключают к двум концам лампы, рядом с ней. Попробуй перепутать и посмотри, что будет.
+Амперметр вмикають у розрив кола, щоб увесь струм пройшов через нього. Вольтметр під’єднують до двох кінців лампи, поруч із нею. Спробуй переплутати й подивися, що буде.
+An ammeter is put into a break in the circuit so that all the current goes through it. A voltmeter is connected to the two ends of the lamp, beside it. Try to mix them up and see what happens.
+Ein Amperemeter setzt man in eine Unterbrechung des Stromkreises, damit der ganze Strom hindurchfließt. Ein Voltmeter schließt man an beide Enden der Lampe an, neben ihr. Vertausche sie und sieh, was geschieht.
+
+Так пользуются мультиметром. Главная ошибка новичков – измерять напряжение, забыв переключить прибор с амперметра.
+Так користуються мультиметром. Головна помилка новачків – вимірювати напругу, забувши перемкнути прилад з амперметра.
+This is how a multimeter is used. The main mistake of beginners is to measure voltage having forgotten to switch the instrument over from ammeter.
+So benutzt man ein Multimeter. Der häufigste Anfängerfehler: Spannung messen und vergessen, das Gerät vom Amperemeter umzuschalten.
+
+Правильно
+Правильно
+Correct
+Richtig
+
+Амперметр почти без сопротивления не мешает току. Вольтметр с огромным сопротивлением почти ничего не забирает.
+Амперметр майже без опору не заважає струму. Вольтметр із величезним опором майже нічого не забирає.
+An ammeter with almost no resistance does not hinder the current. A voltmeter with a huge resistance takes almost nothing.
+Ein Amperemeter fast ohne Widerstand stört den Strom nicht. Ein Voltmeter mit riesigem Widerstand nimmt fast nichts weg.
+
+Амперметр рядом
+Амперметр поруч
+Ammeter beside
+Amperemeter daneben
+
+Почти весь ток пошёл через прибор в обход лампы. Это короткое замыкание: прибор сгорит.
+Майже весь струм пішов через прилад в обхід лампи. Це коротке замикання: прилад згорить.
+Almost all the current went through the instrument past the lamp. This is a short circuit: the instrument will burn out.
+Fast der ganze Strom floss durch das Gerät an der Lampe vorbei. Das ist ein Kurzschluss: Das Gerät brennt durch.
+
+Вольтметр в разрыв
+Вольтметр у розрив
+Voltmeter in the break
+Voltmeter in Reihe
+
+Огромное сопротивление вольтметра остановило ток. Лампа не горит, а прибор показывает почти полное напряжение.
+Величезний опір вольтметра зупинив струм. Лампа не горить, а прилад показує майже повну напругу.
+The huge resistance of the voltmeter stopped the current. The lamp is off, and the instrument shows almost the full voltage.
+Der riesige Widerstand des Voltmeters stoppte den Strom. Die Lampe ist aus, und das Gerät zeigt fast die volle Spannung.
+
+Лампа
+Лампа
+Lamp
+Lampe
+
+Включение
+Увімкнення
+Connected
+Anschluss
+
+зашкал
+зашкал
+off scale
+über der Skala
+
+короткое замыкание!
+коротке замикання!
+short circuit!
+Kurzschluss!
+
+ток почти не идёт
+струм майже не йде
+almost no current
+fast kein Strom
+
+Ток батареи
+Струм батареї
+Battery current
+Batteriestrom
+
+Напряжение на лампе
+Напруга на лампі
+Voltage across the lamp
+Spannung an der Lampe
+
+горит
+горить
+on
+an
+
+не горит
+не горить
+off
+aus
+
+Ток греет спираль: электроны разгоняются полем и отдают энергию атомам. Мощность показывает, сколько энергии уходит за секунду. Счётчик складывает её в киловатт-часы, и за них мы платим.
+Струм гріє спіраль: електрони розганяються полем і віддають енергію атомам. Потужність показує, скільки енергії йде за секунду. Лічильник додає її в кіловат-годинах, і за них ми платимо.
+A current heats the coil: the field speeds up electrons, and they give energy to atoms. Power shows how much energy goes in a second. A meter adds it up in kilowatt-hours, and we pay for them.
+Strom heizt die Wendel: Das Feld beschleunigt Elektronen, und sie geben Energie an Atome ab. Die Leistung zeigt, wie viel Energie pro Sekunde fließt. Der Zähler addiert sie in Kilowattstunden, und dafür bezahlen wir.
+
+На чайнике и лампе написана мощность. Умножь её на часы работы, и получишь расход за месяц.
+На чайнику і лампі написано потужність. Помнож її на години роботи, і отримаєш витрату за місяць.
+The power is written on a kettle and a lamp. Multiply it by the hours of work, and you get the use for a month.
+Auf Wasserkocher und Lampe steht die Leistung. Multipliziere sie mit den Betriebsstunden, und du erhältst den Verbrauch im Monat.
+
+2 кВт за 6 минут: всего 0,2 кВт·ч.
+2 кВт за 6 хвилин: усього 0,2 кВт·год.
+2 kW for 6 minutes: only 0.2 kWh.
+2 kW für 6 Minuten: nur 0,2 kWh.
+
+10-ваттная лампа за 5 часов берёт 0,05 кВт·ч, вчетверо меньше одного чайника.
+10-ватна лампа за 5 годин бере 0,05 кВт·год, учетверо менше за один чайник.
+A 10-watt lamp takes 0.05 kWh in 5 hours, four times less than one kettle.
+Eine 10-Watt-Lampe braucht in 5 Stunden 0,05 kWh, viermal weniger als ein Wasserkocher.
+
+Напряжение вдвое меньше
+Напруга вдвічі менша
+Half the voltage
+Halbe Spannung
+
+Мощность упала вчетверо, а не вдвое: вместе с напряжением уменьшился и ток.
+Потужність упала вчетверо, а не вдвічі: разом із напругою зменшився і струм.
+The power fell four times, not twice: the current decreased together with the voltage.
+Die Leistung sank auf ein Viertel und nicht auf die Hälfte: Mit der Spannung sank auch der Strom.
+
+Время работы
+Час роботи
+Working time
+Betriebszeit
+
+розетка {0} В
+розетка {0} В
+{0} V socket
+Steckdose {0} V
+
+счётчик
+лічильник
+meter
+Zähler
+
+кВт·ч
+кВт·год
+kWh
+kWh
+
+за {0} ч
+за {0} год
+in {0} h
+in {0} h
+
+Ток
+Струм
+Current
+Strom
+
+Энергия
+Енергія
+Energy
+Energie
+
+МДж
+МДж
+MJ
+MJ
+
+Хватит вскипятить воды
+Вистачить закип’ятити води
+Enough to boil water
+Genug zum Kochen von Wasser
+
+л
+л
+L
+l
+
+У батарейки тоже есть сопротивление, оно внутри. Часть напряжения теряется на нём. Чем больше ток, тем больше потеря, поэтому под нагрузкой батарейка выдаёт меньше, чем на ней написано.
+У батарейки теж є опір, він усередині. Частина напруги втрачається на ньому. Чим більший струм, тим більша втрата, тому під навантаженням батарейка видає менше, ніж на ній написано.
+A battery has resistance too, it is inside. Part of the voltage is lost on it. The greater the current, the greater the loss, so under load a battery gives less than is written on it.
+Auch eine Batterie hat einen Widerstand, er ist innen. Ein Teil der Spannung geht daran verloren. Je größer der Strom, desto größer der Verlust, daher gibt eine Batterie unter Last weniger, als auf ihr steht.
+
+Поэтому свет фар тускнеет, когда заводят мотор, а старая батарейка показывает 1,5 В, но игрушку не крутит.
+Тому світло фар тьмяніє, коли заводять мотор, а стара батарейка показує 1,5 В, але іграшку не крутить.
+So headlights dim when the engine is started, and an old battery shows 1.5 V but will not turn a toy.
+Deshalb wird das Scheinwerferlicht schwächer, wenn man den Motor startet, und eine alte Batterie zeigt 1,5 V, dreht aber kein Spielzeug.
+
+Обычная работа
+Звичайна робота
+Usual work
+Normaler Betrieb
+
+Ток 0,9 А, внутри потерялся 1 вольт из десяти: на лампе 8,1 В.
+Струм 0,9 А, усередині втратився 1 вольт із десяти: на лампі 8,1 В.
+The current is 0.9 A, 1 volt of ten was lost inside: there are 8.1 V across the lamp.
+Der Strom ist 0,9 A, innen ging 1 Volt von zehn verloren: An der Lampe liegen 8,1 V.
+
+Наибольшая мощность
+Найбільша потужність
+Greatest power
+Größte Leistung
+
+Когда R = r, в лампе выделяется больше всего энергии. Но ровно столько же греет саму батарею.
+Коли R = r, у лампі виділяється найбільше енергії. Але рівно стільки ж гріє саму батарею.
+When R = r, the most energy is given off in the lamp. But exactly as much heats the battery itself.
+Bei R = r wird in der Lampe die meiste Energie frei. Genau so viel heizt aber die Batterie selbst.
+
+Короткое замыкание
+Коротке замикання
+Short circuit
+Kurzschluss
+
+Сопротивления снаружи нет. Ток ограничен только r, всё тепло внутри батареи: она может взорваться.
+Опору зовні немає. Струм обмежений тільки r, усе тепло всередині батареї: вона може вибухнути.
+There is no resistance outside. Only r limits the current, all the heat is inside the battery: it may explode.
+Außen gibt es keinen Widerstand. Nur r begrenzt den Strom, die ganze Wärme ist in der Batterie: Sie kann explodieren.
+
+ЭДС
+ЕРС
+EMF
+EMK
+
+Внутреннее r
+Внутрішній r
+Internal r
+Innerer r
+
+Внешнее R
+Зовнішній R
+External R
+Äußerer R
+
+батарея {0} В
+батарея {0} В
+battery {0} V
+Batterie {0} V
+
+R = {0} Ом
+R = {0} Ом
+R = {0} Ω
+R = {0} Ω
+
+замкнуто накоротко
+замкнено накоротко
+shorted
+kurzgeschlossen
+
+R, Ом
+R, Ом
+R, Ω
+R, Ω
+
+полезная P, Вт
+корисна P, Вт
+useful P, W
+nutzbare P, W
+
+Напряжение снаружи
+Напруга зовні
+Voltage outside
+Spannung außen
+
+Полезная мощность
+Корисна потужність
+Useful power
+Nutzleistung
+
+КПД
+ККД
+Efficiency
+Wirkungsgrad

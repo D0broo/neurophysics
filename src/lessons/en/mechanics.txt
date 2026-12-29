@@ -1,0 +1,2315 @@
+# kinematics/1 Distance and displacement
+< Mechanical motion is a change of the position of a body relative to other bodies. To describe it, we choose a reference body, a coordinate system and a clock: together they make a frame of reference.
+The trajectory is the line along which a body moves. The distance $s$ is the length of this line. It only grows and is never negative.
+The displacement $\vec{r}$ is a vector that joins the initial position of the body to the final one. It does not matter which way the body went.
+$ |\vec{r}| = \sqrt{\Delta x^2 + \Delta y^2} | $\Delta x$ and $\Delta y$ are changes of the coordinates, m
+The distance equals the magnitude of the displacement only when the body moves along a straight line and does not turn back. In all other cases the distance is greater.
+* Point mass
+If the size of a body does not matter in a problem, it is replaced by a point. A train on its way between cities is a point, but a train on a bridge 200 m long is not.
+* Projections of a vector
+It is convenient to replace a vector by two numbers, its projections on the axes. A projection equals the difference between the coordinates of the end and the beginning and can be negative.
+$ S_x = x - x_0, \qquad S_y = y - y_0 | projections of the displacement, m
+The magnitude of a vector is found from its projections by the Pythagorean theorem: the projections are the legs, the vector itself is the hypotenuse.
+* Relativity of motion
+The trajectory, distance and displacement depend on the frame of reference. For a cyclist a point on the rim of the wheel moves in a circle, and for a pedestrian on the road it moves along a curve made of arches, a cycloid.
+* The main task of mechanics
+Mechanics answers the question: where will the body be at any moment. Kinematics is its first part. It describes motion and does not look for its causes, dynamics deals with the causes.
+A frame of reference has three parts: a reference body, a coordinate system and a clock. Without any one of them motion cannot be described.
+* Two simplest motions
+In translational motion all points of a body move in the same way: any straight line in the body stays parallel to itself. Then it is enough to describe one point.
+In rotational motion the points move in circles, and the centres of these circles lie on one straight line, the axis of rotation. A rolling wheel does both at once.
+* How many numbers are needed
+On a line the position is given by one number, on a surface by two, in space by three. A square of a chessboard is an example of two coordinates: a letter and a digit.
+* Operations with vectors
+Vectors are added by the triangle rule: the beginning of the second is placed at the end of the first. By the parallelogram rule both vectors start from one point, and the sum is its diagonal.
+To subtract a vector means to add the opposite one. Multiplication by a number changes the length, and a negative number changes the direction too.
+$ \vec{c} = \vec{a} + \vec{b} \;\Rightarrow\; c_x = a_x + b_x | addition of vectors is replaced by addition of projections
+A vector is projected into a number with a sign: along the axis the projection is positive, against the axis it is negative, across the axis it is zero.
+! After a full circle the distance equals the circumference, and the displacement equals zero.
+@ 30, 43, 68 | 1
+& Projections of a vector
+| S_x = x - x_0 | coordinate of the end minus coordinate of the beginning
+| a_x = a \cos \alpha | $\alpha$ is the angle between the vector and the axis
+| \vec{a} \uparrow\uparrow Ox: \quad a_x = a | the vector points along the axis
+| \vec{a} \uparrow\downarrow Ox: \quad a_x = -a | the vector points against the axis
+& Addition and subtraction
+| c_x = a_x + b_x | if $\vec{c} = \vec{a} + \vec{b}$
+| d_x = a_x - b_x | if $\vec{d} = \vec{a} - \vec{b}$
+& Distance and displacement
+| |\vec{S}| = \sqrt{S_x^2 + S_y^2} | magnitude of the displacement in a plane
+| |\vec{S}| \le s | equality only on a straight line without turning back
+~ Why is the projection of a sum equal to the sum of projections?
+: Place the vector $\vec{b}$ at the end of the vector $\vec{a}$. The end of the first and the beginning of the second are one point with the coordinate $x_1$.
+: Let the sum go from $x_0$ to $x_2$. Then $x_2 - x_0 = (x_2 - x_1) + (x_1 - x_0)$.
+: In the brackets are the projections $b_x$ and $a_x$, so $c_x = a_x + b_x$. There is no need to draw the vectors for the calculation any more.
+~ When can a body be treated as a point?
+: Look not at the size of the body but at the question of the problem. The Earth is a point when its path around the Sun is calculated.
+: The same Earth is not a point when we find out why day and night change.
+? A hiker walked 3 km east and then 4 km north. Find the magnitude of the displacement and compare it with the distance.
+= 5 km
+> The distance is the sum of the lengths of the parts: $s = 3 + 4 = 7\ \text{km}$.
+> The parts are perpendicular, so the displacement is the hypotenuse of a triangle.
+> $|\vec{r}| = \sqrt{3^2 + 4^2} = 5\ \text{km}$
+? A ball fell from a height of 3 m, bounced and was caught at a height of 1 m. Find the distance covered by the ball.
+= 4 m
+> The ball moved 3 m down and 1 m more up.
+> $s = 3 + 1 = 4\ \text{m}$
+? Find the magnitude of the displacement of the same ball: it fell from a height of 3 m, bounced and was caught at a height of 1 m.
+= 2 m
+> Only the beginning and the end matter: $|\vec{r}| = 3 - 1 = 2\ \text{m}$.
+? A swimmer swam a pool 50 m long there and back. What is the swimmer’s displacement?
++ 0 m
+- 50 m
+- 100 m
+> The swimmer returned to the starting point, so the displacement is zero. The distance is 100 m.
+? A body moved from the point with coordinates (2; 1) m to the point (8; 9) m. Find the magnitude of the displacement.
+= 10 m
+> Projections: $S_x = 8 - 2 = 6\ \text{m}$, $S_y = 9 - 1 = 8\ \text{m}$.
+> $S = \sqrt{6^2 + 8^2} = 10\ \text{m}$
+? A point covered half of a circle with a radius of 2 m. By how many metres is the distance greater than the magnitude of the displacement? Round to hundredths.
+= 2.28 m
+> The distance is half of the circle: $s = 3.14 \cdot 2 = 6.28\ \text{m}$. The displacement is the diameter: $2 \cdot 2 = 4\ \text{m}$.
+> $6.28 - 4 = 2.28\ \text{m}$
+
+# kinematics/2 Uniform motion
+In uniform linear motion a body covers equal distances in any equal intervals of time. Its velocity does not change either in magnitude or in direction.
+$ v = \frac{s}{t} | $v$ is the speed, m/s; $s$ is the distance, m; $t$ is the time, s
+The coordinate of the body changes linearly, so the graph $x(t)$ is a straight line. The steeper it is, the greater the speed.
+$ x = x_0 + v_x t | $x_0$ is the initial coordinate, m; $v_x$ is the projection of the velocity, m/s
+If the speed is different on different parts, we find the average one: the whole distance is divided by the whole time.
+$ v_{\text{av}} = \frac{s_1 + s_2}{t_1 + t_2} | average speed, m/s
+* Graphs
+The graph of velocity is a horizontal line. The area under it is numerically equal to the displacement: the height of the rectangle is the velocity, the base is the time.
+If $x(t)$ of two bodies is drawn on the same axes, the crossing point shows where and when they meet.
+* Meeting of two bodies
+At the moment of meeting the coordinates are equal: $x_1 = x_2$. For bodies that move towards each other this gives a simple formula.
+$ t = \frac{L}{v_1 + v_2} | time until the meeting; $L$ is the initial distance, m
+* Addition of velocities
+A boat is carried by the current, and its velocity relative to the bank is the sum of two vectors: the velocity of the boat in the water and the velocity of the water itself.
+$ \vec{v} = \vec{v}_1 + \vec{v}_2 | $v_1$ is the velocity in the moving frame, $v_2$ is the velocity of the frame itself
+Along the current the speeds are added, against it they are subtracted, across it we find the hypotenuse.
+* Two average velocities
+The average speed is the distance divided by the time. The average velocity is a vector: the displacement divided by the time. After a lap around a stadium the second is zero, but the first is not.
+* A model, not an exact copy
+There is no strictly uniform motion in nature: something always acts on bodies. A physicist takes a simple model and remembers where it works. It can describe a train on a level stretch, but not its braking.
+Velocity is a vector: the displacement divided by the time. Both the magnitude and the direction are constant, so the motion is uniform and linear at once.
+* What graphs show
+A downward slope of the graph $x(t)$ means motion against the axis, and a horizontal line means rest. The graph $x(t)$ tells more than the graph of velocity: it shows both the initial position and the velocity.
+* Relative velocity
+Motion observed from the road is called absolute, and motion relative to a car going the same way is called relative. To find the second velocity, subtract the velocity of the car from the first one.
+$ \vec{v}_{\text{rel}} = \vec{v} - \vec{v}_{\text{fr}} | $v_{\text{fr}}$ is the velocity of the moving frame
+A car goes at 90 km/h, a truck goes the same way at 60 km/h. From the truck the car seems to move away at 30 km/h. On opposite courses the same vehicles approach each other at 150 km/h.
+An average speed always belongs to its own part of the route. A part in the city says nothing about the whole route.
+! The average speed is not the arithmetic mean of the speeds. To convert km/h to m/s, divide the number by 3.6.
+@ 51, 63, 68 | 1
+& Uniform motion
+| v_x = \frac{x - x_0}{t} | projection of the velocity; the sign shows the direction
+| S_x = v_x t | projection of the displacement
+| x = x_0 + v_x t | equation of motion
+& Average speed
+| v_{\text{av}} = \frac{s}{t} | speed: the whole distance over the whole time
+| \vec{v}_{\text{av}} = \frac{\vec{S}}{t} | vector: displacement over time
+| v_{\text{av}} = \frac{v_1 + v_2}{2} | two parts that took equal times
+| v_{\text{av}} = \frac{2 v_1 v_2}{v_1 + v_2} | two equal halves of the distance
+& Relativity
+| \vec{v} = \vec{v}_{\text{rel}} + \vec{v}_{\text{fr}} | law of addition of velocities
+| v_{\text{app}} = v_1 + v_2 | the bodies move towards each other
+| v_{\text{app}} = v_1 - v_2 | the first body catches up with the second
+~ Where does the formula for two halves of a distance come from?
+: Let the whole length be $2s$. The time on the first half is $\frac{s}{v_1}$, on the second $\frac{s}{v_2}$.
+: Total time: $\frac{s}{v_1} + \frac{s}{v_2} = \frac{s (v_1 + v_2)}{v_1 v_2}$.
+: Divide the distance by the time, $s$ cancels: $v_{\text{av}} = \frac{2 v_1 v_2}{v_1 + v_2}$. The average is always closer to the lower speed, because the body spends more time on the slow part.
+~ Why is the area under the velocity graph the distance?
+: The height of the rectangle is the velocity, the width is the time. Their product $vt$ is the distance.
+: We say “numerically equal” because a real area is measured in square metres, and here we get just metres.
+? A train moves at 72 km/h. What distance will it cover in 30 s?
+= 600 m
+> Convert the speed: $v = \frac{72}{3.6} = 20\ \text{m}/\text{s}$.
+> $s = vt = 20 \cdot 30 = 600\ \text{m}$
+? A cyclist rode 1.5 km in 5 minutes. Find the speed.
+= 5 m/s
+> Convert everything to SI: 1500 m and 300 s.
+> $v = \frac{s}{t} = \frac{1500}{300} = 5\ \text{m}/\text{s}$
+? A car drove the first 60 km at 60 km/h and the next 60 km at 30 km/h. Find the average speed.
+= 40 km/h
+> Time on the parts: $t_1 = \frac{60}{60} = 1\ \text{h}$ and $t_2 = \frac{60}{30} = 2\ \text{h}$.
+> $v_{\text{av}} = \frac{60 + 60}{1 + 2} = 40\ \text{km}/\text{h}$
+? The coordinate of a body changes by the law $x = 10 - 2t$. Where and how fast does it move?
++ Against the axis $x$, 2 m/s
+- Along the axis $x$, 2 m/s
+- Against the axis $x$, 10 m/s
+> The number before $t$ is the projection of the velocity: $v_x = -2\ \text{m}/\text{s}$. The minus shows that the body moves against the axis.
+? A boat crosses a river at 4 m/s relative to the water. The speed of the current is 3 m/s. How fast does the boat move relative to the bank?
+= 5 m/s
+> The velocities are perpendicular, so we add them as legs.
+> $v = \sqrt{4^2 + 3^2} = 5\ \text{m}/\text{s}$
+? Two cyclists set out towards each other from two villages 36 km apart at 10 and 14 km/h. In how many hours will they meet?
+= 1.5 h
+> $t = \frac{L}{v_1 + v_2} = \frac{36}{10 + 14} = 1.5\ \text{h}$
+
+# kinematics/3 Uniformly accelerated motion
+Acceleration shows how much the velocity changes in every second. In uniformly accelerated motion it is constant.
+$ a = \frac{v - v_0}{t} | $a$ is the acceleration, m/s²; $v_0$ and $v$ are the initial and final velocities, m/s
+$ s = v_0 t + \frac{a t^2}{2} | distance while speeding up without turning back, m
+If the time is unknown, a formula that links the velocities and the distance helps.
+$ v^2 - v_0^2 = 2as | convenient when the problem has no time
+When a body brakes, the acceleration points against the velocity and enters the formulas with a minus.
+* Instantaneous velocity
+The velocity at a given instant is the average velocity on a very small part around the point. The shorter the part, the more precise the answer. This is what a speedometer shows.
+* Where the distance formula comes from
+The velocity graph at constant acceleration is an inclined line, and the displacement is the area under it. It is a trapezium with the sides $v_0$ and $v$ and the height $t$.
+$ s = \frac{v_0 + v}{2} t | distance through the average velocity, m
+Substitute $v = v_0 + at$ here and you get $v_0 t + \frac{at^2}{2}$. If you express the time $t = \frac{v - v_0}{a}$ instead, you get the formula without time.
+* The law of odd numbers
+When a body starts from rest, the distances in the first, second and third second are in the ratio 1 : 3 : 5. The reason is the square of time: the full distances are in the ratio 1 : 4 : 9, and their differences give odd numbers.
+* Turning point
+If the acceleration points against the velocity, the body stops and goes back. Then the distance is counted in parts: before the stop and after it.
+$ t = \frac{v_0}{a} | time until the stop, s
+* Acceleration is a vector too
+In equal intervals of time the velocity changes by the same vector. If the projections of acceleration and velocity have the same sign, the body speeds up, if they differ, it slows down.
+$ \vec{a} = \frac{\vec{v} - \vec{v}_0}{\Delta t} | acceleration is the change of velocity divided by time
+An acceleration of 2 m/s² means that the speed grows by 2 m/s every second.
+* Graphs
+The graph $v_x(t)$ is a straight line: the steeper it is, the greater the acceleration. Where the line crosses the time axis, the body stops and turns back.
+The graph of the coordinate is a parabola. With positive acceleration its branches look up, with negative acceleration they look down.
+* How to catch the instantaneous velocity
+Take a part of the trajectory and make it smaller step by step. The average velocity first changes noticeably, then almost stops changing. The value it comes to is called the instantaneous velocity.
+Any instrument lags a little: it needs time to measure. If this time is short, the reading can be considered instantaneous.
+* Which formula to choose
+See which quantity is missing in the problem. No time – take the formula with the squares of velocities. No acceleration – take the average velocity. No final velocity – take the formula with $\frac{at^2}{2}$.
+! The distance from rest grows as the square of time: in twice the time the body covers four times more.
+@ 76, 89 | 2
+& Velocity
+| v_x = v_{0x} + a_x t | law of the change of velocity
+| v_{\text{av}} = \frac{v_0 + v}{2} | only at constant acceleration
+& Displacement
+| S_x = v_{0x} t + \frac{a_x t^2}{2} | the final velocity is not given
+| S_x = \frac{v_{0x} + v_x}{2} t | the acceleration is not given
+| S_x = \frac{v_x^2 - v_{0x}^2}{2a_x} | the time is not given
+| x = x_0 + v_{0x} t + \frac{a_x t^2}{2} | equation of motion
+& Special cases
+| s = \frac{v_0^2}{2a} | braking distance to a stop
+| s_1 : s_2 : s_3 = 1 : 3 : 5 | distances in equal seconds when starting from rest
+~ How to get the formula without time?
+: From the law of velocity $t = \frac{v - v_0}{a}$. Substitute this into $s = \frac{v + v_0}{2} t$.
+: We get $s = \frac{(v + v_0)(v - v_0)}{2a}$. The numerator is a difference of squares: $s = \frac{v^2 - v_0^2}{2a}$.
+~ Why is the braking distance four times longer at double speed?
+: At the stop $v = 0$, so $s = \frac{v_0^2}{2a}$. The speed is squared.
+: From 50 km/h and from 100 km/h a car brakes with the same acceleration, but in the second case it needs 4 times more space.
+? A car starts from rest with an acceleration of 2 m/s². What distance will it cover in 5 s?
+= 25 m
+> The car starts from rest, so $v_0 = 0$.
+> $s = \frac{at^2}{2} = \frac{2 \cdot 5^2}{2} = 25\ \text{m}$
+? In 4 s the speed of a motorcycle rose from 5 to 17 m/s. Find the acceleration.
+= 3 m/s²
+> $a = \frac{v - v_0}{t} = \frac{17 - 5}{4} = 3\ \text{m}/\text{s}^2$
+? A car moves at 20 m/s and brakes with an acceleration of 5 m/s². What distance will it cover before it stops?
+= 40 m
+> The time is unknown, and the final velocity is zero.
+> $s = \frac{v_0^2}{2a} = \frac{20^2}{2 \cdot 5} = 40\ \text{m}$
+? How many times longer will the braking distance be if the speed is doubled?
++ 4 times
+- 2 times
+- 8 times
+> In the formula $s = \frac{v_0^2}{2a}$ the speed is squared, so the distance will grow $2^2 = 4$ times.
+? The coordinate of a body changes by the law $x = 5 + 3t + 2t^2$ (in SI). Find the acceleration.
+= 4 m/s²
+> Compare with $x = x_0 + v_0 t + \frac{at^2}{2}$: before $t^2$ stands half of the acceleration.
+> $a = 2 \cdot 2 = 4\ \text{m}/\text{s}^2$
+? A body moves with an initial speed of 10 m/s and an acceleration of 2 m/s² against the velocity. What distance will it cover in 8 s?
+= 34 m
+> Before the stop $\frac{10}{2} = 5\ \text{s}$ and the distance $\frac{10^2}{2 \cdot 2} = 25\ \text{m}$.
+> The body moves back for 3 s more: $\frac{2 \cdot 3^2}{2} = 9\ \text{m}$.
+> $s = 25 + 9 = 34\ \text{m}$
+
+# kinematics/4 Free fall
+Free fall is motion under gravity alone. Without air all bodies fall with the same acceleration $g \approx 9.8\ \text{m}/\text{s}^2$, no matter how heavy they are.
+$ v = gt | speed of a body released without a push, m/s
+$ h = \frac{gt^2}{2} | height that a body falls from rest in the time $t$, m
+A body thrown upwards slows down with the same acceleration $g$. At the top its velocity is zero for an instant, but the acceleration remains.
+$ h_{max} = \frac{v_0^2}{2g} | greatest height, m
+* Why everything falls in the same way
+A heavy body is attracted more strongly, but it is also harder to speed up. The force is as many times greater as the mass, so the acceleration is the same.
+* Throwing upwards
+Point the axis upwards, then the acceleration enters with a minus sign.
+$ y = y_0 + v_0 t - \frac{gt^2}{2} | height at any moment, m
+$ t = \frac{v_0}{g} | time of rise to the top, s
+* Symmetry of the flight
+The rise and the fall last equally long. At the same height the speeds up and down are equal. So the ball returns to the hand with the same speed with which it was thrown.
+* Arguing with Aristotle
+For many centuries people believed that heavy things fall faster. Galileo objected with reasoning. Tie a light stone to a heavy one. The light one must slow down the heavy one, so together they fall more slowly. But together they are even heavier, so they must fall faster. The contradiction disappears only if all bodies fall in the same way.
+A feather lags behind a coin because of the air. In a tube with the air pumped out they fall together.
+* Where $g$ is greater
+At the pole the acceleration is 9.83 m/s², at the equator 9.78 m/s². There are two reasons: the Earth rotates and is slightly flattened. $g$ also decreases with height. On the Moon it is 6 times smaller than on the Earth.
+* How to solve problems
+Choose the axis and the origin, write the initial velocity and the acceleration with their signs. For a throw upwards the time to the top is found from the condition $v = 0$, and the time to the ground from the condition $y = 0$.
+The average velocity of a body that returned to the point of the throw is zero, because the displacement is zero. The average speed is not zero.
+! At the top of the flight the acceleration is not zero: it is still $g$ and points down.
+@ 96 | 2
+& Falling from rest
+| v = gt | velocity after the time $t$
+| h = \frac{gt^2}{2} | height covered
+| t = \sqrt{\frac{2h}{g}} | time of falling from the height $h$
+| v = \sqrt{2gh} | speed at the ground
+& Throwing upwards
+| v_y = v_0 - gt | the axis points up
+| y = y_0 + v_0 t - \frac{gt^2}{2} | height above the origin
+| h_{max} = \frac{v_0^2}{2g} | greatest height
+| t_{\text{fl}} = \frac{2v_0}{g} | the whole flight back to the same height
+~ An arrow came back after 6 s. How to find its speed and height?
+: The rise took half of the time, 3 s. At the top $0 = v_0 - gt$, so $v_0 = 10 \cdot 3 = 30\ \text{m}/\text{s}$.
+: Height $h = \frac{v_0^2}{2g} = \frac{30^2}{2 \cdot 10} = 45\ \text{m}$.
+~ Why is the acceleration not zero at the top?
+: Acceleration shows how the velocity changes, not what it is. An instant before the top the velocity pointed up, an instant after it points down.
+: So it changes at the very top as well. If the acceleration vanished there, the body would hang in the air.
+? A stone fell from a cliff and flew for 3 s. Find the height of the cliff. Take $g = 10\ \text{m}/\text{s}^2$.
+= 45 m
+> The stone fell from rest.
+> $h = \frac{gt^2}{2} = \frac{10 \cdot 3^2}{2} = 45\ \text{m}$
+? A ball was thrown upwards at 20 m/s. How high will it rise? Take $g = 10\ \text{m}/\text{s}^2$.
+= 20 m
+> $h = \frac{v_0^2}{2g} = \frac{20^2}{2 \cdot 10} = 20\ \text{m}$
+? An icicle broke off a roof at a height of 20 m. In how many seconds will it land? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 s
+> Express the time from the formula of height.
+> $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \cdot 20}{10}} = 2\ \text{s}$
+? The air was pumped out of a tube, and a feather and a pellet were released in it. Which will land first?
++ They will land together
+- The pellet
+- The feather
+> Without air the acceleration of all bodies is the same, so the time of falling is the same too.
+? A stone was thrown upwards at 20 m/s from a balcony 25 m high. In how many seconds will it hit the ground? Take $g = 10\ \text{m}/\text{s}^2$.
+= 5 s
+> At the ground $y = 0$: $25 + 20t - 5t^2 = 0$, that is $t^2 - 4t - 5 = 0$.
+> The positive root fits: $t = \frac{4 + \sqrt{16 + 20}}{2} = 5\ \text{s}$.
+? A stone falls without an initial speed. What distance will it cover in the third second? Take $g = 10\ \text{m}/\text{s}^2$.
+= 25 m
+> In 3 s: $\frac{10 \cdot 3^2}{2} = 45\ \text{m}$, in 2 s: $\frac{10 \cdot 2^2}{2} = 20\ \text{m}$.
+> In the third second: $45 - 20 = 25\ \text{m}$.
+
+# kinematics/5 Projectile motion
+A thrown body takes part in two motions at once. Horizontally nothing acts on it, and it flies uniformly. Vertically it moves with the acceleration $g$ down. The trajectory is a parabola.
+$ x = v_0 \cos \alpha \cdot t | $\alpha$ is the angle of the throw; $v_0$ is the initial speed, m/s
+$ y = v_0 \sin \alpha \cdot t - \frac{gt^2}{2} | height at the same moment, m
+* Time, height and range
+At the top the vertical velocity is zero. This gives the time of rise, and the whole flight lasts twice as long.
+$ t = \frac{2 v_0 \sin \alpha}{g} | time of flight to the same level, s
+$ h = \frac{v_0^2 \sin^2 \alpha}{2g} | greatest height, m
+The range is the horizontal velocity multiplied by the time of flight.
+$ L = \frac{v_0^2 \sin 2\alpha}{g} | range, m
+The sine is never greater than one, so a body flies farthest at an angle of 45°. The angles 30° and 60° give the same range.
+* Horizontal throw
+If a body is thrown horizontally, the time of falling is the same as for a body that was just released. The horizontal velocity does not affect it.
+$ L = v_0 \sqrt{\frac{2h}{g}} | range of a throw from the height $h$, m
+* Velocity in flight
+The velocity points along the tangent to the parabola. Its horizontal part is constant, the vertical part changes.
+$ v = \sqrt{v_x^2 + v_y^2} | magnitude of the velocity, m/s
+* Principle of independence of motions
+The vertical and horizontal motions do not disturb each other. If you ride under a flying ball with the same horizontal velocity, it seems that the ball just rises and falls along a straight line.
+So the problem is split into two simple ones: the horizontal motion is uniform, the vertical motion is uniformly accelerated. They are linked by the common time.
+* What depends on what
+The time of flight grows with the speed of the throw, and the height and range grow as its square. The height is greatest for a throw straight up, at 90°.
+Air shortens the flight, and the trajectory is no longer a parabola: the descent is steeper than the rise. A shot is put at slightly less than 45°, because the athlete’s hand is above the ground.
+* Equation of the trajectory
+If you express the time from the horizontal motion and substitute it into the vertical one, a relation between $y$ and $x$ remains. It contains $x^2$, and this is a parabola.
+$ y = x \, \mathrm{tg}\,\alpha - \frac{g x^2}{2 v_0^2 \cos^2 \alpha} | height above the point of the throw at the distance $x$, m
+! At the top the velocity is not zero: the whole horizontal part $v_0 \cos \alpha$ remains there.
+@ 104 | 3
+& Projections of the velocity
+| v_x = v_0 \cos \alpha | does not change during the whole flight
+| v_y = v_0 \sin \alpha - gt | is zero at the top
+| \mathrm{tg}\,\beta = \frac{v_y}{v_x} | $\beta$ is the angle between the velocity and the horizon
+& Flight to the same level
+| t = \frac{2v_0 \sin \alpha}{g} | time of flight
+| h = \frac{v_0^2 \sin^2 \alpha}{2g} | greatest height
+| L = \frac{v_0^2 \sin 2\alpha}{g} | range, greatest at 45°
+& Horizontal throw
+| t = \sqrt{\frac{2h}{g}} | the time of falling does not depend on the speed of the throw
+| L = v_0 t | range
+| v = \sqrt{v_0^2 + 2gh} | speed at the ground
+~ How to derive the range formula?
+: The height is zero again when $v_0 \sin \alpha \cdot t = \frac{gt^2}{2}$. Hence $t = \frac{2v_0 \sin \alpha}{g}$.
+: In this time the body covered $L = v_0 \cos \alpha \cdot t = \frac{v_0^2 \cdot 2\sin \alpha \cos \alpha}{g}$ horizontally.
+: By the double angle formula $2\sin \alpha \cos \alpha = \sin 2\alpha$, and we get $L = \frac{v_0^2 \sin 2\alpha}{g}$.
+~ Why do the angles 30° and 60° give the same range?
+: For them $2\alpha$ is 60° and 120°, and the sines of these angles are equal.
+: At 60° the body flies longer but moves more slowly horizontally. The two effects balance each other exactly.
+? A ball is thrown at 20 m/s at an angle of 30° to the horizon. How long will it be in flight? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 s
+> Initial vertical velocity: $20 \cdot 0.5 = 10\ \text{m}/\text{s}$.
+> The rise lasts $\frac{10}{10} = 1\ \text{s}$, the fall just as long.
+> $t = 2 \cdot 1 = 2\ \text{s}$
+? A small ball rolled off a table 0.8 m high at 3 m/s. How far from the table will it land? Take $g = 10\ \text{m}/\text{s}^2$.
+= 1.2 m
+> Time of falling: $t = \sqrt{\frac{2 \cdot 0.8}{10}} = 0.4\ \text{s}$.
+> $L = 3 \cdot 0.4 = 1.2\ \text{m}$
+? Find the greatest range of a ball thrown at 15 m/s. Take $g = 10\ \text{m}/\text{s}^2$.
+= 22.5 m
+> The ball flies farthest at an angle of 45°, then $\sin 2\alpha = 1$.
+> $L = \frac{15^2}{10} = 22.5\ \text{m}$
+? Between two hits a volleyball was in the air for 2 s. How high above the players’ hands did it rise? Take $g = 10\ \text{m}/\text{s}^2$.
+= 5 m
+> The ball flew down for half of the time, 1 s.
+> $h = \frac{10 \cdot 1^2}{2} = 5\ \text{m}$
+? A stone is thrown horizontally at 6 m/s. What will its speed be after 0.8 s? Take $g = 10\ \text{m}/\text{s}^2$.
+= 10 m/s
+> Vertical velocity: $v_y = 10 \cdot 0.8 = 8\ \text{m}/\text{s}$.
+> $v = \sqrt{6^2 + 8^2} = 10\ \text{m}/\text{s}$
+? From the same height one ball is released and another is thrown horizontally at the same time. Which lands first?
++ They will land together
+- The released one
+- The thrown one
+> Vertically both balls move in the same way, and the horizontal velocity does not change the time of falling.
+
+# kinematics/6 Circular motion
+In uniform circular motion the magnitude of the velocity is constant, but its direction changes all the time. The velocity points along the tangent.
+The period $T$ is the time of one revolution. The frequency $\nu$ is the number of revolutions per second.
+$ \nu = \frac{1}{T} | $\nu$ is the frequency, Hz; $T$ is the period, s
+$ v = \frac{2 \pi R}{T} | linear speed, m/s; $R$ is the radius, m
+Since the velocity changes direction, there is an acceleration. It points to the centre of the circle.
+$ a = \frac{v^2}{R} | centripetal acceleration, m/s²
+* Angular velocity
+In equal times the radius turns through equal angles. The angle is measured in radians: a full revolution is $2\pi$.
+$ \omega = \frac{2\pi}{T} = 2\pi\nu | $\omega$ is the angular velocity, rad/s
+$ v = \omega R | relation between linear and angular velocity
+* Where the acceleration comes from
+In a short time the velocity hardly changes its magnitude, but it turns. The change of velocity points to the inside of the turn, to the centre. Its magnitude equals $v$ multiplied by the angle of the turn, so the acceleration is $v\omega$, that is $\frac{v^2}{R}$.
+$ a = \omega^2 R | the same acceleration through the angular velocity, m/s²
+* A rolling wheel
+The point of the wheel that touches the road is at rest for an instant. The centre moves with the speed of the car, and the top point moves twice as fast.
+* Any turn is an acceleration
+Velocity is a vector. Even if the speedometer shows the same number, on a turn the vector changes direction, so there is an acceleration.
+Any curve can be divided into small arcs of circles. The radius of such an arc is called the radius of curvature: on a sharp turn it is small and the acceleration is large, on a gentle turn it is the other way round.
+* Radian
+An angle is measured by the ratio of the arc to the radius. If the arc equals the radius, the angle is one radian, about 57°. People chose the degree themselves, but the radian follows from the circle itself.
+$ \varphi = \frac{l}{R}, \qquad 360° = 2\pi \text{rad} | $l$ is the length of the arc, m
+* Rotation of a rigid body
+The points of a wheel have different speeds, and it is inconvenient to describe each of them. But the angle of rotation is common, so rotation is described by the angular velocity.
+The acceleration is greatest at the rim. That is why fast grinding wheels are covered with a guard: a cracked wheel flies apart along the tangent.
+! The angular velocity is the same for all points of a wheel, and the linear speed is greater the farther the point is from the axis.
+@ 114 | 4
+& Rotation
+| \omega = \frac{\Delta \varphi}{\Delta t} | angular velocity, rad/s
+| T = \frac{t}{N} | period; $N$ is the number of revolutions in the time $t$
+| \nu = \frac{1}{T} | frequency, rev/s
+| \omega = 2\pi \nu | angular velocity through the frequency
+& Linear speed
+| v = \omega R | the farther from the axis, the faster
+| v = \frac{2\pi R}{T} | circumference per period
+& Centripetal acceleration
+| a = \frac{v^2}{R} | if the linear speed is known
+| a = \omega^2 R | if the angular velocity is known
+| a = \frac{4\pi^2 R}{T^2} | if the period is known
+~ Does the acceleration grow or fall with the radius?
+: Both formulas are right: $a = \frac{v^2}{R}$ and $a = \omega^2 R$. The answer depends on what is the same.
+: The points of one wheel share the angular velocity, so the farther point accelerates more.
+: Of two cars with the same linear speed, the one on the sharper turn accelerates more.
+~ How to prove that a = v²/R?
+: Turn the radius through a small angle. The velocity turns through the same angle, because it is perpendicular to the radius.
+: The triangle of two radii is similar to the triangle of two velocities: $\frac{\Delta v}{v} = \frac{\Delta l}{R}$, where $\Delta l = v \Delta t$.
+: Hence $\Delta v = \frac{v^2 \Delta t}{R}$. Divide by the time and get $a = \frac{v^2}{R}$.
+? A car takes a turn with a radius of 50 m at 10 m/s. Find the centripetal acceleration.
+= 2 m/s²
+> $a = \frac{v^2}{R} = \frac{10^2}{50} = 2\ \text{m}/\text{s}^2$
+? A wheel makes 20 revolutions in 5 s. Find the period.
+= 0.25 s
+> The period is the time of one revolution: $T = \frac{5}{20} = 0.25\ \text{s}$.
+? A merry-go-round with a radius of 5 m makes a revolution in 10 s. How fast does its edge move? Round to hundredths.
+= 3.14 m/s
+> $v = \frac{2 \pi R}{T} = \frac{2 \cdot 3.14 \cdot 5}{10} = 3.14\ \text{m}/\text{s}$
+? The speed of a car on a turn increased 3 times. How did the centripetal acceleration change?
++ Increased 9 times
+- Increased 3 times
+- Did not change
+> The speed is squared: $3^2 = 9$.
+? A disc rotates with an angular velocity of 5 rad/s. Find the acceleration of a point 0.4 m from the axis.
+= 10 m/s²
+> $a = \omega^2 R = 5^2 \cdot 0.4 = 10\ \text{m}/\text{s}^2$
+? A car moves at 15 m/s. How fast does the top point of its wheel move relative to the road?
+= 30 m/s
+> The top point moves with the car and also rotates forward with the same speed: $15 + 15 = 30\ \text{m}/\text{s}$.
+
+# dynamics/1 Newton’s first law
+< mechanics/kinematics/2
+A body is at rest or moves uniformly in a straight line if no other bodies act on it or their actions are balanced.
+$ \sum \vec{F} = 0 \;\Rightarrow\; \vec{v} = const | the sum of all forces is zero, the velocity does not change
+The property of a body to keep its velocity is called inertia. That is why passengers lean forward when a bus brakes sharply.
+Frames of reference in which this law holds are called inertial. For school problems the Earth is an inertial frame.
+* How the law was found
+Galileo rolled balls along smoother and smoother boards and noticed: the less the friction, the farther the ball rolls. So it is stopped not by a “habit of rest” but by the force of friction.
+* Inertial frames
+A frame of reference that moves uniformly in a straight line relative to the Earth is also inertial. But in a braking bus a ball on the floor rolls forward by itself: such a frame is non-inertial.
+* Principle of relativity
+In all inertial frames mechanical phenomena go in the same way. In a train without windows that runs smoothly, no experiment can show whether it moves or stands.
+* Galileo’s thought experiment
+A ball rolls down a slope and rises up another one to almost the same height. Make the second slope gentler, and the ball rolls farther. If it is laid horizontally, the ball has nowhere to stop and will roll forever.
+Such a plane without friction cannot be built, so the experiment is done in the mind. It was one of the first thought experiments in science.
+* The law is about frames of reference
+The strict wording: there exist frames of reference in which a body is at rest or moves uniformly in a straight line if the actions of other bodies are balanced. They are called inertial.
+The Earth rotates, so it is inertial only approximately. A frame tied to the Sun and distant stars is more accurate.
+* Check yourself
+A book lies on a table: gravity and the support are balanced. A parachutist descends at a constant speed: gravity is balanced by air resistance. For the law these are the same case.
+! No force is needed for motion with a constant velocity. A force is needed to change the velocity.
+@ 130 | 5
+& What follows from the law
+| \sum \vec{F} = 0 \;\Rightarrow\; \vec{a} = 0 | the forces are balanced, there is no acceleration
+| \vec{a} = 0 \;\Rightarrow\; \vec{v} = const | rest or uniform linear motion
+| \sum F_x = 0, \quad \sum F_y = 0 | the same in projections on the axes
+& Changing between frames
+| \vec{v}' = \vec{v} - \vec{v}_{\text{fr}} | the velocity in the moving frame is different
+| \vec{a}' = \vec{a} | the acceleration is the same if the frame moves uniformly
+~ Why are the laws the same in all inertial frames?
+: Move into a carriage that runs smoothly. All velocities decrease by the same amount, the velocity of the carriage.
+: The change of velocity does not depend on this, so the accelerations are the same. The forces and masses are the same too.
+: So the formula $\vec{F} = m\vec{a}$ looks the same. That is why tea is poured in a smoothly flying plane just as at home.
+~ Why is a passenger “thrown” forward when the bus brakes?
+: There is no force pushing forward. The bus slows down, and the body keeps its previous velocity by inertia.
+: To the passenger it looks like a push, because a braking bus is a non-inertial frame.
+? A parachutist descends at a constant speed. The force of gravity is 800 N. Find the air resistance.
+= 800 N
+> The speed is constant, so the forces are balanced.
+> The resistance points up and equals the force of gravity: $F = 800\ \text{N}$.
+? A boat is pulled uniformly with a force of 150 N. What is the resistance of the water?
+= 150 N
+> In uniform motion the forces are balanced, so the resistance is also 150 N.
+? A force of 30 N acts on a body to the right, 18 N to the left, and one more force acts too. The body is at rest. What is this force?
+= 12 N
+> The sum of the forces must be zero: $F = 30 - 18 = 12\ \text{N}$. The force points to the left.
+? A bus turned sharply to the right. Which way will the passengers lean?
++ To the left
+- To the right
+- They will stay in place
+> By inertia the passengers keep moving straight, and the bus goes to the right. Relative to the bus they lean to the left.
+? Three forces act on a body: 6 N to the east, 8 N to the north and a third one. The body moves uniformly. Find the third force.
+= 10 N
+> The third force balances the sum of the first two, and they are perpendicular.
+> $F = \sqrt{6^2 + 8^2} = 10\ \text{N}$
+? In a carriage that moves uniformly a passenger tossed a coin straight up. Where will it fall?
++ Back into the hand
+- Behind the passenger
+- In front of the passenger
+> The coin has the same horizontal velocity as the carriage. In an inertial frame everything happens as at rest.
+
+# dynamics/2 Newton’s second law
+The acceleration of a body is directly proportional to the sum of all forces and inversely proportional to the mass. It points the same way as the sum of the forces.
+$ \vec{a} = \frac{\vec{F}}{m} | $F$ is the resultant force, N; $m$ is the mass, kg
+Mass is a measure of inertia: the greater it is, the harder it is to change the velocity of a body. One newton is the force that gives a body of 1 kg an acceleration of 1 m/s².
+How to solve problems: draw all forces, choose an axis along the acceleration, add the projections of the forces and set the sum equal to $ma$.
+* How to add forces
+The resultant is one force that gives a body the same acceleration as all the forces together. Forces are added as vectors, and in problems by their projections on the axes.
+$ ma_x = F_{1x} + F_{2x} + ... | second law in projections
+* Circular motion
+For a body to move in a circle the resultant must point to the centre. There is no special “centripetal” force: this role is played by the friction of wheels, the tension of a string or gravitation.
+$ F = \frac{mv^2}{R} | resultant in uniform circular motion, N
+* Connected bodies
+Two weights on a string over a light pulley move with the same acceleration, and the tension of the string is the same on both sides. The equation is written for each body separately, then they are added: the tension cancels.
+$ a = \frac{(m_1 - m_2) g}{m_1 + m_2} | acceleration of two weights on a pulley, m/s²
+* How to measure mass without scales
+Two bodies interact, and each gets an acceleration. However many times the experiment is repeated, the accelerations are in inverse ratio to the masses. Take one body as a standard and you find the mass of the other. This way one can weigh things even in weightlessness.
+$ m = m_{\text{st}} \frac{a_{\text{st}}}{a} | $m_{\text{st}}$ is the mass of the standard, kg
+* Experiment with carts
+The same stretched spring is hooked to one, two and three carts. The acceleration becomes two and three times smaller, but the product of mass and acceleration stays the same. It was called force.
+* Solution algorithm
+Write down the data and draw all the forces. For each body write the second law in vectors, choose the axes and go to projections. Add the constraint equations: an inextensible string gives equal accelerations, a light pulley gives equal tensions. Solve the system and check the units.
+* Weather forecast
+The atmosphere is divided in the mind into millions of cells, and the acceleration of each is calculated by the second law. There are so many cells that supercomputers do the calculation.
+! The formula needs the sum of all forces, not one of them. Do not forget friction and resistance.
+@ 130, 149 | 5, 9 и 10
+& Basics
+| \vec{F} = \vec{F}_1 + \vec{F}_2 + ... | the resultant is the vector sum of the forces
+| a_x = \frac{F_{1x} + F_{2x} + ...}{m} | second law in projections
+| 1\ \text{N} = 1\ \text{kg} \cdot \text{m}/\text{s}^2 | unit of force
+& Common cases
+| a = \frac{F - F_{\text{fr}}}{m} | a body is pulled horizontally with friction
+| T = m(g + a) | a load on a cable is lifted with acceleration
+| T = m(g - a) | a load is lowered with acceleration
+& Two weights on a pulley
+| a = g \frac{m_1 - m_2}{m_1 + m_2} | common acceleration
+| T = \frac{2 m_1 m_2}{m_1 + m_2} g | tension of the string
+~ Solve the pulley problem: weights 0.3 kg and 0.2 kg
+: For the heavy weight $m_1 g - T = m_1 a$, for the light one $T - m_2 g = m_2 a$.
+: Add them: $(m_1 - m_2) g = (m_1 + m_2) a$, hence $a = 10 \cdot \frac{0.3 - 0.2}{0.3 + 0.2} = 2\ \text{m}/\text{s}^2$.
+: The tension is $T = m_1 (g - a) = 0.3 \cdot (10 - 2) = 2.4\ \text{N}$. It is more than the weight of the light one (2 N) and less than that of the heavy one (3 N), as it should be.
+~ Why can forces not be added as numbers?
+: A force has a direction. Two forces of 10 N give 20 N only if they point the same way.
+: If they are perpendicular, the sum is $\sqrt{10^2 + 10^2} \approx 14\ \text{N}$, and if they are opposite, it is zero.
+? A pulling force of 20 N and a friction force of 8 N act on a cart of 4 kg. Find the acceleration.
+= 3 m/s²
+> Resultant: $F = 20 - 8 = 12\ \text{N}$.
+> $a = \frac{F}{m} = \frac{12}{4} = 3\ \text{m}/\text{s}^2$
+? What force gives a body of 5 kg an acceleration of 0.4 m/s²?
+= 2 N
+> $F = ma = 5 \cdot 0.4 = 2\ \text{N}$
+? A car of 1000 kg sped up from rest to 20 m/s in 10 s. Find the resultant force.
+= 2000 N
+> Acceleration: $a = \frac{20}{10} = 2\ \text{m}/\text{s}^2$.
+> $F = ma = 1000 \cdot 2 = 2000\ \text{N}$
+? The force was doubled and the mass was halved. How will the acceleration change?
++ It will increase 4 times
+- It will not change
+- It will double
+> $a = \frac{F}{m}$: doubling the force and halving the mass increase it $2 \cdot 2 = 4$ times.
+? A string with weights of 3 kg and 2 kg hangs over a light pulley. With what acceleration do they move? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 m/s²
+> $a = \frac{(m_1 - m_2)g}{m_1 + m_2} = \frac{(3 - 2) \cdot 10}{3 + 2} = 2\ \text{m}/\text{s}^2$
+? A car of 1200 kg takes a turn with a radius of 60 m at 10 m/s. What friction force keeps it on the road?
+= 2000 N
+> Only the friction of the wheels points to the centre of the turn.
+> $F = \frac{mv^2}{R} = \frac{1200 \cdot 10^2}{60} = 2000\ \text{N}$
+
+# dynamics/3 Newton’s third law
+Two bodies act on each other with forces that are equal in magnitude and opposite in direction.
+$ \vec{F}_{12} = -\vec{F}_{21} | the forces lie along one line and have the same nature
+These forces act on different bodies, so they do not balance each other. A person pushes the ground back, and the ground pushes the person forward: this is how we walk. A rocket flies in the same way: it throws gas out, and the gas pushes the rocket.
+Equal forces give different bodies different accelerations: the greater the mass, the smaller the acceleration.
+$ \frac{a_1}{a_2} = \frac{m_2}{m_1} | in an interaction the accelerations are inversely proportional to the masses
+* Where it comes from
+If two bodies collide, their accelerations are always in inverse ratio to the masses, whatever the bodies are. So the products $ma$, that is the forces, are equal in magnitude.
+* Bodies in contact
+The first block presses on the second, and the second presses on the first with the same force. To find this force, the second law is written for one block separately.
+$ N_{12} = N_{21} | forces with which the blocks press on each other, N
+* Three signs of a pair
+The forces of a pair have the same nature, act on different bodies, appear and disappear together. Check these signs if you doubt whether it is a pair.
+* A force is always an interaction
+There is no action without a response. If you can name what acts on a body, the second force of the pair is known at once: the body acts on it in return.
+The Earth attracts an apple, and the apple attracts the Earth with the same force. But the mass of the Earth is huge, and its acceleration is not noticeable.
+* Who wins the tug of war
+In a tug of war both teams pull the rope with the same force. The winner is not the one who pulls the rope harder but the one who pushes harder against the ground: the friction of the soles decides.
+* Horse and cart
+A horse pulls a cart forward, the cart pulls the horse back with the same force. They move because the ground acts on the horse too. To understand motion, look only at the forces that act on one body.
+! Gravity and the normal force are not a pair by the third law: both act on the same body.
+@ 130 | 5 и 10
+& Pair of interaction forces
+| \vec{F}_{12} = -\vec{F}_{21} | equal in magnitude, opposite in direction
+| m_1 a_1 = m_2 a_2 | the magnitudes of the products are equal
+| a_2 = a_1 \frac{m_1}{m_2} | the light body accelerates more
+& Blocks are pushed with a force F
+| a = \frac{F}{m_1 + m_2} | common acceleration on a smooth table
+| N_{12} = \frac{m_2 F}{m_1 + m_2} | force on the second block
+~ Why can the forces of a pair not be added to get zero?
+: Formally $\vec{F}_{12} + \vec{F}_{21} = 0$. But these forces act on different bodies.
+: A resultant is found only for forces on one body. So the forces of a pair do not balance each other, each speeds up its own body.
+~ How to find the force between the blocks?
+: The force $F$ speeds up both blocks: $a = \frac{F}{m_1 + m_2}$.
+: Only the first block pushes the second, so $N_{12} = m_2 a = \frac{m_2 F}{m_1 + m_2}$. It is less than $F$, because part of the effort went to speed up the first block.
+? A boy of 40 kg and a man of 80 kg on skates pushed off from each other. The boy got an acceleration of 2 m/s². What is the acceleration of the man?
+= 1 m/s²
+> The forces are equal: $F = 40 \cdot 2 = 80\ \text{N}$.
+> $a_2 = \frac{F}{m_2} = \frac{80}{80} = 1\ \text{m}/\text{s}^2$
+? An apple is attracted to the Earth with a force of 2 N. With what force is the Earth attracted to the apple?
+= 2 N
+> By the third law the forces are equal: 2 N.
+? Two people pull a rope in opposite directions, each with a force of 300 N. What will a dynamometer in the rope show?
+= 300 N
+> The dynamometer shows the tension of the rope, that is 300 N. The second person acts like a wall to which the rope is tied.
+? A truck collided with a car. On which of them did a greater force act?
++ The forces are equal
+- On the car
+- On the truck
+> The interaction forces are equal. The car suffers more because its mass is smaller and its acceleration is greater.
+? Blocks of 2 kg and 3 kg stand close together on a smooth table. The first is pushed with a force of 10 N. With what force does it press on the second?
+= 6 N
+> Common acceleration: $a = \frac{10}{2 + 3} = 2\ \text{m}/\text{s}^2$.
+> Only the first block acts on the second: $N = 3 \cdot 2 = 6\ \text{N}$.
+? A book lies on a table. Which force is the pair to the force with which the Earth attracts the book?
++ The force with which the book attracts the Earth
+- The force with which the table presses on the book
+- The force with which the book presses on the table
+> A pair always has the same nature. Attraction is answered by attraction that acts on the other body, the Earth.
+
+# dynamics/4 Elastic force
+An elastic force arises when a body is deformed and tends to restore its former shape. It points against the displacement.
+$ F = k \, \Delta l | Hooke’s law: $k$ is the stiffness, N/m; $\Delta l$ is the elongation, m
+Hooke’s law holds while the deformation is elastic: remove the load, and the body returns to its former length.
+The normal force and the tension of a string are elastic forces too. The weight of a body is the force with which it presses on a support or stretches a suspension.
+$ P = m(g + a) | weight in a lift that speeds up upwards, N
+* Stiffness and material
+Stiffness depends not only on the material but also on the size: a thick short rod is harder to stretch than a thin long one.
+$ k = \frac{ES}{l_0} | $E$ is Young’s modulus, Pa; $S$ is the cross-section, m²; $l_0$ is the length, m
+Two equal springs side by side are twice as stiff as one, and joined end to end they are twice as soft.
+$ k = k_1 + k_2, \qquad \frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2} | springs in parallel and in series
+* Weight and weightlessness
+Weight acts on the support or suspension, not on the body. If a lift accelerates downwards, the weight is less than $mg$. If it falls freely, the weight vanishes: this is weightlessness.
+$ P = m(g - a) | weight when accelerating downwards, N
+* G-force
+The g-force shows how many times the weight is greater than the force of gravity. A pilot at the bottom of a loop feels it because of the acceleration towards the centre.
+$ n = \frac{P}{mg} = 1 + \frac{a}{g} | g-force when accelerating upwards
+* Where elasticity comes from
+The particles of a solid keep at certain distances. Push them closer and they repel, pull them apart and they attract. The elastic force is made of a great many such small forces.
+* Elastic and plastic
+After an elastic deformation a body fully regains its shape, after a plastic one it keeps the new shape. A steel spring is elastic, plasticine is plastic. The same wire is elastic when bent slightly and stays bent when bent strongly.
+A deformation is small if the elongation is much less than the length itself. Robert Hooke studied wires and found that within these limits the force grows in proportion to the elongation. A dynamometer works on this.
+* Weight at the pole and at the equator
+At the pole a body is at rest, and the weight equals $mg$. At the equator the body moves in a circle with the Earth, part of the attraction goes into the acceleration towards the centre, and the weight is slightly less.
+$ P = m(g - \omega^2 R) | weight at the equator; the correction is about 0.034 m/s²
+* Weightlessness nearby
+Weightlessness sets in when only gravity acts: in a jump, in a falling lift, in orbit. Astronauts train in a plane that flies along a parabola: for half a minute everything in it floats.
+A person can briefly withstand about ten g without harm. In a passenger plane it rarely exceeds 2.
+! The formula contains the elongation, not the whole length of the spring. Convert centimetres to metres.
+@ 156, 174 | 7
+& Hooke’s law
+| F_x = -kx | minus: the force points against the displacement
+| k = \frac{F}{\Delta l} | stiffness, N/m
+| \Delta l = \frac{mg}{k} | elongation of a spring with a load
+& Joining springs
+| k = k_1 + k_2 | side by side, in parallel
+| k = \frac{k_1 k_2}{k_1 + k_2} | end to end, in series
+& Weight
+| P = mg | rest or uniform motion
+| P = m(g + a) | acceleration upwards: greater weight
+| P = m(g - a) | acceleration downwards
+| P = 0 | free fall: weightlessness
+~ Why are springs in series softer?
+: The same force $F$ stretches each spring, so the elongations add up: $\Delta l = \frac{F}{k_1} + \frac{F}{k_2}$.
+: Divide by $F$ and get $\frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2}$. The total stiffness is less than each of the two.
+~ How does weight differ from the force of gravity?
+: Gravity acts on the body and is created by the Earth. Weight acts on the support and is created by the body itself.
+: They are equal only if the support does not accelerate. In weightlessness gravity remains, but the weight vanishes.
+? A spring with a stiffness of 200 N/m is stretched by 5 cm. Find the elastic force.
+= 10 N
+> Elongation in metres: 0.05 m.
+> $F = k \Delta l = 200 \cdot 0.05 = 10\ \text{N}$
+? Under a load of 4 N a spring stretched by 2 cm. Find its stiffness.
+= 200 N/m
+> $k = \frac{F}{\Delta l} = \frac{4}{0.02} = 200\ \text{N}/\text{m}$
+? A person of 60 kg stands in a lift that speeds up upwards at 2 m/s². Find the weight of the person. Take $g = 10\ \text{m}/\text{s}^2$.
+= 720 N
+> $P = m(g + a) = 60 \cdot (10 + 2) = 720\ \text{N}$
+? A spring was cut in half. What is the stiffness of each half?
++ Twice as great
+- Half as great
+- The same
+> Under the same force half of the spring stretches half as much, so its stiffness is twice as great.
+? Two springs with a stiffness of 300 and 600 N/m are joined end to end. Find the total stiffness.
+= 200 N/m
+> $\frac{1}{k} = \frac{1}{300} + \frac{1}{600} = \frac{1}{200}$
+> $k = \frac{300 \cdot 600}{300 + 600} = 200\ \text{N}/\text{m}$
+? A plane passes the bottom of a loop with a radius of 400 m at 100 m/s. What g-force does the pilot feel? Take $g = 10\ \text{m}/\text{s}^2$.
+= 3.5
+> Acceleration towards the centre: $a = \frac{100^2}{400} = 25\ \text{m}/\text{s}^2$.
+> $n = 1 + \frac{25}{10} = 3.5$
+
+# dynamics/5 Friction force
+Friction arises where bodies touch and prevents them from sliding over each other. It acts along the surface.
+$ F_{\text{fr}} = \mu N | $\mu$ is the coefficient of friction; $N$ is the normal force, N
+Until the body starts to move, static friction acts. It equals the force that tries to move the body but cannot grow above its greatest value $\mu N$.
+On a horizontal surface without other vertical forces $N = mg$. The area of contact hardly affects friction.
+* How friction appears
+Even smooth surfaces are uneven under a microscope. The bumps catch each other, and the molecules attract at the points of contact. The harder the bodies are pressed, the more such points there are.
+* Inclined plane
+Gravity is split into two parts: along the plane $mg \sin \alpha$ and across it $mg \cos \alpha$. The second part presses the body to the plane.
+$ F_{\text{fr}} = \mu m g \cos \alpha | friction on an inclined plane, N
+$ a = g (\sin \alpha - \mu \cos \alpha) | acceleration when sliding down, m/s²
+If $\mu \ge \mathrm{tg}\,\alpha$, the body will not slide down by itself.
+* Rolling and viscous friction
+Rolling friction is much less than sliding friction, that is why wheels and bearings were invented. In liquids and gases there is no static friction, and the resistance grows with speed: as $v$ at low speed and as $v^2$ at high speed.
+$ F_\text{drag} = k v^2 | air resistance at high speed, N
+* Sticking and sliding
+To start moving a wardrobe you need a slightly greater force than to keep it moving. The surfaces have had time to “stick”. Hence the jerks: the creak of a door or a board, the sound of a violin string under the bow.
+* Experiment with a block
+A block is pulled with a dynamometer and weights are put on it. The friction force grows as many times as the pressing force. Their ratio is the coefficient of friction. The law is named after Amontons and Coulomb.
+* Useful and harmful
+Without friction you can neither walk, nor brake, nor tie your shoelaces. That is why roads are gritted in winter and tyres have a tread. In machines, on the contrary, friction is reduced with oil: dry friction is replaced by fluid friction.
+A ball bearing replaces sliding with rolling. A cage ring keeps the balls at equal distances.
+* In water and air
+There is no static friction in a liquid: even a weak force will slowly move a heavy barge. You can walk on the sea floor but can hardly run, because the resistance grows quickly with speed.
+! The force $N$ does not always equal $mg$: on an inclined plane or if the body is pressed, it is different.
+@ 202 | 8
+& Dry friction
+| F_{\text{s}} = F | while the body is at rest, friction equals the pushing force
+| F_{max} = \mu N | greatest static friction
+| F_{\text{fr}} = \mu N | sliding friction
+& Normal force
+| N = mg | horizontal support, no other vertical forces
+| N = mg \cos \alpha | inclined plane
+| N = mg - F \sin \alpha | pulled upwards at an angle $\alpha$ to the horizon
+| N = mg + F \sin \alpha | pushed downwards at an angle $\alpha$
+& Motion with friction
+| a = \mu g | braking on the level with locked wheels
+| s = \frac{v_0^2}{2 \mu g} | braking distance
+~ Why does the braking distance not depend on the mass of the car?
+: The friction force $\mu mg$ brakes, so the acceleration is $a = \frac{\mu m g}{m} = \mu g$. The mass cancels.
+: The distance $s = \frac{v_0^2}{2 \mu g}$ depends on the speed and the road. On ice $\mu$ is several times smaller, and the distance is as many times longer.
+~ How to measure the coefficient of friction without a dynamometer?
+: Put a block on a board and slowly raise its end. At the moment when the block starts to slide, $mg \sin \alpha = \mu mg \cos \alpha$.
+: Hence $\mu = \mathrm{tg}\,\alpha$: a ruler is enough to measure the height and the base of the slope.
+? A box of 20 kg is pulled over a floor, the coefficient of friction is 0.3. Find the friction force. Take $g = 10\ \text{m}/\text{s}^2$.
+= 60 N
+> Normal force: $N = mg = 20 \cdot 10 = 200\ \text{N}$.
+> $F_{\text{fr}} = \mu N = 0.3 \cdot 200 = 60\ \text{N}$
+? A block of 2 kg moves uniformly under a force of 5 N. Find the coefficient of friction. Take $g = 10\ \text{m}/\text{s}^2$.
+= 0.25
+> The motion is uniform, so the friction equals the pull: 5 N.
+> $\mu = \frac{F}{mg} = \frac{5}{2 \cdot 10} = 0.25$
+? A car brakes with locked wheels, the coefficient of friction is 0.5. Find the magnitude of the acceleration. Take $g = 10\ \text{m}/\text{s}^2$.
+= 5 m/s²
+> Only friction brakes: $ma = \mu mg$, the mass cancels.
+> $a = \mu g = 0.5 \cdot 10 = 5\ \text{m}/\text{s}^2$
+? A wardrobe is pushed with a force of 100 N, but it does not move. What is the friction force?
++ 100 N
+- 0 N
+- More than 100 N
+> The wardrobe is at rest, so the forces are balanced. The static friction equals the applied force.
+? What speed can a car reach from rest in 8 s if the coefficient of friction between the tyres and the road is 0.25? Take $g = 10\ \text{m}/\text{s}^2$.
+= 20 m/s
+> Friction speeds the car up: $a = \mu g = 0.25 \cdot 10 = 2.5\ \text{m}/\text{s}^2$.
+> $v = at = 2.5 \cdot 8 = 20\ \text{m}/\text{s}$
+? A magnet of 0.3 kg sticks to a vertical wall. It moves down uniformly if pushed with a force of 1 N. With what force must it be pushed up to move uniformly? Take $g = 10\ \text{m}/\text{s}^2$.
+= 7 N
+> When it moves down, friction points up: $F_{\text{fr}} = 0.3 \cdot 10 + 1 = 4\ \text{N}$.
+> When it moves up, the force overcomes gravity and friction: $F = 0.3 \cdot 10 + 4 = 7\ \text{N}$.
+
+# dynamics/6 Universal gravitation
+All bodies attract each other. The force is greater the greater the masses are and falls quickly with distance.
+$ F = G \frac{m_1 m_2}{r^2} | $G = 6.67 \cdot 10^{-11}\ \text{N}\cdot \text{m}^2/\text{kg}^2$; $r$ is the distance between the centres, m
+The force of gravity is the attraction of a body to a planet. At the surface it equals $mg$, so the acceleration $g$ depends only on the mass and radius of the planet.
+$ g = G \frac{M}{R^2} | $M$ is the mass of the planet, kg; $R$ is its radius, m
+A satellite does not fall because it “misses” the Earth all the time. The speed needed for this at the surface of the Earth is the first cosmic velocity.
+$ v_1 = \sqrt{gR} | about 7.9 km/s for the Earth
+* How Newton came to the law
+The Moon is 60 times farther from the centre of the Earth than an apple on a branch, and its acceleration is 3600 times less, that is $60^2$. So the attraction falls as the square of the distance.
+* Gravitational constant
+The number $G$ is the force with which two bodies of 1 kg attract each other at a distance of 1 m. It is tiny, so we do not notice the attraction of the person at the next desk.
+* Satellites
+The attraction gives the satellite an acceleration towards the centre: $G\frac{Mm}{r^2} = \frac{mv^2}{r}$. The mass of the satellite cancels, and the speed depends only on the orbit.
+$ v = \sqrt{\frac{GM}{r}} | speed on a circular orbit with the radius $r$, m/s
+To leave a planet for good, the second cosmic velocity is needed. For the Earth it is 11.2 km/s.
+$ v_2 = v_1 \sqrt{2} | second cosmic velocity
+A satellite on a geostationary orbit makes a revolution in a day and hangs over one point of the Earth. This is how satellite television works.
+* Kepler’s laws
+Planets move along ellipses, and the Sun is at one of the foci. Closer to the Sun a planet moves faster. The farther the orbit, the longer the year.
+$ \frac{T_1^2}{T_2^2} = \frac{a_1^3}{a_2^3} | $T$ are the periods; $a$ are the semi-major axes of the orbits
+* The apple and the Moon
+The story of the apple that fell on Newton’s head is a nice invention. The real key was the Moon: Newton compared its acceleration with that of falling bodies. At first the calculation differed from observations by 20 %, and the publication was delayed for years. The law came out in 1687.
+$ a_\text{M} = \frac{4\pi^2 r}{T^2} \approx 0.0027\ \text{m}/\text{s}^2 | acceleration of the Moon; $r = 384000\ \text{km}$, $T = 27.3$ days
+* Cavendish’s experiment
+In 1798 Henry Cavendish measured the attraction of lead balls. A light beam hung on a thin thread and turned slightly when large balls were placed nearby. This gave $G$ and with it the mass of the Earth, so the experiment was called weighing the Earth.
+* When the formula is exact
+In its simple form the law is true for point masses and for balls. Celestial bodies are almost spherical, so in astronomy it works very accurately.
+* What the orbit will be
+A body is thrown horizontally above a planet faster and faster. At the first cosmic velocity we get a circle, a little faster an ellipse, at the second cosmic velocity a parabola, and the body flies away for ever.
+* From Ptolemy to Kepler
+In the ancient picture of the world the Earth stood in the centre and the planets ran along small circles on large ones. Copernicus put the Sun in the centre. Kepler derived three laws of planetary motion from the tables of Tycho Brahe, and Newton proved them with his mechanics.
+! The distance is taken between the centres of the bodies. At a height $h$ above the Earth it is $R + h$, not $h$.
+@ 164, 188 | 6
+& Force and acceleration
+| F = G \frac{m_1 m_2}{r^2} | $r$ is the distance between the centres
+| g = G \frac{M}{R^2} | at the surface of the planet
+| g_h = g \left(\frac{R}{R + h}\right)^2 | at the height $h$
+| M = \frac{g R^2}{G} | mass of the planet from the acceleration at the surface
+& Satellites
+| v = \sqrt{\frac{GM}{R + h}} | speed on a circular orbit
+| v_1 = \sqrt{gR} | first cosmic velocity
+| v_2 = \sqrt{2gR} | second cosmic velocity
+| T = 2\pi \sqrt{\frac{(R + h)^3}{GM}} | period of revolution
+& Kepler’s laws
+| \frac{T_1^2}{T_2^2} = \frac{a_1^3}{a_2^3} | periods and semi-major axes of the orbits
+~ How high does a geostationary satellite hang?
+: Its period is a day, 86400 s. The attraction gives the centripetal acceleration: $\frac{GM}{r^2} = \frac{4\pi^2 r}{T^2}$.
+: Hence $r = \sqrt[3]{\frac{GMT^2}{4\pi^2}} \approx 42200\ \text{km}$ from the centre of the Earth.
+: Subtract the radius of the Earth, 6400 km, and get a height of about 36000 km.
+~ Why are astronauts weightless if the Earth attracts them?
+: At the height of the station $g$ is only a tenth less than on the Earth, the attraction has not gone anywhere.
+: But the station and the people fall together with the same acceleration. The floor does not press on the feet, and this is weightlessness.
+? The radius of a planet is 4000 km, the free fall acceleration on it is 4 m/s². Find the first cosmic velocity in km/s.
+= 4 km/s
+> Radius in metres: $4 \cdot 10^6$ m.
+> $v_1 = \sqrt{gR} = \sqrt{4 \cdot 4 \cdot 10^6} = 4000\ \text{m}/\text{s}$, that is 4 km/s.
+? How many times weaker will the attraction of two bodies be if the distance between them grows 3 times?
+= 9
+> The force is inversely proportional to the square of the distance: $3^2 = 9$.
+? A body is lifted to a height equal to the radius of the Earth. What will the free fall acceleration be? At the surface it is 10 m/s².
+= 2.5 m/s²
+> The distance to the centre has doubled, so the acceleration has become 4 times smaller.
+> $g = \frac{10}{2^2} = 2.5\ \text{m}/\text{s}^2$
+? Why are astronauts in orbit weightless?
++ They fall freely together with the station
+- The Earth does not attract them there
+- There is no air in orbit
+> At the height of the station the attraction is almost the same as on the Earth. But the station and the people fall with the same acceleration and do not press on each other.
+? The orbit radius of one satellite is 4 times greater than that of another. How many times longer is its period?
+= 8
+> By Kepler’s third law $\frac{T_1^2}{T_2^2} = 4^3$.
+> $\frac{T_1}{T_2} = \sqrt{4^3} = 8$
+? The first cosmic velocity at the surface of the Earth is 7.9 km/s. Find the speed of a satellite at a height equal to the radius of the Earth. Give the answer in km/s, round to tenths.
+= 5.6 km/s
+> The radius of the orbit is twice the radius of the Earth, so the speed is $\sqrt{2}$ times less.
+> $v = \frac{7.9}{\sqrt{2}} = 5.6\ \text{km}/\text{s}$
+
+# conservation/1 Momentum
+< mechanics/dynamics/2
+The momentum of a body is the product of its mass and velocity. It is a vector that points the same way as the velocity.
+$ \vec{p} = m \vec{v} | $p$ is the momentum, kg·m/s
+To change momentum you need force and time. That is why an airbag saves lives: it stretches the impact in time and reduces the force.
+$ F \Delta t = \Delta p | the impulse of the force equals the change of momentum of the body
+If there are no external forces or they are balanced, the total momentum of the bodies is conserved.
+$ m_1 \vec{v}_1 + m_2 \vec{v}_2 = m_1 \vec{u}_1 + m_2 \vec{u}_2 | on the left are the velocities before the interaction, on the right after it
+* Where the conservation law comes from
+Two bodies push each other with equal forces for the same time. So their momenta change by the same amount in opposite directions, and the sum stays the same.
+* When momentum is conserved
+A system is called closed if its bodies interact only with each other. If there are external forces but none along some axis, the projection of momentum on this axis is conserved. This is how problems about a cannon on rails are solved.
+* Jet propulsion
+A rocket throws gas backwards and gets the same momentum forwards. It needs no support, so a rocket flies in empty space too. The faster the gas flies out, the better the acceleration.
+$ v = \frac{m_\text{g} v_\text{g}}{m} | speed of a rocket of mass $m$ after it throws out gas of mass $m_\text{g}$ at once
+* The second law in Newton’s own way
+Substitute the acceleration into $F = ma$ as the change of velocity over time. It turns out that force multiplied by time equals the change of momentum. The product $F\Delta t$ is called the impulse of the force.
+This form is convenient for impacts: the force changes very fast, but the initial and final velocities are easy to measure.
+* Why it is conserved
+In 1918 Emmy Noether proved that momentum is conserved because space is homogeneous. An experiment moved to another place will go in exactly the same way.
+* Recoil
+A girl on a skateboard throws a ball forward and rolls back herself. Before the throw the total momentum was zero, so after the throw the momenta of the ball and the girl are equal and opposite. For the same reason a rifle kicks the shoulder and a fire hose is hard to hold.
+* Rocket stages
+Gas flies out of the nozzle at more than 2 km/s. A lot of fuel is needed, and empty tanks get in the way. So a rocket is made of stages: a used stage is dropped, and a smaller mass speeds up further. The idea of flights on jet thrust was developed by Konstantin Tsiolkovsky.
+! Momenta are added with regard to direction: a body moving the opposite way has a negative projection of momentum.
+@ 309 | 12
+& Momentum and force
+| \vec{p} = m\vec{v} | momentum of a body, kg·m/s
+| \vec{F} \Delta t = \Delta \vec{p} | second law in terms of momentum
+| F = \frac{m(v - v_0)}{\Delta t} | average force of an impact
+& Conservation law
+| \sum \vec{p}_{\text{before}} = \sum \vec{p}_{\text{after}} | for a closed system
+| m_1 v_1 = m_2 v_2 | bodies fly apart from rest
+| v_2 = -\frac{m_1 v_1}{m_2} | recoil speed
+~ How to find the force of a ball hitting a wall?
+: A ball of 0.4 kg flies at 10 m/s and bounces back at the same speed. Point the axis away from the wall: $p_0 = -4$, $p = 4\ \text{kg} \cdot \text{m}/\text{s}$.
+: The change of momentum is $4 - (-4) = 8\ \text{kg} \cdot \text{m}/\text{s}$, twice as much as if the ball stuck.
+: If the impact lasted 0.02 s, the average force is $\frac{8}{0.02} = 400\ \text{N}$.
+~ What does a rocket push against in empty space?
+: Against its own gas. The engine pushes the gas back, the gas pushes the rocket forward.
+: No air is needed for this, it only hinders the acceleration.
+? A wagon of 20 t moves at 3 m/s and couples with a wagon of 10 t at rest. Find their common speed.
+= 2 m/s
+> Momentum is conserved: $m_1 v_1 = (m_1 + m_2) u$.
+> $u = \frac{20 \cdot 3}{20 + 10} = 2\ \text{m}/\text{s}$
+? Find the momentum of a ball of 0.4 kg that flies at 15 m/s.
+= 6 kg·m/s
+> $p = mv = 0.4 \cdot 15 = 6\ \text{kg} \cdot \text{m}/\text{s}$
+? A ball of 0.5 kg hit a wall at 8 m/s and bounced back at the same speed. The impact lasted 0.02 s. Find the force of the impact.
+= 400 N
+> The velocity changed its sign, so the momentum changed by $\Delta p = 0.5 \cdot (8 + 8) = 8\ \text{kg} \cdot \text{m}/\text{s}$.
+> $F = \frac{\Delta p}{\Delta t} = \frac{8}{0.02} = 400\ \text{N}$
+? A fisherman walks along a boat towards the shore. Where does the boat move? Ignore the friction of the water.
++ Away from the shore
+- Towards the shore
+- It stays in place
+> At first the total momentum was zero. The fisherman got a momentum towards the shore, so the boat got the same momentum away from the shore.
+? A boy of 50 kg jumped from a boat of 150 kg at rest with a horizontal speed of 3 m/s. How fast did the boat start to move?
+= 1 m/s
+> The total momentum was zero, so the momenta of the boat and the boy are equal in magnitude.
+> $v = \frac{50 \cdot 3}{150} = 1\ \text{m}/\text{s}$
+? 200 kg of gravel was poured from above onto a trolley of 800 kg moving at 0.5 m/s. What did the speed become?
+= 0.4 m/s
+> The gravel fell vertically, so the horizontal momentum did not change.
+> $v = \frac{800 \cdot 0.5}{800 + 200} = 0.4\ \text{m}/\text{s}$
+
+# conservation/2 Work and power
+A force does work when a body moves under its action. If the body stands still, the work is zero, no matter how hard it is pressed.
+$ A = F s \cos \alpha | $A$ is the work, J; $\alpha$ is the angle between the force and the displacement
+A force along the motion does positive work, against the motion negative work, across the motion zero work.
+Power shows how fast work is done.
+$ N = \frac{A}{t} = Fv | $N$ is the power, W; $v$ is the speed, m/s
+Part of the work is always lost, for example to friction. The efficiency shows what share was useful.
+$ \eta = \frac{A_{\text{use}}}{A_{\text{in}}} \cdot 100\% | the efficiency is always less than 100 %
+* Work on a graph
+If the force changes, the work is found as the area under the graph of force against distance. For a spring it is a triangle, hence the half in the formula.
+$ A = \frac{k x^2}{2} | work of stretching a spring, J
+* Work of friction
+Friction always points against the motion, so its work is negative. It depends on the length of the path: the longer it is, the greater the losses.
+$ A = -\mu N s | work of sliding friction, J
+* Why a car goes uphill more slowly
+The power of the engine is limited, and it equals $Fv$. To get a greater force, the driver changes to a lower gear and loses speed.
+* What work means in physics
+It is hard to hold a heavy bag, but no mechanical work is done: the bag does not move. Work is done only by the part of the force that points along the motion.
+Work and energy are measured in joules. One joule is a force of 1 N over a distance of 1 m, roughly lifting a bar of chocolate by a metre.
+* Variable force
+The path is divided into small parts, and on each the force is almost constant. The works on the parts are added. On a graph this is a sum of narrow rectangles, that is the area.
+* Power and speed
+When a car moves uniformly, the thrust equals the resistance. Air resistance grows as the square of the speed, and the power needed grows as the cube. To go twice as fast, you need an engine 8 times more powerful.
+$ N = \beta v^3 | power at the resistance $F = \beta v^2$
+The power of engines is also measured in horsepower: 1 hp is about 736 W.
+* Where the energy goes
+The efficiency never reaches 100 %. An electric motor turns 80–95 % of the energy into work, a car engine about a third, the rest becomes heat.
+! Gravity does no work when a body is carried horizontally: it is perpendicular to the displacement.
+@ 322, 360 | 13
+& Work
+| A = Fs \cos \alpha | constant force
+| A = mg(h_1 - h_2) | gravity; does not depend on the shape of the path
+| A = \frac{k x_1^2}{2} - \frac{k x_2^2}{2} | elastic force
+| A = -F_{\text{fr}} s | friction; $s$ is the whole path
+& Power
+| N = \frac{A}{t} | average power
+| N = Fv \cos \alpha | instantaneous power
+& Efficiency
+| \eta = \frac{A_{\text{use}}}{A_{\text{in}}} \cdot 100\% | share of useful work
+| A_{\text{in}} = \frac{A_{\text{use}}}{\eta} | the efficiency is substituted as a fraction, not in per cent
+~ Why is power equal to Fv?
+: The work in a short time is $\Delta A = F \Delta s$. Divide by the time: $N = F \frac{\Delta s}{\Delta t} = Fv$.
+: At the same power a great force is possible only at a low speed. That is why a car climbs slowly.
+~ When is work negative?
+: If the angle between the force and the motion is more than 90°, the cosine is negative. Such a force slows the body down and takes energy from it.
+: The work of gravity is negative when a body is thrown up and positive when it falls. For the whole flight up and down it is zero.
+? A sledge is pulled with a force of 50 N, the rope makes an angle of 60° with the ground. Find the work over a distance of 20 m.
+= 500 J
+> $\cos 60^\circ = 0.5$
+> $A = F s \cos \alpha = 50 \cdot 20 \cdot 0.5 = 500\ \text{J}$
+? A crane lifted a load of 500 kg by 12 m in 30 s. Find the power. Take $g = 10\ \text{m}/\text{s}^2$.
+= 2000 W
+> Work: $A = mgh = 500 \cdot 10 \cdot 12 = 60000\ \text{J}$.
+> $N = \frac{A}{t} = \frac{60000}{30} = 2000\ \text{W}$
+? An engine did 800 J of work, of which 600 J was useful. Find the efficiency.
+= 75 %
+> $\eta = \frac{600}{800} \cdot 100 = 75 \%$
+? A satellite flies on a circular orbit. What work does the force of attraction do?
++ Zero
+- Positive
+- Negative
+> The force points to the centre, and the velocity points along the tangent. The angle between them is 90°, so the work is zero.
+? It took 3 J of work to stretch a spring by 2 cm. What work is needed to stretch it by 6 cm from its natural length?
+= 27 J
+> The work grows as the square of the stretch, and the stretch is 3 times greater.
+> $A = 3 \cdot 3^2 = 27\ \text{J}$
+? A car moves uniformly at 25 m/s, the resistance is 800 N. What power does the engine develop? Give the answer in kilowatts.
+= 20 kW
+> In uniform motion the thrust equals the resistance.
+> $N = Fv = 800 \cdot 25 = 20000\ \text{W}$
+> In kilowatts: $\frac{20000}{1000} = 20\ \text{kW}$.
+
+# conservation/3 Kinetic energy
+Kinetic energy is the energy of motion. It depends on the mass and on the square of the speed.
+$ E_\text{k} = \frac{mv^2}{2} | $E_\text{k}$ is the kinetic energy, J
+The work of all forces acting on a body equals the change of its kinetic energy.
+$ A = \frac{mv_2^2}{2} - \frac{mv_1^2}{2} | work-energy theorem
+It is convenient when the forces and the distance are known and the time is not needed. For example, this is how the braking distance is found.
+* Where the formula comes from
+Let a constant force speed up a body from rest. Its work is $A = Fs = ma \cdot \frac{v^2}{2a}$. The acceleration cancels, and $\frac{mv^2}{2}$ remains: this is the energy the body has stored.
+* Energy and momentum
+A fast light body and a slow heavy one can have equal momenta, but not equal energies.
+$ E_\text{k} = \frac{p^2}{2m} | energy through the momentum $p$
+* Energy is relative
+Velocity depends on the frame of reference, so kinetic energy does too. For a passenger a suitcase on the train rack is at rest, and for a person on the platform it rushes along with the carriage.
+* How the theorem is derived
+The second law is multiplied by the displacement. On the left we get the work of all forces, on the right the difference of the values $\frac{mv^2}{2}$. So the theorem is true wherever Newton’s second law is true, even if the system is not closed.
+Friction, thrust, gravity: the sum includes all forces with their signs. If their total work is zero, the final speed is the same as the initial one.
+* Work and turning
+A force perpendicular to the velocity does no work. So in uniform circular motion the energy does not change, although there is an acceleration.
+* What matters more
+Twice the mass means twice the energy. Twice the speed means four times the energy. So a light bullet is more dangerous than a heavy but slow ball.
+! The speed is squared, so at 120 km/h a car has 4 times more energy than at 60 km/h.
+@ 322 | 14
+& Energy
+| E_\text{k} = \frac{mv^2}{2} | kinetic energy, J
+| E_\text{k} = \frac{p^2}{2m} | through the momentum
+| v = \sqrt{\frac{2E_\text{k}}{m}} | speed from the known energy
+& Theorem
+| \sum A = E_{\text{k}2} - E_{\text{k}1} | work of all forces
+| F_{\text{fr}} s = \frac{mv_0^2}{2} | braking to a stop
+| F = \frac{mv^2}{2s} | average force when speeding up from rest over the distance $s$
+~ A bullet went through a board. How to find the resistance force?
+: Let the mass be 10 g, the speed before the board 400 m/s, after it 200 m/s, the thickness of the board 5 cm.
+: The energy decreased by $\frac{0.01 \cdot 400^2}{2} - \frac{0.01 \cdot 200^2}{2} = 600\ \text{J}$. This is the work done by the resistance force.
+: The force is $F = \frac{600}{0.05} = 12000\ \text{N}$. The laws of motion inside the board were not needed.
+~ Can kinetic energy be negative?
+: No: the mass is positive, and the square of the speed is never less than zero. The least value is zero, for a body at rest.
+: The change of energy can be negative when a body slows down.
+? A car of 1000 kg moves at 20 m/s. The braking force is 5000 N. Find the braking distance.
+= 40 m
+> Kinetic energy: $E = \frac{1000 \cdot 20^2}{2} = 200000\ \text{J}$.
+> All of it goes into the work of braking: $s = \frac{E}{F} = \frac{200000}{5000} = 40\ \text{m}$.
+? Find the kinetic energy of a ball of 0.4 kg flying at 10 m/s.
+= 20 J
+> $E = \frac{mv^2}{2} = \frac{0.4 \cdot 10^2}{2} = 20\ \text{J}$
+? What work must be done to speed up a body of 2 kg from 3 to 5 m/s?
+= 16 J
+> $A = \frac{2 \cdot 5^2}{2} - \frac{2 \cdot 3^2}{2} = 25 - 9 = 16\ \text{J}$
+? The mass of a truck is 4 times that of a car, and it moves at half the speed. Which has more kinetic energy?
++ The energies are equal
+- The truck
+- The car
+> The mass is four times greater, and the square of the speed is four times smaller. The product has not changed.
+? The momentum of a body is 12 kg·m/s, its mass is 3 kg. Find the kinetic energy.
+= 24 J
+> $E = \frac{p^2}{2m} = \frac{12^2}{2 \cdot 3} = 24\ \text{J}$
+? A bullet of 10 g flies at 400 m/s and gets stuck in a board at a depth of 8 cm. Find the resistance force of the board in kilonewtons.
+= 10 kN
+> Energy of the bullet: $E = \frac{0.01 \cdot 400^2}{2} = 800\ \text{J}$.
+> $F = \frac{E}{s} = \frac{800}{0.08} = 10000\ \text{N}$, that is $\frac{10000}{1000} = 10\ \text{kN}$.
+
+# conservation/4 Potential energy
+Potential energy is the energy of the relative position of bodies or of the parts of one body. A raised load and a compressed spring can do work.
+$ E_\text{p} = mgh | $h$ is the height above the chosen zero level, m
+$ E_\text{p} = \frac{k x^2}{2} | energy of a spring; $x$ is its stretch or compression, m
+You choose the zero level of height yourself, usually the floor or the ground. Only the change of energy matters, and it does not depend on this choice.
+The work of gravity depends only on the difference of heights, not on the shape of the path.
+* Potential forces
+The work of gravity and of an elastic force does not depend on the path, and along a closed path it is zero. Only for such forces is potential energy introduced. It cannot be introduced for friction.
+$ A = E_{\text{p}1} - E_{\text{p}2} | the work of such a force equals the decrease of potential energy
+* Sign of the energy
+Below the zero level the energy $mgh$ is negative. There is nothing strange in it: to lift a body from a pit to the zero level, work must be done.
+* A body tends to go down
+Left to itself, a body moves where the potential energy is lower: a stone rolls into a pit, a spring straightens.
+* Why the shape of the path does not matter
+Divide any road into short inclined pieces. On each the work of gravity equals $mg$ multiplied by the drop in height. After adding, only the total drop remains.
+If you return to the starting point, the drop is zero and the work is zero. Forces with this property are called potential, or conservative.
+* Energy of a spring
+The force of a spring grows with the elongation from zero to $kx$. On average it is half of the greatest force, hence the factor $\frac{1}{2}$ in the energy formula.
+The formula is equally true for stretching and compression while Hooke’s law holds.
+* A power station as a battery
+At night, when there is plenty of electricity, pumps drive water into the upper reservoir. In the daytime the water flows down through turbines and returns the energy. So a huge mass of water works as a battery.
+! The energy of a spring grows as the square of the compression: compress it twice as much and you store four times more.
+@ 335, 343 | 14
+& Energy of position
+| E_\text{p} = mgh | the height is counted from the chosen zero
+| E_\text{p} = \frac{kx^2}{2} | a deformed spring
+| E_\text{p} = -G\frac{Mm}{r} | far from a planet; the zero is at infinity
+& Work of potential forces
+| A = -\Delta E_\text{p} | decrease of potential energy
+| A = mg(h_1 - h_2) | force of gravity
+| A = \frac{kx_1^2}{2} - \frac{kx_2^2}{2} | elastic force
+~ Why can any zero level be chosen?
+: Move the zero up by the height $H$. The energy of every point decreases by the same number $mgH$.
+: The difference of the energies of two points does not change, and only it enters the laws.
+~ Does friction have a potential energy?
+: Drag a box around a circle and return it to its place. The work of friction is not zero, it is negative along the whole path.
+: So the work depends on the road, and an energy of position cannot be introduced for friction.
+? A spring with a stiffness of 400 N/m was compressed by 10 cm. What energy did it store?
+= 2 J
+> $E = \frac{kx^2}{2} = \frac{400 \cdot 0.1^2}{2} = 2\ \text{J}$
+? A book of 0.5 kg was lifted from the floor onto a shelf 2 m high. By how much did its potential energy grow? Take $g = 10\ \text{m}/\text{s}^2$.
+= 10 J
+> $E = mgh = 0.5 \cdot 10 \cdot 2 = 10\ \text{J}$
+? At what height is the energy of a body of 3 kg equal to 60 J? Take $g = 10\ \text{m}/\text{s}^2$.
+= 2 m
+> $h = \frac{E}{mg} = \frac{60}{3 \cdot 10} = 2\ \text{m}$
+? A box was raised to the next floor: once by the stairs, another time vertically on a rope. When is the work against gravity greater?
++ It is the same
+- By the stairs
+- On the rope
+> The work against gravity depends only on the height.
+? What work is needed to stand a lying post of 100 kg and 4 m long on its end? Ignore the thickness, take $g = 10\ \text{m}/\text{s}^2$.
+= 2000 J
+> The centre of gravity rises from the ground by half of the length, that is by 2 m.
+> $A = mgh = 100 \cdot 10 \cdot 2 = 2000\ \text{J}$
+? A spring with a stiffness of 100 N/m already stretched by 10 cm was stretched to 20 cm. What work was done?
+= 1.5 J
+> The work equals the change of the energy of the spring.
+> $A = \frac{100 \cdot 0.2^2}{2} - \frac{100 \cdot 0.1^2}{2} = 1.5\ \text{J}$
+
+# conservation/5 Conservation of energy
+If only gravity and elastic forces act, the total mechanical energy of the bodies does not change. It only passes from one form to another.
+$ E_{\text{k}1} + E_{\text{p}1} = E_{\text{k}2} + E_{\text{p}2} | the sum of energies at the beginning equals the sum of energies at the end
+When there is friction, part of the mechanical energy turns into heat. It does not disappear, it just becomes internal energy.
+$ E_1 = E_2 + Q | $Q$ is the heat released, J
+In a fall from the height $h$ all the potential energy becomes kinetic. This gives the speed at the ground.
+$ v = \sqrt{2gh} | does not depend on the mass of the body
+* Where it comes from
+The work of gravity increases the kinetic energy and decreases the potential energy by exactly the same amount. So the sum does not change.
+* Pendulum and slope
+At the extreme point a pendulum has only potential energy, at the bottom only kinetic energy. However a smooth slope bends, the speed at the bottom depends only on the difference of heights.
+* Loop the loop
+For a body not to come off at the top of a loop with the radius $R$, its speed there must be at least $\sqrt{gR}$. By the conservation of energy it must be even greater at the bottom.
+$ v = \sqrt{5gR} | least speed at the bottom for a full turn of a ball on a string, m/s
+* Perpetual motion machine
+Energy does not come from nothing. Any machine spends part of it on friction, so without a supply it will stop.
+* When the law holds
+Two conditions are needed: the system is closed, and only potential forces, gravity and elasticity, do work inside it. Then the sum of the kinetic and potential energies is constant.
+The convenience is that you need to know neither the forces, nor the trajectory, nor the time. Just compare the beginning and the end.
+* If there is friction
+Friction scatters energy, such forces are called dissipative. Mechanical energy decreases exactly by the work of friction.
+$ E_2 - E_1 = A_{\text{fr}} | $A_{\text{fr}}$ is negative
+* Time is homogeneous
+Noether connected this law too with a property of the world: energy is conserved because the laws of nature do not change with time. An experiment tomorrow will give the same result as today.
+* A comet and a roller coaster
+A comet flies faster near the Sun: its potential energy falls, its kinetic energy grows. A car on a roller coaster does the same, so every next top must be lower than the first one.
+! Before solving, check for friction or an inelastic impact. If there is one, mechanical energy is not conserved.
+@ 351, 360 | 14
+& Without friction
+| E_\text{k} + E_\text{p} = const | total mechanical energy
+| \frac{mv_1^2}{2} + mgh_1 = \frac{mv_2^2}{2} + mgh_2 | motion under gravity
+| \frac{mv^2}{2} = \frac{kx^2}{2} | a spring speeds up a body
+| v = \sqrt{2gh} | descent from rest from the height $h$
+& With friction
+| E_1 - E_2 = F_{\text{fr}} s | loss of energy over the distance $s$
+| Q = E_1 - E_2 | heat released
+& Vertical loop
+| v_{\text{top}} = \sqrt{gR} | least speed at the top
+| v_{\text{bottom}} = \sqrt{5gR} | least speed at the bottom
+| h = 2.5 R | the height from which one must slide for a full loop
+~ Where does the height 2.5R come from?
+: At the top gravity alone gives the acceleration towards the centre: $mg = \frac{mv^2}{R}$, so $v^2 = gR$.
+: The energy on the slope equals the energy at the top of the loop: $mgh = mg \cdot 2R + \frac{mgR}{2}$.
+: Divide by $mg$: $h = 2R + 0.5R = 2.5R$.
+~ What is better: the energy law or Newton’s laws?
+: If you need a speed and know the heights or the compression of a spring, take energy: one equation instead of a system.
+: If you are asked about time, acceleration or force, you cannot do without Newton’s laws.
+? A sledge slid down a slope 5 m high without friction. Find the speed at the bottom. Take $g = 10\ \text{m}/\text{s}^2$.
+= 10 m/s
+> At the top there is only potential energy, at the bottom only kinetic: $mgh = \frac{mv^2}{2}$.
+> $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 5} = 10\ \text{m}/\text{s}$
+? A stone of 1 kg falls from a height of 20 m. What is its kinetic energy at a height of 5 m? Take $g = 10\ \text{m}/\text{s}^2$.
+= 150 J
+> The kinetic energy equals the lost potential energy.
+> $E = mg(h_1 - h_2) = 1 \cdot 10 \cdot (20 - 5) = 150\ \text{J}$
+? A body of 2 kg slid down a slope 4 m high and has a speed of 6 m/s at the bottom. How much heat was released by friction? Take $g = 10\ \text{m}/\text{s}^2$.
+= 44 J
+> At the beginning $E_1 = mgh = 2 \cdot 10 \cdot 4 = 80\ \text{J}$, at the end $E_2 = \frac{2 \cdot 6^2}{2} = 36\ \text{J}$.
+> $Q = E_1 - E_2 = 80 - 36 = 44\ \text{J}$
+? Two slopes of the same height are without friction: a steep one and a gentle one. Where is the speed at the bottom greater?
++ It is the same
+- On the steep one
+- On the gentle one
+> The speed at the bottom depends only on the height: $v = \sqrt{2gh}$. On the steep slope the body just gets down earlier.
+? A ball hangs on a string 0.5 m long. What least speed must it be given to make a full turn? Take $g = 10\ \text{m}/\text{s}^2$.
+= 5 m/s
+> $v = \sqrt{5gR} = \sqrt{5 \cdot 10 \cdot 0.5} = 5\ \text{m}/\text{s}$
+? A spring with a stiffness of 200 N/m is compressed by 10 cm. It shoots a ball of 0.02 kg. Find the speed of the ball.
+= 10 m/s
+> All the energy of the spring becomes kinetic: $\frac{kx^2}{2} = \frac{mv^2}{2}$.
+> $v = \sqrt{\frac{200 \cdot 0.1^2}{0.02}} = 10\ \text{m}/\text{s}$
+
+# conservation/6 Collisions
+In a collision bodies act on each other very strongly but briefly. The momentum of the system is conserved in any impact, and mechanical energy only in an elastic one.
+$ m_1 v_1 + m_2 v_2 = (m_1 + m_2) u | inelastic impact: after it the bodies move together with the speed $u$
+* Inelastic impact
+The bodies stick or couple together. Part of the kinetic energy goes into deformation and heating. It is found as the difference of the energies before and after the impact.
+$ Q = E_1 - E_2 | heat released, J
+* Elastic impact
+The bodies fully regain their shape, so both momentum and kinetic energy are conserved. Billiard balls and gas molecules collide like this.
+$ u_1 = \frac{m_1 - m_2}{m_1 + m_2} v, \;\; u_2 = \frac{2m_1}{m_1 + m_2} v | velocities after a head-on impact; the second body was at rest
+If the masses are equal, the first body stops and the second takes all the speed. If the second body is huge, like a wall, the first bounces back at its former speed.
+* Ballistic pendulum
+A bullet gets stuck in a bag of sand, and the bag swings. The problem is solved in two steps: first the impact by the conservation of momentum, then the rise by the conservation of energy. The steps cannot be joined: energy is lost in the impact.
+* Why friction can be ignored in an impact
+An impact lasts thousandths of a second. The forces between the bodies are huge, and the impulse of friction and gravity in this time is tiny. So the momentum of the system is conserved even if it is not quite closed.
+* How much energy is lost
+In an inelastic impact on a body at rest part of the energy becomes heat. The share depends only on the masses: a hammer on a heavy anvil loses almost everything, on a light nail only a little.
+$ \frac{Q}{E_1} = \frac{m_2}{m_1 + m_2} | share of energy that became heat; $m_2$ was at rest at first
+* Impact at an angle
+The projections of momentum are conserved along each axis separately. If one of two equal balls was at rest, after an off-centre elastic impact they fly apart at a right angle. Billiard players make use of this.
+! Momentum is added as a vector. If the bodies fly at a right angle, the total momentum is found by the Pythagorean theorem.
+@ 309, 351 | 12 и 14
+& Inelastic impact
+| u = \frac{m_1 v_1 + m_2 v_2}{m_1 + m_2} | common speed; the opposite one is taken with a minus
+| Q = \frac{m_1 m_2 (v_1 - v_2)^2}{2(m_1 + m_2)} | heat released
+& Elastic impact, the second body at rest
+| u_1 = \frac{m_1 - m_2}{m_1 + m_2} v | velocity of the first body
+| u_2 = \frac{2m_1}{m_1 + m_2} v | velocity of the second body
+& Special cases
+| m_1 = m_2: \quad u_1 = 0, \; u_2 = v | the bodies exchange velocities
+| m_1 \ll m_2: \quad u_1 \approx -v | a light ball bounces off a wall
+| v = \frac{m + M}{m} \sqrt{2gh} | speed of the bullet from the rise of the pendulum
+~ How to get the speed of a bullet in a ballistic pendulum?
+: Impact: $mv = (m + M) u$. Rise: $\frac{u^2}{2} = gh$, hence $u = \sqrt{2gh}$.
+: Combine them: $v = \frac{m + M}{m} \sqrt{2gh}$. Scales and a ruler are enough to measure the speed of a bullet.
+~ Why do balls of equal mass fly apart at a right angle?
+: Momentum: $\vec{v} = \vec{u}_1 + \vec{u}_2$. Energy: $v^2 = u_1^2 + u_2^2$.
+: The second equality is the Pythagorean theorem for the triangle of these velocities, so the angle between $\vec{u}_1$ and $\vec{u}_2$ is right.
+? A plasticine ball of 2 kg flies at 6 m/s and sticks to a ball of 1 kg at rest. How much heat will be released?
+= 12 J
+> Common speed: $u = \frac{2 \cdot 6}{2 + 1} = 4\ \text{m}/\text{s}$.
+> Energy before the impact $\frac{2 \cdot 6^2}{2} = 36\ \text{J}$, after it $\frac{3 \cdot 4^2}{2} = 24\ \text{J}$.
+> $Q = 36 - 24 = 12\ \text{J}$
+? A ball of 3 kg elastically hit a ball of 1 kg at rest. The speed of the first was 4 m/s. At what speed did the second fly off?
+= 6 m/s
+> $u_2 = \frac{2m_1 v}{m_1 + m_2} = \frac{2 \cdot 3 \cdot 4}{3 + 1} = 6\ \text{m}/\text{s}$
+? Bodies of 1 kg and 2 kg flew at a right angle at 6 and 4 m/s and stuck together. Find their common speed. Round to hundredths.
+= 3.33 m/s
+> Momenta: $1 \cdot 6 = 6\ \text{kg} \cdot \text{m}/\text{s}$ and $2 \cdot 4 = 8\ \text{kg} \cdot \text{m}/\text{s}$.
+> Total momentum: $\sqrt{6^2 + 8^2} = 10\ \text{kg} \cdot \text{m}/\text{s}$.
+> $u = \frac{10}{1 + 2} = 3.33\ \text{m}/\text{s}$
+? A bullet of 10 g flies at 300 m/s and gets stuck in a block of 2.99 kg that hangs on a string. How high will it rise? Take $g = 10\ \text{m}/\text{s}^2$, give the answer in centimetres.
+= 5 cm
+> Speed after the impact: $u = \frac{0.01 \cdot 300}{0.01 + 2.99} = 1\ \text{m}/\text{s}$.
+> Height: $h = \frac{1^2}{2 \cdot 10} = 0.05\ \text{m}$, that is $0.05 \cdot 100 = 5\ \text{cm}$.
+? A wagon moves at 3 m/s and couples with an identical one at rest. What share of the energy in per cent will become heat?
+= 50 %
+> The speed was halved and the mass was doubled, so half of the energy is left.
+> Lost: $100 - 50 = 50 \%$.
+? A steel ball hit an identical ball at rest in the centre. The impact is elastic. What will happen?
++ The first will stop, the second will fly off at its speed
+- Both will fly forward at half the speed
+- The first will bounce back
+> With equal masses $u_1 = 0$, and $u_2 = v$. You can see it on a billiard table and in Newton’s cradle.
+
+# statics/1 Moment of force
+< mechanics/dynamics/1
+The moment of a force shows how strongly the force turns a body around an axis. A door is easy to open by the handle and hard near the hinges.
+$ M = F d | $M$ is the moment, N·m; $d$ is the arm of the force, m
+The arm is the shortest distance from the axis to the line along which the force acts. It is a perpendicular, not just the distance to the point where the force is applied.
+Moments that turn clockwise and anticlockwise are taken with different signs.
+* How to find the arm
+Extend the line of the force and drop a perpendicular to it from the axis. The length of the perpendicular is the arm. The force can be moved along its line: the moment does not change.
+$ M = F r \sin \alpha | $r$ is the distance from the axis to the point of application; $\alpha$ is the angle between the force and the lever
+* Couple of forces
+Two equal opposite forces on different lines only rotate a body. This is how a steering wheel is turned with two hands.
+$ M = F d | moment of a couple; $d$ is the distance between the lines of the forces, m
+* It is not only the force that turns
+The same force can turn a heavy gate or not move it at all. The arm decides everything. That is why a pipe is put on a short spanner: the force is the same, but the moment is greater.
+* The rule of forces and the rule of moments
+If a body sits on a fixed axis, it cannot move as a whole: the axis itself creates the necessary force. We only have to watch the rotation, that is the moments.
+$ M_1 + M_2 + ... + M_N = 0 | rule of moments: a body on an axis does not turn
+* Unit
+A moment is measured in newton metres. By its dimension it is a joule, but it is not called a joule: work and moment are different things.
+! If the line of a force passes through the axis, the arm is zero and the force does not turn the body.
+@ 215 | 11
+& Moment
+| M = Fd | $d$ is the arm, the perpendicular from the axis to the line of the force
+| M = Fr \sin \alpha | $r$ is the distance from the axis to the point of application
+| M = 0 | the line of the force passes through the axis
+& Equilibrium on an axis
+| \sum M = 0 | sum of the moments with signs
+| F_1 d_1 = F_2 d_2 | two forces turn in opposite directions
+| F_2 = F_1 \frac{d_1}{d_2} | force on the second arm
+~ Why is the arm exactly the perpendicular?
+: Split the force into two parts: along the lever and across it. The part along the lever only presses on the axis and turns nothing.
+: The part across, $F \sin \alpha$, turns the lever at the distance $r$. But $r \sin \alpha$ is the perpendicular from the axis to the line of the force.
+~ Why is a door handle placed far from the hinges?
+: To turn a door you need a certain moment. If the arm is three times longer, a three times smaller force is enough.
+: Try to open a door by pushing it next to the hinges: you will feel the difference at once.
+? A nut is tightened with a spanner 25 cm long and a force of 40 N perpendicular to the spanner. Find the moment of the force.
+= 10 N·m
+> $M = Fd = 40 \cdot 0.25 = 10\ \text{N} \cdot \text{m}$
+? The moment of a force is 12 N·m, the arm is 0.3 m. Find the force.
+= 40 N
+> $F = \frac{M}{d} = \frac{12}{0.3} = 40\ \text{N}$
+? A force of 20 N is applied to the end of a lever 1 m long at an angle of 30° to it. Find the moment.
+= 10 N·m
+> The arm is the perpendicular: $d = l \sin 30^\circ = 1 \cdot 0.5 = 0.5\ \text{m}$.
+> $M = Fd = 20 \cdot 0.5 = 10\ \text{N} \cdot \text{m}$
+? How is it easier to undo a tight nut?
++ Take a longer spanner
+- Take a shorter spanner
+- Hold the spanner closer to the nut
+> A long spanner has a longer arm, so the same force gives a greater moment.
+? A steering wheel 40 cm in diameter is turned with two hands, each applies a force of 15 N along the tangent. Find the moment of the couple.
+= 6 N·m
+> The distance between the lines of the forces equals the diameter.
+> $M = 15 \cdot 0.4 = 6\ \text{N} \cdot \text{m}$
+? A force is applied so that its line passes through the axis of rotation. What is its moment?
++ Zero
+- The product of the force and the length of the lever
+- The force itself
+> The distance from the axis to the line of the force is zero, so both the arm and the moment are zero.
+
+# statics/2 Equilibrium conditions
+For a body not to move as a whole, the sum of all forces must be zero. For it not to rotate, the sum of the moments must be zero.
+$ \sum \vec{F} = 0, \qquad \sum M = 0 | both conditions must hold together
+For a lever the second condition becomes a rule: the arm is as many times longer as the force needed is smaller.
+$ F_1 d_1 = F_2 d_2 | lever rule
+Any axis can be taken for counting the moments. It is convenient to choose a point where an unknown force acts: its moment is zero at once.
+* How to solve
+Mark all the forces, including the weight of the body itself at its centre. Choose the axis where most of the unknown forces are. Set the clockwise moments equal to the anticlockwise ones.
+* A beam on two supports
+Each support takes a greater part of the load the closer the load is to it. Together they hold the whole weight.
+$ N_1 + N_2 = P | the reactions of the supports together equal the weight of the beam with the load
+* A load on two cables
+If the cables go at an angle, the tensions are resolved along the axes. The closer the cables are to the horizontal, the more they are stretched, so wires are never pulled into a straight line.
+$ 2 T \sin \alpha = mg | $T$ is the tension of two equal cables; $\alpha$ is the angle of each with the horizon
+* What equilibrium is
+Equilibrium is a state that can last as long as you like until something interferes from outside. A building, a bridge and a book on a shelf are in equilibrium, although considerable forces act on them.
+* Why there are two conditions
+Apply two equal opposite forces to the ends of a ruler. The sum of the forces is zero, but the ruler spins. So one condition on the forces is not enough.
+* A ladder against a wall
+Gravity, the support of the floor, the friction of the floor and the support of the wall act on a ladder. It is convenient to take the axis at the floor: two forces give zero moments at once. If the friction is small, the ladder will slide, and the less steep it is, the more likely this is.
+! Do not forget the weight of the lever itself. If it is not light, its gravity is applied to the middle.
+@ 215 | 11
+& Conditions
+| \sum F_x = 0, \quad \sum F_y = 0 | the body does not move as a whole
+| \sum M = 0 | the body does not rotate
+& A beam of length L on two supports
+| N_1 + N_2 = mg + P | the sum of the reactions holds the whole weight
+| N_2 = \frac{mg}{2} + \frac{Pa}{L} | $a$ is the distance of the load from the first support
+| N_1 = \frac{mg}{2} + \frac{P(L - a)}{L} | reaction of the first support
+& Suspension
+| T = \frac{mg}{2 \sin \alpha} | two equal cables at an angle $\alpha$ to the horizon
+| \mathrm{tg}\,\alpha = \frac{F}{mg} | a string deflected by a horizontal force $F$
+~ How to get the reaction of a beam support?
+: Take the axis at the first support. The weight of the beam $mg$ is applied to the middle, its arm is $\frac{L}{2}$, the arm of the load is $a$.
+: Moments: $N_2 L = mg \frac{L}{2} + Pa$. Divide by $L$: $N_2 = \frac{mg}{2} + \frac{Pa}{L}$.
+: The force $N_1$ did not enter the equation because its arm is zero.
+~ Why can’t a cable be pulled perfectly straight?
+: By the formula $T = \frac{mg}{2 \sin \alpha}$ the sine tends to zero at a small angle, and the tension grows without limit.
+: Any cable will break before it becomes straight. That is why wires and washing lines always sag.
+? A load weighing 60 N hangs on a light lever 0.2 m to the left of the axis. What force must be applied 0.6 m to the right?
+= 20 N
+> $F_2 = \frac{F_1 d_1}{d_2} = \frac{60 \cdot 0.2}{0.6} = 20\ \text{N}$
+? Children sit on a seesaw: 30 kg at 2 m from the axis and 40 kg on the other side. How far from the axis does the second child sit?
+= 1.5 m
+> The moments are equal, $g$ cancels.
+> $d_2 = \frac{30 \cdot 2}{40} = 1.5\ \text{m}$
+? Two people carry a load weighing 400 N on a light pole 2 m long. It hangs 0.5 m from the first. What load falls on the second?
+= 100 N
+> Take the axis at the first person: $F_2 \cdot 2 = 400 \cdot 0.5$.
+> $F_2 = \frac{400 \cdot 0.5}{2} = 100\ \text{N}$
+? Two equal opposite forces act on a body at different points, not on one line. What will happen to the body?
++ It will start to rotate
+- It will stay at rest
+- It will start to move straight
+> The sum of the forces is zero, but the sum of the moments is not. Such forces are called a couple, they only rotate a body.
+? A beam of 20 kg and 4 m long lies with its ends on supports. A load of 40 kg stands 1 m from the left end. Find the force on the left support. Take $g = 10\ \text{m}/\text{s}^2$.
+= 400 N
+> Take the axis at the right support: $N \cdot 4 = 200 \cdot 2 + 400 \cdot 3$.
+> $N = \frac{200 \cdot 2 + 400 \cdot 3}{4} = 400\ \text{N}$
+? A lamp of 6 kg hangs on two equal cables, each at an angle of 30° to the horizon. Find the tension of a cable. Take $g = 10\ \text{m}/\text{s}^2$.
+= 60 N
+> $T = \frac{mg}{2 \sin 30^\circ}$, and $\sin 30^\circ = 0.5$.
+> $T = \frac{6 \cdot 10}{2 \cdot 0.5} = 60\ \text{N}$
+
+# statics/3 Centre of gravity
+The centre of gravity is the point where the whole force of gravity of a body is applied. If a body is supported at this point, it will be in equilibrium.
+For a uniform ball, cube or rod the centre of gravity is in the middle, for a triangle it is where the medians cross.
+$ x_\text{c} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2} | coordinate of the common centre of two bodies
+A body on a support is stable while the vertical from its centre of gravity passes through the area of support. The lower the centre and the wider the support, the harder it is to tip the body over.
+* How to find it by experiment
+Hang a flat figure by its edge and draw a vertical from the point of suspension. Repeat for another point. The lines cross at the centre of gravity.
+* Bodies with a cut-out
+The piece cut out is treated as a body with a negative mass: its moment is subtracted.
+$ x = \frac{m_1 x_1 - m_2 x_2}{m_1 - m_2} | $m_1$, $x_1$ are for the whole body; $m_2$, $x_2$ are for the part cut out
+* Centre of mass
+The centre of mass moves as if all the mass were gathered in it and all external forces were applied to it. If there are no external forces, it stays at rest even when parts of the body move. That is why a boat moves back when somebody walks forward in it.
+* Why it is needed
+Its own force of gravity acts on every particle of a body. It is inconvenient to add billions of forces, so they are replaced by one applied at the centre of gravity. For rotation and equilibrium the result is the same.
+* In people
+When a person stands straight, the centre of gravity is roughly at the waist. With a backpack it shifts back, and we lean forward. A high jumper arches their back over the bar so that their centre of gravity passes under it.
+* A roly-poly toy
+A weight is put in the bottom of a roly-poly toy. When it tilts, the centre of gravity rises, and gravity brings the toy back.
+! The centre of gravity can lie outside the body itself, as in a ring or a bagel.
+@ 215 | 11
+& Coordinate of the centre
+| x_\text{c} = \frac{m_1 x_1 + m_2 x_2 + ...}{m_1 + m_2 + ...} | several bodies on one line
+| x_\text{c} = \frac{m_1 x_1 - m_2 x_2}{m_1 - m_2} | a body with a cut-out; $m_2$ is the part cut out
+| l_1 = \frac{m_2 L}{m_1 + m_2} | distance from the first body to the centre of two bodies
+& Uniform figures
+| x_\text{c} = \frac{L}{2} | a rod of length $L$
+| y_\text{c} = \frac{h}{3} | a triangle: height of the centre above the base
+& Motion of the centre of mass
+| \vec{v}_\text{c} = \frac{m_1 \vec{v}_1 + m_2 \vec{v}_2}{m_1 + m_2} | does not change without external forces
+| s = \frac{m l}{m + M} | shift of a boat of mass $M$ if a person walked $l$ along it
+~ How far will the boat shift?
+: The person and the boat are at rest at first, there are no horizontal external forces. So the centre of mass stays in place.
+: The boat moved by $s$, the person walked $l - s$ relative to the shore. The equality $m(l - s) = Ms$ gives $s = \frac{ml}{m + M}$.
+: For $m = 60\ \text{kg}$, $M = 180\ \text{kg}$, $l = 4\ \text{m}$ we get $s = \frac{60 \cdot 4}{240} = 1\ \text{m}$.
+~ Why does the centre of a triangle lie on a median?
+: Cut the triangle into narrow strips parallel to a side. The centre of each strip is its middle, and all the middles lie on a median.
+: The reasoning is the same for each of the three sides, so the centre is the point where the medians cross.
+? Balls of 1 kg and 3 kg are fixed at the ends of a light rod 1 m long. How far from the first ball is the centre of gravity?
+= 0.75 m
+> Take the origin at the first ball.
+> $x = \frac{1 \cdot 0 + 3 \cdot 1}{1 + 3} = 0.75\ \text{m}$
+? Two loads, 2 kg and 6 kg, lie at the ends of a light board 4 m long. How far from the heavy load should the support be placed?
+= 1 m
+> From the heavy load: $x = \frac{6 \cdot 0 + 2 \cdot 4}{6 + 2} = 1\ \text{m}$.
+? A uniform rod 80 cm long was balanced on a finger. How far from the end is the finger?
+= 40 cm
+> The centre of gravity of a uniform rod is in the middle: $\frac{80}{2} = 40\ \text{cm}$.
+? Why are racing cars made low and wide?
++ They are harder to tip over
+- They become lighter
+- The force of gravity decreases
+> The lower the centre of gravity and the wider the support, the more a car must tilt for the vertical to go beyond the wheels.
+? Balls of 1, 2, 3 and 4 g are fixed on a light rod every 10 cm. How far from the first ball is the centre of gravity?
+= 20 cm
+> $x = \frac{1 \cdot 0 + 2 \cdot 10 + 3 \cdot 20 + 4 \cdot 30}{1 + 2 + 3 + 4} = 20\ \text{cm}$
+? In a boat at rest, 3 m long and with a mass of 200 kg, a fisherman of 50 kg walked from the stern to the bow. How far did the boat shift? There is no water resistance.
+= 0.6 m
+> The common centre of mass stayed in place: $50 \cdot (3 - x) = 200x$.
+> $x = \frac{50 \cdot 3}{200 + 50} = 0.6\ \text{m}$
+
+# statics/4 Types of equilibrium
+Equilibrium can be stable, unstable or neutral. To find out which, imagine shifting the body slightly and see where the forces pull it.
+$ E_\text{p} = min | in stable equilibrium the potential energy is the least
+* Three kinds
+A ball in a hollow returns: the equilibrium is stable. A ball on the top of a hump rolls down: unstable. A ball on a flat table stays where it was put: neutral.
+For a suspended body the rule is: if the axis is above the centre of gravity, the equilibrium is stable, if below, unstable, if the axis passes through the centre, neutral.
+* A body on a support
+A body stands while the vertical from its centre of gravity passes through the area of support. The area of support is not only the places of contact but the whole figure between them: for a chair it is the quadrilateral between the legs.
+$ \mathrm{tg}\,\alpha = \frac{a}{2h} | greatest tilt angle; $a$ is the width of the support, $h$ is the height of the centre of gravity
+* Why the Tower of Pisa does not fall
+It leans, but the vertical from its centre of gravity still falls within the base. A tightrope walker takes a long flexible pole: its ends lower the common centre of gravity.
+* Why the forces bring a body back
+A ball in a hollow rises when it is displaced. Gravity and the support no longer lie on one line, their sum points to the bottom. On a hump the same sum takes the ball farther and farther away.
+* The language of energy
+Stable equilibrium is the lowest point of the energy graph, unstable the highest, neutral a horizontal part. If the position is moved slightly up, the body will roll back.
+* In technology
+A crane is held by a counterweight, a racing car is made low and wide, and a bus is loaded with luggage at the bottom. The aim is always the same: the vertical from the centre of gravity must stay inside the support.
+! A low centre of gravity makes a body more stable but does not guarantee equilibrium. What matters is whether the vertical falls within the support.
+@ 215 | 11
+& Test by energy
+| E_\text{p} = min | stable
+| E_\text{p} = max | unstable
+| E_\text{p} = const | neutral
+& Tipping over
+| \mathrm{tg}\,\alpha = \frac{a}{2h} | limiting tilt; $h$ is the height of the centre
+| F = \frac{mga}{2H} | force at the height $H$ that starts to tip a box of width $a$
+| \mu > \frac{a}{2H} | the box will tip over before it slides
+~ Will the box tip over or slide?
+: We push at the height $H$. For the box to slide, the force $\mu mg$ is needed. For it to tip over around the far edge, the moment $FH = mg\frac{a}{2}$ is needed.
+: What needs the smaller force will happen. If $\mu > \frac{a}{2H}$, the box will tip over.
+: That is why a tall wardrobe is moved by pushing it near the floor.
+~ Why does a tightrope walker take a pole?
+: The ends of a long pole hang down and lower the common centre of gravity. Besides, a heavy pole turns slowly.
+: The person has time to correct their position before the vertical leaves the rope.
+? A box 60 cm wide has its centre of gravity at a height of 30 cm. By what angle can it be tilted before it tips over?
+= 45 °
+> $\mathrm{tg}\,\alpha = \frac{60}{2 \cdot 30} = 1$
+> The tangent equals one at an angle of 45°.
+? A cylinder with a radius of 5 cm stands on an inclined plane with $\mathrm{tg}\,\alpha = 0.5$. What is its greatest height at which it does not tip over?
+= 20 cm
+> In the limiting case $\mathrm{tg}\,\alpha = \frac{2R}{H}$: the centre of gravity is at half the height.
+> $H = \frac{2 \cdot 5}{0.5} = 20\ \text{cm}$
+? A uniform cube is stood on its edge. By how much will its centre of gravity rise if the edge is 10 cm? Give the answer in centimetres, round to hundredths.
+= 2.07 cm
+> The centre was at a height of 5 cm, and on the edge it is at half the diagonal: $\frac{10 \cdot \sqrt{2}}{2} = 7.07\ \text{cm}$.
+> $7.07 - 5 = 2.07\ \text{cm}$
+? A load of 4 kg lies at a height of 1 m, and a load of 1 kg at a height of 2 m. At what height is their common centre of gravity?
+= 1.2 m
+> $h = \frac{4 \cdot 1 + 1 \cdot 2}{4 + 1} = 1.2\ \text{m}$
+? A ruler hangs on a nail in the wall near its upper edge. What equilibrium is this?
++ Stable
+- Unstable
+- Neutral
+> The axis is above the centre of gravity. When the ruler is displaced, the centre rises, and gravity brings the ruler back.
+? Which double-decker bus is easier to tip over?
++ With passengers on the upper deck
+- With passengers on the lower deck
+- An empty one as easily as a full one
+> People at the top raise the common centre of gravity, and the tipping angle becomes smaller.
+
+# statics/5 Simple machines
+Simple machines are the lever, pulley, windlass, inclined plane, wedge and screw. They let you change the magnitude or direction of a force.
+A fixed pulley only changes the direction of the force. A movable pulley doubles the force.
+$ F = \frac{P}{2} | force for a movable pulley without the friction and weight of the pulley, N
+No machine gives a gain in work. You lose in distance as many times as you gain in force. This is the golden rule of mechanics.
+$ F_1 s_1 = F_2 s_2 | the works are equal if there is no friction
+$ F = \frac{mgh}{l} | force on a smooth inclined plane of length $l$ and height $h$
+* The lever and pulleys
+A fixed pulley is a lever with equal arms. A movable pulley rests on one rope and turns around it: the arm of the force is twice the arm of the load, so half the force is needed.
+* Pulley block
+A block and tackle is built from several movable and fixed pulleys. The load hangs on several parts of one rope, and each carries its share.
+$ F = \frac{P}{n} | $n$ is the number of rope parts that hold the load
+* Efficiency of an inclined plane
+The useful work is lifting the load, the extra work is friction on the plane. The steeper the plane, the smaller the share of friction.
+$ \eta = \frac{\sin \alpha}{\sin \alpha + \mu \cos \alpha} | efficiency of an inclined plane with the angle $\alpha$
+* Archimedes and the ship
+Levers were used long before Archimedes, but he found their laws. According to legend, he moved a loaded ship alone with pulleys and levers.
+* First-class and second-class levers
+If the forces are applied on different sides of the support, it is a first-class lever: scissors, a seesaw, a crowbar. If on one side, it is second-class: a wheelbarrow, a nutcracker.
+An arm is a lever too, but it loses in force. The muscle is attached near the elbow, but the hand moves fast and far.
+* Why a fixed pulley is needed
+There is no gain in force, but pulling down is easier than lifting up: your own weight helps. A movable pulley gives a gain, but you have to pull up. So they are joined together.
+* Wedge and screw
+A wedge is two inclined planes: an axe splits wood with a force greater than the blow. A screw is an inclined plane wound around a rod. In one turn a jack lifts a load only by the pitch of the thread, but with a huge force.
+! A real machine needs a greater force than in these formulas: friction and the weight of the machine itself get in the way.
+@ 228, 360 | 13
+& Lever and pulley
+| \frac{F_1}{F_2} = \frac{l_2}{l_1} | the forces are inversely proportional to the arms
+| F = P | fixed pulley
+| F = \frac{P}{2} | movable pulley
+| F = \frac{P + P_{\text{pul}}}{2} | with the weight of the pulley
+& Inclined plane and windlass
+| F = P\frac{h}{l} | without friction
+| F = mg(\sin \alpha + \mu \cos \alpha) | lifting with friction
+| F = P\frac{r}{R} | windlass: $r$ is the radius of the shaft, $R$ is the length of the handle
+& Golden rule
+| \frac{F_1}{F_2} = \frac{s_2}{s_1} | a gain in force is a loss in distance
+| \eta = \frac{Ph}{Fl} | Efficiency of an inclined plane
+~ Why is a gain in force a loss in distance?
+: The lever turned by a small angle. Its ends moved along arcs proportional to the arms: $\frac{s_1}{s_2} = \frac{l_1}{l_2}$.
+: The forces are in the inverse ratio, so $F_1 s_1 = F_2 s_2$: the work on both sides is the same. Otherwise energy would come from nothing.
+~ Why does a movable pulley give exactly two?
+: The load hangs on two parts of the rope, and each holds half of the weight. We pull only one.
+: To lift the load by a metre, both parts must be shortened, that is two metres of rope must be pulled.
+? A load weighing 600 N is lifted by 2 m with a movable pulley. With what force must the rope be pulled?
+= 300 N
+> The rope must be pulled twice as far: $s = 2 \cdot 2 = 4\ \text{m}$.
+> But the force is half as great: $F = \frac{600}{2} = 300\ \text{N}$.
+? A barrel weighing 800 N is rolled up a smooth board 4 m long to a height of 1 m. What force is needed?
+= 200 N
+> $F = \frac{Ph}{l} = \frac{800 \cdot 1}{4} = 200\ \text{N}$
+? A load weighing 500 N was raised by 1 m along a board 5 m long with a force of 125 N. Find the efficiency.
+= 80 %
+> Useful work $500 \cdot 1 = 500\ \text{J}$, work spent $125 \cdot 5 = 625\ \text{J}$.
+> $\eta = \frac{500}{625} \cdot 100 = 80 \%$
+? What does a fixed pulley give?
++ A convenient direction of the force
+- Double the force
+- A gain in work
+> The arms of the forces on a fixed pulley are equal, so the force does not change. But it is easier to pull down than up.
+? A load weighing 1200 N hangs on four rope parts of a pulley block. With what force is the rope pulled if there is no friction?
+= 300 N
+> $F = \frac{1200}{4} = 300\ \text{N}$
+? A load weighing 400 N is lifted by a movable pulley with a force of 250 N. Find the efficiency.
+= 80 %
+> For every metre of lifting, 2 m of rope are pulled.
+> $\eta = \frac{400 \cdot 1}{250 \cdot 2} \cdot 100 = 80 \%$
+
+# fluids/1 Pressure
+< mechanics/dynamics/4
+Pressure shows what force falls on a unit of area. A sharp knife cuts more easily because the same force acts on a smaller area.
+$ p = \frac{F}{S} | $p$ is the pressure, Pa; $S$ is the area, m²
+A liquid presses on the bottom and walls because of its weight. This pressure depends only on the depth and density.
+$ p = \rho g h | $\rho$ is the density, kg/m³; $h$ is the depth, m
+The density of water is 1000 kg/m³, so every 10 m of depth add about 100 kPa.
+* Pressure in everyday life
+To reduce the pressure, the area is increased: caterpillar tracks, wide tyres, skis. To increase it, the area is reduced: needles, blades, stiletto heels.
+* Where $\rho g h$ comes from
+Imagine a column in the liquid with a height $h$ and a cross-section $S$. Its weight $\rho g h S$ presses on the area $S$. The area cancels, so the shape and size of the vessel do not matter.
+* Force on a wall
+A liquid presses on the bottom evenly, and on a wall the harder the deeper. So the average pressure is taken, that is half of the greatest. Dams are made thicker at the bottom.
+$ F = \frac{\rho g h}{2} S | force on a vertical rectangular wall, N
+* A drawing pin and a finger
+A pin is pressed from both sides with the same force. But the area under the point is thousands of times smaller, so the pressure there is huge, and the wood gives way while the finger is safe.
+* What one pascal is
+A sheet of paper lying on a table presses with about 1 Pa. This is very little, so kilopascals and megapascals are used. A person presses on the floor with about 15 kPa, and a sharp needle with hundreds of megapascals.
+* Why a gas presses
+Gas molecules fly at random and hit the walls. Billions of hits merge into a constant force. Compress the gas and the hits become more frequent, heat it and they become more frequent and stronger. In both cases the pressure grows.
+* Depth is vertical
+Depth is counted from the free surface along the vertical. There is more water in a slanted tube, but at the same height the pressure is the same as in a straight one.
+! The shape of the vessel does not matter: at one depth the pressure is the same in a narrow and in a wide tube.
+@ 240, 249, 260 | 15
+& Pressure of a solid body
+| p = \frac{F}{S} | the force is perpendicular to the area
+| p = \frac{mg}{S} | a body on a horizontal support
+| p = \rho g h | a pillar or a wall of constant cross-section
+& Pressure of a liquid
+| p = \rho g h | $h$ is the depth along the vertical
+| F_{\text{bottom}} = \rho g h S | force on a horizontal bottom
+| F_{\text{w}} = \frac{\rho g h}{2} S | force on a vertical wall
+& Units
+| 1\ \text{Pa} = 1\ \text{N}/\text{m}^2 | main unit
+| 1\ \text{MPa} = 10^6\ \text{Pa} | in technology
+~ Why can the force on the bottom be greater than the weight of the liquid?
+: The force on the bottom equals $\rho g h S$ and depends only on the depth and the area of the bottom.
+: If a vessel narrows upwards, there is little water in it, but the pressure on the bottom is the same as in a wide cylinder. The missing force is added by the slanted walls: they press the water down.
+~ A block was put on another face. What changed?
+: The weight is the same, but the area of support is different. If the face is half the size, the pressure is twice as great.
+: That is why a brick on its edge sinks deeper into snow than one lying flat.
+? Find the pressure of water at a depth of 5 m. Take $g = 10\ \text{m}/\text{s}^2$, give the answer in kilopascals.
+= 50 kPa
+> $p = \rho g h = 1000 \cdot 10 \cdot 5 = 50000\ \text{Pa}$
+> This is 50 kPa.
+? A person of 60 kg stands on skis with a total area of 0.3 m². Find the pressure on the snow. Take $g = 10\ \text{m}/\text{s}^2$.
+= 2000 Pa
+> $p = \frac{mg}{S} = \frac{60 \cdot 10}{0.3} = 2000\ \text{Pa}$
+? At what depth is the pressure of water (without the atmosphere) 300 kPa? Take $g = 10\ \text{m}/\text{s}^2$.
+= 30 m
+> $h = \frac{p}{\rho g} = \frac{300000}{1000 \cdot 10} = 30\ \text{m}$
+? A brick was first laid flat, then stood on its end. When is the pressure on the table greater?
++ On its end
+- Flat
+- The same
+> The weight is the same, but the area of support on the end is smaller, so the pressure is greater.
+? An aquarium is filled with water to a height of 0.4 m. The wall is 0.5 m long. With what force does the water press on this wall? Take $g = 10\ \text{m}/\text{s}^2$.
+= 400 N
+> Average pressure: $\frac{1000 \cdot 10 \cdot 0.4}{2} = 2000\ \text{Pa}$.
+> $F = 2000 \cdot 0.4 \cdot 0.5 = 400\ \text{N}$
+? Water was poured into a narrow and a wide vessel to the same height. Where is the pressure on the bottom greater?
++ The same
+- In the wide one
+- In the narrow one
+> Pressure depends only on the height of the column and the density. But the force of pressure is greater in the wide vessel.
+
+# fluids/2 Pascal’s law
+A liquid and a gas transmit the pressure put on them equally in all directions. If you press on a piston, the pressure grows at every point at once.
+The hydraulic press works on this law: the pressure under the small and the large piston is the same.
+$ \frac{F_1}{S_1} = \frac{F_2}{S_2} | $F$ are the forces, N; $S$ are the areas of the pistons, m²
+The press increases the force as many times as the area of the large piston is greater than that of the small one. Car brakes and jacks work like this.
+* Why in all directions
+The particles of a liquid are mobile and pass a push to their neighbours in all directions. A solid body transmits pressure only where it is pressed.
+* Total pressure
+The atmosphere presses on the open surface of a liquid. By Pascal’s law this pressure is transmitted to any depth and is added to the pressure of the liquid itself.
+$ p = p_0 + \rho g h | total pressure at the depth $h$, Pa
+* Efficiency of a press
+In a real press part of the work goes into the friction of the pistons, so the force is slightly less than calculated.
+$ F_2 = \eta F_1 \frac{S_2}{S_1} | force of the large piston with the efficiency, N
+* Experiment with a ball
+A ball with small holes is filled with water and the piston is pressed. The jets shoot out equally in all directions, although the force points one way. Smoke does the same if the ball is filled with gas.
+* Does depth contradict the law
+The law speaks of external pressure: it is transmitted without change. The pressure of the liquid’s own weight is added separately and grows with depth.
+* How brakes work
+The pedal presses on a small piston, the liquid transmits the pressure to the wheels, where the pistons are larger. If air gets into the pipe, the pedal “sinks”: the gas is compressed and the pressure does not grow.
+The pump of a jack works many times. With each stroke the large piston rises by fractions of a millimetre.
+! A press gives no gain in work: the large piston rises as many times less.
+@ 249 | 15
+& Hydraulic press
+| p_1 = p_2 | the pressure under the pistons is the same
+| F_2 = F_1 \frac{S_2}{S_1} | gain in force
+| F_2 = F_1 \frac{d_2^2}{d_1^2} | through the diameters of the pistons
+| h_2 = h_1 \frac{S_1}{S_2} | loss in displacement
+& Total pressure
+| p = p_0 + \rho g h | atmosphere and liquid
+| p = p_0 + \frac{F}{S} + \rho g h | if the piston is pressed as well
+~ Why does a press not break the law of conservation of energy?
+: A liquid does not compress: as much as left from under the small piston came under the large one. $S_1 h_1 = S_2 h_2$.
+: Multiply by the pressure: $F_1 h_1 = F_2 h_2$. The works are equal, only the size of the force is gained.
+~ Why do gases and liquids transmit pressure while a solid body does not?
+: The particles of a liquid change places freely. Squeezed in one place, it pushes its neighbours apart in all directions.
+: In a solid body the particles sit in their places and pass a push only forward. That is why a nail presses where it is hit.
+? The area of the small piston is 5 cm², of the large one 200 cm². The small one is pressed with a force of 100 N. What force does the large one develop?
+= 4000 N
+> $F_2 = F_1 \frac{S_2}{S_1} = 100 \cdot \frac{200}{5} = 4000\ \text{N}$
+? The areas of the pistons differ 50 times. What force on the small piston will lift a load weighing 10000 N?
+= 200 N
+> $F_1 = \frac{10000}{50} = 200\ \text{N}$
+? The small piston went down by 20 cm. The area of the large one is 10 times greater. How far did it rise?
+= 2 cm
+> The volume of the displaced liquid is the same: $h_2 = \frac{20}{10} = 2\ \text{cm}$.
+? A hollow ball with holes was filled with water and the piston was pressed. Where will the water spurt?
++ Equally from all the holes
+- Only forward, where the piston presses
+- Only down
+> By Pascal’s law water transmits the pressure of the piston equally in all directions.
+? The diameter of the large piston of a press is 6 times that of the small one. How many times does the press increase the force?
+= 36
+> The area grows as the square of the diameter: $6^2 = 36$.
+? A small piston with an area of 4 cm² is pressed with a force of 200 N. The area of the large one is 100 cm², the efficiency of the press is 80 %. What force does it develop?
+= 4000 N
+> $F_2 = 0.8 \cdot 200 \cdot \frac{100}{4} = 4000\ \text{N}$
+
+# fluids/3 Communicating vessels
+In communicating vessels a uniform liquid stands at one level, whatever the shape of the vessels. The reason is that the pressure at one depth must be the same.
+If two liquids that do not mix are poured in, the levels will differ. The one with the lower density stands higher.
+$ \rho_1 h_1 = \rho_2 h_2 | the heights are counted from the boundary between the liquids
+Kettles, water towers and river locks work like this.
+* Why the levels are equal
+Imagine a thin partition at the bottom. It does not move if the pressure on the left and on the right is the same, and in one liquid this means the same height.
+* Locks
+A ship is raised in steps. The chamber is connected to the upper part, the water levels out, the gates are opened, and the ship sails on. No pumps are needed: the water flows by itself.
+* Manometer
+A bent tube with liquid measures the pressure of a gas. The difference of the levels shows how much it differs from atmospheric pressure.
+$ p - p_0 = \rho g h | $h$ is the difference of the levels in the manometer, m
+* A builder’s level
+A transparent hose with water shows one height at its ends even if they are in different rooms. This is how a foundation is marked out. The same law works in a spirit level: the bubble rises to the highest point.
+* Water supply
+A pump fills a tank on a tower. The water tends to rise in the houses to the level of the tank, so it flows from the tap by itself. The higher the tower above the tap, the greater the pressure.
+$ p = \rho g (h_{\text{tower}} - h_{\text{tap}}) | excess pressure of the water in a tap, Pa
+* The Panama Canal
+The canal joins two oceans through a lake that lies 26 m above the sea. Ships are raised and lowered by locks. The lake itself gives the water for them.
+! The heights of the columns are counted from the level where the liquids touch, not from the bottom.
+@ 260 | 15
+& Equilibrium
+| h_1 = h_2 | one liquid, the same pressure above both surfaces
+| \rho_1 h_1 = \rho_2 h_2 | two liquids; heights above the boundary
+| \rho_2 = \rho_1 \frac{h_1}{h_2} | density of an unknown liquid
+& Manometer
+| p = p_0 + \rho g h | the gas presses harder than the atmosphere
+| p = p_0 - \rho g h | the gas presses less than the atmosphere
+& A second liquid was added
+| \Delta h = h_2 \left(1 - \frac{\rho_2}{\rho_1}\right) | difference of the levels; $\rho_2 < \rho_1$
+~ Where does the formula for two liquids come from?
+: Draw a horizontal line along the boundary. Below it both arms contain the same liquid, so the pressures at this level are equal.
+: On the left the column presses with $\rho_1 g h_1$, on the right with $\rho_2 g h_2$. Cancel $g$: $\rho_1 h_1 = \rho_2 h_2$.
+~ Why does the law fail in thin tubes?
+: In capillaries surface tension interferes: water rises above the common level, mercury sinks below it.
+: In tubes wider than a few millimetres this effect is not noticeable.
+? A layer of kerosene 20 cm high was poured into one arm of a tube with water. How high above the boundary is the water in the other arm? The density of kerosene is 800 kg/m³.
+= 16 cm
+> The pressures at the level of the boundary are equal.
+> $h = \frac{\rho_\text{k} h_\text{k}}{\rho_\text{w}} = \frac{800 \cdot 20}{1000} = 16\ \text{cm}$
+? A column of oil 10 cm high is balanced by a column of water of 9 cm. Find the density of the oil.
+= 900 kg/m³
+> $\rho_\text{o} = \frac{1000 \cdot 9}{10} = 900\ \text{kg}/\text{m}^3$
+? A column of water of 27.2 cm is balanced by a column of mercury. How high is it? The density of mercury is 13600 kg/m³.
+= 2 cm
+> $h = \frac{1000 \cdot 27.2}{13600} = 2\ \text{cm}$
+? One arm of a tube with water is twice as wide as the other. Where is the water level higher?
++ The levels are the same
+- In the narrow one
+- In the wide one
+> Pressure depends on depth, not on width. The exception is very thin tubes, capillaries.
+? The levels in a water manometer differ by 30 cm. By how many pascals is the gas pressure greater than atmospheric pressure? Take $g = 10\ \text{m}/\text{s}^2$.
+= 3000 Pa
+> $\Delta p = 1000 \cdot 10 \cdot 0.3 = 3000\ \text{Pa}$
+? Water stands in the equal arms of a tube. 20 cm of kerosene with a density of 800 kg/m³ was added to the left arm. How far did the water in the right arm rise?
+= 8 cm
+> The kerosene is balanced by a water column of $\frac{800 \cdot 20}{1000} = 16\ \text{cm}$.
+> On the left the water sank by as much as it rose on the right: $\frac{16}{2} = 8\ \text{cm}$.
+
+# fluids/4 Atmospheric pressure
+Air has weight and presses on everything on the Earth. At sea level this pressure is about 100 kPa, or 760 mm of mercury.
+$ p_0 \approx 101325\ \text{Pa} = 760\ \text{mm~Hg} | normal atmospheric pressure
+Torricelli measured it: air holds a column of mercury 76 cm high in a tube. We do not feel this pressure because the same pressure acts on us from inside.
+Pressure falls with height: near the ground by about 1 mm Hg every 12 m. The total pressure under water consists of the atmospheric pressure and the pressure of the water.
+$ p = p_0 + \rho g h | pressure at the depth $h$, Pa
+* Torricelli’s experiment
+A tube with mercury was turned over into a bowl. The mercury went down and stopped at 760 mm: its column presses in the same way as all the air above the bowl. Above the mercury there was empty space.
+$ p = \rho g h | pressure of a mercury column; $\rho = 13600\ \text{kg}/\text{m}^3$
+* Magdeburg hemispheres
+The air was pumped out of two hemispheres put together, and two teams of horses could not pull them apart. It was not the vacuum that held them, but the air outside.
+* Instruments
+A barometer measures atmospheric pressure. In an aneroid barometer this is done by a corrugated box without air: when the pressure grows, it is squeezed and moves the pointer.
+* How to prove that air has weight
+Weigh a closed flask, pump out the air and weigh it again: it will become lighter. A litre of air weighs slightly more than a gram. An ordinary room holds 60–80 kg of it.
+* Why mercury
+Mercury is 13.6 times denser than water, and the column was convenient: 76 cm. With water the tube would have to be more than ten metres high, such a barometer was built too.
+* The Magdeburg experiment
+In 1654 Otto von Guericke showed the force of the air to the public. Hemispheres about 36 cm in diameter were pressed together with a force of about 10 kN, the weight of a one-tonne load.
+* Height and pressure
+The formula $\rho g h$ does not suit the whole atmosphere: air is compressible, and it is thinner at the top. But over the first hundreds of metres the pressure falls almost evenly. An altimeter is a barometer with a scale in metres.
+At a height of 5.5 km the pressure is already half. Water boils there at 80 °C, and climbers lack oxygen.
+! A pump does not “pull” water. The atmosphere pushes it up, so such a pump cannot raise water higher than 10 m.
+@ 270 | 15
+& Units
+| 1\ \text{mm~Hg} = 133.3\ \text{Pa} | a mercury column 1 mm high
+| 760\ \text{mm~Hg} = 101.3\ \text{kPa} | normal pressure
+& Measurement
+| p_0 = \rho_{\text{Hg}} g h | $\rho_{\text{Hg}} = 13600\ \text{kg}/\text{m}^3$
+| h_{\text{w}} = \frac{p_0}{\rho g} \approx 10.3\ \text{m} | height of the water column
+| \Delta h \approx 12\ \text{m} \cdot \Delta p | climb near the ground; $\Delta p$ is in mm Hg
+& Force
+| F = p_0 S | on the area $S$ if there is empty space on the other side
+| F = (p_0 - p) \frac{\pi d^2}{4} | hemispheres with the diameter $d$; $p$ is the pressure inside
+~ How to calculate the force that squeezes the hemispheres?
+: We need the area not of the whole sphere but of its circular cross-section: the side forces balance each other.
+: $S = \frac{3.14 \cdot 0.355^2}{4} \approx 0.099\ \text{m}^2$. Multiply by 100 kPa: $F \approx 9900\ \text{N}$.
+~ Why do we drink through a straw?
+: We remove part of the air from the mouth, and the pressure there falls. The atmosphere presses on the drink in the glass and pushes it up.
+: A straw will not work on the Moon: there is no pressure outside.
+? Find the total pressure at a depth of 20 m if the atmospheric pressure is 100 kPa. Take $g = 10\ \text{m}/\text{s}^2$.
+= 300 kPa
+> Pressure of the water: $\rho g h = 1000 \cdot 10 \cdot 20 = 200000\ \text{Pa}$, or 200 kPa.
+> $p = 100 + 200 = 300\ \text{kPa}$
+? At the foot of a mountain the pressure is 760 mm Hg, at the top 720 mm Hg. Estimate the height of the mountain, taking 12 m per 1 mm.
+= 480 m
+> $h = (760 - 720) \cdot 12 = 480\ \text{m}$
+? With what force does the atmosphere press on a table with an area of 0.5 m²? The pressure is 100 kPa, give the answer in kilonewtons.
+= 50 kN
+> $F = pS = 100 \cdot 0.5 = 50\ \text{kN}$. The table does not break because the air presses from below in the same way.
+? Why does a suction cup hold on to glass?
++ Atmospheric pressure presses it
+- The glass attracts it
+- The pressure inside it is greater
+> When the suction cup was pressed, the air left it. The pressure outside stayed high, and it presses the cup.
+? What height of a water column will balance the atmospheric pressure of 100 kPa? Take $g = 10\ \text{m}/\text{s}^2$.
+= 10 m
+> $h = \frac{p}{\rho g} = \frac{100000}{1000 \cdot 10} = 10\ \text{m}$
+? How many times greater is the pressure in a lake at a depth of 30 m than at the surface? The atmospheric pressure is 100 kPa, $g = 10\ \text{m}/\text{s}^2$.
+= 4
+> At the depth: $100 + 300 = 400\ \text{kPa}$.
+> $\frac{400}{100} = 4$
+
+# fluids/5 Buoyant force
+A buoyant force acts on a body in a liquid or a gas. It equals the weight of the liquid displaced by the body.
+$ F_A = \rho g V | $\rho$ is the density of the liquid, kg/m³; $V$ is the volume of the immersed part of the body, m³
+The force appears because below the depth and the pressure are greater than above.
+A body sinks if its density is greater than that of the liquid and rises if it is lower. A floating body displaces exactly its own weight of water.
+$ \frac{V_{\text{sub}}}{V} = \frac{\rho_\text{b}}{\rho_\text{l}} | what share of a floating body is under water
+* Where the formula comes from
+A column $h_1$ presses on the upper face of the block and $h_2$ on the lower one. The difference of the forces is $\rho g (h_2 - h_1) S$, and $(h_2 - h_1)S$ is the volume of the block. The side forces are balanced.
+* Weighing in water
+The difference between the readings of a dynamometer in air and in water is the buoyant force. This gives the volume and density of a body of any shape. According to legend, Archimedes tested a crown this way.
+$ F_A = P_0 - P | $P_0$ is the weight in air, $P$ is the weight in the liquid, N
+* Ships and balloons
+The weight of the water displaced by a fully loaded ship is its displacement. A balloon rises because the gas inside is lighter than air.
+$ F = (\rho_{\text{air}} - \rho_{\text{gas}}) g V | lifting force of a balloon without the envelope, N
+* The legend of the crown
+The king suspected that there was silver in his gold crown. Archimedes noticed that an immersed body displaces a volume of water equal to its own. Silver is lighter than gold, so a crown with an admixture takes up more space than an ingot of the same mass.
+* Floating by eye
+Ice is slightly lighter than water, so nine tenths of an iceberg hide under water. The Titanic hit such a block in 1912. Polystyrene foam stays almost completely above, and wood sinks more than halfway.
+* Why a steel ship floats
+Steel sinks, but the hull is hollow. The average density of the ship with the air inside is lower than that of water. The line on the side down to which it may be loaded is called the waterline, and the depth of its lowest point is the draught.
+A hydrometer measures density: it floats higher in a dense liquid and sinks deeper in a light one.
+* Balloons
+The Montgolfier brothers launched a balloon with hot air. Hydrogen is the lightest of all gases, but it burns: the airship Hindenburg was lost this way in 1937. Now helium is used, or hot air again.
+! The formula contains the density of the liquid, not of the body, and only the immersed volume.
+@ 284, 292 | 15
+& Law
+| F_\text{A} = \rho_\text{l} g V_{\text{sub}} | weight of the displaced liquid
+| F_\text{A} = P_{\text{air}} - P_{\text{liq}} | from the readings of a dynamometer
+| P = (\rho_\text{b} - \rho_\text{l}) g V | weight of a completely immersed body
+& Floating
+| \rho_\text{b} < \rho_\text{l} | rises
+| \rho_\text{b} = \rho_\text{l} | hangs at any depth
+| \rho_\text{b} > \rho_\text{l} | sinks
+| \frac{V_{\text{sub}}}{V} = \frac{\rho_\text{b}}{\rho_\text{l}} | share of the volume under water
+& Loads
+| m_{\text{load}} = (\rho_\text{l} - \rho_\text{b}) V | load that a raft of volume $V$ can hold
+| m_{\text{load}} = (\rho_{\text{air}} - \rho_{\text{gas}}) V - m_{\text{env}} | load of a balloon
+& Density from two weighings
+| \rho_\text{b} = \rho_\text{l} \frac{P_{\text{air}}}{P_{\text{air}} - P_{\text{liq}}} | the body is completely immersed
+~ How to find the density of a stone?
+: The weight in air is $P_1 = \rho_\text{b} g V$. The difference of the weights in air and in water: $P_1 - P_2 = \rho_\text{l} g V$.
+: Divide one by the other: $\frac{\rho_\text{b}}{\rho_\text{l}} = \frac{P_1}{P_1 - P_2}$. There is no need to measure the volume.
+~ Will the water level in a glass change when the ice melts?
+: Floating ice displaces water whose weight equals the weight of the ice. When it melts, it turns into exactly this amount of water.
+: The level will stay the same. But ice that lies on land will raise the sea level.
+? A stone with a volume of 0.002 m³ and a mass of 5 kg lies in water. What force is needed to lift it without taking it out of the water? Take $g = 10\ \text{m}/\text{s}^2$.
+= 30 N
+> Buoyant force: $F_A = 1000 \cdot 10 \cdot 0.002 = 20\ \text{N}$.
+> $F = mg - F_A = 5 \cdot 10 - 20 = 30\ \text{N}$
+? Find the buoyant force acting in water on a body with a volume of 0.5 m³. Give the answer in kilonewtons, take $g = 10\ \text{m}/\text{s}^2$.
+= 5 kN
+> $F_A = 1000 \cdot 10 \cdot 0.5 = 5000\ \text{N}$, that is 5 kN.
+? What part of an ice floe is under water? The density of ice is 900 kg/m³, of water 1000 kg/m³. Give the answer in per cent.
+= 90 %
+> $\frac{900}{1000} \cdot 100 = 90 \%$
+? A steel nail sinks and a steel ship floats. Why?
++ The average density of the ship with the air is lower than that of water
+- The ship is lighter than the nail
+- The steel of the ship is lighter than the steel of the nail
+> The hull of a ship is empty inside. Together with the air its average density is lower than the density of water.
+? A piece of metal weighs 10 N in air and 8 N in water. Find its density. Take $g = 10\ \text{m}/\text{s}^2$.
+= 5000 kg/m³
+> The buoyant force $10 - 8 = 2\ \text{N}$ is the weight of the displaced water. The metal is heavier than this water $\frac{10}{2} = 5$ times.
+> $\rho = 5 \cdot 1000 = 5000\ \text{kg}/\text{m}^3$
+? A balloon with a volume of 400 m³ is filled with a gas with a density of 0.2 kg/m³. The density of air is 1.3 kg/m³. What mass including the envelope can it lift?
+= 440 kg
+> $m = (1.3 - 0.2) \cdot 400 = 440\ \text{kg}$
+
+# fluids/6 Bernoulli’s law
+When a liquid flows through a pipe, its pressure depends on the speed. Where the flow is faster, the pressure is lower. This is Bernoulli’s law, the conservation of energy for a liquid.
+$ p + \rho g h + \frac{\rho v^2}{2} = const | for an ideal liquid in a steady flow
+* Continuity equation
+A liquid does not compress and does not gather anywhere. The same volume passes through any cross-section of the pipe in a second, so in a narrow place it flows faster.
+$ S_1 v_1 = S_2 v_2 | $S$ is the cross-section, m²; $v$ is the speed, m/s
+* Why the pressure falls
+In a narrow place the liquid speeds up. Only a difference of pressures can speed it up: behind the pressure is higher, ahead, in the narrow place, it is lower.
+$ p_1 - p_2 = \frac{\rho (v_2^2 - v_1^2)}{2} | horizontal pipe, Pa
+* Where it works
+A sprayer: a jet of air lowers the pressure above a tube, and the liquid rises. A wing: the air above it goes faster, the pressure is lower, and a lift force appears. Wind tears off a roof in the same way, by the pressure from inside.
+$ v = \sqrt{2gh} | speed of a jet from a hole at the depth $h$, m/s
+* Laminar and turbulent
+In a calm, laminar flow the layers slide over each other and do not mix. In a turbulent one eddies appear. Fast water in a narrow pipe becomes turbulent and starts to make noise.
+The formulas of the lesson are true for an ideal liquid: without internal friction, incompressible, in a steady flow.
+* Flow rate
+The flow rate is the volume that passes through a cross-section in a second. It is used to compare rivers: at the mouth of the Dnipro it is about 1670 m³/s on average.
+$ Q = \frac{V}{t} = Sv | $Q$ is the flow rate, m³/s
+Main pipes are made wide and pipes in flats narrow: the flow rate in a house is much smaller.
+* Energy law for a liquid
+Take a portion of the liquid. The pressure behind pushes it, the pressure in front hinders it, gravity does work too. The sum of these works changes the kinetic energy of the portion. If everything is divided by the volume, we get Bernoulli’s equation.
+* More examples
+Two boats sailing side by side are drawn together: in the narrow strait between them the water is faster and the pressure is lower. A spinning ball flies along a curve: on one side the air flows around it faster.
+! In the wide part of a pipe the speed is lower and the pressure is higher. People often think the opposite, as if the liquid were “squeezed” more in the narrow place.
+@ 371 | 15
+& Flow
+| Q = Sv | flow rate, m³/s
+| S_1 v_1 = S_2 v_2 | continuity equation
+| \frac{v_2}{v_1} = \frac{d_1^2}{d_2^2} | through the diameters of the pipe
+& Bernoulli’s equation
+| p + \rho g h + \frac{\rho v^2}{2} = const | along the flow
+| p_1 - p_2 = \frac{\rho (v_2^2 - v_1^2)}{2} | horizontal pipe
+& Consequences
+| v = \sqrt{2gh} | jet from a hole at the depth $h$
+| F = \frac{\rho (v_2^2 - v_1^2)}{2} S | lift force of a wing with the area $S$
+~ Why does a jet flow out at the speed of free fall?
+: Compare the water surface and the hole. The pressure is atmospheric at both, and at the surface the speed is almost zero.
+: Of the equation $\rho g h = \frac{\rho v^2}{2}$ remains, hence $v = \sqrt{2gh}$. It is as if the water had fallen from the height $h$.
+~ Why is the pressure lower in a narrow place?
+: The liquid moves faster there, so it accelerated before the narrow place. It is accelerated by a force that points forward.
+: Such a force is possible only if the pressure behind is higher than in front.
+? A pipe narrows: a cross-section of 20 cm² becomes 5 cm². In the wide part the water flows at 1 m/s. By how many pascals is the pressure in the narrow part lower?
+= 7500 Pa
+> Speed in the narrow part: $v_2 = \frac{20 \cdot 1}{5} = 4\ \text{m}/\text{s}$.
+> $\Delta p = \frac{1000 \cdot (4^2 - 1^2)}{2} = 7500\ \text{Pa}$
+? The radius of a pipe became 3 times smaller. How many times did the speed of the water grow?
+= 9
+> The cross-section became $3^2 = 9$ times smaller, and the speed grew as many times.
+? Water flows at 2 m/s through a pipe with a cross-section of 0.01 m². How many litres will pass in 5 s?
+= 100 L
+> Volume: $V = Svt = 0.01 \cdot 2 \cdot 5 = 0.1\ \text{m}^3$.
+> In litres: $0.1 \cdot 1000 = 100\ \text{L}$.
+? At what speed does a jet shoot from a hole in a tank 1.8 m below the water level? Take $g = 10\ \text{m}/\text{s}^2$.
+= 6 m/s
+> $v = \sqrt{2 \cdot 10 \cdot 1.8} = 6\ \text{m}/\text{s}$
+? Two pipes with cross-sections of 3 and 5 cm² flow into one with a cross-section of 10 cm². The speeds in them are 2 and 4 m/s. Find the speed in the common pipe.
+= 2.6 m/s
+> As much water flows out as flows in.
+> $v = \frac{3 \cdot 2 + 5 \cdot 4}{10} = 2.6\ \text{m}/\text{s}$
+? Someone blew between two hanging sheets of paper. What will the sheets do?
++ Move together
+- Move apart
+- They will stay in place
+> The air between the sheets moves fast, and the pressure there is lower. Outside it is as before and presses the sheets together.
+
+# relativity/1 Einstein’s postulates
+< mechanics/dynamics/1
+Catch up with a boat, and it almost stands next to you. This will not work with a ray of light: whatever your speed, it runs away by the same 300 thousand kilometres per second. The whole theory of relativity stands on this.
+$ c = 3 \cdot 10^8\ \text{m}/\text{s} | speed of light in a vacuum, the same for all observers
+The first postulate: all natural phenomena go in the same way in all inertial frames of reference. The second: the speed of light in a vacuum is the same in all such frames, it does not depend on the motion of the source or of the receiver.
+$ \gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}} | the factor that shows how noticeable the effects of the theory are
+* What Galileo said
+Close the windows in a smoothly running train, and no experiment with a ball or a pendulum will show whether you are moving. Galileo noticed this for mechanics. Einstein extended the rule to everything: light, magnets and atoms.
+* A dispute between mechanics and electrodynamics
+Maxwell’s equations give the speed of light and do not ask relative to what. But for Newton velocity always depends on the observer. One of the two had to be corrected, and in 1905 Einstein corrected the ideas of time and distance.
+* The search for the ether
+People thought that light ran through an invisible medium, the ether, as sound runs through air. The Earth flies around the Sun at 30 km/s, so an “ether wind” should blow towards it, and light would take different times along it and across it.
+* The Michelson–Morley experiment
+A ray was split into two, sent at a right angle to each other and brought together again. If one had been late, the interference fringes would have shifted. No shift was found in 1881, in 1887 or in 2009, when the accuracy was already fantastic. There is no ether.
+* A boat instead of light
+Why did they expect a difference? A boat goes through the water at 1 m/s, the current is 0.5 m/s. It covers a hundred metres across the river and back in 231 s, and a hundred metres along it and back in 267 s. But light always arrives from both directions at the same time.
+* The speed limit
+It follows from the postulates that neither a body nor a signal can overtake light in a vacuum. A spot of light on the Moon can run faster, but it carries nothing from point to point.
+* When the theory can be forgotten
+For a jet plane $\gamma$ differs from one by a trillionth or even less. So in ordinary life Newton’s formulas work. The new theory did not cancel them but showed where they stop being suitable.
+! The postulates speak of inertial frames, that is of motion without acceleration. Another theory, the general one, deals with acceleration and gravitation.
+@ 287, 295 | 40
+& Postulates
+| c = const | the speed of light in a vacuum is the same for everyone
+| c = 299 792 458\ \text{m}/\text{s} | exact value, in problems $3 \cdot 10^8$ is taken
+| v < c | speed of any body with mass
+& Lorentz factor
+| \gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}} | always at least 1
+| \gamma \approx 1 + \frac{v^2}{2 c^2} | low speeds
+| v = c \sqrt{1 - \frac{1}{\gamma^2}} | speed from the known factor
+& Useful values
+| v = 0.6c: \quad \gamma = 1.25 | the root equals 0.8
+| v = 0.8c: \quad \gamma \approx 1.67 | the root equals 0.6
+| v = 0.87c: \quad \gamma \approx 2 | effects of exactly two times
+& Experiment with a boat
+| t_1 = \frac{2 l}{\sqrt{v^2 - u^2}} | across the current; $u$ is the speed of the current
+| t_2 = \frac{l}{v + u} + \frac{l}{v - u} | along the current and back
+~ The headlight of a flying rocket: how fast does its light go?
+: A rocket flies towards you at the speed $\frac{c}{2}$ and turns on its headlight. By Newton you expect light at the speed $1.5c$.
+: The instrument will show exactly $c$. Something else will change: the frequency will become higher, the light will turn bluer. Its speed is the same.
+~ Why are the effects of the theory not seen in a train?
+: A train moves at 30 m/s, one ten-millionth of the speed of light. The square of this number is $10^{-14}$, and $\gamma$ differs from one by half of this value.
+: For a clock in the train to lose a second, you would have to travel for about six million years.
+? A rocket flies at the speed $0.8c$. How many times is the factor $\gamma$ greater than one for it? Round to hundredths.
+= 1.67
+> $\sqrt{1 - 0.8^2} = \sqrt{0.36} = 0.6$
+> $\gamma = \frac{1}{0.6} = 1.67$
+? A rocket flies towards a ray of light at 100 thousand km/s. What speed of the ray will the crew measure? Give the answer in thousands of km/s.
+= 300 thousand km/s
+> By the second postulate the speed of light in a vacuum is the same for everyone: $300$ thousand km/s.
+? At what speed is the factor $\gamma$ equal to 1.25? Give the answer as a fraction of the speed of light.
+= 0.6
+> $\frac{1}{1.25} = 0.8$, so $\frac{v^2}{c^2} = 1 - 0.8^2 = 0.36$.
+> $\sqrt{0.36} = 0.6$
+? What did the Michelson–Morley experiment show?
++ The speed of light is the same in all directions
+- The Earth does not move
+- Light overtakes the ether
+> The interference fringes did not shift, although the instrument was turned and they waited for half a year.
+? A boat moves at 5 m/s relative to the water, the current is 3 m/s. In how many seconds will it cross a river 200 m wide straight across and come back?
+= 100 s
+> Speed relative to the shore: $\sqrt{5^2 - 3^2} = 4\ \text{m}/\text{s}$.
+> $t = \frac{2 \cdot 200}{4} = 100\ \text{s}$
+? The same boat went 200 m along a current of 3 m/s and came back. Its speed relative to the water is 5 m/s. How many seconds did the trip take?
+= 125 s
+> $t = \frac{200}{5 + 3} + \frac{200}{5 - 3} = 25 + 100 = 125\ \text{s}$
+> It takes longer along the river than across it. Exactly this difference was sought for light and not found.
+
+# relativity/2 Relativity of simultaneity
+< mechanics/relativity/1
+Two events are simultaneous if there is a clock next to each, the clocks are synchronized and show the same time. It seems there is nothing to argue about. But observers who move relative to each other get different answers.
+The reason is simple: the speed of light is the same for everyone, but the paths it travels are different.
+$ \Delta t = \frac{\gamma v l_0}{c^2} | the events are simultaneous in the rocket and $l_0$ apart; $\Delta t$ is the interval between them for the Earth
+Neither observer is wrong. Simultaneity is not a property of the events themselves but a relation between the events and the frame of reference.
+* How to synchronize distant clocks
+Put a lamp exactly halfway between the clocks. The flash reaches them in the same time, and at this moment both are set to zero. Now the clocks are synchronized, but only in the frame where they are at rest.
+* An experiment in a rocket
+A lamp stands in the middle of the rocket, the clocks are at the nose and at the stern. For the crew the light travels equal paths and reaches the clocks at the same time.
+* The same experiment from the Earth
+For an observer on the Earth the light flies both ways at the same speed $c$. But the stern moves towards the ray, and the nose runs away from it. The light reaches the stern earlier, and its clock starts first.
+* What has changed
+For Newton the speeds of light at the nose and at the stern would differ, and everything would agree again. The second postulate forbids this. We have to admit that everyone has their own “now” at the other end of the rocket.
+* Why we do not notice it
+A train 300 m long moves at 30 m/s. The discrepancy between its ends is $10^{-13}$ of a second. For it to reach a second, cosmic distances or speeds are needed.
+* Cause and effect
+Can you see glass break before the blow? No. The order changes only for events between which even light would not have time to travel. Such events cannot affect each other.
+* Events in one place
+If two flashes happened at one point at one moment, they are simultaneous for everyone. A dispute is possible only about events separated by a distance.
+! The point is not that light from one event takes longer to reach the eye. The observers have already subtracted this delay, and their simultaneity is still different.
+@ 297 | 40
+& A signal in the rocket for the crew
+| t_0 = \frac{l_0}{2 c} | light from the middle to either end; $l_0$ is the length of the rocket
+& The same signal for the Earth
+| t_\text{r} = \frac{l}{2 (c + v)} | to the stern: it flies towards the light; $l$ is the length for the Earth
+| t_\text{f} = \frac{l}{2 (c - v)} | to the nose: it runs away
+| t_\text{f} > t_\text{r} | the stern gets the light earlier
+& Time difference
+| \Delta t = \frac{\gamma v l_0}{c^2} | for two events simultaneous in the rocket
+| l_0 = 0: \quad \Delta t = 0 | events at one point are simultaneous for everyone
+& Causality
+| \Delta s > c \, \Delta t | light would not have time: the order of the events can differ
+| \Delta s \le c \, \Delta t | the order is the same for everyone
+~ Two lightning bolts struck the ends of a platform. Who is right?
+: A station officer stands in the middle of the platform and sees both flashes at once. For the officer the strikes are simultaneous.
+: A passenger rides past and believes that the lightning ahead of the train struck earlier. Both measured correctly, each in their own frame of reference.
+~ Why can’t we agree on a common time for everyone?
+: To synchronize clocks, a signal is needed. The fastest is light, and its speed is the same for everyone. It follows at once that synchronizing in one frame does not suit another.
+: That is why navigation satellites use corrections: their clocks are synchronized in one chosen frame connected with the Earth.
+? A rocket is 600 m long for its crew. How many microseconds does light take from a lamp in the middle to the nose by the crew’s clock?
+= 1 μs
+> $t = \frac{300}{3 \cdot 10^8} = 10^{-6}\ \text{s}$, that is 1 µs.
+? For the Earth a rocket 480 m long flies at the speed $0.6c$. How many microseconds does light take from the middle to the stern?
+= 0.5 μs
+> The stern flies towards the light, they approach at $1.6 \cdot 3 \cdot 10^8 = 4.8 \cdot 10^8\ \text{m}/\text{s}$.
+> $t = \frac{240}{4.8 \cdot 10^8} = 0.5 \cdot 10^{-6}\ \text{s}$
+? The same rocket: 480 m, $0.6c$. In how many microseconds will the light catch up with the nose?
+= 2 μs
+> The nose runs away, the light approaches it at the speed $0.4 \cdot 3 \cdot 10^8 = 1.2 \cdot 10^8\ \text{m}/\text{s}$.
+> $t = \frac{240}{1.2 \cdot 10^8} = 2 \cdot 10^{-6}\ \text{s}$
+? Which events are simultaneous for all observers?
++ Those that happened at one point at one moment
+- Any, if the clocks are accurate
+- Those that happened in one rocket
+> There is no distance between such events, and light has nothing to travel.
+? In a rocket the lamps at the nose and at the stern flashed at the same time, there are 300 m between them. The speed of the rocket is $0.6c$. What is the interval between the flashes for the Earth? Give the answer in microseconds.
+= 0.75 μs
+> $\gamma = 1.25$, and $\frac{l_0}{c} = \frac{300}{3 \cdot 10^8} = 10^{-6}\ \text{s}$.
+> $\Delta t = 1.25 \cdot 0.6 \cdot 1 = 0.75\ \text{μs}$
+? Two events are 900 m and 2 µs apart. Can the first be the cause of the second?
++ No, light would not have time to arrive
+- Yes, if they are in one frame of reference
+- Yes, always
+> In 2 µs light travels $3 \cdot 10^8 \cdot 2 \cdot 10^{-6} = 600\ \text{m}$, and 900 m are needed.
+
+# relativity/3 Time dilation
+< mechanics/relativity/1
+A clock that moves relative to you runs slower than yours. And not only a clock: the heart, chemical reactions, the decay of particles, everything.
+$ \tau = \frac{\tau_0}{\sqrt{1 - \frac{v^2}{c^2}}} | $\tau_0$ is the proper time, by a clock that flies with the event; $\tau$ is by our clock
+Proper time is always the shortest. Nothing slows down for the astronaut, their minute is an ordinary minute.
+* A light clock
+Imagine a clock of two mirrors with a flash running between them. One run there and back is one “tick”. In the rocket the light goes straight up and down.
+$ \tau_0 = \frac{2 D}{c} | one tick for the crew; $D$ is the distance between the mirrors
+* Why the tick becomes longer
+The mirrors fly past the Earth sideways, and for us the light goes along a slant. The path is longer, but the speed is the same. So more time passes. The Pythagorean theorem for this slanted path gives the formula of time dilation at once.
+* Why any clock runs slow
+If a light clock ran slow and a mechanical one did not, the crew would notice the difference and learn that they are flying. The first postulate forbids this. So everything slows down together with it.
+* Muons
+Cosmic rays create muons high in the atmosphere. They live for 2.2 µs and should fly about 600 m. But instruments catch them near the ground after tens of kilometres. For us their time is stretched, and they have time to arrive.
+* The twin paradox
+One twin flew to a star, the other stayed. The one who returned turns out to be younger. But for the traveller, didn’t the other twin fly away with the Earth? No: to return, the rocket turned around and accelerated, its frame was not inertial. The positions of the twins are not the same.
+* Clocks on planes
+In October 1971 Hafele and Keating flew around the Earth with atomic clocks and compared them with laboratory ones. The difference was tens and hundreds of billionths of a second, just as the theory predicted together with the correction for gravitation.
+* Navigation satellites
+Because of its speed a satellite clock loses 7 µs a day, and because of the weak attraction at its height it gains 45 µs. Ignore this difference, and a navigator will be wrong by some ten kilometres in a day.
+! Do not mix up the times: $\tau_0$ is measured by one clock next to which both events happened. It is shorter, and $\tau$ is longer.
+@ 301 | 40
+& Time
+| \tau = \frac{\tau_0}{\sqrt{1 - \frac{v^2}{c^2}}} = \gamma \tau_0 | by our clock
+| \tau_0 = \tau \sqrt{1 - \frac{v^2}{c^2}} | by the clock in the rocket
+| \Delta t = \tau - \tau_0 | lag of a moving clock
+| \Delta t \approx \tau \frac{v^2}{2 c^2} | lag at a low speed
+& A light clock
+| \tau_0 = \frac{2 D}{c} | tick in its own frame
+| \left( \frac{c \tau}{2} \right)^2 = D^2 + \left( \frac{v \tau}{2} \right)^2 | slanted path of light by the Pythagorean theorem
+& A flying particle
+| s = v \gamma \tau_0 | path before the decay; $\tau_0$ is its own lifetime
+| \gamma = \frac{s}{v \tau_0} | the factor needed
+~ How much younger will an astronaut on an orbital station become?
+: The station flies at 7.7 km/s, and $\frac{v^2}{2 c^2} \approx 3.3 \cdot 10^{-10}$. In half a year, $1.6 \cdot 10^7\ \text{s}$, this adds up to about 5 milliseconds.
+: Gravitation at that height is slightly weaker and speeds the clock up a little, but in total the astronaut is still younger by a few milliseconds.
+~ Can one reach a distant star in a lifetime?
+: The star is 100 light years away, the speed is $0.99c$. 101 years will pass on the Earth, and in the rocket $\sqrt{1 - 0.99^2} \approx 0.141$ of that: about 14 years.
+: The laws of physics do not object. What is missing is energy: such an acceleration would take more than all humanity produces in a year.
+? 8 hours passed in a rocket flying at the speed $0.6c$. How many hours passed on the Earth?
+= 10 h
+> $\sqrt{1 - 0.6^2} = 0.8$
+> $\tau = \frac{8}{0.8} = 10\ \text{h}$
+? An astronaut flew at the speed $0.8c$, 20 years passed on the Earth. How many years passed for the astronaut?
+= 12 years
+> $\sqrt{1 - 0.8^2} = 0.6$
+> $\tau_0 = 20 \cdot 0.6 = 12$ years.
+? A particle lives 2 µs in its own frame of reference and 4 µs for the laboratory. Find the factor $\gamma$.
+= 2
+> $\gamma = \frac{4}{2} = 2$. The speed of the particle is about $0.87c$.
+? What will an astronaut in a fast rocket notice by their own clock?
++ Nothing unusual
+- The clock runs slower
+- The pulse has become slower
+> In your own frame of reference everything goes as usual. Another observer sees the slowing down.
+? The lifetime of a particle is 2 µs, its speed is $0.6c$. What distance in metres will it fly in the laboratory before the decay?
+= 450 m
+> $\tau = \frac{2}{0.8} = 2.5\ \text{μs}$
+> $s = 0.6 \cdot 3 \cdot 10^8 \cdot 2.5 \cdot 10^{-6} = 450\ \text{m}$
+? A star is 12 light years away, a rocket flies at the speed $0.8c$. How many years will the flight one way take for the crew?
+= 9 years
+> $\frac{12}{0.8} = 15$ years will pass on the Earth.
+> In the rocket: $15 \cdot 0.6 = 9$ years.
+
+# relativity/4 Length contraction
+< mechanics/relativity/3
+An object flying past is shorter than when it is at rest. It contracts only along the motion, its height and width do not change.
+$ l = l_0 \sqrt{1 - \frac{v^2}{c^2}} | $l_0$ is the proper length, where the body is at rest; $l$ is the length for somebody it flies past
+This is not an optical illusion. To measure the length of a moving body means to mark both its ends at one moment. But “one moment” is different for different observers, so the length is different too.
+* How to measure a flying rocket
+Marks at the nose and at the stern must be put on a ruler at rest at the same time. For the crew these marks were not put at the same time: the nose was marked earlier and the stern later, when it had already moved. That is the whole secret of the “shortening”.
+* Why the width does not change
+Imagine two identical pipes flying towards each other. If motion squeezed them across, each would have to pass inside the other. This is impossible, so the transverse sizes are the same for everyone.
+* The road contracts too
+For the crew the rocket is at rest and space flies past. So the distance to a star is shorter for them. To fly at $0.99c$ to a star 100 light years away means for the crew to cover only 14.
+* Two sides of one phenomenon
+A muon reaches the ground. We say that its time was stretched. The muon would say that the atmosphere was flattened. The numbers are the same, because both rules follow from the same postulates.
+* Reciprocity
+Two identical starships fly past each other. Each crew measures that the other ship is shorter. There is no contradiction: they understand “marking the ends at the same time” differently.
+* What the eye will see
+The measured length and the picture in a photo are different things. Light from the far parts of a body travels longer, so a fast ball stays round in a photo, and a cube seems turned.
+* Where it works
+In an accelerator heavy nuclei fly so fast that for the laboratory they turn into thin discs. At $\gamma = 100$ a ball becomes a pancake a hundred times thinner than its width. Physicists take this into account in every calculation.
+! Only the size along the velocity contracts. If a rod flies sideways, its length does not change.
+@ 306 | 40
+& Length
+| l = l_0 \sqrt{1 - \frac{v^2}{c^2}} = \frac{l_0}{\gamma} | along the motion
+| h = h_0 | the sizes across the motion stay the same
+| \Delta l = l_0 - l | how much shorter
+| \Delta l \approx l_0 \frac{v^2}{2 c^2} | at a low speed
+& Volume and density
+| V = \frac{V_0}{\gamma} | one size out of three is contracted
+& The road for the crew
+| s = \frac{s_0}{\gamma} | $s_0$ is the distance measured from the Earth
+| \tau_0 = \frac{s}{v} = \frac{s_0}{\gamma v} | travel time by the rocket’s clock
+& Speed from a known contraction
+| v = c \sqrt{1 - \frac{l^2}{l_0^2}} | $l$ and $l_0$ in the same units
+~ Will a long pole fit into a short barn?
+: The pole is 10 m long, the barn 8 m. A runner carries the pole at the speed $0.6c$. For the owner of the barn the pole contracted to $10 \cdot 0.8 = 8\ \text{m}$ and for a moment was completely inside.
+: For the runner the barn is even shorter, 6.4 m, and the pole did not fit. Both are right: “both ends inside at the same time” is true only in one frame of reference.
+~ How much shorter does a plane become in flight?
+: A plane 70 m long flies at 250 m/s. $\frac{v^2}{2 c^2} \approx 3.5 \cdot 10^{-13}$, and the contraction is $\approx 2.4 \cdot 10^{-11}\ \text{m}$.
+: This is less than the size of one atom. No wonder nobody noticed it before the twentieth century.
+? A rocket 100 m long flies at the speed $0.8c$. What is its length for an observer on the Earth?
+= 60 m
+> $\sqrt{1 - 0.8^2} = 0.6$
+> $l = 100 \cdot 0.6 = 60\ \text{m}$
+? A rod 2 m long flies along its axis at the speed $0.6c$. Find its length for an observer at rest.
+= 1.6 m
+> $l = 2 \cdot 0.8 = 1.6\ \text{m}$
+? A square plate with a side of 10 cm flies along one of its sides at the speed $0.8c$. Find its area for an observer in square centimetres.
+= 60 cm²
+> Along the motion: $10 \cdot 0.6 = 6\ \text{cm}$, across it remains 10 cm.
+> $S = 6 \cdot 10 = 60\ \text{cm}^2$
+? What will happen to the height of a rocket that flies horizontally almost at the speed of light?
++ It will not change
+- It will decrease
+- It will increase
+> Only the sizes along the motion contract.
+? The length of a flying rod for an observer is 1.25 times less than its own. Find the speed as a fraction of the speed of light.
+= 0.6
+> $\frac{l}{l_0} = \frac{1}{1.25} = 0.8$
+> $\sqrt{1 - 0.8^2} = 0.6$
+? A star is 10 light years away by measurements from the Earth. A rocket flies to it at the speed $0.8c$. What is this distance for the crew in light years?
+= 6
+> The road contracts along the motion: $10 \cdot 0.6 = 6$ light years.
+
+# relativity/5 Addition of velocities
+< mechanics/relativity/1
+If you walk through a carriage, your speed is added to the speed of the train. But if the train and the passenger rush almost like light, a simple sum would give more than $c$. Nature adds velocities in a cleverer way.
+$ v = \frac{v_1 + v_2}{1 + \frac{v_1 v_2}{c^2}} | $v_1$ is the velocity of the body in the moving frame; $v_2$ is the velocity of this frame
+However much you add, you will not get more than the speed of light. And when the speeds are low, the denominator is almost one, and we get the usual sum.
+* A test with light
+Substitute the speed of light for $v_1$. You get $\frac{c + v_2}{1 + \frac{v_2}{c}} = c$. The formula itself remembers the second postulate.
+* Two halves are not a whole
+A rocket flies at $0.5c$ and launches a probe forward at $0.5c$. The sum would give $c$, but in fact it is $\frac{1}{1 + 0.25} = 0.8$ of the speed of light.
+* Where the correction comes from
+Distance and time in the rocket are measured with its ruler and its clock. For the Earth this ruler is shorter and the clock runs slower. The denominator gathers both corrections into one.
+* Towards each other and catching up
+The velocities are taken with signs along the common line. If the bodies fly towards each other, add with a plus. If one body catches up with another, the velocity of the second enters with a minus, and a minus appears in the denominator too.
+* Speed of approach
+Two protons fly towards each other at $0.9c$ each. For the laboratory the distance between them decreases at the speed $1.8c$, and this does not break the laws: no body has overtaken light. But the speed of one proton relative to the other is $0.994c$.
+* A bullet from a car
+A car moves at 50 m/s, a bullet flies out forward at 500 m/s. The new formula gives not 550 m/s but one and a half ten-billionths of a metre per second less. An engineer need not think about it.
+* An experiment with moving water
+In 1851 Fizeau measured the speed of light in flowing water. It grew, but by noticeably less than the speed of the flow. For half a century this was explained by the dragging of the ether, but Einstein’s formula gives the right answer at once.
+! The formula is suitable when both velocities point along one line. For motion across it looks different.
+@ 310 | 40
+& Along one line
+| v = \frac{v_1 + v_2}{1 + \frac{v_1 v_2}{c^2}} | in one direction
+| v = \frac{v_1 - v_2}{1 - \frac{v_1 v_2}{c^2}} | one catches up with the other
+| v \approx v_1 + v_2 | both speeds are much less than $c$
+& Extreme cases
+| v_1 = c: \quad v = c | light remains light
+| v_1 < c, \; v_2 < c: \quad v < c | the limit cannot be crossed
+& Speeds as fractions of $c$
+| \beta = \frac{v}{c} | it is easier to calculate this way
+| \beta = \frac{\beta_1 + \beta_2}{1 + \beta_1 \beta_2} | the same formula
+& Light in a moving medium
+| u \approx \frac{c}{n} + v \left( 1 - \frac{1}{n^2} \right) | $v$ is the speed of the water, $n$ is its refractive index
+~ Can you reach the speed of light by adding little by little?
+: Add $0.9c$ to $0.9c$: $\frac{1.8}{1 + 0.81} \approx 0.994$. The same once more: $\frac{0.994 + 0.9}{1 + 0.994 \cdot 0.9} \approx 0.9997$.
+: Each addition eats up most of the remainder, but the remainder never becomes zero.
+~ Why can the speed of separation be greater than the speed of light?
+: Two flashes of light fly apart in opposite directions. For the laboratory the distance between them grows at the speed $2c$.
+: But no observer will measure for anything a speed greater than $c$ relative to themselves. The rate at which somebody else’s distance changes is not the speed of a body.
+? A rocket flies at the speed $0.5c$ and launches a probe forward at the speed $0.5c$ relative to itself. Find the speed of the probe for the Earth as a fraction of $c$.
+= 0.8
+> $\frac{0.5 + 0.5}{1 + 0.5 \cdot 0.5} = \frac{1}{1.25} = 0.8$
+? A spaceship with the speed $0.7c$ turns on a headlight forward. At what speed does its light go for the Earth? Give the answer as a fraction of $c$.
+= 1
+> $\frac{1 + 0.7}{1 + 0.7} = 1$. Light always goes at the speed of light.
+? Two rockets fly towards each other at the speeds $0.6c$ relative to the Earth. What is the speed of one relative to the other as a fraction of $c$? Round to hundredths.
+= 0.88
+> $\frac{0.6 + 0.6}{1 + 0.36} = \frac{1.2}{1.36} = 0.88$
+? When can velocities be added simply as numbers?
++ When they are much less than the speed of light
+- When they are equal
+- When the bodies move towards each other
+> Then the product of the velocities is negligibly small compared with $c^2$.
+? One rocket flies at $0.8c$, another catches up with it at $0.9c$. At what speed does the second approach the first by the measurements of the first crew? Give the answer as a fraction of $c$, round to hundredths.
+= 0.36
+> $\frac{0.9 - 0.8}{1 - 0.9 \cdot 0.8} = \frac{0.1}{0.28} = 0.36$
+? The speeds 200 and 200 thousand km/s are added. How much will it be in thousands of km/s? Round to a whole number.
+= 277 thousand km/s
+> As fractions: $\frac{200}{300} = \frac{2}{3}$, the product equals $\frac{4}{9}$.
+> $v = \frac{400}{1 + 4/9} = 277$ thousand km/s.
+
+# relativity/6 Mass and energy
+< mechanics/conservation/5
+Any body, even at rest, stores a huge energy. It is called rest energy and is proportional to the mass. This is the most famous formula of physics.
+$ E_0 = m c^2 | rest energy, J; $m$ is the mass, kg
+$ E = \frac{m c^2}{\sqrt{1 - \frac{v^2}{c^2}}} | total energy of a moving body
+Kinetic energy is what was added because of the motion. At low speeds it turns into the familiar $\frac{m v^2}{2}$.
+$ E_\text{k} = E - m c^2 = m c^2 (\gamma - 1) | kinetic energy
+* How much energy is in a gram
+One gram of any substance is $9 \cdot 10^{13}\ \text{J}$. About 20 thousand tonnes of explosive give this much heat. But all of it can be released only by joining matter with antimatter.
+* Mass changes together with energy
+Heat a kettle, charge a battery, compress a spring, and the mass will grow slightly. Heating a kilogram of water to boiling adds $4 \cdot 10^{-12}\ \text{kg}$. No scales will show this.
+* Where the difference is noticeable
+The mass of an atomic nucleus is almost one per cent less than the sum of the masses of its particles. The missing part left with the energy when the nucleus was born. That is why nuclear energy is millions of times greater than chemical energy.
+* Why light cannot be caught
+Push a body with a constant force, and its momentum grows evenly. But the speed grows more and more slowly: near the limit $v = c$ even huge work gives a tiny increase. The last step would take infinite energy.
+$ p = \frac{m v}{\sqrt{1 - \frac{v^2}{c^2}}} | momentum at any speed
+* Newton’s second law
+The form $F = ma$ stops working. But another one, written by Newton himself, is true: the force equals the rate of change of momentum, $F = \frac{\Delta p}{\Delta t}$.
+* Does mass grow with speed
+In old textbooks $\gamma m$ was called relativistic mass and $m$ rest mass. Now physicists put it more simply: a body has one mass, which does not depend on the speed, and the energy and momentum change. The answers to problems are the same.
+* Particles without mass
+The mass of a photon is zero, but it has energy and momentum. Such a particle can move only at the speed of light, neither slower nor faster.
+$ E = p c | for a particle without mass
+* A test every day
+In an accelerator a proton makes millions of turns and gets an energy thousands of times greater than its rest energy. Its speed hardly grows: 0.99999999 of $c$. The magnets are set by Einstein’s formulas, otherwise the beam would hit the wall.
+! Mass does not “turn” into energy by itself. The total energy is always conserved, only its form changes.
+@ 314, 319, 324 | 40
+& Energy
+| E_0 = m c^2 | rest energy
+| E = \gamma m c^2 | total
+| E_\text{k} = (\gamma - 1) m c^2 | kinetic
+| E_\text{k} \approx \frac{m v^2}{2} | the speed is much less than $c$
+& Momentum
+| p = \gamma m v | at any speed
+| E^2 = (p c)^2 + (m c^2)^2 | relation between energy and momentum
+| E = p c | a particle without mass
+| \frac{v}{c} = \frac{p c}{E} | speed from energy and momentum
+& Change of mass
+| \Delta m = \frac{\Delta E}{c^2} | a body received or gave away energy
+| \Delta m = \frac{P t}{c^2} | a source with the power $P$ shines for the time $t$
+& Rest energies
+| m_e c^2 = 0.511\ \text{MeV} | electron
+| m_p c^2 = 938\ \text{MeV} | proton
+| 1\ \text{u} \to 931.5\ \text{MeV} | atomic mass unit
+~ How much mass does the Sun lose per second?
+: The power of the Sun is $3.8 \cdot 10^{26}\ \text{W}$. In a second it loses $\frac{3.8 \cdot 10^{26}}{9 \cdot 10^{16}} \approx 4.2 \cdot 10^9\ \text{kg}$, more than four million tonnes.
+: It sounds frightening, but in its whole life it has radiated away less than a thousandth of its mass.
+~ When can we no longer write $\frac{mv^2}{2}$?
+: At $v = 0.1c$ the error is less than one per cent. At $0.5c$ the real energy is about 24 % greater, and at $0.9c$ more than three times greater.
+: A convenient rule: compare the kinetic energy with $mc^2$. If it is more than one per cent, use Einstein’s formulas.
+? Find the rest energy of a body of 2 g in units of $10^{14}$ J.
+= 1.8
+> $E_0 = 0.002 \cdot 9 \cdot 10^{16} = 1.8 \cdot 10^{14}\ \text{J}$
+? A body received $1.8 \cdot 10^{14}$ J of energy. By how many grams did its mass grow?
+= 2 g
+> $\Delta m = \frac{1.8 \cdot 10^{14}}{9 \cdot 10^{16}} = 0.002\ \text{kg}$, that is 2 g.
+? A particle flies at the speed $0.6c$. How many times is its total energy greater than its rest energy?
+= 1.25
+> $\frac{E}{E_0} = \gamma = \frac{1}{0.8} = 1.25$
+? Why can’t a body be accelerated to the speed of light?
++ It would take infinite energy
+- The resistance of space prevents it
+- There are no materials strong enough
+> On approaching $c$ the factor $\gamma$ grows without limit, and so does the energy needed.
+? The rest energy of an electron is 0.511 MeV. Find its kinetic energy at the speed $0.8c$ in MeV. Round to hundredths.
+= 0.34 MeV
+> $\gamma = \frac{1}{0.6} = 1.667$
+> $E_\text{k} = 0.511 \cdot (1.667 - 1) = 0.34\ \text{MeV}$
+? The total energy of a particle is 5 GeV, and its momentum is such that $pc = 4$ GeV. Find its rest energy in GeV.
+= 3 GeV
+> $m c^2 = \sqrt{5^2 - 4^2} = 3\ \text{GeV}$

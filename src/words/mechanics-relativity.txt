@@ -1,0 +1,529 @@
+c = 299\,792\,458\ \text{м/с} = const
+c = 299\,792\,458\ \text{м/с} = const
+c = 299\,792\,458\ \text{m/s} = const
+c = 299\,792\,458\ \text{m/s} = const
+
+Ракета летит и выпускает вперёд мяч или свет. Скорость мяча для человека на Земле складывается со скоростью ракеты. Со светом так не выходит: и пилот, и человек на Земле измеряют одну и ту же скорость c.
+Ракета летить і випускає вперед м’яч або світло. Швидкість м’яча для людини на Землі додається до швидкості ракети. Зі світлом так не виходить: і пілот, і людина на Землі вимірюють ту саму швидкість c.
+A rocket flies and sends a ball or light forward. For a person on the Earth the speed of the ball is added to the speed of the rocket. With light this does not work: both the pilot and the person on the Earth measure the same speed c.
+Eine Rakete fliegt und sendet einen Ball oder Licht nach vorn. Für einen Menschen auf der Erde addiert sich die Geschwindigkeit des Balls zu der der Rakete. Mit Licht geht das nicht: An Bord und auf der Erde misst man dieselbe Geschwindigkeit c.
+
+На этом постулате держится вся теория относительности, а с ней работа GPS и ускорителей.
+На цьому постулаті тримається вся теорія відносності, а з нею робота GPS і прискорювачів.
+The whole theory of relativity rests on this postulate, and with it the work of GPS and accelerators.
+Auf diesem Postulat ruht die ganze Relativitätstheorie und mit ihr die Arbeit von GPS und Beschleunigern.
+
+Бросить мяч
+Кинути м’яч
+Throw a ball
+Ball werfen
+
+Для пилота мяч летит с 0,3c, а для Земли быстрее: 0,7c. Скорости складываются, хоть и не совсем просто.
+Для пілота м’яч летить із 0,3c, а для Землі швидше: 0,7c. Швидкості додаються, хоч і не зовсім просто.
+For the pilot the ball flies at 0.3c, but for the Earth faster: 0.7c. The speeds add up, though not quite simply.
+An Bord fliegt der Ball mit 0,3c, für die Erde schneller: 0,7c. Die Geschwindigkeiten addieren sich, wenn auch nicht ganz einfach.
+
+Включить фонарь
+Увімкнути ліхтар
+Switch on a torch
+Lampe einschalten
+
+Свет уходит от ракеты с той же скоростью c, хотя сама ракета мчится за ним.
+Світло йде від ракети з тією самою швидкістю c, хоча сама ракета мчить за ним.
+Light leaves the rocket at the same speed c, though the rocket itself rushes after it.
+Das Licht verlässt die Rakete mit derselben Geschwindigkeit c, obwohl die Rakete ihm nacheilt.
+
+Почти догнать свет
+Майже наздогнати світло
+Almost catch up with light
+Licht fast einholen
+
+Для Земли свет опережает ракету совсем чуть-чуть. Но пилот всё равно видит, что свет убегает от него с c.
+Для Землі світло випереджає ракету зовсім трішки. Але пілот усе одно бачить, що світло тікає від нього з c.
+For the Earth light is only a little ahead of the rocket. But the pilot still sees light running away at c.
+Für die Erde ist das Licht der Rakete nur knapp voraus. An Bord sieht man das Licht aber immer noch mit c davonlaufen.
+
+Скорость ракеты
+Швидкість ракети
+Speed of the rocket
+Geschwindigkeit der Rakete
+
+Что летит
+Що летить
+What flies
+Was fliegt
+
+Мяч 0,3c
+М’яч 0,3c
+Ball 0.3c
+Ball 0,3c
+
+Свет
+Світло
+Light
+Licht
+
+ракета {0}c
+ракета {0}c
+rocket {0}c
+Rakete {0}c
+
+свет
+світло
+light
+Licht
+
+мяч
+м’яч
+ball
+Ball
+
+Смотрит пилот
+Дивиться пілот
+The pilot looks
+Blick aus der Rakete
+
+Смотрит человек на Земле
+Дивиться людина на Землі
+A person on the Earth looks
+Blick von der Erde
+
+Для пилота
+Для пілота
+For the pilot
+In der Rakete
+
+Для Земли
+Для Землі
+For the Earth
+Für die Erde
+
+По старой формуле было бы
+За старою формулою було б
+By the old formula it would be
+Nach der alten Formel wäre es
+
+Посреди вагона вспыхивает лампа. Для пассажира свет доходит до обеих стенок сразу. Для человека на перроне задняя стенка едет свету навстречу, а передняя убегает, поэтому задней свет достигнет раньше.
+Посеред вагона спалахує лампа. Для пасажира світло доходить до обох стінок відразу. Для людини на пероні задня стінка їде світлу назустріч, а передня тікає, тому задньої світло досягне раніше.
+A lamp flashes in the middle of a carriage. For a passenger light reaches both walls at once. For a person on the platform the back wall moves towards the light and the front one runs away, so light reaches the back one sooner.
+Mitten im Wagen blitzt eine Lampe auf. Im Zug erreicht das Licht beide Wände zugleich. Vom Bahnsteig aus fährt die hintere Wand dem Licht entgegen, die vordere läuft weg, daher erreicht das Licht die hintere früher.
+
+«Одновременно» у каждого своё. Из-за этого часы спутников GPS приходится специально согласовывать.
+«Одночасно» у кожного своє. Через це годинники супутників GPS доводиться спеціально узгоджувати.
+“At the same time” is different for everyone. Because of this the clocks of GPS satellites have to be specially adjusted.
+„Gleichzeitig“ ist für jeden etwas anderes. Deshalb muss man die Uhren der GPS-Satelliten eigens abgleichen.
+
+Поезд стоит
+Поїзд стоїть
+The train stands
+Der Zug steht
+
+Движения нет, и оба наблюдателя согласны: вспышка дошла до стенок одновременно.
+Руху немає, і обидва спостерігачі згодні: спалах дійшов до стінок одночасно.
+There is no motion, and both observers agree: the flash reached the walls at the same time.
+Es gibt keine Bewegung, und beide Beobachter sind einig: Der Blitz erreichte die Wände gleichzeitig.
+
+Половина c
+Половина c
+Half of c
+Halbes c
+
+На перроне задняя стенка загорается втрое раньше передней.
+На пероні задня стінка загоряється втричі раніше за передню.
+From the platform the back wall lights up three times sooner than the front one.
+Vom Bahnsteig aus leuchtet die hintere Wand dreimal früher auf als die vordere.
+
+Разница ещё больше: передняя стенка почти убегает от света.
+Різниця ще більша: передня стінка майже тікає від світла.
+The difference is even greater: the front wall almost runs away from the light.
+Der Unterschied ist noch größer: Die vordere Wand läuft dem Licht fast davon.
+
+Скорость поезда
+Швидкість поїзда
+Speed of the train
+Geschwindigkeit des Zugs
+
+Смотрит пассажир
+Дивиться пасажир
+The passenger looks
+Blick aus dem Zug
+
+одновременно
+одночасно
+at the same time
+gleichzeitig
+
+Смотрит человек на перроне
+Дивиться людина на пероні
+A person on the platform looks
+Blick vom Bahnsteig
+
+задняя уже, передняя ещё нет
+задня вже, передня ще ні
+the back already, the front not yet
+hinten schon, vorn noch nicht
+
+не одновременно
+не одночасно
+not at the same time
+nicht gleichzeitig
+
+Для пассажира разница
+Для пасажира різниця
+Difference for the passenger
+Unterschied im Zug
+
+Для перрона передняя позже в
+Для перону передня пізніше в
+For the platform the front is later by
+Vom Bahnsteig aus vorn später um
+
+{0} раза
+{0} раза
+{0} times
+{0}-mal
+
+Длина вагона с перрона
+Довжина вагона з перону
+Carriage length from the platform
+Wagenlänge vom Bahnsteig aus
+
+В часах между двумя зеркалами бегает свет: один пробег – один тик. В летящих часах свет идёт по наклонной, то есть дальше, а скорость у него та же. Поэтому летящие часы тикают реже.
+У годиннику між двома дзеркалами бігає світло: один пробіг – один тік. У годиннику, що летить, світло йде по похилій, тобто далі, а швидкість у нього та сама. Тому такий годинник тікає рідше.
+In a clock light runs between two mirrors: one run is one tick. In a flying clock light goes along a slope, that is farther, but its speed is the same. So a flying clock ticks more rarely.
+In der Uhr läuft Licht zwischen zwei Spiegeln: ein Lauf, ein Ticken. In der fliegenden Uhr läuft das Licht schräg, also weiter, aber gleich schnell. Deshalb tickt die fliegende Uhr seltener.
+
+Частицы мюоны успевают долететь из верхних слоёв атмосферы до земли только потому, что их время замедлено.
+Частинки мюони встигають долетіти з верхніх шарів атмосфери до землі тільки тому, що їхній час сповільнений.
+Muons manage to fly from the upper atmosphere to the ground only because their time is slowed down.
+Myonen schaffen es aus der oberen Atmosphäre bis zum Boden nur, weil ihre Zeit verlangsamt ist.
+
+Скорость самолёта
+Швидкість літака
+Speed of a plane
+Tempo eines Flugzeugs
+
+При обычных скоростях разница – миллиардные доли секунды, поэтому мы её не замечаем.
+За звичайних швидкостей різниця – мільярдні частки секунди, тому ми її не помічаємо.
+At usual speeds the difference is billionths of a second, so we do not notice it.
+Bei gewöhnlichen Geschwindigkeiten beträgt der Unterschied Milliardstelsekunden, daher bemerken wir ihn nicht.
+
+Время летящих часов идёт вдвое медленнее: у пилота прошёл год, на Земле два.
+Час годинника, що летить, іде вдвічі повільніше: у пілота минув рік, на Землі два.
+The time of the flying clock goes half as fast: a year has passed for the pilot, two on the Earth.
+Die fliegende Uhr geht halb so schnell: An Bord verging ein Jahr, auf der Erde zwei.
+
+Замедление в 5 раз. Путь света между зеркалами вытянулся почти в горизонталь.
+Сповільнення в 5 разів. Шлях світла між дзеркалами витягнувся майже в горизонталь.
+Slowed 5 times. The path of light between the mirrors has stretched almost into the horizontal.
+Verlangsamung auf ein Fünftel. Der Lichtweg zwischen den Spiegeln streckte sich fast in die Waagerechte.
+
+часы на Земле
+годинник на Землі
+clock on the Earth
+Uhr auf der Erde
+
+тиков: {0}
+тіків: {0}
+ticks: {0}
+Ticks: {0}
+
+часы в ракете
+годинник у ракеті
+clock in the rocket
+Uhr in der Rakete
+
+во сколько раз медленнее
+у скільки разів повільніше
+how many times slower
+wievielmal langsamer
+
+возраст после полёта
+вік після польоту
+age after the flight
+Alter nach dem Flug
+
+{0} лет
+{0} років
+{0} years
+{0} Jahre
+
+{0} года
+{0} року
+{0} years
+{0} Jahre
+
+Замедление
+Сповільнення
+Slowing
+Verlangsamung
+
+На Земле прошло
+На Землі минуло
+Passed on the Earth
+Auf der Erde vergingen
+
+10 лет
+10 років
+10 years
+10 Jahre
+
+В ракете прошло
+У ракеті минуло
+Passed in the rocket
+In der Rakete vergingen
+
+года
+року
+years
+Jahre
+
+Летящая ракета для нас короче, чем стоящая, и только вдоль движения. Высота её не меняется. А пилот ничего не замечает: для него короче стали мы и весь наш путь.
+Ракета, що летить, для нас коротша, ніж та, що стоїть, і тільки вздовж руху. Висота її не змінюється. А пілот нічого не помічає: для нього коротшими стали ми і весь наш шлях.
+For us a flying rocket is shorter than a standing one, and only along its motion. Its height does not change. But the pilot notices nothing: for the pilot it is we and our whole path that have become shorter.
+Eine fliegende Rakete ist für uns kürzer als eine stehende, und nur längs der Bewegung. Ihre Höhe ändert sich nicht. An Bord bemerkt man nichts: Von dort aus sind wir und unser ganzer Weg kürzer geworden.
+
+Для протона в Большом адронном коллайдере кольцо длиной 27 км сжимается до нескольких метров.
+Для протона у Великому адронному колайдері кільце завдовжки 27 км стискається до кількох метрів.
+For a proton in the Large Hadron Collider the ring of 27 km shrinks to a few metres.
+Für ein Proton im Large Hadron Collider schrumpft der 27 km lange Ring auf einige Meter.
+
+Корень равен ровно 0,8: стометровая ракета выглядит восьмидесятиметровой.
+Корінь дорівнює рівно 0,8: стометрова ракета виглядає вісімдесятиметровою.
+The root is exactly 0.8: a rocket of a hundred metres looks eighty metres long.
+Die Wurzel ist genau 0,8: Eine hundert Meter lange Rakete sieht achtzig Meter lang aus.
+
+Войдёт в ангар
+Увійде в ангар
+Fits into the hangar
+Passt in den Hangar
+
+Ракета 100 м на миг целиком помещается в ангар длиной 50 м.
+Ракета 100 м на мить цілком уміщується в ангар завдовжки 50 м.
+For an instant a rocket of 100 m fits wholly into a hangar 50 m long.
+Eine 100 m lange Rakete passt für einen Augenblick ganz in einen 50 m langen Hangar.
+
+От ракеты осталась седьмая часть длины. При скорости света длина стала бы нулём.
+Від ракети залишилася сьома частина довжини. За швидкості світла довжина стала б нулем.
+Only a seventh of the length of the rocket is left. At the speed of light the length would become zero.
+Von der Rakete blieb ein Siebtel der Länge. Bei Lichtgeschwindigkeit wäre die Länge null.
+
+Скорость
+Швидкість
+Velocity
+Geschwindigkeit
+
+Длина в покое
+Довжина у спокої
+Length at rest
+Länge in Ruhe
+
+м
+м
+m
+m
+
+ангар 50 м
+ангар 50 м
+hangar 50 m
+Hangar 50 m
+
+летящая
+летить
+flying
+fliegend
+
+{0} м
+{0} м
+{0} m
+{0} m
+
+вся внутри!
+уся всередині!
+all inside!
+ganz drinnen!
+
+такая же на стоянке
+така сама на стоянці
+the same one parked
+dieselbe geparkt
+
+Длина в полёте
+Довжина в польоті
+Length in flight
+Länge im Flug
+
+Осталось
+Залишилося
+Left
+Übrig
+
+Ракета летит со скоростью v и выпускает вперёд зонд со скоростью u′. Привычное сложение (серый след) обещает скорость больше световой. На деле знаменатель растёт, и сумма никогда не превышает c.
+Ракета летить зі швидкістю v і випускає вперед зонд зі швидкістю u′. Звичне додавання (сірий слід) обіцяє швидкість, більшу за світлову. Насправді знаменник зростає, і сума ніколи не перевищує c.
+A rocket flies at speed v and sends a probe forward at speed u′. The usual addition (grey trail) promises a speed greater than that of light. In fact the denominator grows, and the sum never exceeds c.
+Eine Rakete fliegt mit der Geschwindigkeit v und sendet eine Sonde mit der Geschwindigkeit u′ nach vorn. Die gewohnte Addition (graue Spur) verspricht mehr als Lichtgeschwindigkeit. In Wirklichkeit wächst der Nenner, und die Summe übersteigt c nie.
+
+По этой формуле считают столкновения частиц, летящих почти со скоростью света.
+За цією формулою рахують зіткнення частинок, що летять майже зі швидкістю світла.
+This formula is used to calculate collisions of particles flying almost at the speed of light.
+Mit dieser Formel berechnet man Stöße von Teilchen, die fast mit Lichtgeschwindigkeit fliegen.
+
+Медленно
+Повільно
+Slow
+Langsam
+
+Скорости малы, знаменатель почти единица, и формула даёт обычную сумму 0,1c.
+Швидкості малі, знаменник майже одиниця, і формула дає звичайну суму 0,1c.
+The speeds are small, the denominator is almost one, and the formula gives the usual sum 0.1c.
+Die Geschwindigkeiten sind klein, der Nenner ist fast eins, und die Formel gibt die gewohnte Summe 0,1c.
+
+Обычная сумма 1,6c. На самом деле 0,976c.
+Звичайна сума 1,6c. Насправді 0,976c.
+The usual sum is 1.6c. In fact it is 0.976c.
+Die gewohnte Summe ist 1,6c. In Wirklichkeit sind es 0,976c.
+
+Зонд = свет
+Зонд = світло
+Probe = light
+Sonde = Licht
+
+Если выпустить свет, сумма точно равна c при любой скорости ракеты.
+Якщо випустити світло, сума точно дорівнює c за будь-якої швидкості ракети.
+If light is sent out, the sum is exactly c at any speed of the rocket.
+Sendet man Licht aus, ist die Summe bei jeder Geschwindigkeit der Rakete genau c.
+
+Скорость зонда
+Швидкість зонда
+Speed of the probe
+Geschwindigkeit der Sonde
+
+обычная сумма {0}c
+звичайна сума {0}c
+usual sum {0}c
+gewohnte Summe {0}c
+
+скорость зонда u′ / c
+швидкість зонда u′ / c
+speed of the probe u′ / c
+Geschwindigkeit der Sonde u′ / c
+
+По формуле Эйнштейна
+За формулою Ейнштейна
+By Einstein’s formula
+Nach Einsteins Formel
+
+По обычной сумме
+За звичайною сумою
+By the usual sum
+Nach gewohnter Summe
+
+Знаменатель
+Знаменник
+Denominator
+Nenner
+
+Масса – это очень плотно упакованная энергия. Если бы грамм вещества целиком превратился в свет, энергии вышло бы как от сжигания трёх тысяч тонн угля. А ещё с разгоном энергия растёт без предела, поэтому тело не достигнет скорости света.
+Маса – це дуже щільно запакована енергія. Якби грам речовини цілком перетворився на світло, енергії вийшло б як від спалювання трьох тисяч тонн вугілля. А ще з розгоном енергія зростає без межі, тому тіло не досягне швидкості світла.
+Mass is very tightly packed energy. If a gram of matter turned wholly into light, there would be as much energy as from burning three thousand tons of coal. Besides, as a body speeds up its energy grows without limit, so it will not reach the speed of light.
+Masse ist sehr dicht gepackte Energie. Würde ein Gramm Stoff ganz zu Licht, käme so viel Energie heraus wie beim Verbrennen von dreitausend Tonnen Kohle. Außerdem wächst die Energie beim Beschleunigen ohne Grenze, daher erreicht ein Körper die Lichtgeschwindigkeit nicht.
+
+Солнце каждую секунду теряет 4 миллиона тонн массы, превращая их в свет. На том же обмене работают атомные станции.
+Сонце щосекунди втрачає 4 мільйони тонн маси, перетворюючи їх на світло. На тому самому обміні працюють атомні станції.
+Every second the Sun loses 4 million tons of mass, turning it into light. Nuclear power stations work on the same exchange.
+Die Sonne verliert jede Sekunde 4 Millionen Tonnen Masse und verwandelt sie in Licht. Auf demselben Tausch beruhen Kernkraftwerke.
+
+Одна песчинка
+Одна піщинка
+One grain of sand
+Ein Sandkorn
+
+Десятая доля грамма: 9 ТДж. Столько энергии небольшой город тратит примерно за сутки.
+Десята частка грама: 9 ТДж. Стільки енергії невелике місто витрачає приблизно за добу.
+A tenth of a gram: 9 TJ. A small town uses this much energy in about a day.
+Ein Zehntelgramm: 9 TJ. So viel Energie verbraucht eine kleine Stadt etwa an einem Tag.
+
+Один грамм
+Один грам
+One gram
+Ein Gramm
+
+90 ТДж. Это сравнимо с энергией атомной бомбы 1945 года.
+90 ТДж. Це порівнянно з енергією атомної бомби 1945 року.
+90 TJ. This is comparable with the energy of the atomic bomb of 1945.
+90 TJ. Das ist vergleichbar mit der Energie der Atombombe von 1945.
+
+Разогнать
+Розігнати
+Speed up
+Beschleunigen
+
+На 0,95c полная энергия втрое больше энергии покоя. Кривая уходит вверх у самой скорости света.
+На 0,95c повна енергія втричі більша за енергію спокою. Крива йде вгору біля самої швидкості світла.
+At 0.95c the total energy is three times the rest energy. The curve goes up right at the speed of light.
+Bei 0,95c ist die Gesamtenergie dreimal so groß wie die Ruheenergie. Die Kurve steigt kurz vor der Lichtgeschwindigkeit steil an.
+
+Масса
+Маса
+Mass
+Masse
+
+г
+г
+g
+g
+
+{0} г вещества
+{0} г речовини
+{0} g of matter
+{0} g Stoff
+
+ТДж
+ТДж
+TJ
+TJ
+
+= {0} т угля
+= {0} т вугілля
+= {0} t of coal
+= {0} t Kohle
+
+каждый вагон: 600 т
+кожен вагон: 600 т
+each wagon: 600 t
+jeder Wagen: 600 t
+
+E, в единицах mc²
+E, в одиницях mc²
+E, in units of mc²
+E, in Einheiten von mc²
+
+Энергия покоя
+Енергія спокою
+Rest energy
+Ruheenergie
+
+Полная энергия
+Повна енергія
+Total energy
+Gesamtenergie
+
+Уголь
+Вугілля
+Coal
+Kohle
+
+т
+т
+t
+t
+
+Город на 1 ГВт светил бы
+Місто на 1 ГВт світило б
+A city of 1 GW would shine for
+Eine Stadt mit 1 GW würde leuchten
+
+сут
+діб
+days
+Tage
