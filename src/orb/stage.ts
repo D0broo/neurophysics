@@ -10,6 +10,7 @@ import { createLabels } from "./labels";
 import { createLand } from "./land";
 import type { createMotion } from "./motion";
 import { createPace } from "./pace";
+import { createMeter } from "./meter";
 import { ease, roomOf } from "./pieces";
 import { drawSigns } from "./signs";
 import { fragment } from "./slime";
@@ -125,7 +126,10 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
   };
   const shift = new Vector2();
   const ground = new Vector2();
-  const pace = createPace();
+  // On a phone the high quality may get as small as the middle one.
+  const lowest = () => (pocket ? Math.min(0.5, 0.375 / prefs.quality) : 0.5);
+  const pace = createPace(lowest());
+  const meter = createMeter(gl);
   const programs = new Map<number, Program>();
   let phase = "";
   let bare = true;
@@ -136,7 +140,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
 
   const zoomed = zoom.build();
   async function build(world: number, detail: number) {
-    const program = await painter.build(`#define DETAIL ${detail}\n#define WORLD ${Math.min(world, six)}\n#define LIGHT ${Number(world === light)}\n${fragment}`);
+    const program = await painter.build(`#define DETAIL ${detail}\n#define FAST ${Number(pocket || detail < 2)}\n#define WORLD ${Math.min(world, six)}\n#define LIGHT ${Number(world === light)}\n${fragment}`);
     await zoomed;
     const old = programs.get(world);
     if (detail !== wanted && old) return void gl.deleteProgram(program.program);
@@ -145,7 +149,8 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     if (world === whole) motion.arms.ready();
   }
   // The details take seconds to build, so a plain orb is shown at once. Later the arms grow out of it.
-  // Then three builds go at a time, on a phone one. The world to which the camera flies is built first, the others wait for the six balls.
+  // Then three builds go at a time, on a phone one. The world to which the camera flies is built first, the others wait for the six balls
+  // and on a phone until they are opened, because every build slows it down.
   // After a change of the quality everything is built anew, and until then the old builds are drawn.
   let wanted = -1;
   async function buildAll() {
@@ -155,18 +160,18 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     const work = async () => {
       while (live && queue.length && detail === wanted) {
         const goal = queue.indexOf(motion.wish());
-        if (goal < 0 && queue[0] < six && queue[0] >= 0 && !programs.has(six)) {
+        if (goal < 0 && queue[0] < six && queue[0] >= 0 && (pocket || !programs.has(six))) {
           await new Promise((done) => setTimeout(done, 100));
           continue;
         }
         await build(queue.splice(Math.max(0, goal), 1)[0], detail);
+        // The build has slowed the frames down, now the size may grow back.
+        pace.free();
       }
     };
     await Promise.all(pocket ? [work()] : [work(), work(), work()]);
     if (detail !== wanted) return;
     painter.rest();
-    // The builds have slowed the frames down, so the size is chosen again.
-    pace.again();
   }
 
   function step(dt: number, width: number, height: number) {
@@ -240,6 +245,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     if (depth < 0.6) early = false;
     else if (depth === 1 && !inner) early = true;
     const list = refs.labels.current;
+    if (!list) labels.fold(dt);
     const balls = list ? labels.follow([...list.children] as HTMLElement[], dt, width, height, short, shown, early) : [];
     const { lift } = motion.dive;
     const circles: Hole[] = open < 0.3 ? [{ x: width / 2, y: height / 2 - lift * scale, radius: 1.1 * scale }] : motion.spots.map((p) => ({ x: width / 2 + p.x * scale, y: height / 2 - p.y * scale, radius: 0.5 * scale }));
@@ -285,23 +291,25 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     const fast = now - seen < 10;
     seen = now;
     // A fast screen asks for 144 frames a second, slime needs no more than 75, and 50 while nobody touches it.
+    // A phone always keeps 60, otherwise the pace could not tell a pause from a late card.
     // Behind a window and while another program is used it takes still fewer.
     const rest = now - touched > 3000 || (motion.dive.still && motion.dive.near === 1);
     // Browsers of phones often say that the page has no focus while it is being used.
     const aside = refs.covered.current || !(pocket || document.hasFocus());
-    const pause = aside ? 30 : fast && rest ? 16 : 9.5;
+    const pause = aside ? 30 : fast && rest && !pocket ? 16 : 9.5;
     // Two frames may get the same time, and then the speeds would be divided by zero.
     if (now - last <= pause || !width) return;
     if (pause < 10 && programs.size) pace.count(now - last);
     if (sharp !== prefs.quality) {
       sharp = prefs.quality;
-      pace.again();
+      pace.again(lowest());
       if (wanted !== detailNow()) void buildAll();
     }
     const dpr = Math.min(2, devicePixelRatio);
     const [w, h] = [Math.floor(width * dpr), Math.floor(height * dpr)];
     if (canvas.width !== w || canvas.height !== h) [canvas.width, canvas.height] = [w, h];
     step((now - last) / 1000, width, height);
+    meter?.(now - last, performance.now() - now, `${uniforms.size.x}x${uniforms.size.y}, ${Math.round(100 * pace.part())} %, ${prefs.quality}, ${[...programs.keys()].join(" ")}`);
     last = now;
   }
   void buildAll();

@@ -27,6 +27,7 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
   let age = 0;
   let bloom = 0;
   // Sizes on the page are read only sometimes: a reading after a change makes the browser lay the page out at once.
+  // tall is without the slide, which changes in every frame.
   let sizes: { half: number; high: number; tall: number }[] = [];
   let sign = { left: 0, wide: 0, middle: 0, tall: 0, first: null as Element | null, name: null as Element | null, usual: 0, width: 0, frames: 0 };
 
@@ -34,7 +35,7 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
     if (sign.first === labels[0] && sign.name === name && sign.usual === usual && sign.width === width && sign.frames++ < 30) return;
     sizes = labels.map((label) => {
       const text = label.querySelector("b")!;
-      return { half: (text.firstElementChild as HTMLElement).offsetWidth / 2, high: text.offsetHeight, tall: label.offsetHeight };
+      return { half: (text.firstElementChild as HTMLElement).offsetWidth / 2, high: text.offsetHeight, tall: label.offsetHeight - (parseFloat(label.style.getPropertyValue("--slide")) || 0) };
     });
     const letters = [...name.querySelectorAll<HTMLElement>("i")];
     const [first, last] = [letters[0], letters[letters.length - 1]];
@@ -76,7 +77,7 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
       const midY = height / 2 - ((y - eye.y) / away - aim.y) * toPixels;
       const half = sizes[i].half * scale;
       const high = sizes[i].high * scale;
-      const top = midY + (sizes[i].tall - usual - em) * scale - high - Math.round(slides[i]);
+      const top = midY + (sizes[i].tall - usual - em) * scale - high;
       return { i, label, scale, midX, midY, half, high, top, r: scale * usual, x: midX };
     });
     // A name moves aside along its slime from the other balls and from the edge of the screen.
@@ -154,6 +155,17 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
     return boxes.filter(({ r }) => r > 1).map(({ midX, midY, r }) => ({ x: midX, y: midY, radius: r }));
   }
 
+  // The section is left: its names are gone from the page, so their slime goes back into the balls, and that of the title up.
+  function fold(dt: number) {
+    const left = Math.exp(-dt * 14);
+    tags.forEach((tag, i) => {
+      const { x, y } = tag;
+      tag.multiplyScalar(left);
+      if (i === maxTags - 1) [tag.x, tag.y] = [x, y + dt * 2];
+      if (tag.w < 0.006) tag.w = 0;
+    });
+  }
+
   // A place on the lower edge of a name, s goes from -1 to 1.
   function below(i: number, s: number, out: Vector3) {
     const { x, y, w: lean } = roots[i];
@@ -184,5 +196,5 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
     return beads.step(dt, still, plain, tall, false, names ? hit : undefined);
   }
 
-  return { follow, leak, beads, roots, tags, tagHue };
+  return { follow, fold, leak, beads, roots, tags, tagHue };
 }

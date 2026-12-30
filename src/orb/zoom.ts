@@ -43,11 +43,28 @@ void main() {
 }
 `;
 
+// The same for a phone, where that takes a quarter of the whole time: Catmull-Rom in five readings.
+const light = `
+uniform sampler2D picture;
+uniform vec2 small, large;
+
+void main() {
+  vec2 p = gl_FragCoord.xy / large * small, c = floor(p - .5) + .5, f = p - c;
+  vec2 a = f * (-.5 + f * (1. - .5 * f)), b = f * (.5 + f * (2. - 1.5 * f)), d = f * f * (-.5 + .5 * f), m = 1. - a - d;
+  vec2 low = (c - 1.) / small, high = (c + 2.) / small, mid = (c + b / m) / small;
+  vec4 sum = vec4(texture(picture, mid).rgb, 1) * m.x * m.y;
+  sum += vec4(texture(picture, vec2(mid.x, low.y)).rgb, 1) * m.x * a.y + vec4(texture(picture, vec2(low.x, mid.y)).rgb, 1) * a.x * m.y;
+  sum += vec4(texture(picture, vec2(high.x, mid.y)).rgb, 1) * d.x * m.y + vec4(texture(picture, vec2(mid.x, high.y)).rgb, 1) * m.x * d.y;
+  outColor = vec4(sum.rgb / sum.a, 1);
+}
+`;
+
 // How many points of the scene are counted, at the high quality about 1690x950. A phone has a small screen and a weak card.
-const most = (quality: number) => (pocket ? 1e6 * quality ** 2 : 1.6e6 * quality);
+const most = (quality: number) => (pocket ? 8e5 * quality ** 2 : 1.6e6 * quality);
 
 export function createZoom(gl: WebGL2RenderingContext, { build, draw, texture }: Painter) {
-  const picture = texture(gl.NEAREST, gl.NEAREST);
+  const filter = pocket ? gl.LINEAR : gl.NEAREST;
+  const picture = texture(filter, filter);
   const frame = gl.createFramebuffer();
   const uniforms = { picture, small: new Vector2(), large: new Vector2() };
   const now = new Vector2();
@@ -55,7 +72,7 @@ export function createZoom(gl: WebGL2RenderingContext, { build, draw, texture }:
 
   return {
     async build() {
-      program = await build(fragment);
+      program = await build(pocket ? light : fragment);
     },
     // Sets the size of the scene for a canvas. pace is below 1 when the card is late.
     begin(size: Vector2, width: number, height: number, quality: number, pace: number) {

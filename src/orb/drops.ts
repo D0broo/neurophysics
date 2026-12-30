@@ -1,7 +1,8 @@
 import { Matrix3, Vector3, Vector4 } from "three";
 import type { Drip } from "./effects";
 
-export const maxDrops = 40;
+// The shader keeps them as the bits of one number.
+export const maxDrops = 31;
 
 export type Drop = {
   held: boolean;
@@ -143,7 +144,8 @@ export function createDrops(place: (local: Vector3) => Vector3, max = maxDrops) 
         place(base.copy(d.root));
         tear(d, 2);
       }
-    drops.length = Math.min(drops.length, 12);
+    // The six parts add 24 drops.
+    drops.length = Math.min(drops.length, max - 24);
     spots.forEach((from, i) => {
       const to = spots[(i + 1) % spots.length];
       const limit = 1.1 + 0.5 * Math.random();
@@ -206,7 +208,9 @@ export function createDrops(place: (local: Vector3) => Vector3, max = maxDrops) 
   // All the hanging drops fall at once.
   function shed() {
     for (const d of drops) {
-      if (d.held) tear(d, 0);
+      if (!d.held) continue;
+      base.copy(d.tail);
+      tear(d, 0);
     }
   }
 

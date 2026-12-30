@@ -16,6 +16,7 @@ import { maxPods } from "./worlds";
 // 6 for the six balls and 0 to 5 for the inside of one of them. LIGHT is 1 for the balls without the things inside:
 // this build is ready three times sooner. born is how much of the things has come out after it.
 // DETAIL is 2 at the high quality, 1 at the middle one and 0 at the lowest.
+// FAST is 1 on phones and below the high quality: the ray takes longer steps, and the far side of a ball is taken for a sphere.
 export const fragment = `
 #define ARMS (WORLD == -1 || WORLD == 6)
 #define FULL (WORLD == 6 && LIGHT == 0)
@@ -57,9 +58,7 @@ uniform float scenery, glitter, day;
 uniform vec4 surges[4];
 
 // Each pixel looks only at the drops that its ray can touch.
-// Only their numbers are kept: every array of vectors here slows down all the pixels, even the empty ones.
-const int NEAR = 10;
-int near[NEAR];
+// They are kept as bits: every array here slows down all the pixels, even the empty ones.
 int nearby = 0;
 bool ball = true;
 // How much of the shell is seen: it melts away right in front of the camera and is gone inside a ball.
@@ -128,15 +127,20 @@ float scene(vec3 p) {
   }
   d = merge(d, hung, .26);
 #endif
-  for (int i = 0; i < nearby; i++) d = merge(d, drop(p, heads[near[i]], tails[near[i]]), .09);
+  for (int i = 0; nearby >> i != 0; i++) if ((nearby >> i & 1) == 1) d = merge(d, drop(p, heads[i], tails[i]), .09);
   return d;
 }
 
 vec3 corner(int i) { return 2. * vec3(((i + 3) >> 1) & 1, (i >> 1) & 1, i & 1) - 1.; }
 
 vec3 normal(vec3 p, float e) {
+#if FAST
+  vec3 n = vec3(-scene(p));
+  for (int i = ZERO; i < 3; i++) n[i] += scene(p + e * vec3(i == 0, i == 1, i == 2));
+#else
   vec3 n = vec3(0);
   for (int i = ZERO; i < 4; i++) n += corner(i) * scene(p + corner(i) * e);
+#endif
   return normalize(n);
 }
 
@@ -224,8 +228,8 @@ vec4 coat(vec3 p) {
   float best = .02, off = body(p);
   float a = held > 0 ? smoothstep(.02, WORLD == 6 ? .16 : .42, off) : 0.;
   gloss = 1. - .72 * a;
-  for (int i = 0; i < nearby; i++) {
-    int k = near[i];
+  for (int k = 0; nearby >> k != 0; k++) {
+    if ((nearby >> k & 1) == 0) continue;
     float d = drop(p, heads[k], tails[k]);
     if (d < best && inks[k].x >= 0.) { best = d; hue = inks[k]; a = max(a, smoothstep(0., .05, off)); }
   }
@@ -269,16 +273,21 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
 #endif
   vec3 into = shell > 0. ? refract(rd, N, mix(1., .76, shell)) : rd;
 
+#if FAST
+  vec3 mid = p - spots[kind] * open;
+  float half_ = dot(mid, into), side_ = mix(.93, .5, open), cut = half_ * half_ - dot(mid, mid) + side_ * side_, th = cut > 0. ? max(sqrt(cut) - half_, .08) : .2;
+#else
   float th = .05;
-  for (int i = ZERO; i < (DETAIL == 2 ? 20 : 12); i++) {
+  for (int i = ZERO; i < 20; i++) {
     float d = scene(p + into * th);
     if (d > -.004) {
       th -= max(d, 0.) * (1. - shell);
       break;
     }
-    th += max(-d, DETAIL == 2 ? .03 : .05);
+    th += max(-d, .03);
   }
-#if WORLD < 0 && DETAIL == 2
+#endif
+#if WORLD < 0 && !FAST
   vec3 far = normal(p + into * th, .01);
 #elif WORLD < 0
   vec3 far = normalize(p + into * th);
@@ -437,8 +446,8 @@ void main() {
     float gap = length(o - rd * s);
     vec3 toHead = a.xyz - ro;
     shine += a.w * exp(-max(length(toHead - rd * dot(toHead, rd)) - a.w, 0.) * 16.);
-    if (gap > reach || nearby == NEAR) continue;
-    near[nearby++] = i;
+    if (gap > reach) continue;
+    nearby |= 1 << i;
     t = min(t, s - reach);
     end = max(end, s + reach);
   }
@@ -447,14 +456,14 @@ void main() {
   t = max(t, 0.);
   // A drop that the ray only grazes gets a soft edge over whatever is behind it.
   float best = 1e3, at = t, edge = pixel * (t + RADIUS), skim = 1e3, skimAt = 0.;
-  for (int i = 0; i < (DETAIL == 2 ? 80 : 48) && t < end; i++) {
+  for (int i = 0; i < (FAST == 1 ? 40 : 80) && t < end; i++) {
     float d = scene(ro + rd * t);
     if (d < best) { best = d; at = t; }
     if (d < edge * .25) break;
     if (best < edge * 1.5 && d > edge * 3.) { skim = best; skimAt = at; best = 1e3; }
-    t += max(d * .62, .008);
+    t += max(d * (FAST == 1 ? .85 : .62), .008);
   }
-  if (best < edge * .25) for (int i = ZERO; i < 3; i++) at += scene(ro + rd * at) * .8;
+  if (best < edge * .25) for (int i = ZERO; i < (FAST == 1 ? 1 : 3); i++) at += scene(ro + rd * at) * .8;
   for (int i = ZERO; i < 2; i++) {
     float cover = 1. - smoothstep(edge * .25, edge * 1.5, i == 0 ? best : skim);
     if (cover == 0.) continue;
