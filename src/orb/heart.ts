@@ -63,7 +63,7 @@ vec3 heart(vec3 c, vec3 p, vec3 into, float th) {
   vec3 light = green * (pow(crease.x, 9.) + .4 * pow(crease.y, 12.)) * .3;
   vec3 mid = vec3(.05 * sin(time * .6), .05 * cos(time * .47), .05 * sin(time * .39));
   // Nerves between the clumps, and in every ball threads from its clump to the shell.
-  int first = open < .99 ? 0 : 12, last = WORLD == 6 && apart > .01 ? 17 : 12;
+  int first = open < .99 ? DETAIL == 0 ? 6 : 0 : 12, last = WORLD == 6 && apart > .01 && DETAIL > 0 ? 17 : 12;
   for (int i = first; i < last; i++) {
     bool hub = i < 6;
     int k = hub ? i : i < 12 ? i - 6 : kind;
@@ -89,7 +89,7 @@ vec3 heart(vec3 c, vec3 p, vec3 into, float th) {
     if (s < deep.x) { hit = ivec2(i, hit.x); deep = vec2(s, deep.x); }
     else if (s < deep.y) { hit.y = i; deep.y = s; }
   }
-  for (int i = ZERO; i < 2; i++) {
+  for (int i = DETAIL == 0 ? 1 : ZERO; i < 2; i++) {
     int k = i == 0 ? hit.y : hit.x;
     if (k < 0) continue;
     vec4 cube = cubes(p, into, th, clumps[k], k == 5 ? mix(colors[k], vec3(.40, .75, 1.3), .7 * open) : colors[k], float(k), toLocal, swarm * .2, swarm);

@@ -15,6 +15,7 @@ import { maxPods } from "./worlds";
 // The same text is built several times. WORLD is -2 for the plain orb, -1 for the orb with all details,
 // 6 for the six balls and 0 to 5 for the inside of one of them. LIGHT is 1 for the balls without the things inside:
 // this build is ready three times sooner. born is how much of the things has come out after it.
+// DETAIL is 2 at the high quality, 1 at the middle one and 0 at the lowest.
 export const fragment = `
 #define ARMS (WORLD == -1 || WORLD == 6)
 #define FULL (WORLD == 6 && LIGHT == 0)
@@ -261,7 +262,7 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
   float own = LIGHT == 1 ? 0. : born - born * smoothstep(0., .5, k.a);
   steel *= own, mist *= own, volt *= own, sway *= own, glass *= own, core *= own;
 #endif
-#if ARMS
+#if ARMS && DETAIL == 2
   // Glass splits the light: every colour bends in its own way.
   behind.r = mix(behind.r, valley(uv - .42 * N.xy).r, scenery);
   behind.b = mix(behind.b, valley(uv - .58 * N.xy).b, scenery);
@@ -269,16 +270,18 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
   vec3 into = shell > 0. ? refract(rd, N, mix(1., .76, shell)) : rd;
 
   float th = .05;
-  for (int i = ZERO; i < 20; i++) {
+  for (int i = ZERO; i < (DETAIL == 2 ? 20 : 12); i++) {
     float d = scene(p + into * th);
     if (d > -.004) {
       th -= max(d, 0.) * (1. - shell);
       break;
     }
-    th += max(-d, .03);
+    th += max(-d, DETAIL == 2 ? .03 : .05);
   }
-#if WORLD < 0
+#if WORLD < 0 && DETAIL == 2
   vec3 far = normal(p + into * th, .01);
+#elif WORLD < 0
+  vec3 far = normalize(p + into * th);
 #else
   vec3 far = normalize(p + into * th - spots[kind] * open);
 #endif
@@ -340,7 +343,7 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
     c += (hue * exp(-r * r * 60.) * .55 + (hue + .25) * exp(-r * r * 420.) * .8) * pulse * exp(-s * 1.5);
   }
 
-  for (int i = 0; i < 30; i++) {
+  for (int i = 0; i < (DETAIL == 2 ? 30 : DETAIL == 1 ? 18 : 8); i++) {
     vec4 b = bubbles[i];
     float s = dot(b.xyz - p, into);
     if (s < 0. || s > th) continue;
@@ -363,7 +366,7 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
 
   vec3 skin = toLocal * p * 5.;
   vec3 wet = normalize(N + .07 * vec3(noise(skin), noise(skin + 9.), noise(skin + 17.)));
-#if WORLD > -2
+#if WORLD > -2 && DETAIL == 2
   wet = normalize(wet + .035 * vec3(noise(skin * 3.1), noise(skin * 3.1 + 9.), 0));
 #endif
 #if FULL || WORLD == 3
@@ -393,7 +396,7 @@ void main() {
   vec3 c = back(uv), plane = ro - rd * ro.z / rd.z;
   if (scenery > 0.) c += vec3(.30, .75, .14) * sparks(uv) * scenery * glitter;
 #if ARMS
-  if (scenery > 0.) c += (vec3(.42, 1., .12) * bits(uv) * rich + rings(plane.xy)) * scenery * glitter;
+  if (scenery > 0.) c += ((DETAIL == 0 ? vec3(0) : vec3(.42, 1., .12) * bits(uv) * rich) + rings(plane.xy)) * scenery * glitter;
 #endif
   paint = stain(plane, 0.);
   c += dyed(vec3(.05, .20, .03)) * exp(-max(body(plane), 0.) * 5.) * (.7 + 1.5 * hover);
@@ -444,7 +447,7 @@ void main() {
   t = max(t, 0.);
   // A drop that the ray only grazes gets a soft edge over whatever is behind it.
   float best = 1e3, at = t, edge = pixel * (t + RADIUS), skim = 1e3, skimAt = 0.;
-  for (int i = 0; i < 80 && t < end; i++) {
+  for (int i = 0; i < (DETAIL == 2 ? 80 : 48) && t < end; i++) {
     float d = scene(ro + rd * t);
     if (d < best) { best = d; at = t; }
     if (d < edge * .25) break;

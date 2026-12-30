@@ -31,7 +31,7 @@ void pour() {
 }
 
 vec4 steam(vec3 o, vec3 into, float from, float to) {
-  const int steps = 24;
+  const int steps = DETAIL == 2 ? 24 : DETAIL == 1 ? 18 : 14;
   float dt = (to - from) / float(steps), t = from + dt * hash(gl_FragCoord.xy);
   vec3 light = vec3(0);
   float clear = 1.;

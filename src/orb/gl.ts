@@ -37,10 +37,11 @@ export async function finish(gl: WebGL2RenderingContext, program: WebGLProgram) 
 // Shaders without a library: a picture over the whole canvas with uniforms taken by their names.
 export function createPainter(gl: WebGL2RenderingContext) {
   // Only Chrome needs the worker, see there.
-  const keeper = "userAgentData" in navigator ? new Worker(new URL("./keep.ts", import.meta.url), { type: "module" }) : undefined;
+  let keeper: Worker | undefined;
   const keep = (fragment: string) =>
     new Promise<unknown>((done) => {
-      if (!keeper) return done(0);
+      if (!("userAgentData" in navigator)) return done(0);
+      keeper ??= new Worker(new URL("./keep.ts", import.meta.url), { type: "module" });
       const { port1, port2 } = new MessageChannel();
       port1.onmessage = done;
       keeper.addEventListener("error", done);
@@ -102,7 +103,12 @@ export function createPainter(gl: WebGL2RenderingContext) {
     return texture;
   }
 
-  return { build, draw, texture, rest: () => keeper?.terminate() };
+  function rest() {
+    keeper?.terminate();
+    keeper = undefined;
+  }
+
+  return { build, draw, texture, rest };
 }
 
 export type Painter = ReturnType<typeof createPainter>;

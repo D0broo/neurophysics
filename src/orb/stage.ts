@@ -1,6 +1,6 @@
 import type { RefObject } from "react";
 import { Vector2, Vector3 } from "three";
-import { calm, prefs } from "../prefs";
+import { calm, pocket, prefs } from "../prefs";
 import { sections } from "../sections";
 import { maxCubes, maxFlocks } from "./crumbs";
 import { createDrips } from "./drips";
@@ -9,6 +9,7 @@ import { createPainter, type Program } from "./gl";
 import { createLabels } from "./labels";
 import { createLand } from "./land";
 import type { createMotion } from "./motion";
+import { createPace } from "./pace";
 import { ease, roomOf } from "./pieces";
 import { drawSigns } from "./signs";
 import { fragment } from "./slime";
@@ -36,6 +37,9 @@ const fitOf = (width: number, height: number) => Math.min(width, height, Math.ma
 
 // The builds of the shader, see WORLD there. The numbers from 0 to 5 are the sections, light is the six balls without the things inside.
 const [plain, whole, six, light] = [-2, -1, 6, 7];
+
+// How many details the shader has, see DETAIL there.
+const detailNow = () => (prefs.quality < 0.7 ? 0 : prefs.quality < 1 ? 1 : 2);
 
 // Stands for the card where there is no WebGL: every call does nothing, so all but the picture still works.
 const nothing = new Proxy({}, { get: () => () => true }) as WebGL2RenderingContext;
@@ -120,6 +124,8 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     beadCount: 0,
   };
   const shift = new Vector2();
+  const ground = new Vector2();
+  const pace = createPace();
   const programs = new Map<number, Program>();
   let phase = "";
   let bare = true;
@@ -129,29 +135,38 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
   let last = performance.now();
 
   const zoomed = zoom.build();
-  async function build(world: number) {
-    const program = await painter.build(`#define WORLD ${Math.min(world, six)}\n#define LIGHT ${Number(world === light)}\n${fragment}`);
+  async function build(world: number, detail: number) {
+    const program = await painter.build(`#define DETAIL ${detail}\n#define WORLD ${Math.min(world, six)}\n#define LIGHT ${Number(world === light)}\n${fragment}`);
     await zoomed;
+    const old = programs.get(world);
+    if (detail !== wanted && old) return void gl.deleteProgram(program.program);
     programs.set(world, program);
+    if (old) gl.deleteProgram(old.program);
     if (world === whole) motion.arms.ready();
   }
   // The details take seconds to build, so a plain orb is shown at once. Later the arms grow out of it.
-  // Then three builds go at a time. The world to which the camera flies is built first, the others wait for the six balls.
+  // Then three builds go at a time, on a phone one. The world to which the camera flies is built first, the others wait for the six balls.
+  // After a change of the quality everything is built anew, and until then the old builds are drawn.
+  let wanted = -1;
   async function buildAll() {
-    await Promise.all([land.build(), build(plain)]);
+    const detail = (wanted = detailNow());
+    if (!programs.size) await Promise.all([land.build(), build(plain, detail)]);
     const queue = [whole, light, six, ...sections.keys()];
     const work = async () => {
-      while (live && queue.length) {
+      while (live && queue.length && detail === wanted) {
         const goal = queue.indexOf(motion.wish());
         if (goal < 0 && queue[0] < six && queue[0] >= 0 && !programs.has(six)) {
           await new Promise((done) => setTimeout(done, 100));
           continue;
         }
-        await build(queue.splice(Math.max(0, goal), 1)[0]);
+        await build(queue.splice(Math.max(0, goal), 1)[0], detail);
       }
     };
-    await Promise.all([work(), work(), work()]);
+    await Promise.all(pocket ? [work()] : [work(), work(), work()]);
+    if (detail !== wanted) return;
     painter.rest();
+    // The builds have slowed the frames down, so the size is chosen again.
+    pace.again();
   }
 
   function step(dt: number, width: number, height: number) {
@@ -163,8 +178,8 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     const em = parseFloat(names.style.fontSize);
     const { ball, depth, near } = motion.dive;
     const goal = motion.wish();
-    // A section opened by its address waits for its own things, the light balls would show it empty.
-    const ready = programs.has(six) || (goal < 0 && programs.has(light));
+    // The camera does not wait for the things of a section: they come out later, and till then its names have plates.
+    const ready = programs.has(six) || programs.has(light);
     motion.allowSplit(ready || programs.has(goal));
     const { time, within, jelly, count, open, tint, grip, stir, rich } = motion.step(dt, (half * width) / short, (half * height) / short);
     const { lens } = motion.dive;
@@ -180,7 +195,8 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     uniforms.grip = grip;
     uniforms.stir = stir;
     uniforms.rich = rich;
-    zoom.begin(uniforms.size, canvas.width, canvas.height, prefs.quality);
+    zoom.begin(ground, canvas.width, canvas.height, prefs.quality, 1);
+    zoom.begin(uniforms.size, canvas.width, canvas.height, prefs.quality, pace.part());
     uniforms.fit = (short * uniforms.size.x) / width;
     uniforms.glitter = prefs.effects / 75;
     uniforms.day = prefs.night ? 0 : 1;
@@ -196,14 +212,17 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
 
     const now = !program ? "" : motion.whole() ? "whole" : "apart";
     if (now !== phase) refs.onPhase((phase = now));
-    // At first the names stand without slime, later they come and go with it.
+    // A name is never seen without slime: until the shader is ready it has a plate of its own, and the slime grows in its place.
     if (grip === 1 && motion.whole()) bare = false;
-    floating.style.opacity = String(motion.split() ? 0 : bare ? Number(motion.whole()) : ease((grip - 0.6) / 0.4));
-    if (grip > 0 && !motion.split())
-      [...floating.children].forEach((name, i) => {
-        const { x, y } = motion.arms.shift(i, shift);
-        (name as HTMLElement).style.transform = `translate(${x * scale}px, ${-y * scale}px)`;
-      });
+    [...floating.children].forEach((name, i) => {
+      const { style } = name as HTMLElement;
+      const out = motion.arms.out(i);
+      style.opacity = String(motion.split() ? 0 : bare ? Number(motion.whole()) : ease(out * 3 - 2));
+      style.setProperty("--plate", String(bare ? 1 - out : 0));
+      if (!grip || motion.split()) return;
+      const { x, y } = motion.arms.shift(i, shift);
+      style.transform = `translate(${x * scale}px, ${-y * scale}px)`;
+    });
 
     // The names go together with their slime.
     names.style.opacity = String(ease(grip * 2.5));
@@ -217,7 +236,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
       style.transform = `translate(${midX}px, ${midY}px) translate(-50%, -50%)`;
     });
     const shown = ease(uniforms.fine * 1.6);
-    // While the world of the section is being built, its names stand without slime.
+    // While the world of the section is being built, its names have plates too.
     if (depth < 0.6) early = false;
     else if (depth === 1 && !inner) early = true;
     const list = refs.labels.current;
@@ -243,7 +262,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
       gl.bindTexture(gl.TEXTURE_2D, crumbs);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, maxCubes, maxFlocks, 0, gl.RGBA, gl.FLOAT, motion.crumbs.data);
     }
-    land.draw(uniforms.size, uniforms.fit);
+    land.draw(ground, (short * ground.x) / width);
     zoom.target(uniforms.size);
     painter.draw(program, uniforms);
     zoom.finish();
@@ -255,6 +274,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
   sizes.observe(canvas);
 
   let seen = 0;
+  let sharp = prefs.quality;
   let touched = 0;
   const touch = () => (touched = performance.now());
   const events = ["pointermove", "pointerdown", "keydown"];
@@ -267,9 +287,17 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     // A fast screen asks for 144 frames a second, slime needs no more than 75, and 50 while nobody touches it.
     // Behind a window and while another program is used it takes still fewer.
     const rest = now - touched > 3000 || (motion.dive.still && motion.dive.near === 1);
-    const pause = refs.covered.current || !document.hasFocus() ? 30 : fast && rest ? 16 : 13;
+    // Browsers of phones often say that the page has no focus while it is being used.
+    const aside = refs.covered.current || !(pocket || document.hasFocus());
+    const pause = aside ? 30 : fast && rest ? 16 : 9.5;
     // Two frames may get the same time, and then the speeds would be divided by zero.
     if (now - last <= pause || !width) return;
+    if (pause < 10 && programs.size) pace.count(now - last);
+    if (sharp !== prefs.quality) {
+      sharp = prefs.quality;
+      pace.again();
+      if (wanted !== detailNow()) void buildAll();
+    }
     const dpr = Math.min(2, devicePixelRatio);
     const [w, h] = [Math.floor(width * dpr), Math.floor(height * dpr)];
     if (canvas.width !== w || canvas.height !== h) [canvas.width, canvas.height] = [w, h];

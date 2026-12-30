@@ -25,6 +25,14 @@
   backdrop-filter: blur(5px);
 }
 
+/* To blur a moving picture is too much work for a phone. */
+@media (pointer: coarse) {
+  .panel::backdrop {
+    background: #010502c0;
+    backdrop-filter: none;
+  }
+}
+
 .slime {
   position: absolute;
   z-index: -1;

@@ -1,6 +1,9 @@
 import { useSyncExternalStore } from "react";
 
-const standard = { night: true, motion: true, sound: false, quality: 1, effects: 75, stars: [] as string[] };
+// A phone or a tablet: its card is some ten times weaker.
+export const pocket = matchMedia("(pointer: coarse)").matches;
+
+const standard = { night: true, motion: true, sound: false, quality: pocket ? 0.75 : 1, effects: 75, stars: [] as string[] };
 type Prefs = typeof standard;
 
 function read(): Prefs {

@@ -1,4 +1,5 @@
 import { Vector2 } from "three";
+import { pocket } from "../prefs";
 import type { Painter, Program } from "./gl";
 
 // The scene is soft, so it is drawn smaller than a big screen and enlarged here. As in FSR 1 of AMD, the points
@@ -42,8 +43,8 @@ void main() {
 }
 `;
 
-// How many points of the scene are counted at the high quality, about 1690x950.
-const most = 1.6e6;
+// How many points of the scene are counted, at the high quality about 1690x950. A phone has a small screen and a weak card.
+const most = (quality: number) => (pocket ? 1e6 * quality ** 2 : 1.6e6 * quality);
 
 export function createZoom(gl: WebGL2RenderingContext, { build, draw, texture }: Painter) {
   const picture = texture(gl.NEAREST, gl.NEAREST);
@@ -56,16 +57,16 @@ export function createZoom(gl: WebGL2RenderingContext, { build, draw, texture }:
     async build() {
       program = await build(fragment);
     },
-    // Sets the size of the scene for a canvas and gets ready to draw it.
-    begin(size: Vector2, width: number, height: number, quality: number) {
-      const part = Math.min(quality, Math.sqrt((most * quality) / (width * height)));
+    // Sets the size of the scene for a canvas. pace is below 1 when the card is late.
+    begin(size: Vector2, width: number, height: number, quality: number, pace: number) {
+      const part = Math.min(quality, Math.sqrt(most(quality) / (width * height))) * pace;
       size.set(Math.round(width * part), Math.round(height * part));
       uniforms.large.set(width, height);
-      gl.viewport(0, 0, size.x, size.y);
     },
     // The scene is drawn between target and finish.
     target(size: Vector2) {
       gl.bindFramebuffer(gl.FRAMEBUFFER, frame);
+      gl.viewport(0, 0, size.x, size.y);
       if (now.equals(size)) return;
       now.copy(size);
       uniforms.small.copy(size);

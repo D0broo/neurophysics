@@ -39,7 +39,7 @@ vec3 pod(vec3 c, vec2 q, vec3 rd, int i, vec3 hue, float blur) {
   float h = grain(vec3(floor(g), id)), crumb = step(.45, h) * step(max(at_.x, at_.y), .16 + .22 * fract(h * 37.)) * smoothstep(.60, .74, l) * smoothstep(.97, .88, l);
   vec3 more = hue * (vein * .32 * (1. - .7 * l) + crumb * (.30 + .45 * sin(time * 1.7 + h * 60.)));
   more += hue * smoothstep(.55, .0, length((q - vec2(.30, -.56)) * vec2(1., 1.7))) * .40;
-  for (int k = ZERO; k < 4; k++) {
+  for (int k = ZERO; k < 2 * DETAIL; k++) {
     float n_ = float(k), up = fract(time * (.07 + .02 * n_) + n_ * .37 + id * .21), size = .05 + .035 * fract(n_ * .61 + id * .3);
     float b = length(q - vec2(.5 * sin(n_ * 2.1 + id + time * .2), 1.5 * up - .75)) / size;
     more += (hue * smoothstep(.6, .95, b) * smoothstep(1.05, .95, b) + hue * .06 * step(b, 1.)) * smoothstep(0., .15, up) * smoothstep(1., .8, up) * step(l, .92);

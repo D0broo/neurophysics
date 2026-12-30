@@ -21,7 +21,7 @@ vec3 wall(vec3 c, vec3 o, vec3 into, float th, vec3 hue) {
 // Square dust that hangs in the air of the world in three depths.
 vec3 dust(vec3 o, vec3 into, float th, vec3 hue) {
   vec3 sum = vec3(0);
-  for (int i = ZERO; i < 3; i++) {
+  for (int i = ZERO; i < DETAIL + 1; i++) {
     float n = float(i), s = .22 + .17 * n;
     if (s > th) break;
     float cells = 15. + 4. * n;
@@ -150,7 +150,7 @@ vec3 depths(vec3 c, vec3 p, vec3 into, float th) {
   hue = vec3(.55, .30, .16);
 #endif
   float far = min(th, stop);
-  if (far > .3) c = wall(c, o, into, far, hue * fine * (far == th ? 1. : 0.));
+  if (far > .3 && DETAIL > 0) c = wall(c, o, into, far, hue * fine * (far == th ? 1. : 0.));
 #if WORLD == 0
   c = lake(c, o, into, far);
 #elif WORLD == 4

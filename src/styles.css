@@ -280,6 +280,8 @@ input {
 
 /* Unseen until the orb tells where its ball is. */
 .topics a {
+  position: relative;
+  z-index: 0;
   opacity: 0;
   color: inherit;
   text-decoration: none;
@@ -1175,11 +1177,12 @@ input {
 .calls {
   position: absolute;
   inset: 0;
-  opacity: 0;
 }
 
+/* Unseen until the orb has come. */
 .calls a {
   position: absolute;
+  opacity: 0;
   top: calc(50% + var(--row) * 27vh);
   width: 25vw;
   color: #fff;
@@ -1215,6 +1218,36 @@ input {
   letter-spacing: 0;
   text-wrap: balance;
   transition: color 0.2s;
+}
+
+.calls strong {
+  position: relative;
+}
+
+/* The plate of a name while the shader that draws the slime is being built. */
+:is(.calls strong, .parts b, .topics a, .title)::before {
+  position: absolute;
+  z-index: -1;
+  inset: -0.05em -0.55em;
+  border: 2px solid color-mix(in srgb, var(--hue) 80%, #fff);
+  border-radius: 0.7em;
+  background: color-mix(in srgb, var(--hue) 28%, #030a06);
+  opacity: var(--plate, 0);
+  content: "";
+}
+
+.parts b::before {
+  top: -0.3em;
+}
+
+.topics a::before {
+  inset: -0.25em -0.55em -0.15em;
+}
+
+.section .title::before {
+  inset: 1.25em auto 0.75em var(--from);
+  box-sizing: border-box;
+  width: var(--wide);
 }
 
 .calls small,

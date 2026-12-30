@@ -37,6 +37,8 @@ export function createArms() {
   let grip = 0;
   let hung = false;
   const { twist } = uniforms;
+  // How much of an arm has grown.
+  const out = (i: number) => ease(grip * 1.25 - 0.05 * i);
   const [mid, half, turn] = [new Vector3(), new Vector3(), new Quaternion()];
 
   // spots are the balls after the split, room and high are the half sizes of the screen.
@@ -59,7 +61,7 @@ export function createArms() {
       const [from, to] = [uniforms.from[i], uniforms.to[i]];
       const side = Math.sign(spots ? spots[i].x : seat.x) || 1;
       const row = Math.sign(Math.round(seat.y / 0.4));
-      const grown = ease(grip * 1.25 - 0.05 * i);
+      const grown = out(i);
       if (spots) half.copy(spots[i]);
       else half.copy(center).multiplyScalar(calm() ? 0 : 0.3);
       if (spots && (fresh || calm())) off.copy(half);
@@ -121,6 +123,7 @@ export function createArms() {
     uniforms,
     step,
     below,
+    out,
     // How far every name has moved from its usual place.
     shift: (i: number, out: Vector2) => out.set(arms[i].off.x, arms[i].off.y),
     lay(next: Seat[], portrait: boolean) {

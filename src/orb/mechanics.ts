@@ -62,11 +62,11 @@ vec4 gears(vec3 p, vec3 into, inout float th, float pixel) {
   // All the gears lie in this box.
   vec3 low = (vec3(-.32, -.30, -.14) - o) / d, high = (vec3(.32, .33, .06) - o) / d, into_ = min(low, high), out_ = max(low, high);
   float best = 1e3, at = 0., end = th / size, t = max(0., max(into_.x, max(into_.y, into_.z))), stop = min(end, min(out_.x, min(out_.y, out_.z)));
-  for (int i = 0; i < 90 && t < stop; i++) {
+  for (int i = 0; i < (DETAIL == 2 ? 90 : 45) && t < stop; i++) {
     float e = machine(o + d * t);
     if (e < best) { best = e; at = t; }
     if (e < .0008) break;
-    t += max(e * mix(.36, .55, shell), mix(.0008, .002, shell));
+    t += max(e * mix(DETAIL == 2 ? .36 : .5, .55, shell), mix(.0008, .002, shell));
   }
   float cover = 1. - smoothstep(.0008, max(pixel * 1.5, .0018), best);
 #if WORLD == 0

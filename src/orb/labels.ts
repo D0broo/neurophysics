@@ -41,8 +41,11 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
     const size = parseFloat(getComputedStyle(name).fontSize);
     const wide = textWidth(letters) / 2;
     const bottom = last.offsetTop + last.offsetHeight;
+    const mid = Math.min(...letters.map((l) => l.offsetLeft)) + wide;
+    name.style.setProperty("--from", `${mid - wide - 0.55 * size}px`);
+    name.style.setProperty("--wide", `${2 * wide + 1.1 * size}px`);
     sign = {
-      left: Math.min(...letters.map((l) => l.offsetLeft)) + wide - name.offsetWidth / 2 + name.offsetLeft - width / 2,
+      left: mid - name.offsetWidth / 2 + name.offsetLeft - width / 2,
       wide: wide + 0.55 * size,
       middle: name.offsetTop + (first.offsetTop + bottom) / 2,
       tall: (bottom - first.offsetTop) / 2 + 0.05 * size,
@@ -54,7 +57,7 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
     };
   }
 
-  // Returns the places of the balls and of their names on the screen. shown is how much of the names has come out.
+  // Returns the places of the balls and of their names on the screen. A name is never seen without slime, early tells that it still needs a plate of its own. shown is how much of the names has come out.
   function follow(labels: HTMLElement[], dt: number, width: number, height: number, short: number, shown: number, early: boolean) {
     // From pixels to the units of the shader.
     const to = 2 / short;
@@ -114,6 +117,7 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
       label.style.transform = `translate(${midX}px, ${midY}px) scale(${scale}) rotate(${lean}rad) translate(-50%, calc(-1 * var(--r) - 0.5em))`;
       label.style.zIndex = String(Math.round(pods[i].z * 50) + 50);
       label.style.opacity = String(early ? seen : ease(grown * 3 - 2));
+      label.style.setProperty("--plate", String(early ? 1 - grown : 0));
       const pad = 0.42 * em * scale;
       roots[i].set((midX - width / 2) * to, (height / 2 - midY) * to, r * to, lean);
       tags[i].set(x - midX, midY - box.top - high / 2 + 0.12 * em * scale, half + pad, high / 2 + pad * 0.7).multiplyScalar(to * grown);
@@ -126,6 +130,7 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
     bloom = topics.length && dive.near > 0.85 ? Math.min(1, bloom + dt / 0.9) : 0;
     topics.forEach((topic, i) => {
       topic.style.opacity = String(ease((bloom - 0.08 * i) / 0.55 * 3 - 2));
+      topic.style.setProperty("--plate", String(early ? 1 - shown : 0));
     });
     if (open && bloom)
       topics.forEach((topic, i) => {
@@ -138,6 +143,8 @@ export function createLabels({ pods, tilts, podHue, eye, aim, dive, wish }: Retu
 
     age = name === title ? age + dt : 0;
     title = name;
+    name.style.opacity = String(early ? 1 : ease(shown * 3 - 2));
+    name.style.setProperty("--plate", String(early ? 1 - shown : 0));
     const grown = ease((age - (name.classList.contains("inner") ? 0.1 : 0.9)) / 0.5);
     roots[maxTags - 1].set(0, 0, 0, 0);
     tags[maxTags - 1].set(sign.left * to, (height / 2 - sign.middle * grown) * to, sign.wide * to * grown, sign.tall * to * grown);

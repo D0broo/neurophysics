@@ -97,6 +97,7 @@ export function createLand(gl: WebGL2RenderingContext, { build, draw, texture }:
       gl.bindTexture(gl.TEXTURE_2D, target);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, size.x, size.y, 0, gl.RGBA, gl.HALF_FLOAT, null);
       gl.bindFramebuffer(gl.FRAMEBUFFER, frame);
+      gl.viewport(0, 0, size.x, size.y);
       gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, target, 0);
       draw(program, uniforms);
       gl.bindFramebuffer(gl.FRAMEBUFFER, null);
