@@ -94,6 +94,8 @@ export default function Stage({ path, hue }: { path: string; hue: string }) {
     let told = -1e9;
     function tick(now: number) {
       frame = requestAnimationFrame(tick);
+      // Not more than 75 frames a second, however fast the screen is.
+      if (now - last < 13) return;
       const width = Math.round(c.clientWidth * Math.min(2, devicePixelRatio));
       if (!width) return;
       if (c.width !== width) [c.width, c.height] = [width, Math.round(width * 0.6)];

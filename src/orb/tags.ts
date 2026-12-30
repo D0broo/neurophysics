@@ -14,16 +14,13 @@ int whose = 0;
 uniform vec4 beads[${maxBeads}], beadTails[${maxBeads}];
 uniform vec3 beadInks[${maxBeads}];
 uniform int beadCount;
-// The names and the drops near this pixel. The glow of the others is too weak to be seen.
-int around[TAGS];
-int names = 0;
-int close[4];
-int closest = 0;
+// The names and the drops near this pixel, one bit for each. The glow of the others is too weak to be seen.
+int names = 0, close = 0;
 
 float flesh(vec2 p) {
   float best = 1e3;
-  for (int k_ = ZERO; k_ < names; k_++) {
-    int i = around[k_];
+  for (int i = ZERO; i < TAGS; i++) {
+    if ((names >> i & 1) == 0) continue;
     vec4 b = roots[i], g = tags[i];
     float n = float(i);
     vec2 q = mat2(cos(b.w), sin(b.w), -sin(b.w), cos(b.w)) * (p - b.xy), w = q - g.xy;
@@ -47,8 +44,8 @@ float flesh(vec2 p) {
     }
     if (d < best) { best = d; whose = i; }
   }
-  for (int k = 0; k < closest; k++) {
-    int i = close[k];
+  for (int i = 0; i < beadCount; i++) {
+    if ((close >> i & 1) == 0) continue;
     vec4 a = beads[i], b = beadTails[i];
     vec2 o = p - a.xy, along = b.xy - a.xy;
     float h = clamp(dot(o, along) / (dot(along, along) + 1e-6), 0., 1.);
@@ -67,11 +64,11 @@ vec3 slimed(vec3 c, vec2 uv) {
     if (i == TAGS - 1) low = g.xy - g.zw, high = vec2(g.x + g.z, 1e3);
     else q = mat2(cos(b.w), sin(b.w), -sin(b.w), cos(b.w)) * q;
     vec2 out_ = max(low - q, q - high);
-    if (max(out_.x, out_.y) < unit * 4.5) around[names++] = i;
+    if (max(out_.x, out_.y) < unit * 4.5) names |= 1 << i;
   }
-  for (int i = 0; i < beadCount && closest < 4; i++)
-    if (distance(uv, (beads[i].xy + beadTails[i].xy) * .5) < distance(beads[i].xy, beadTails[i].xy) * .5 + beads[i].w + unit * 1.5) close[closest++] = i;
-  if (names + closest == 0) return c;
+  for (int i = 0; i < beadCount; i++)
+    if (distance(uv, (beads[i].xy + beadTails[i].xy) * .5) < distance(beads[i].xy, beadTails[i].xy) * .5 + beads[i].w + unit * 1.5) close |= 1 << i;
+  if ((names | close) == 0) return c;
   float d = flesh(uv), blur = 1.6 / fit;
   int who = whose;
   vec3 hue = tagHue[who];

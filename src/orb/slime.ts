@@ -56,9 +56,9 @@ uniform float scenery, glitter, day;
 uniform vec4 surges[4];
 
 // Each pixel looks only at the drops that its ray can touch.
+// Only their numbers are kept: every array of vectors here slows down all the pixels, even the empty ones.
 const int NEAR = 10;
-vec4 nearHead[NEAR], nearTail[NEAR];
-vec3 nearInk[NEAR];
+int near[NEAR];
 int nearby = 0;
 bool ball = true;
 // How much of the shell is seen: it melts away right in front of the camera and is gone inside a ball.
@@ -78,10 +78,17 @@ float noise(vec3 p) {
   return dot(sin(p) * cos(p.zxy * 1.3), vec3(.5));
 }
 
+// Inside a section a ray meets one ball, then the other five are left out.
+#if WORLD >= 0
+int firstLobe = 0, lastLobe = 6;
+#else
+const int firstLobe = 0, lastLobe = 6;
+#endif
+
 float body(vec3 p) {
   vec3 q = toLocal * p;
   float sum = 0.;
-  for (int i = 0; i < 6; i++) {
+  for (int i = firstLobe; i < lastLobe; i++) {
     vec3 w = q - lobes[i];
     w -= pulls[i].xyz * dot(w, pulls[i].xyz) * pulls[i].w;
     sum += exp(-length(w) / KNIT);
@@ -113,13 +120,14 @@ float scene(vec3 p) {
   float d = ball ? body(p) : 1e3;
 #if ARMS
   float hung = 1e3;
-  for (int i = 0; i < held; i++) {
-    float e = arm(p, arms[i]);
-    if (e < hung) { hung = e; owner = arms[i]; }
+  for (int i = 0; i < 6; i++) {
+    if ((arms >> i & 1) == 0) continue;
+    float e = arm(p, i);
+    if (e < hung) { hung = e; owner = i; }
   }
   d = merge(d, hung, .26);
 #endif
-  for (int i = 0; i < nearby; i++) d = merge(d, drop(p, nearHead[i], nearTail[i]), .09);
+  for (int i = 0; i < nearby; i++) d = merge(d, drop(p, heads[near[i]], tails[near[i]]), .09);
   return d;
 }
 
@@ -212,12 +220,13 @@ ${heartCode}
 float gloss = 1.;
 vec4 coat(vec3 p) {
   vec3 hue = tones[owner];
-  float near = .02, off = body(p);
+  float best = .02, off = body(p);
   float a = held > 0 ? smoothstep(.02, WORLD == 6 ? .16 : .42, off) : 0.;
   gloss = 1. - .72 * a;
   for (int i = 0; i < nearby; i++) {
-    float d = drop(p, nearHead[i], nearTail[i]);
-    if (d < near && nearInk[i].x >= 0.) { near = d; hue = nearInk[i]; a = max(a, smoothstep(0., .05, off)); }
+    int k = near[i];
+    float d = drop(p, heads[k], tails[k]);
+    if (d < best && inks[k].x >= 0.) { best = d; hue = inks[k]; a = max(a, smoothstep(0., .05, off)); }
   }
   return vec4(hue, a);
 }
@@ -319,7 +328,7 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
 #elif WORLD >= 0 && WORLD < 6
   if (within > .5 && fine > 0.) c = depths(c, p, into, th);
 #endif
-  for (int i = 0; i < 6; i++) {
+  for (int i = firstLobe; i < lastLobe; i++) {
     float s = clamp(dot(clumps[i] - p, into), 0., th);
     vec3 w = p + into * s - clumps[i];
     float r = length(w) * (1. + .55 * noise(toLocal * w * 11. + float(i) * 4. + time * .3));
@@ -335,12 +344,12 @@ vec3 shade(vec3 p, vec3 rd, vec2 uv, float pixel) {
     vec4 b = bubbles[i];
     float s = dot(b.xyz - p, into);
     if (s < 0. || s > th) continue;
-#if FULL || WORLD == 1
-    if (mist > .5 && b.y + b.w > spots[1].y + water(b.xz - spots[1].xz)) continue;
-#endif
     vec2 o = (p + into * s - b.xyz).xy / b.w;
     float d = length(o);
     if (d > 1.) continue;
+#if FULL || WORLD == 1
+    if (mist > .5 && b.y + b.w > spots[1].y + water(b.xz - spots[1].xz)) continue;
+#endif
     float ring = smoothstep(.62, .95, d) * smoothstep(1., .93, d);
     float low = smoothstep(.3, -.9, o.y) * (1. - d);
     float dot_ = smoothstep(.24, .08, length(o - vec2(-.36, .4)));
@@ -393,15 +402,21 @@ void main() {
   grab(plane.xy);
 #endif
   ball = false;
+  int met = 0, one = 0;
   float t = 1e3, end = 0.;
   for (int i = 0; i < 6; i++) {
     float reach = RADIUS / (1. - max(pulls[i].w, 0.)) + 3.5 * KNIT;
     float s = dot(spots[i] - ro, rd);
     if (length(spots[i] - ro - rd * s) > reach) continue;
     ball = true;
+    met++;
+    one = i;
     t = min(t, s - reach);
     end = max(end, s + reach);
   }
+#if WORLD >= 0
+  if (met == 1 && open > .99) firstLobe = one, lastLobe = one + 1;
+#endif
 #if ARMS
   if (held > 0) {
     float s = length(plane - ro);
@@ -420,9 +435,7 @@ void main() {
     vec3 toHead = a.xyz - ro;
     shine += a.w * exp(-max(length(toHead - rd * dot(toHead, rd)) - a.w, 0.) * 16.);
     if (gap > reach || nearby == NEAR) continue;
-    nearHead[nearby] = a;
-    nearInk[nearby] = inks[i];
-    nearTail[nearby++] = b;
+    near[nearby++] = i;
     t = min(t, s - reach);
     end = max(end, s + reach);
   }

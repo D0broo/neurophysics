@@ -13,6 +13,7 @@ import { ease, roomOf } from "./pieces";
 import { drawSigns } from "./signs";
 import { fragment } from "./slime";
 import { createWeb, type Hole } from "./web";
+import { createZoom } from "./zoom";
 
 export type Motion = ReturnType<typeof createMotion>;
 export type Web = ReturnType<typeof createWeb>;
@@ -44,6 +45,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
   const gl = canvas.getContext("webgl2", { alpha: false, antialias: false, depth: false, powerPreference: "high-performance" }) ?? nothing;
   const painter = createPainter(gl);
   const land = createLand(gl, painter);
+  const zoom = createZoom(gl, painter);
   const labels = createLabels(motion);
   const drips = createDrips(wet);
   const web = (refs.web.current = createWeb(net));
@@ -126,8 +128,11 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
   let next = 0;
   let last = performance.now();
 
+  const zoomed = zoom.build();
   async function build(world: number) {
-    programs.set(world, await painter.build(`#define WORLD ${Math.min(world, six)}\n#define LIGHT ${Number(world === light)}\n${fragment}`));
+    const program = await painter.build(`#define WORLD ${Math.min(world, six)}\n#define LIGHT ${Number(world === light)}\n${fragment}`);
+    await zoomed;
+    programs.set(world, program);
     if (world === whole) motion.arms.ready();
   }
   // The details take seconds to build, so a plain orb is shown at once. Later the arms grow out of it.
@@ -175,8 +180,8 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     uniforms.grip = grip;
     uniforms.stir = stir;
     uniforms.rich = rich;
-    uniforms.size.set(canvas.width, canvas.height);
-    uniforms.fit = (short * canvas.width) / width;
+    zoom.begin(uniforms.size, canvas.width, canvas.height, prefs.quality);
+    uniforms.fit = (short * uniforms.size.x) / width;
     uniforms.glitter = prefs.effects / 75;
     uniforms.day = prefs.night ? 0 : 1;
     uniforms.scenery = Math.max(0, 1 - 1.6 * depth);
@@ -238,9 +243,10 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
       gl.bindTexture(gl.TEXTURE_2D, crumbs);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, maxCubes, maxFlocks, 0, gl.RGBA, gl.FLOAT, motion.crumbs.data);
     }
-    gl.viewport(0, 0, canvas.width, canvas.height);
     land.draw(uniforms.size, uniforms.fit);
+    zoom.target(uniforms.size);
     painter.draw(program, uniforms);
+    zoom.finish();
   }
 
   // Asking the page for a size in every frame would lay it out again and again.
@@ -248,13 +254,23 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
   const sizes = new ResizeObserver(([{ contentRect }]) => ([width, height] = [contentRect.width, contentRect.height]));
   sizes.observe(canvas);
 
+  let seen = 0;
+  let touched = 0;
+  const touch = () => (touched = performance.now());
+  const events = ["pointermove", "pointerdown", "keydown"];
+  events.forEach((name) => addEventListener(name, touch));
+
   function frame(now: number) {
     next = requestAnimationFrame(frame);
-    // Behind a window or a page, beside a lesson and while another program is used, the orb takes fewer frames and leaves the card to them.
-    const pause = refs.covered.current ? 30 : (motion.dive.still && motion.dive.near === 1) || !document.hasFocus() ? 13 : 0;
+    const fast = now - seen < 10;
+    seen = now;
+    // A fast screen asks for 144 frames a second, slime needs no more than 75, and 50 while nobody touches it.
+    // Behind a window and while another program is used it takes still fewer.
+    const rest = now - touched > 3000 || (motion.dive.still && motion.dive.near === 1);
+    const pause = refs.covered.current || !document.hasFocus() ? 30 : fast && rest ? 16 : 13;
     // Two frames may get the same time, and then the speeds would be divided by zero.
     if (now - last <= pause || !width) return;
-    const dpr = Math.min(2, devicePixelRatio) * prefs.quality;
+    const dpr = Math.min(2, devicePixelRatio);
     const [w, h] = [Math.floor(width * dpr), Math.floor(height * dpr)];
     if (canvas.width !== w || canvas.height !== h) [canvas.width, canvas.height] = [w, h];
     step((now - last) / 1000, width, height);
@@ -266,6 +282,7 @@ export function createStage(motion: Motion, { canvas, net, names, wet, floating 
     live = false;
     painter.rest();
     sizes.disconnect();
+    events.forEach((name) => removeEventListener(name, touch));
     cancelAnimationFrame(next);
   };
 }

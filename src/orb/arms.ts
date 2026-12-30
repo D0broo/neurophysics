@@ -147,8 +147,8 @@ export const armsCode = `
 uniform vec4 from[6], to[6], slabs[6];
 uniform vec3 bow[6], snake[6];
 uniform float grip, stir;
-// The arms that the ray can touch.
-int arms[4];
+// The arms that the ray can touch, one bit for each.
+int arms = 0;
 int held = 0;
 int owner = 0;
 
@@ -188,7 +188,7 @@ void grab(vec2 p) {
   for (int i = ZERO; i < 6 && grip > 0. && held < 4; i++) {
     vec2 low = min(min(from[i].xy, to[i].xy), slabs[i].xy - slabs[i].zw), high = max(max(from[i].xy, to[i].xy), slabs[i].xy + slabs[i].zw);
     vec2 out_ = max(low - p, p - high);
-    if (max(out_.x, out_.y) < .5) arms[held++] = i;
+    if (max(out_.x, out_.y) < .5) { arms |= 1 << i; held++; }
   }
 }
 `;
